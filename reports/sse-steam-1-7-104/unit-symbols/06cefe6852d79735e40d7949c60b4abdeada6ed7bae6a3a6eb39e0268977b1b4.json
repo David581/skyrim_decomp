@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0WeaponObject@@QEAA@UCFilter@@PEAVNiAVObject@@1PEAVbhkCollisionObject@@_N@Z": {
+      "rva": 17300384,
+      "size": 123
+    },
+    "??0WeaponObjectBase_107fba0@@QEAA@XZ": {
+      "rva": 17354000,
+      "size": null
+    },
+    "??_7WeaponObject@@6B@": {
+      "rva": 27798136,
+      "size": null
+    },
+    "?Init@WeaponObject@@IEAAXUCFilter@@PEAVNiAVObject@@1PEAVbhkCollisionObject@@_N@Z": {
+      "rva": 17303968,
+      "size": null
+    },
+    "??1WeaponObjectBase_107fba0@@UEAA@XZ": {
+      "rva": 17354160,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0WeaponObject@@QEAA@UCFilter@@PEAVNiAVObject@@1PEAVbhkCollisionObject@@_N@Z",
+        "rva": "0x107fba0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0WeaponObjectBase_107fba0@@QEAA@XZ",
+        "rva": "0x108cd10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7WeaponObject@@6B@",
+        "rva": "0x1a82a78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@WeaponObject@@IEAAXUCFilter@@PEAVNiAVObject@@1PEAVbhkCollisionObject@@_N@Z",
+        "rva": "0x10809a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1WeaponObjectBase_107fba0@@UEAA@XZ",
+        "rva": "0x108cdb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

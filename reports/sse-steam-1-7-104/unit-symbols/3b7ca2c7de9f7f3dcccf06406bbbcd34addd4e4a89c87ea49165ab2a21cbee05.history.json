@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3b7ca2c7de9f7f3dcccf06406bbbcd34addd4e4a89c87ea49165ab2a21cbee05.json",
+  "versions": [
+    {
+      "sha256": "3b7ca2c7de9f7f3dcccf06406bbbcd34addd4e4a89c87ea49165ab2a21cbee05",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadSourceTexture@@YAHPEBDAEAV?$NiPointer@VNiSourceTexture_fd6650@@@@@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?g_defaultFormatPrefs@@3UFormatPrefs@@A",
+        "?Create@NiSourceTexture_fd6650@@SAPEAV1@AEBVBSFixedString@@AEBUFormatPrefs@@_N2@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Functionfd6350@@YAXPEAVNiSourceTexture_fd6650@@@Z"
+      ]
+    }
+  ]
+}

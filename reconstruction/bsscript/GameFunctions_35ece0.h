@@ -14,7 +14,8 @@
 // g_byte207b7e1: GUESS(low); a flag that must be set before the modifier is looked up; the merged unit skyrim_shared/actors/PlayerCharacter_754870.h guards its lookup of the same form the same way
 // g_imageSpaceModifier31a5818: GUESS(low); the cached hit-shader image space modifier, named by its address
 // kHitShaderFormID: GUESS(low); the form ID of the modifier the command triggers
-// strength, modifier: GUESS(low)
+// strength: GUESS(low)
+// GetHitShaderModifier: GUESS(low)
 #pragma once
 
 #include <cstddef>

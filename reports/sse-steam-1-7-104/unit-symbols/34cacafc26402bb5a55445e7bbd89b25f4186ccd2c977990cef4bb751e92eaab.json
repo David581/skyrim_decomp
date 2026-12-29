@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1TrianglePathWaterAndLedgeSplitter@@UEAA@XZ": {
+      "rva": 18614416,
+      "size": 377
+    },
+    "??_7TrianglePathWaterAndLedgeSplitter@@6B@": {
+      "rva": 28035568,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?GetThreadScrapHeap@MemoryManager@@QEAAPEAVScrapHeap@@I@Z": {
+      "rva": 13490144,
+      "size": null
+    },
+    "?Deallocate@ScrapHeap@@QEAAXPEAX@Z": {
+      "rva": 13499488,
+      "size": null
+    },
+    "?Free@BSScrapArrayAllocator@@QEAAXXZ": {
+      "rva": 13505008,
+      "size": null
+    },
+    "??1BSTArrayBase@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "??_7ITrianglePathSplitter@@6B@": {
+      "rva": 28035408,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TrianglePathWaterAndLedgeSplitter@@UEAA@XZ",
+        "rva": "0x11c0890",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TrianglePathWaterAndLedgeSplitter@@6B@",
+        "rva": "0x1abc9f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetThreadScrapHeap@MemoryManager@@QEAAPEAVScrapHeap@@I@Z",
+        "rva": "0xcdd7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "rva": "0xcdfc60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@BSScrapArrayAllocator@@QEAAXXZ",
+        "rva": "0xce11f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ITrianglePathSplitter@@6B@",
+        "rva": "0x1abc950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

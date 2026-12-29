@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bf6ad150f1209d11aafb69bb11778f3332e4084cc2589f3979f89776c4038eae.json",
+  "versions": [
+    {
+      "sha256": "bf6ad150f1209d11aafb69bb11778f3332e4084cc2589f3979f89776c4038eae",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??RStopStartEquipabilityFunctor@@UEAA?AW4ForEachResult@@PEAVEffect@@@Z",
+        "?CastAbility@MagicCaster@@QEAAXPEAVMagicItem@@_N@Z",
+        "??_7DispelFirstOnlyFunctor@@6B@",
+        "?Function151d10@MagicItem@@QEAAXAEAVMagicItemTraversalFunctor@@@Z",
+        "??1DispelFirstOnlyFunctor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1e8a60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "reference and pointer for the new entry",
+        "entry address plus one, and index plus one",
+        "size as a pointer difference (worse)",
+        "noexcept on the two callees"
+      ],
+      "still_differs": "the size is equal; one byte offset is in a different register around the two copy calls, with the padding that follows",
+      "suspected_cause": "the source shape of the copy size arguments; the unwind data needs the copy callee to be noexcept",
+      "best_similarity": 90.35,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

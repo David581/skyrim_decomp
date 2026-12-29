@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?UpdateAddonNodeSounds@TESObjectREFR@@QEAAX_N@Z": {
+      "rva": 3101248,
+      "size": 93
+    },
+    "?tlsOverrideRef_tls_0x5f8@@3PEBVTESObjectREFR@@EB": {
+      "kind": "thread-local",
+      "tls_offset": 1528,
+      "size": null
+    },
+    "?tlsOverrideNode_tls_0x5f0@@3PEAVNiAVObject@@EA": {
+      "kind": "thread-local",
+      "tls_offset": 1520,
+      "size": null
+    },
+    "?UpdateAddonNodeSoundsRecursive@TESObjectREFR@@QEAAXPEAVNiAVObject@@_N@Z": {
+      "rva": 3101360,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?UpdateAddonNodeSounds@TESObjectREFR@@QEAAX_N@Z",
+        "rva": "0x2f5240",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?tlsOverrideRef_tls_0x5f8@@3PEBVTESObjectREFR@@EB",
+        "tls_offset": "0x5f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?tlsOverrideNode_tls_0x5f0@@3PEAVNiAVObject@@EA",
+        "tls_offset": "0x5f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateAddonNodeSoundsRecursive@TESObjectREFR@@QEAAXPEAVNiAVObject@@_N@Z",
+        "rva": "0x2f52b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d330c691827f99415a177de615bf6a67250c28c2f6f52aa4fdf60dfdc8eaa7cc.json",
+  "versions": [
+    {
+      "sha256": "d330c691827f99415a177de615bf6a67250c28c2f6f52aa4fdf60dfdc8eaa7cc",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?BuildTree@CombatBehaviorTreeDodgeThreat@@UEAAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatBehaviorTreeNode@@QEAA@XZ",
+        "??_7?$CombatBehaviorTreeNodeObject@VCombatBehaviorDodgeThreat@@@@6B@",
+        "?kText_1959478@@3QBDB",
+        "??0TreeBuilder@CombatBehaviorTree_8c4bd0@@QEAA@PEBDPEAVCombatBehaviorTreeNode@@@Z",
+        "?kText_1837610@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??_7?$CombatBehaviorTreeNodeObject3@VCombatBehaviorAcquireResource@@VBSFixedString@@HW4FLAG@1@@@6B@",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?kText_1959458@@3QBDB",
+        "??_7?$CombatBehaviorTreeNodeObject@VCombatBehaviorSequence@@@@6B@",
+        "??_7?$CombatBehaviorTreeConditionalNode@V?$CombatBehaviorExpression@V?$CombatBehaviorMemberFunc@VCombatBehaviorContextDodgeThreat@@P81@EAA_NXZ@@@@@@6B@",
+        "?Function87db70@CombatBehaviorContextDodgeThreat@@QEAA_NXZ",
+        "?kText_1959440@@3QBDB",
+        "?kConditionalNodeFormat_19582a8@@3QBDB",
+        "?Function118990@@YAHPEAD_KPEBDZZ",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?AddChild@CombatBehaviorTreeHeapNode@@QEAAXPEAVCombatBehaviorTreeNode@@@Z",
+        "??_7?$CombatBehaviorTreeNodeObject@VCombatBehaviorRepeat@@@@6B@",
+        "?kText_1b58020@@3QBDB",
+        "??_7?$CombatBehaviorTreeCreateContextNode@VCombatBehaviorContextDodgeThreat@@@@6B@",
+        "?kText_1959430@@3QBDB",
+        "??ATreeBuilder@CombatBehaviorTree_8c4bd0@@QEAAAEAV01@AEBV01@@Z",
+        "?GetNode@TreeBuilder@CombatBehaviorTree_8c4bd0@@QEAAPEAVCombatBehaviorTreeNode@@XZ",
+        "?CreateTree@CombatBehaviorTree_8c4bd0@@QEAAXPEAVCombatBehaviorTreeNode@@@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1TreeBuilder@CombatBehaviorTree_8c4bd0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1CombatBehaviorTreeHeapNode@@UEAA@XZ"
+      ]
+    }
+  ]
+}

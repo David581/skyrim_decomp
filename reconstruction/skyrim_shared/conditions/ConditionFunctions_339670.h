@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; a Fallout 4 sibling body (f4_decomp) named by the origin check only, not opened for this revision).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ConditionFunctions: GUESS(low); the static container as the merged units ConditionFunctions_330290.h and ConditionFunctions_32ffc0.h name it; the original signature is unverified
@@ -9,8 +9,18 @@
 // TESObjectREFR::AsActor: GUESS(low); a form-type checked cast to Actor
 // g_double1829418: GUESS(low); as the merged unit bsscript/Script_330e90.h names it; the tolerance the result is tested against
 // g_format1838160, g_format1838198: GUESS(low); the messages for a non-zero and for a zero result
-// TESForm::unk08, TESForm::unk1B, TESObjectREFR::unk20, ExtraDataList::unk00, a_thisObj, a_result, actor: GUESS(low)
+// a_thisObj, a_result, actor: GUESS(low)
 // ConsoleLog, ConsoleLog::GetSingleton, ConsoleLog::Function90f1b0, Script_tls_0x600, g_31dfb70: from skyrim_shared/conditions/Script.h and skyrim/interface/ConsoleLog_90f1b0.h, labelled there
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1401f0000_b_f4.cpp:275 resembles TESObjectREFR::AsActor (found by the origin check; not opened while this unit was revised, and nothing was adapted from it then; CC0-1.0)
+// BSExtraData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ExtraDataList::unk00, ExtraDataList::unk18, ExtraDataList::unk1C: GUESS(low); a lock of eight bytes lies at 18
+// TESForm::sourceFiles, TESForm::formFlags, TESForm::formID, TESForm::inGameFormFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESForm::unk1B, TESForm::unk1C: GUESS(low); not used here, the types are guesses
+// TESObjectREFR::parentCell, TESObjectREFR::loadedData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::unk20, TESObjectREFR::unk30, TESObjectREFR::unk38, TESObjectREFR::unk40, TESObjectREFR::unk48, TESObjectREFR::unk50, TESObjectREFR::unk58: GUESS(low); not used here, the types are guesses
+// LOADED_REF_DATA, TESObjectCELL: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only declared
+// ExtraDataList::data, ExtraDataList::presence: GUESS(low); CommonLibSSE-NG has them in BaseExtraList
+// TESObjectREFR::refCount: GUESS(low); the count of the base BSHandleRefObject in CommonLibSSE-NG
 #pragma once
 
 #include <cmath>
@@ -47,22 +57,36 @@ class TESForm
 public:
     virtual ~TESForm();  // 00
 
-    std::uint8_t unk08[0x12];  // 08
+    void* sourceFiles;  // 08
+    std::uint32_t formFlags;  // 10
+    std::uint32_t formID;  // 14
+    std::uint16_t inGameFormFlags;  // 18
     FormType     formType;     // 1A
-    std::uint8_t unk1B[0x5];   // 1B
+    std::uint8_t unk1B;  // 1B
+    std::uint32_t unk1C;  // 1C
 };
 static_assert(offsetof(TESForm, formType) == 0x1A, "TESForm::formType offset");
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
+
+class BSExtraData;
 
 class ExtraDataList
 {
 public:
     BSSimpleList<Crime*>* Function164df0();  // compared callee: 0x164df0
 
-    std::uint8_t unk00[0x18];  // 00
+    void*         unk00;     // 00
+    BSExtraData*  data;      // 08
+    std::uint8_t* presence;  // 10
+    std::uint32_t unk18;     // 18
+    std::uint32_t unk1C;     // 1C
 };
 
 class Actor;
+
+struct LOADED_REF_DATA;
+
+class TESObjectCELL;
 
 class TESObjectREFR : public TESForm
 {
@@ -70,7 +94,16 @@ public:
     // Returns this reference as an Actor when its form type says it is one, otherwise null.
     Actor* AsActor();
 
-    std::uint8_t  unk20[0x50];  // 20
+    void* unk20;  // 20
+    std::uint32_t refCount;  // 28
+    void* unk30;  // 30
+    void* unk38;  // 38
+    std::uint64_t unk40;  // 40
+    std::uint64_t unk48;  // 48
+    std::uint64_t unk50;  // 50
+    std::uint64_t unk58;  // 58
+    TESObjectCELL* parentCell;  // 60
+    LOADED_REF_DATA* loadedData;  // 68
     ExtraDataList extraList;    // 70
 };
 static_assert(offsetof(TESObjectREFR, extraList) == 0x70, "TESObjectREFR::extraList offset");

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3a8060",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "quest flag byte as mask, shift, integer and bool bit-fields",
+        "16-bit flags",
+        "guarded ternary for the lock flag"
+      ],
+      "still_differs": "the target tests the enabled bit in memory, loads the byte again and shifts out the stopping bit; ours loads once and tests the sign",
+      "suspected_cause": "the shape of the inline state test of the quest",
+      "best_similarity": 81.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

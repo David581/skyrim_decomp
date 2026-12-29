@@ -12,6 +12,8 @@ extern "C" __declspec(dllimport) void __stdcall Sleep(unsigned long a_millisecon
 
 struct Entry245d60
 {
+    ~Entry245d60();  // callee at 0x245480
+
     std::uint64_t unk00;  // 00
     void*         unk08;  // 08 (BSFixedString)
 };

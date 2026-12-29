@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a2dea7bc4f1b75e27586268bc738b53e3f64c0d659cf21446056ac4c2de69e6c.json",
+  "versions": [
+    {
+      "sha256": "a2dea7bc4f1b75e27586268bc738b53e3f64c0d659cf21446056ac4c2de69e6c",
+      "base": null,
+      "added": [
+        "??_GFunction_1552ef0@@UEAAPEAXI@Z",
+        "??_7Function_1552ef0@@6BNiRefObject@@@",
+        "??_7Function_1552ef0@@6BNiBoneMatrixSetterI@@@",
+        "??_7Function_1552ef0@@6BBSReloadShaderI@@@",
+        "?g_skyShader@@3PEAVBSSkyShader@@EA",
+        "??1BSShader@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

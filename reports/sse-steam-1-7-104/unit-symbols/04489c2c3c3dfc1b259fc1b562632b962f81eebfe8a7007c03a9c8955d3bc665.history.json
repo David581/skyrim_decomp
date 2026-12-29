@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/04489c2c3c3dfc1b259fc1b562632b962f81eebfe8a7007c03a9c8955d3bc665.json",
+  "versions": [
+    {
+      "sha256": "04489c2c3c3dfc1b259fc1b562632b962f81eebfe8a7007c03a9c8955d3bc665",
+      "base": null,
+      "added": [
+        "?GetDesiredProcessLevel@Actor@@QEBA?AW4ProcessLevel@@XZ",
+        "?g_player@@3PEAVPlayerCharacter@@EA",
+        "?IsSleepingOrResting@PlayerCharacter@@QEBA_NXZ",
+        "?Function6abb90@Actor@@QEBA_NPEBVPlayerCharacter@@@Z",
+        "?g_saveLoadGame@@3PEAVBGSSaveLoadGame@@EA",
+        "?Get3D2@TESObjectREFR@@QEBAPEAVNiAVObject@@XZ",
+        "?g_modelLoader@@3PEAVModelLoader@@EA",
+        "?IsReferenceQueued@ModelLoader@@QEBA_NPEBVTESObjectREFR@@@Z",
+        "?OutsideSkyCellRange@Actor@@QEBA_NXZ",
+        "?g_tes@@3PEAVTES@@EA",
+        "?IsCellLoaded@TES@@QEBA_NPEAVTESObjectCELL@@_N@Z",
+        "?Function2bb5d0@TESObjectCELL@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

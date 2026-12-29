@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa88d02ae84f80d229a56951d04b52c7a73a2c1d2ed03cb3adf48809fe14054e.json",
+  "versions": [
+    {
+      "sha256": "aa88d02ae84f80d229a56951d04b52c7a73a2c1d2ed03cb3adf48809fe14054e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CreateBookMenu@@YAPEAVBookMenu@@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA",
+        "??0IMenu@@QEAA@XZ",
+        "??0SimpleAnimationGraphManagerHolder@@QEAA@XZ",
+        "??_7BookMenu@@6BIMenu@@@",
+        "??_7BookMenu@@6BSimpleAnimationGraphManagerHolder@@@",
+        "??_7BookMenu@@6B?$BSTEventSink@UBSAnimationGraphEvent@@@@@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_bookMenuMovieName196fe98@@3QBDB",
+        "?g_scaleformManager369b060@@3PEAVBSScaleformManager@@EA",
+        "?LoadMovie@BSScaleformManager@@QEAA_NPEAVIMenu@@AEAV?$GPtr@VGFxMovieView@@@@PEBDW4ScaleModeType@@M@Z",
+        "?g_bookMovieName1816ad8@@3QBDB",
+        "?g_uiSceneManager3230a00@@3PEAVUI3DSceneManager@@EA",
+        "?Function98ad10@UI3DSceneManager@@QEAAXI@Z",
+        "?g_bookHudMode196fea8@@3QBDB",
+        "?PushHUDMode@SendHUDMessage@@SAXPEBD@Z",
+        "?g_global3230018@@3PEAVUIBlurManager@@EA",
+        "?IncrementBlurCount@UIBlurManager@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3BookMenu@@SAXPEAX@Z",
+        "??1IMenu@@UEAA@XZ",
+        "??1SimpleAnimationGraphManagerHolder@@UEAA@XZ",
+        "??1?$BSTEventSink@UBSAnimationGraphEvent@@@@UEAA@XZ",
+        "??1?$BSTArray@VBSScaleformExternalTexture@@@@QEAA@XZ",
+        "??1?$GPtr@VGFxMovieView@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiAVObject@@@@QEAA@XZ",
+        "??1?$NiPointer@VBSGeometry@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

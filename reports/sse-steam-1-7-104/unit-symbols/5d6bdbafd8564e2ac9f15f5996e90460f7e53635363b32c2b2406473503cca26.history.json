@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5d6bdbafd8564e2ac9f15f5996e90460f7e53635363b32c2b2406473503cca26.json",
+  "versions": [
+    {
+      "sha256": "5d6bdbafd8564e2ac9f15f5996e90460f7e53635363b32c2b2406473503cca26",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?BufRealloc@HkpObj_c77740@@UEAAPEAXPEAXHAEAH@Z",
+        "?Find@AllocMap_c77740@@QEAA_KPEAX@Z",
+        "?RemoveAt@AllocMap_c77740@@QEAAX_K@Z",
+        "?Insert@AllocMap_c77740@@QEAAXPEAUInnerAllocator_c77740@@PEAXUAllocInfo_c77740@@@Z",
+        "?GetCurrentThreadId_c77740@@YA_KXZ",
+        "?Record@CrossThreadList_c77740@@QEAAXPEAUInnerAllocator_c77740@@HH@Z"
+      ]
+    }
+  ]
+}

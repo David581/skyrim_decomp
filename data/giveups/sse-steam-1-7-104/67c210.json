@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x67c210",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "graph-variable name lookups in several forms",
+        "three placements of the wanted-state flag"
+      ],
+      "still_differs": "which saved registers hold the actor and the flag, and one more saved register in the target",
+      "suspected_cause": "register assignment only; the instruction sequence is otherwise the same",
+      "best_similarity": 67.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

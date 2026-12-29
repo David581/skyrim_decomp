@@ -1,11 +1,14 @@
-// Source exposure: mixed (the pinned image listing; community declarations through GMemoryHeap.h).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (the pinned image listing; community headers; bsscaleform/GMemoryHeap.h, labelled there).
+// Code origin: adapted (HandleTable::Clear, GetEntry, HandleEntry::IsEmpty and HandleEntry::Clear) from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GHashSetBase.h and GHashsetEntry.h; the rest is reconstructed from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // HandleOwnerd07300, HandleOwnerdb4bb0, HandleOwnerde7d80, HandleOwnerde7e60, HandleOwnere5a3a0: GUESS(low) STANDIN; what each object is for is not known
 // HandleKeyd7bcc0, HandleValued7bcc0, HandleKeyde7450, HandleValuede7450, HandleKeye346b0, HandleValuee346b0, HandleKeye34980, HandleValuee34980, HandleKeye5b230, HandleValuee5b230: GUESS(low) STANDIN; the two halves of each table's entries
-// GMemoryHeap, GMemoryHeap::Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared in GMemoryHeap.h
-// StringData, StringHandle, StringHandle::GetData, OwnerCore, LargeOwnerCore, HandleTable, HandleTable::Clear, Table, HandleEntry, GetEntry, IsEmpty: GUESS(low) STANDIN
-// handle, kFlagMask, kEmpty, size, refCount, table, next, hash, key, value, entryCount, sizeMask, handleBits: GUESS(low)
+// GMemoryHeap, GMemoryHeap::Free: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as labelled in the included GMemoryHeap.h
+// g_globalHeap: GUESS(low); as labelled in the included GMemoryHeap.h
+// StringData, StringHandle, StringHandle::GetData, OwnerCore, LargeOwnerCore, HandleTable: GUESS(low) STANDIN
+// HandleTable::Clear, Table, HandleEntry, GetEntry, IsEmpty, kEmpty, next, entryCount, sizeMask, table: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Adapted bodies: HandleTable::Clear and GetEntry (E there) from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GHashSetBase.h:220 and :570 (MIT); HandleTable::HandleEntry::IsEmpty and Clear from include/RE/G/GHashsetEntry.h:23 and :41 (MIT).
+// handle, kFlagMask, size, refCount, hash, key, value, handleBits, a_object, a_index, i, entry: GUESS(low)
 // unk08, unk10, unk18, unk20, unk28, unk30, unk38, unk40, unk48, unk50, unk58, unk60, unk68, data, more: GUESS(low)
 #pragma once
 
@@ -17,7 +20,7 @@
 struct StringData
 {
     std::uint64_t size;      // 00
-    // volatile: the count is changed by locked instructions, whose intrinsic takes a volatile long
+    // volatile: the type that _InterlockedExchangeAdd takes, which changes the count
     volatile long refCount;  // 08
 };
 
@@ -27,6 +30,7 @@ class StringHandle
 public:
     static constexpr std::uintptr_t kFlagMask = 3;
 
+    // Drops one reference; the last owner frees the data.
     ~StringHandle()
     {
         StringData* data = GetData();
@@ -36,6 +40,7 @@ public:
         }
     }
 
+    // The data without the flag bits.
     StringData* GetData() const { return reinterpret_cast<StringData*>(handleBits & ~kFlagMask); }
 
     std::uintptr_t handleBits;  // 00
@@ -47,6 +52,7 @@ class LargeOwnerCore
 public:
     virtual ~LargeOwnerCore();  // callee at 0xd116d0
 
+    // The object came from the global heap.
     static void operator delete(void* a_object) { g_globalHeap->Free(a_object); }
 };
 
@@ -55,6 +61,7 @@ class OwnerCore
 public:
     virtual ~OwnerCore();  // callee at 0xcf3100
 
+    // The object came from the global heap.
     static void operator delete(void* a_object) { g_globalHeap->Free(a_object); }
 };
 
@@ -141,8 +148,10 @@ private:
     {
         static constexpr std::ptrdiff_t kEmpty = -2;
 
+        // Tells whether the place holds nothing.
         bool IsEmpty() const { return next == kEmpty; }
 
+        // Destroys the key and the value and marks the place unused.
         void Clear()
         {
             key.~Key();
@@ -168,6 +177,7 @@ private:
     Table* table;  // 00
 };
 
+// Destroys the entries in use and frees the block.
 template <class Key, class Value>
 void HandleTable<Key, Value>::Clear()
 {

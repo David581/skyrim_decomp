@@ -6,4 +6,4 @@
 
 #include <cstdint>
 
-unsigned Function157a6e0(unsigned code);  // compared: 0x157a6e0
+unsigned Function157a6e0(unsigned int code);  // compared: 0x157a6e0

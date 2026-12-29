@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/933df65168029153382a99bf1ae155521f35a42fe4bab1a2213586e1a9b762b8.json",
+  "versions": [
+    {
+      "sha256": "933df65168029153382a99bf1ae155521f35a42fe4bab1a2213586e1a9b762b8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@V?$CombatPathingRequestGeneric@VCombatPathingGoalPolicyExitWater@@VCombatPathingSearchPolicyStandard@@@@VBSPathingRequest@@@@UEBAPEAVBSPathingRequest@@XZ",
+        "?Create@?$BSTDerivedCreator@V?$CombatPathT@V?$CombatPathRequestGeneric@VCombatPathingGoalPolicyExitWater@@VCombatPathingSearchPolicyStandard@@@@VCombatPathDestinationNone@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatPathingRequest@@QEAA@XZ",
+        "??_7?$CombatPathingRequestGeneric@VCombatPathingGoalPolicyExitWater@@VCombatPathingSearchPolicyStandard@@@@6B@",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "??3@YAXPEAX_K@Z",
+        "??_7NiRefObject@@6B@",
+        "?ms_totalObjects@NiRefObject@@2JC",
+        "??_7CombatPath@@6B@",
+        "??_7?$CombatPathT@V?$CombatPathRequestGeneric@VCombatPathingGoalPolicyExitWater@@VCombatPathingSearchPolicyStandard@@@@VCombatPathDestinationNone@@@@6B@"
+      ]
+    }
+  ]
+}

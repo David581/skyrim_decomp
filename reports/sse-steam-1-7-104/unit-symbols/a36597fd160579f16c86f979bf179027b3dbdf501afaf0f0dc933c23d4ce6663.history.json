@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a36597fd160579f16c86f979bf179027b3dbdf501afaf0f0dc933c23d4ce6663.json",
+  "versions": [
+    {
+      "sha256": "a36597fd160579f16c86f979bf179027b3dbdf501afaf0f0dc933c23d4ce6663",
+      "base": null,
+      "added": [
+        "?Function5cab50@MagicCaster@@QEAA_NPEAVMagicItem@@PEAVTESObjectREFR@@PEAX_N@Z",
+        "??0?$BSPointerHandle@VTESObjectREFR@@@@QEAA@PEAVTESObjectREFR@@@Z",
+        "?g_invalidHandle219e55c@@3IB",
+        "?IsPermanent@MagicItem@@QEAA_NXZ",
+        "?sub_140552E80@MagicTarget@@QEAA_NPEAVMagicItem@@@Z",
+        "?Function5caca0@MagicCaster@@QEAA_NMAEAIPEAX_N2@Z",
+        "?InterruptCast@MagicCaster@@QEAAX_N@Z",
+        "?Fire@MagicCaster@@QEAA_NPEAX_N@Z"
+      ]
+    }
+  ]
+}

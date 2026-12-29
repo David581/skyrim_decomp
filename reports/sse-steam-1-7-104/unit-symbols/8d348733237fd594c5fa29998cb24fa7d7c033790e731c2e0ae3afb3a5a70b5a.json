@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?EndAction@BGSSceneActionTimer_3acf60@@QEAAXPEAVBGSScene@@@Z": {
+      "rva": 3854176,
+      "size": 474
+    },
+    "_Init_thread_epoch": {
+      "kind": "thread-local",
+      "tls_offset": 10760,
+      "size": null
+    },
+    "?g_369ac98@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_369a810@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?GetBlock@MemoryManager@@QEAAPEAX_KI_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??_7SceneActionResultsCallBack@?A0xe257f973@@6B@": {
+      "rva": 25532640,
+      "size": null
+    },
+    "?$TSS0@?1??GetSingleton@ReferenceEvents@@SAAEAV2@XZ@4HA": {
+      "rva": 35259792,
+      "size": null
+    },
+    "?singleton@?1??GetSingleton@ReferenceEvents@@SAAEAV2@XZ@4V2@A": {
+      "rva": 35254864,
+      "size": null
+    },
+    "?Send_3ad4e0@SceneEventSource@@QEAAXAEBUSceneActionEvent@@@Z": {
+      "rva": 3855584,
+      "size": null
+    },
+    "_Init_thread_header": {
+      "rva": 22707468,
+      "size": null
+    },
+    "??0ReferenceEvents@@QEAA@XZ": {
+      "rva": 1757120,
+      "size": null
+    },
+    "??__Fsingleton@?1??GetSingleton@ReferenceEvents@@SAAEAV1@XZ@YAXXZ": {
+      "rva": 24376912,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    },
+    "_Init_thread_footer": {
+      "rva": 22707372,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VIEventCallback@@@@QEAA@XZ": {
+      "rva": 3843104,
+      "size": null
+    },
+    "??1SceneActionEvent@@QEAA@XZ": {
+      "rva": 3855248,
+      "size": null
+    },
+    "_Init_thread_abort": {
+      "rva": 22707324,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EndAction@BGSSceneActionTimer_3acf60@@QEAAXPEAVBGSScene@@@Z",
+        "rva": "0x3acf60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_epoch",
+        "tls_offset": "0x2a08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_369ac98@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_369a810@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBlock@MemoryManager@@QEAAPEAX_KI_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SceneActionResultsCallBack@?A0xe257f973@@6B@",
+        "rva": "0x18598e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?$TSS0@?1??GetSingleton@ReferenceEvents@@SAAEAV2@XZ@4HA",
+        "rva": "0x21a0590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?singleton@?1??GetSingleton@ReferenceEvents@@SAAEAV2@XZ@4V2@A",
+        "rva": "0x219f250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Send_3ad4e0@SceneEventSource@@QEAAXAEBUSceneActionEvent@@@Z",
+        "rva": "0x3ad4e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_header",
+        "rva": "0x15a7d0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ReferenceEvents@@QEAA@XZ",
+        "rva": "0x1acfc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??__Fsingleton@?1??GetSingleton@ReferenceEvents@@SAAEAV1@XZ@YAXXZ",
+        "rva": "0x173f650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_footer",
+        "rva": "0x15a7cac",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VIEventCallback@@@@QEAA@XZ",
+        "rva": "0x3aa420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SceneActionEvent@@QEAA@XZ",
+        "rva": "0x3ad390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_Init_thread_abort",
+        "rva": "0x15a7c7c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

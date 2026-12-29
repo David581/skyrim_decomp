@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Construct@TextStyleRecord_e3d690@@SAXPEAV1@AEBV1@@Z": {
+      "rva": 14931600,
+      "size": 259
+    },
+    "??0GStringDH@@QEAA@AEBVGString@@PEAVGMemoryHeap@@@Z": {
+      "rva": 13624272,
+      "size": null
+    },
+    "?SetTabStops@ParagraphFormat_e3d690@@QEAAXPEBI@Z": {
+      "rva": 14673152,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Construct@TextStyleRecord_e3d690@@SAXPEAV1@AEBV1@@Z",
+        "rva": "0xe3d690",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GStringDH@@QEAA@AEBVGString@@PEAVGMemoryHeap@@@Z",
+        "rva": "0xcfe3d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTabStops@ParagraphFormat_e3d690@@QEAAXPEBI@Z",
+        "rva": "0xdfe500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

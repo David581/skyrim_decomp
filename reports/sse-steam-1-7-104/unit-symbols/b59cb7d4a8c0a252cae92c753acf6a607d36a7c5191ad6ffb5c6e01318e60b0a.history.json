@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b59cb7d4a8c0a252cae92c753acf6a607d36a7c5191ad6ffb5c6e01318e60b0a.json",
+  "versions": [
+    {
+      "sha256": "b59cb7d4a8c0a252cae92c753acf6a607d36a7c5191ad6ffb5c6e01318e60b0a",
+      "base": null,
+      "added": [
+        "?GetMotionStateAndVelocitiesAndDeactivationType@hkpMotion_b4f650@@QEAAXPEAV1@@Z",
+        "??4hkMotionState_b4f650@@QEAAAEAV0@AEBV0@@Z"
+      ]
+    }
+  ]
+}

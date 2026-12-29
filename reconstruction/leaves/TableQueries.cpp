@@ -116,7 +116,7 @@ bool TableQueries::TestBit_180680(const TestBitData* state, unsigned bit)
     return (state->value & (1u << bit)) != 0;
 }
 
-// Reduce an input value modulo the stored divisor.
+// Reduce the low 32 bits of an input value modulo the stored divisor.
 unsigned TableQueries::Remainder_fc4f90(const RemainderData* state, unsigned long long input)
 {
     return static_cast<unsigned>(input) % state->value;
@@ -171,10 +171,11 @@ const Byte* TableQueries::RelativeAddress_109c4a0(const Relative* item)
     return nullptr;
 }
 
-// Keep the second bit only when the third is set, and enable the low bit.
+// Keep the second bit only when the third is set, clear the six bits above them, and enable the low bit.
 unsigned TableQueries::NormalizeFlags_15896d0(unsigned flags)
 {
-    return (flags & (0xfffffe05u | ((flags >> 1) & 2u))) | 1u;
+    const unsigned keptBit = (flags & 4u) ? 2u : 0u;
+    return (flags & (0xfffffe05u | keptBit)) | 1u;
 }
 
 // Set both endpoints to the supplied value.
@@ -237,10 +238,14 @@ bool TableQueries::Advance_5ec770(AdvanceData* state)
     return state->current != nullptr;
 }
 
-// Mix the two input bytes in reverse order.
+// Hash the two input bytes from the last to the first; the first argument, the hash object, is not used.
 Size TableQueries::HashPair_e7d560(const void*, const Byte* data)
 {
-    return (Size(data[1]) + 0x150a2c3b) * 65599 + data[0];
+    Size hash = 5381;
+    for (Size i = 2; i > 0; --i) {
+        hash = hash * 65599 + data[i - 1];
+    }
+    return hash;
 }
 
 // Prefer the external position when computing the adjusted span.

@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; ConcreteFormFactory.h and TESForm_264530.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; the BGSImpactData constructor body follows the merged unit for 0x31d6b0; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_264530.h and ConcreteFormFactory.h, labelled there
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// FormType, Impact, TESForm, TESModel: from skyrim_shared/forms/TESForm_264530.h, labelled there
 // BGSImpactData, data, decalTextureSet, decalTextureSet2, sound1, sound2, hazard, dData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSImpactData::BGSImpactData: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger calls it BGSImpactData::ctor
 // BGSImpactData::IMPACT_DATA_DATA, effectDuration, orient, angleThreshold, placementRadius, soundLevel, flags, resultOverride, unk16: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -13,6 +14,7 @@
 // unk1E, unkAC: GUESS(low); the community header treats both as padding
 #pragma once
 
+#include <cstddef>
 #include <cstring>
 
 #include "ConcreteFormFactory.h"

@@ -6,7 +6,7 @@
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nianimation/nifloatdata.cpp:165
 // Adapted helpers: Write, GetWriter
 // 0xf61ff0 NiColorData::SetKeys
-// CI hash: 0xf61ff0 ?SetKeys@NiColorData@@QEAAXPEAUNiColorKey@@II@Z
+// CI hash: 0xf61ff0 ?SetKeys@NiColorData@@QEAAXPEAUNiColorKey@@IH@Z
 #include "NiColorData_f61da0.h"
 
 bool Func00a3cd40_cls::Func00a3cd40(NiFloatData* other)

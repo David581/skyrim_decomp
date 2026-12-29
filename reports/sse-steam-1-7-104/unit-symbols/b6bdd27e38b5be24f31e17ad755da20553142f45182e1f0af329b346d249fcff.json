@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function1220970@MovementArbiter@@SAXEPEAX@Z": {
+      "rva": 19007856,
+      "size": 45
+    },
+    "?GetNameTable1220d00@@YAPEAUNameTable1220970@@XZ": {
+      "rva": 19008768,
+      "size": null
+    },
+    "?Insert@NameMap1220970@@QEAA_NAEBEAEBVBSFixedString@@AEBUReplaceValue@1@@Z": {
+      "rva": 19008080,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function1220970@MovementArbiter@@SAXEPEAX@Z",
+        "rva": "0x1220970",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNameTable1220d00@@YAPEAUNameTable1220970@@XZ",
+        "rva": "0x1220d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insert@NameMap1220970@@QEAA_NAEBEAEBVBSFixedString@@AEBUReplaceValue@1@@Z",
+        "rva": "0x1220a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

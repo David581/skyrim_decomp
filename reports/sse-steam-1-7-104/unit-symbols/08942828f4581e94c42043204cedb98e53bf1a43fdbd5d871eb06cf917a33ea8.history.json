@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/08942828f4581e94c42043204cedb98e53bf1a43fdbd5d871eb06cf917a33ea8.json",
+  "versions": [
+    {
+      "sha256": "08942828f4581e94c42043204cedb98e53bf1a43fdbd5d871eb06cf917a33ea8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Load@BGSProcedureBase@@UEAAXPEAVTESFile@@@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAIXZ",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "?Op45d540@BSTArrayResizeTrivial1@@SA_NPEAUBSTArrayHeap@@I@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

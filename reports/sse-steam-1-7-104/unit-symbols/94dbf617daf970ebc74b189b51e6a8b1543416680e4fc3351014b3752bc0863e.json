@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Walk@AabbTreeWalker_1134920@@QEAAXPEAUAabbNode_1134920@@@Z": {
+      "rva": 18041120,
+      "size": 325
+    },
+    "?Get@NodePool_1134920@@QEAAPEAUAabbNode_1134920@@G@Z": {
+      "rva": 18046512,
+      "size": null
+    },
+    "?g_allocator_20bce08@@3VTreeStackAllocator@@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "??$GrowArray_aa3780@UAabbNode_1134920@@@@YAXAEAVTreeStackAllocator@@PEAU?$NodeStack@UAabbNode_1134920@@@@H@Z": {
+      "rva": 11155328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Walk@AabbTreeWalker_1134920@@QEAAXPEAUAabbNode_1134920@@@Z",
+        "rva": "0x1134920",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get@NodePool_1134920@@QEAAPEAUAabbNode_1134920@@G@Z",
+        "rva": "0x1135e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_allocator_20bce08@@3VTreeStackAllocator@@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$GrowArray_aa3780@UAabbNode_1134920@@@@YAXAEAVTreeStackAllocator@@PEAU?$NodeStack@UAabbNode_1134920@@@@H@Z",
+        "rva": "0xaa3780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

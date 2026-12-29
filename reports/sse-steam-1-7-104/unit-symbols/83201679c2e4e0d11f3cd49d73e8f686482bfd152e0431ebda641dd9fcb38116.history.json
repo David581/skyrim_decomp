@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/83201679c2e4e0d11f3cd49d73e8f686482bfd152e0431ebda641dd9fcb38116.json",
+  "versions": [
+    {
+      "sha256": "83201679c2e4e0d11f3cd49d73e8f686482bfd152e0431ebda641dd9fcb38116",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@BSLightingShaderMaterialHairTint@@UEAAPEAVBSShaderMaterial@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSLightingShaderMaterialBase@@QEAA@XZ",
+        "??_7BSLightingShaderMaterialHairTint@@6B@",
+        "?hairTintDefaults@@3VNiColor@@A",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

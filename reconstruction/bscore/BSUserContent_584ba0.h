@@ -3,7 +3,9 @@
 // Code origin: the classes and their members are those of the merged unit unmapped/support/BSUserContent, written with the string and the array of this folder; TextPairKey, TextPairEntry, UserContentTail, the two classes that are only named and the copy constructor are written from the pinned image listing; the element types of the arrays at 1B0, 1C8 and 228 are guesses from the way that listing copies the arrays; the copies of the arrays and strings that it runs are adapted bodies.
 // BSPlatform::BSUserContent: EXE_RTTI; an object made by the function at 0x584ba0 has the virtual functions of this class (0x18f0928) and copies of the members of its argument, so the function is the copy constructor
 // BSPlatform::NumberedText, BSPlatform::TextPair, BSPlatform::TextPairKey, BSPlatform::TextPairEntry, BSPlatform::UserContentTail, BSPlatform::ContentObject1B0, BSPlatform::ContentObject228, number, text, first, second, unk00, unk01, unk04, unk08, unk18, unk28, unk30, unk38, unk40, unk48, a_other: GUESS(low)
-// unk58, unk68, unk78, unk88, unk98, unkB0, unkC0, unkC8, unkD0, unkF8, unk100, unk101, unk102, unk103, unk104, unk105, unk106, unk107, unk108, unk109, unk10A, unk10B, unk10C, unk10D, unk10E, unk10F, unk110, unk111, unk112, unk114, unk118, unk120, unk130, unk138, unk140, unk148, unk150, unk154, unk158, unk160, unk168, unk170, unk178, unk180, unk188, unk190, unk1A0, unk1B0, unk1C8, unk1E0, unk1F8, unk210, unk228, unk240, unk258: GUESS(low) STANDIN; members of BSUserContent: types and offsets come from its copy constructor, copy assignment and destructor, the meanings are unknown
+// unk58, unk68, unk78, unk88, unk98, unkB0, unkC0, unkC8, unkD0, unkF8, unk100, unk101, unk102, unk103, unk104, unk105, unk106, unk107, unk108, unk109, unk10A, unk10B, unk10C, unk10D, unk10E, unk10F, unk110, unk111, unk112, unk114, unk118, unk120, unk130, unk140, unk148, unk150, unk170, unk178, unk180, unk188, unk190, unk1A0, unk1B0, unk1C8, unk1E0, unk1F8, unk210, unk228, unk240, unk258: GUESS(low) STANDIN; members of BSUserContent: types and offsets come from its copy constructor, copy assignment and destructor, the meanings are unknown
+// fileSize, rating, ratingCount, favorites, downloads: OBSERVED; the names the image gives these values in the script entry that skyrim/interface/FreeFunction_5b1cd0.cpp makes
+// BSUserContent::GetKey, BSUserContent::GetFileSize: GUESS(low)
 // BSString: from bscore/BSString_10d710.h, labelled there
 // BSTArray, BSTArrayHeapAllocator: from bscore/BSTArray_ce0a20.h, labelled there
 // BSTArray::Add, BSTArray::ConstructItems: SIBLING(fo4-private@1b765c70, author-permission); the bodies stand in BSTArray_ce0a20.h
@@ -88,6 +90,11 @@ namespace BSPlatform
         virtual ~BSUserContent();                     // declared only
         BSUserContent& operator=(const BSUserContent& a_other);  // callee at 0x125f640, declared only
 
+        // A copy of the pair of texts that identifies the content.
+        TextPairKey GetKey() const { return unkD0; }
+        // The size of the download.
+        std::uint64_t GetFileSize() const { return fileSize; }
+
         BSString unk08;                                                 // 008
         BSString unk18;                                                 // 018
         BSString unk28;                                                 // 028
@@ -126,14 +133,14 @@ namespace BSPlatform
         std::uint32_t unk118;                                           // 118
         BSString unk120;                                                // 120
         std::uint32_t unk130;                                           // 130
-        std::uint64_t unk138;                                           // 138
+        std::uint64_t fileSize;                                         // 138
         std::uint64_t unk140;                                           // 140
         std::uint64_t unk148;                                           // 148
         std::uint32_t unk150;                                           // 150
-        std::uint32_t unk154;                                           // 154
-        std::uint64_t unk158;                                           // 158
-        std::uint64_t unk160;                                           // 160
-        std::uint64_t unk168;                                           // 168
+        float rating;                                                   // 154
+        std::int64_t ratingCount;                                       // 158
+        std::int64_t favorites;                                         // 160
+        std::int64_t downloads;                                         // 168
         std::uint64_t unk170;                                           // 170
         std::uint64_t unk178;                                           // 178
         std::uint64_t unk180;                                           // 180

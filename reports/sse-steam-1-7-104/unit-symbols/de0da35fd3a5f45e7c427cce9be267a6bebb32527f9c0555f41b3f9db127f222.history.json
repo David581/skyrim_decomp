@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/de0da35fd3a5f45e7c427cce9be267a6bebb32527f9c0555f41b3f9db127f222.json",
+  "versions": [
+    {
+      "sha256": "de0da35fd3a5f45e7c427cce9be267a6bebb32527f9c0555f41b3f9db127f222",
+      "base": null,
+      "added": [
+        "??0BGSSceneActionTimer@@QEAA@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7BGSSceneActionTimer@@6B@"
+      ]
+    }
+  ]
+}

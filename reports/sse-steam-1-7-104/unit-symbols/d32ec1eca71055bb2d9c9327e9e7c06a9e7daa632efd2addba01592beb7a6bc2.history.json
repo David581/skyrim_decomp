@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d32ec1eca71055bb2d9c9327e9e7c06a9e7daa632efd2addba01592beb7a6bc2.json",
+  "versions": [
+    {
+      "sha256": "d32ec1eca71055bb2d9c9327e9e7c06a9e7daa632efd2addba01592beb7a6bc2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function9026a0@BarterMenu@@QEAAXXZ",
+        "?g_handle3255bc4@@3V?$BSPointerHandle@VTESObjectREFR@@@@A",
+        "?GetSmartPointer@?$HandleManager18ff80@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Function904f70@ItemList@@QEAAXXZ",
+        "?GetInventoryChanges@TESObjectREFR@@QEAAPEAVInventoryChanges@@XZ",
+        "?Function902cf0@ItemList@@QEAAXPEAVInventoryChanges@@AEBUItemOwner9026a0@@@Z",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?Function1c22f0@TESDataHandler@@QEAAXPEAVTESObjectREFR@@@Z",
+        "??1ItemOwner9026a0@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

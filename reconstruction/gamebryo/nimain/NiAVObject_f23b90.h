@@ -19,13 +19,17 @@
 // extraData, unk04, unk05, unk06, unk08, unk09, unk0A, unk0B, unk0C, unk0D, unk0E, unk0F, unk10, unk11, unk12, unk13, unk14, unk15, unk16: GUESS(low) STANDIN
 // name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetChildAt: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
-// unk18, unk19, unk1A, unk1B, unk1C, unk1D, unk1E, unk1F, unk20, unk21, unk22, unk23, unk24, unk25, unk26, unk27, unk28, unk29, unk2A, unk2B, unk2C, unk2D, unk2E: GUESS(low) STANDIN
+// unk18, unk19, unk1A, unk1B, unk1C, unk1D, unk1E, unk1F, unk20, unk21, unk22, unk23, unk24, unk28, unk29, unk2A, unk2B, unk2C, unk2D, unk2E: GUESS(low) STANDIN
 // unk38, unkB0, unkF4, unk110: GUESS(low) STANDIN
 // Adapted bodies: GetAt follows momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c10000_b_o2.cpp:731 (CC0-1.0).
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e include/NiTObjectArray.h:51 resembles GetAt (found by a comparison after drafting; not opened while drafting; nothing was adapted from it; comments there attribute that text to an SDK).
 // The sources cited next have a body of the same shape as GetAt.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/niconsolerenderer/nid3dshaderconstantmap_decls.h:200
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140192910.cpp:215
+// NiTimeController::Start, NiTimeController::Stop, NiUpdateData, a_time: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiTimeController::Update, a_data: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c30000_d_f2.cpp:177 resembles NiTimeController::GetActive (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
+// NiTimeController::GetActive, NiMatrix3::TransposedProduct: GUESS(low); the second as in NiMatrix3_1d6580.h
 #pragma once
 
 #include <cstddef>
@@ -42,6 +46,7 @@ class NiCollisionObject;
 class NiNode;
 class NiObjectNET;
 class NiTimeController;
+class NiUpdateData;
 
 // Run-time type information: a name and the record of the base class.
 class NiRTTI
@@ -117,9 +122,9 @@ inline bool NiIsKindOf(const NiRTTI* a_type, const NiObject* a_object)
 class NiTimeController : public NiObject
 {
 public:
-    virtual void unk25();  // 25
-    virtual void unk26();  // 26
-    virtual void unk27();  // 27
+    virtual void Start(float a_time);           // 25
+    virtual void Stop();                        // 26
+    virtual void Update(NiUpdateData& a_data);  // 27
     virtual void unk28();  // 28
     virtual void unk29();  // 29
     virtual void unk2A();  // 2A
@@ -127,6 +132,9 @@ public:
     virtual void unk2C();  // 2C
     virtual void unk2D();  // 2D
     virtual void unk2E();  // 2E
+
+    // Whether the controller is running.
+    bool GetActive() const { return ((m_usFlags >> 3) & 1) != 0; }
 
     NiTimeController* GetNext() const { return m_spNext; }
 
@@ -164,6 +172,9 @@ class NiMatrix3
 public:
     // The three angles of the rotation; false when they are not unique.
     bool ToEulerAnglesXYZ(float& a_xAngle, float& a_yAngle, float& a_zAngle) const;  // callee at 0xeddc30
+
+    // The transpose of this matrix times another one.
+    NiMatrix3 TransposedProduct(const NiMatrix3& a_rhs) const;  // the function at 0xedebf0
 
     float m_pEntry[3][3];  // 00
 };

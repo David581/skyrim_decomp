@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f66fc2066f436ceb52865a017764cd00bc8acf039808d295204705fead3ce87.json",
+  "versions": [
+    {
+      "sha256": "3f66fc2066f436ceb52865a017764cd00bc8acf039808d295204705fead3ce87",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1253270@BSBethesdaPlatform_1253270@@QEAA?AW4QueryResult@@AEAULanguageText1258110@@@Z",
+        "?Function1253440@BSBethesdaPlatform_1253270@@QEAA?AW4QueryResult@@AEAULanguageText1258110@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Function10c1d0@@YAHPEAX_KPEBX1@Z",
+        "?Copy@CheckedCopy125ab80@@SAHPEAX_KPEBX1@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?Function12a3830@Account@bnet@@QEAA_NXZ",
+        "?Function12a3920@Account@bnet@@QEAAPEBDXZ",
+        "?Set10d710@LanguageText1258110@@QEAA_NPEBDI@Z",
+        "?Function12a3940@Account@bnet@@QEAAPEBDXZ"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 // BSActorPathingMessageQueue: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MovementPathManagerArbiter_11d3da0: EXE_RTTI STANDIN; secondary interface with a solution and a request unlike the one-argument declaration in IMovementSetGoal_11d5a40.h
-// GoalInterface11d3da0, Request11d3da0, Tracker11d3da0, RequestPtr11d3da0, SetSolution, SetRequest, OnSolution, Notify, Slot01, Slot03, flags, ShouldNotify, kNotifyBit, kBuilding, a_solution, a_request, guard, unk10, unk20, unk4C, unk70, state, current, path, messages, writeLock, tracker: GUESS(low); based on neighboring arbiter methods
+// GoalInterface11d3da0, Request11d3da0, Tracker11d3da0, RequestPtr11d3da0, SetSolution, SetRequest, OnSolution, Notify, Slot01, Slot03, ShouldNotify, kBuilding, a_solution, a_request, guard, unk20, unk4C, unk70, state, current, path, messages, writeLock, tracker: GUESS(low); based on neighboring arbiter methods
 #pragma once
 
 #include "MovementPathManagerArbiter_11d4470.h"
@@ -12,13 +12,8 @@
 class Request11d3da0 : public BSPathingRequest
 {
 public:
-    static constexpr std::uint32_t kNotifyBit = 8;
-
     // Whether to send the additional notification for this request.
-    bool ShouldNotify() const { return (flags >> kNotifyBit) & 1; }
-
-    std::uint8_t unk10[0xC0];  // 10
-    std::uint32_t flags;       // D0
+    bool ShouldNotify() const { return IsStaticPath(); }
 };
 
 using RequestPtr11d3da0 = PathingObjectPointer<Request11d3da0>;

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0bhkGroupConstraint@@QEAA@AEAUhkConstraintCinfo_1092200@@@Z": {
+      "rva": 17527008,
+      "size": 102
+    },
+    "??0bhkRefObject_1082510@@QEAA@XZ": {
+      "rva": 17310992,
+      "size": null
+    },
+    "??_7bhkConstraint_1091ca0@@6B@": {
+      "rva": 25579384,
+      "size": null
+    },
+    "?g_bhkConstraintCount_3337a68@@3IA": {
+      "rva": 53705320,
+      "size": null
+    },
+    "??_7bhkGroupConstraint@@6B@": {
+      "rva": 27847056,
+      "size": null
+    },
+    "?Unk_2E@bhkConstraint_1091ca0@@UEAAXPEAUbhkCinfo@@@Z": {
+      "rva": 17375744,
+      "size": null
+    },
+    "?g_bhkGroupConstraintCount_3338980@@3IA": {
+      "rva": 53709184,
+      "size": null
+    },
+    "??1bhkConstraint_1092200@@UEAA@XZ": {
+      "rva": 17373232,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkGroupConstraint@@QEAA@AEAUhkConstraintCinfo_1092200@@@Z",
+        "rva": "0x10b70e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkRefObject_1082510@@QEAA@XZ",
+        "rva": "0x1082510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkConstraint_1091ca0@@6B@",
+        "rva": "0x1864f78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bhkConstraintCount_3337a68@@3IA",
+        "rva": "0x3337a68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkGroupConstraint@@6B@",
+        "rva": "0x1a8e990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Unk_2E@bhkConstraint_1091ca0@@UEAAXPEAUbhkCinfo@@@Z",
+        "rva": "0x1092200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bhkGroupConstraintCount_3338980@@3IA",
+        "rva": "0x3338980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkConstraint_1092200@@UEAA@XZ",
+        "rva": "0x1091830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

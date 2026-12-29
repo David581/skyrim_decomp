@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetElementSize@ClassMemberaa9460@@QEBAHXZ": {
+      "rva": 11179104,
+      "size": 78
+    },
+    "?GetTypeProperties_ab1570@@YAPEBUTypePropertiesaa9460@@H@Z": {
+      "rva": 11212144,
+      "size": null
+    },
+    "?GetStructClass_ab1030@ClassMemberaa9460@@QEBAPEBVStructClassab1cb0@@XZ": {
+      "rva": 11210800,
+      "size": null
+    },
+    "?GetObjectSize_ab1cb0@StructClassab1cb0@@QEBAHXZ": {
+      "rva": 11214000,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetElementSize@ClassMemberaa9460@@QEBAHXZ",
+        "rva": "0xaa9460",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTypeProperties_ab1570@@YAPEBUTypePropertiesaa9460@@H@Z",
+        "rva": "0xab1570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetStructClass_ab1030@ClassMemberaa9460@@QEBAPEBVStructClassab1cb0@@XZ",
+        "rva": "0xab1030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetObjectSize_ab1cb0@StructClassab1cb0@@QEBAHXZ",
+        "rva": "0xab1cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

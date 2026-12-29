@@ -1,12 +1,14 @@
-// Source exposure: mixed (type names in the pinned image; the pinned image listing).
+// Source exposure: mixed (type names in the pinned image; the pinned image listing; the included headers unmapped/support/FreeFunction_130b4b0.h, unmapped/support/ReplyCallback_12995a0.h and unmapped/support/StdAllocator.h, labelled there).
 // Code origin: from the pinned image listing; the text is copied from InlineReplyText_145df90 of the open pull request #4026 (same contributor, CC0-1.0) and extended for these replies; the callback class is the one of ReplyCallback_12995a0.h, whose copy and move follow the merged Obj13a9530 and Obj141cac0.
 // SPDX-License-Identifier: CC0-1.0
 // TextReplyCallback, NumberReplyCallback, NamedReplyCallback, ShortTextReplyCallback: GUESS(low) STANDIN; the image has no type information for these callbacks. That they are of the same class as the ones in ReplyCallback_12995a0.h is a guess from their equal code
 // InlineReplyText, NumberReply138af90, NamedReply141c920: GUESS(low) STANDIN; what the replies carry
 // heap, length, local, Room, number, body, unk00, unk08, unk10, name, a_other: GUESS(low)
 // CopyToNew, MoveToNew, MoveToHeap: GUESS(low); declared in ReplyCallback_12995a0.h
-// Status12eea70: declared and labelled in FreeFunction_130b4b0.h
 // bnet::ReplyCallback, bnet::UniquePtr, bnet_std::void_t, bnet::impl::StdAllocator: declared and labelled in the included headers
+// Status12eea70: from unmapped/support/FreeFunction_130b4b0.h, labelled there
+// Clone, ReplyCallback, impl: from unmapped/support/ReplyCallback_12995a0.h, labelled there
+// StdAllocator: from unmapped/support/StdAllocator.h, labelled there
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c4d6e6d2834156590e362842907ae1958d74fd6ad8f938a34b5bdd768c872016.json",
+  "versions": [
+    {
+      "sha256": "c4d6e6d2834156590e362842907ae1958d74fd6ad8f938a34b5bdd768c872016",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1AlchemyItem@@UEAA@XZ",
+        "??_GAlchemyItem@@UEAAPEAXI@Z",
+        "??_7AlchemyItem@@6BTESBoundObject@@@",
+        "??_7AlchemyItem@@6BTESFullName@@@",
+        "??_7AlchemyItem@@6BBGSKeywordForm@@@",
+        "??_7AlchemyItem@@6BTESModelTextureSwap@@@",
+        "??_7AlchemyItem@@6BTESTexture@@@",
+        "??_7AlchemyItem@@6BBGSMessageIcon@@@",
+        "??_7AlchemyItem@@6BTESWeightForm@@@",
+        "??_7AlchemyItem@@6BBGSEquipType@@@",
+        "??_7AlchemyItem@@6BBGSDestructibleObjectForm@@@",
+        "??_7AlchemyItem@@6BBGSPickupPutdownSounds@@@",
+        "?sub_1401019B0@MagicItem@@QEAAXXZ",
+        "?ClearData@TESForm@@UEAAXXZ",
+        "??1TESTexture@@UEAA@XZ",
+        "??1BGSPickupPutdownSounds@@UEAA@XZ",
+        "??1BGSDestructibleObjectForm@@UEAA@XZ",
+        "??_7BaseFormComponent@@6B@",
+        "??1TESWeightForm@@UEAA@XZ",
+        "??1BGSMessageIcon@@UEAA@XZ",
+        "??1TESModelTextureSwap@@UEAA@XZ",
+        "??1MagicItem@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

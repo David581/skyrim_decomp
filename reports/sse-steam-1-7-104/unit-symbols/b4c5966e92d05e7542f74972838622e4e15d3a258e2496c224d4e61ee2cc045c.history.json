@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b4c5966e92d05e7542f74972838622e4e15d3a258e2496c224d4e61ee2cc045c.json",
+  "versions": [
+    {
+      "sha256": "b4c5966e92d05e7542f74972838622e4e15d3a258e2496c224d4e61ee2cc045c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0Moon@@QEAA@PEBDMMMMMI@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0SkyObject@@QEAA@XZ",
+        "??_7Moon@@6B@",
+        "??1BSString@@QEAA@XZ",
+        "??0BSString@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?kNew186881c@@3QBDB",
+        "?kTexturePath1868800@@3QBDB",
+        "?Format_127190@BSString@@QEAAHPEBDZZ",
+        "?kWaningCrescent1868820@@3QBDB",
+        "?kWaxingCrescent1868828@@3QBDB",
+        "?kWaningQuarter1868830@@3QBDB",
+        "?kWaxingQuarter1868840@@3QBDB",
+        "?kWaningGibbous1868850@@3QBDB",
+        "?kWaxingGibbous1868860@@3QBDB",
+        "?kFull186886c@@3QBDB",
+        "??1SkyObject@@UEAA@XZ",
+        "??1?$NiPointer@VNiNode@@@@QEAA@XZ",
+        "??1?$NiPointer@VBSTriShape@@@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Source exposure: mixed (CrashLogger PDB names; accepted units of this repository; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; accepted units of this repository; the pinned image listing; sibling source).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // BSEffectShaderProperty_11899b0, BSEffectShaderProperty_11899b0::CreateEntry, BSEffectShaderProperty_11899b0::ReleaseObjects, BSEffectShaderProperty_11899b0::Function118eaf0: GUESS(low) STANDIN
@@ -6,6 +6,9 @@
 // ComObject, QueryInterface, AddRef, Release: STANDIN GUESS(low); the first three functions of every COM interface
 // BSEffectShaderProperty::LoadBinary (0x11899b0), BSEffectShaderProperty::StreamCanSkip (0x118b9e0): CRASHLOGGER_PDB(59818@2026.10.24); not used as names here, because
 // the functions use fields far past that class's 0xA0 bytes. Owner: unidentified, so the stand-in is named after its unit.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142040000_8_o2.cpp:402 holds the same helper as ObjectPtr::~ObjectPtr (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140370000_f_o2.cpp:635 holds the same helper as ScopedLock::ScopedLock (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142120000_1_f4.cpp:77 holds the same helper as ScopedLock::~ScopedLock (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

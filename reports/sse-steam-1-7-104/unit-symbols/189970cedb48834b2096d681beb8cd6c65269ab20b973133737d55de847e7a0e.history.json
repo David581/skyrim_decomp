@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/189970cedb48834b2096d681beb8cd6c65269ab20b973133737d55de847e7a0e.json",
+  "versions": [
+    {
+      "sha256": "189970cedb48834b2096d681beb8cd6c65269ab20b973133737d55de847e7a0e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSAnimationGraphManager@@QEAA@XZ",
+        "??_7BSAnimationGraphManager@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??0AnimationVariableCachebebd90@@QEAA@AEAVBSSpinLock@@I@Z",
+        "??1?$BSTEventSink@UBSAnimationGraphEvent@@@@UEAA@XZ",
+        "??1?$BSTArray@V?$BSTSmartPointer@VBSAnimationGraphChannel@@@@@@QEAA@XZ",
+        "??1?$BSTSmallArray@V?$BSTSmartPointer@VBShkbAnimationGraph@@@@@@QEAA@XZ",
+        "??1?$BSTArray@V?$BSTSmartPointer@VBSAnimationGraphManager@@@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "6319f9ab6463f065353b44193912f14df9e07d418433ce0b6bb28f28ce784373",
+        "object_sha256": "54acb68d24f1591476f1c110614e71803b7f2d24f2ace1069a84ed77fbae95a5",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/skyrim/interface/FxDelegateArgs_94bb30.h",
@@ -40,7 +40,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "519b06de97a86da6b00f3fc40adc9e091ad5a8c9",
+    "base_sha": "c5d3ae7e4a8384d58529b20d2dd184f735e77155",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -51,7 +51,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "2a3c55fcbd807595e1d3cda615cf6a3c33126396",
+    "head_sha": "7838d362910d2d223f725f36e2ae3362a99e7003",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -64,10 +64,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52215542220,
+    "run_id": 52441085405,
     "rva": "0x959310",
     "schema": 2,
-    "source_sha256": "faa5b219f2b179283d0eca08799dc8f8b8531fc79ddb22f8e06374e70f97c112",
+    "source_sha256": "7a693ddda3b065219c851b04058ed4d78ba7f82533b1dc3d9917b9ca8e23d271",
     "status": "pass",
     "symbols": [
       "?Function959310@MainMenu@@SAXAEBVFxDelegateArgs@@@Z"
@@ -103,7 +103,7 @@
         "candidate": {
           "code_section_sha256": "080538938ca3718b7956877f70144810bcb5c349336f8449fea83fda99f95008",
           "code_sections": 9,
-          "object_sha256": "6319f9ab6463f065353b44193912f14df9e07d418433ce0b6bb28f28ce784373"
+          "object_sha256": "54acb68d24f1591476f1c110614e71803b7f2d24f2ace1069a84ed77fbae95a5"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -219,7 +219,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/interface/MainMenu_959310.cpp",
-          "source_revision": "faa5b219f2b179283d0eca08799dc8f8b8531fc79ddb22f8e06374e70f97c112"
+          "source_revision": "7a693ddda3b065219c851b04058ed4d78ba7f82533b1dc3d9917b9ca8e23d271"
         },
         "symbol_map_sha256": "e3fc4654bca2976360d7ea8960a59eeb0112e5348ac5761783be7147abb245b1",
         "target": {
@@ -232,7 +232,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/interface/MainMenu_959310.cpp",
-    "digest": "faa5b219f2b179283d0eca08799dc8f8b8531fc79ddb22f8e06374e70f97c112",
+    "digest": "7a693ddda3b065219c851b04058ed4d78ba7f82533b1dc3d9917b9ca8e23d271",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/skyrim/interface/FxDelegateArgs_94bb30.h",

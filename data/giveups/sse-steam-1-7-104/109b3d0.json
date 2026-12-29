@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x109b3d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "fast-float recipe",
+        "bit-test helper",
+        "vector dot-product method",
+        "guard from the provider or a ternary"
+      ],
+      "still_differs": "a constant store in the inlined world-lock guard is scheduled later, and vector and mask loads are ordered differently",
+      "suspected_cause": "scheduling inside the inlined lock guard and dot product",
+      "best_similarity": 77.49,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

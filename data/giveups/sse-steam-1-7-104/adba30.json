@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xadba30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "several source forms in a local variant checker"
+      ],
+      "still_differs": "the target adds the index to the base in the address",
+      "suspected_cause": "guess: another index type or loop form",
+      "best_similarity": 0.9,
+      "similarity_basis": "share of equal instructions in a local variant checker, from 0 to 1",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

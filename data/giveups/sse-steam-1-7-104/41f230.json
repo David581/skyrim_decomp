@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x41f230",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "natural draft",
+        "separate numerator and denominator",
+        "swapped multiply operands",
+        "constant globals"
+      ],
+      "still_differs": "the target keeps more float values live and loads the tuning settings before the value calls",
+      "suspected_cause": "the original holds the tuning values in a form not found",
+      "best_similarity": 29.39,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

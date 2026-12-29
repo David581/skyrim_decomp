@@ -56,6 +56,9 @@
 class HeapArray
 {
 public:
+    // Starts with no block.
+    HeapArray() : data(nullptr), size(0), capacity(0) {}
+
     // Frees the block.
     ~HeapArray() { GMemory::pGlobalHeap->Free(data); }
 
@@ -82,6 +85,15 @@ static_assert(sizeof(HeapArray) == 0x18, "HeapArray size");
 // other when its memory is given back early. Both describe the same four members.
 union Pagese68cb0
 {
+    // Starts with no pages.
+    Pagese68cb0()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68cb0() { ending.Functione68cb0(); }
 
@@ -98,6 +110,15 @@ static_assert(sizeof(Pagese68cb0) == 0x20, "Pagese68cb0 size");
 
 union Pagese68f80
 {
+    // Starts with no pages.
+    Pagese68f80()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68f80() { ending.Functione68f80(); }
 
@@ -114,6 +135,15 @@ static_assert(sizeof(Pagese68f80) == 0x20, "Pagese68f80 size");
 
 union Pagese68c20
 {
+    // Starts with no pages.
+    Pagese68c20()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68c20() { ending.Functione68c20(); }
 
@@ -130,6 +160,15 @@ static_assert(sizeof(Pagese68c20) == 0x20, "Pagese68c20 size");
 
 union Pagese68dd0
 {
+    // Starts with no pages.
+    Pagese68dd0()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68dd0() { ending.Functione68dd0(); }
 
@@ -146,6 +185,15 @@ static_assert(sizeof(Pagese68dd0) == 0x20, "Pagese68dd0 size");
 
 union Pagese68b00
 {
+    // Starts with no pages.
+    Pagese68b00()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68b00() { ending.Functione68b00(); }
 
@@ -162,6 +210,15 @@ static_assert(sizeof(Pagese68b00) == 0x20, "Pagese68b00 size");
 
 union Pagese68d40
 {
+    // Starts with no pages.
+    Pagese68d40()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68d40() { ending.Functione68d40(); }
 
@@ -175,6 +232,15 @@ static_assert(sizeof(Pagese68d40) == 0x20, "Pagese68d40 size");
 
 union Pagese68b90
 {
+    // Starts with no pages.
+    Pagese68b90()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68b90() { ending.Functione68b90(); }
 
@@ -188,6 +254,15 @@ static_assert(sizeof(Pagese68b90) == 0x20, "Pagese68b90 size");
 
 union Pagese69010
 {
+    // Starts with no pages.
+    Pagese69010()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese69010() { ending.Functione69010(); }
 
@@ -201,6 +276,15 @@ static_assert(sizeof(Pagese69010) == 0x20, "Pagese69010 size");
 
 union Pagese68ef0
 {
+    // Starts with no pages.
+    Pagese68ef0()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68ef0() { ending.Functione68ef0(); }
 
@@ -217,6 +301,15 @@ static_assert(sizeof(Pagese68ef0) == 0x20, "Pagese68ef0 size");
 
 union Pagese68e60
 {
+    // Starts with no pages.
+    Pagese68e60()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68e60() { ending.Functione68e60(); }
 
@@ -233,6 +326,15 @@ static_assert(sizeof(Pagese68e60) == 0x20, "Pagese68e60 size");
 
 union Pagese68a70
 {
+    // Starts with no pages.
+    Pagese68a70()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese68a70() { ending.Functione68a70(); }
 
@@ -249,6 +351,15 @@ static_assert(sizeof(Pagese68a70) == 0x20, "Pagese68a70 size");
 
 union Pagese690a0
 {
+    // Starts with no pages.
+    Pagese690a0()
+    {
+        ending.unk00 = 0;
+        ending.count = 0;
+        ending.unk10 = 0;
+        ending.items = nullptr;
+    }
+
     // Frees every page and the table of pages.
     ~Pagese690a0() { ending.Functione690a0(); }
 

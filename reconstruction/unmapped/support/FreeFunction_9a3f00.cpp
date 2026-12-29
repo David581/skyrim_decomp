@@ -1,6 +1,7 @@
 // Source exposure: mixed (the pinned image listing; symbol files; community declarations).
 // Code origin: another instantiation of the template in FreeFunction_9a3e30.h, which is written from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x9a3f00 ArrayPartitionRecursive<TESObjectWEAPCount, TupleUtils::SecondObjectSortingFunctor<TESObjectWEAP*, std::uint32_t>>
 // CI hash: 0x9a3f00 ??$ArrayPartitionRecursive@U?$BSTTuple@PEAVTESObjectWEAP@@I@@U?$SecondObjectSortingFunctor@PEAVTESObjectWEAP@@I@TupleUtils@@@@YAIAEAV?$BSTArray@U?$BSTTuple@PEAVTESObjectWEAP@@I@@@@AEBU?$SecondObjectSortingFunctor@PEAVTESObjectWEAP@@I@TupleUtils@@II@Z
 // Adapted bodies: the compared body, the template in FreeFunction_9a3e30.h, shared with its twin 0x9a3e30.

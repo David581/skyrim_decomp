@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/942d48630eeeb874bd7421a36d6a1f292d68a1fb2e9514785b8ccba48fc9fb51.json",
+  "versions": [
+    {
+      "sha256": "942d48630eeeb874bd7421a36d6a1f292d68a1fb2e9514785b8ccba48fc9fb51",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?Function1189b30@@YAPEAVPlanarTexture1189b30@@PEAVTextureDevice1187a20@@@Z",
+        "?ReleasePending@TextureDevice1187a20@@QEAAXXZ",
+        "?pGlobalHeap@Memory@@2PEAVMemoryHeap@@EA",
+        "??0TextureBase1187a20@@QEAA@PEAUListLink11a3d60@@@Z",
+        "??_7PlanarTexture1189b30@@6B@"
+      ]
+    }
+  ]
+}

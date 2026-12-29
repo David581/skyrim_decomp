@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c9f7cf79771c12f131e82e106f17e932d27f89a9e6da6094c3544ffcc4f0e3b7.json",
+  "versions": [
+    {
+      "sha256": "c9f7cf79771c12f131e82e106f17e932d27f89a9e6da6094c3544ffcc4f0e3b7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ExecuteDivideInt@CodeTasklet_14d0e50@Internal@BSScript@@QEAAXAEAVInstructionReader@23@@Z",
+        "?ExecuteRemainderInt@CodeTasklet_14d0e50@Internal@BSScript@@QEAAXAEAVInstructionReader@23@@Z",
+        "?Read@Operand@Internal@BSScript@@QEAA_NAEAVInstructionReader@23@EE@Z",
+        "?LoadOperand@CodeTasklet@Internal@BSScript@@QEAA_NAEBVOperand@23@AEAVVariable@3@@Z",
+        "?StoreValue@CodeTasklet@Internal@BSScript@@QEAAXAEBVOperand@23@AEBVVariable@3@_N2I@Z",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "?g_str_1b2bfc8@@3QBDB",
+        "?g_str_1b2bf98@@3QBDB",
+        "?WriteTrace@Stack@BSScript@@QEAAXPEBDW4Severity@ErrorLogger@2@PEADI@Z",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1Operand@Internal@BSScript@@QEAA@XZ",
+        "??1Variable@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

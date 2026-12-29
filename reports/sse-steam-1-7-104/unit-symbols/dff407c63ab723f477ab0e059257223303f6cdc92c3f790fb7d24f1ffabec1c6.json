@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??_GActorMagicCaster@@UEAAPEAXI@Z": {
+      "rva": 6039776,
+      "size": 344
+    },
+    "??_7ActorMagicCaster@@6BMagicCaster@@@": {
+      "rva": 26173776,
+      "size": null
+    },
+    "??_7ActorMagicCaster@@6BSimpleAnimationGraphManagerHolder@@@": {
+      "rva": 26174024,
+      "size": null
+    },
+    "??_7ActorMagicCaster@@6B?$BSTEventSink@UBSAnimationGraphEvent@@@@@": {
+      "rva": 26174192,
+      "size": null
+    },
+    "?Function5c0a40@ActorMagicCaster@@QEAAX_N@Z": {
+      "rva": 6031936,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z": {
+      "rva": 13493920,
+      "size": null
+    },
+    "?g_actor31df300@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?g_casterNumbers20b4880@@3UCasterNumbers20b4880@@A": {
+      "rva": 34293888,
+      "size": null
+    },
+    "?RemoveCasterNumber5c3020@@YAXAEAUCasterNumbers20b4880@@I@Z": {
+      "rva": 6041632,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "??1AttachTechniqueInput@@UEAA@XZ": {
+      "rva": 16646512,
+      "size": null
+    },
+    "??_7?$BSTEventSink@UBSAnimationGraphEvent@@@@6B@": {
+      "rva": 25327528,
+      "size": null
+    },
+    "??1SimpleAnimationGraphManagerHolder@@UEAA@XZ": {
+      "rva": 5595712,
+      "size": null
+    },
+    "??1MagicCaster@@UEAA@XZ": {
+      "rva": 6070352,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_GActorMagicCaster@@UEAAPEAXI@Z",
+        "rva": "0x5c28e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ActorMagicCaster@@6BMagicCaster@@@",
+        "rva": "0x18f6150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ActorMagicCaster@@6BSimpleAnimationGraphManagerHolder@@@",
+        "rva": "0x18f6248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ActorMagicCaster@@6B?$BSTEventSink@UBSAnimationGraphEvent@@@@@",
+        "rva": "0x18f62f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5c0a40@ActorMagicCaster@@QEAAX_N@Z",
+        "rva": "0x5c0a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "rva": "0xcde6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_actor31df300@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_casterNumbers20b4880@@3UCasterNumbers20b4880@@A",
+        "rva": "0x20b4880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveCasterNumber5c3020@@YAXAEAUCasterNumbers20b4880@@I@Z",
+        "rva": "0x5c3020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AttachTechniqueInput@@UEAA@XZ",
+        "rva": "0xfe0170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BSTEventSink@UBSAnimationGraphEvent@@@@6B@",
+        "rva": "0x18277a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SimpleAnimationGraphManagerHolder@@UEAA@XZ",
+        "rva": "0x556240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MagicCaster@@UEAA@XZ",
+        "rva": "0x5ca050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

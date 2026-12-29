@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2f3550",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "if chain and switch",
+        "default and fast float recipes",
+        "several clamp forms"
+      ],
+      "still_differs": "the target clamps each fraction with a compare and a branch, ours uses a minimum; the final stores move with it",
+      "suspected_cause": "an unknown source shape of the clamp; it is a free function that reads a reference record from a file",
+      "best_similarity": 61.22,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dcc70c120939a5e67e025ae9ccaf583d78ac1ce2ce590511e6d6b45d4a5400f4.json",
+  "versions": [
+    {
+      "sha256": "dcc70c120939a5e67e025ae9ccaf583d78ac1ce2ce590511e6d6b45d4a5400f4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function1aa880@TES@@QEAA_NPEAVTESWorldSpace@@HH@Z",
+        "?g_tls_0x5d8@@3_NA",
+        "?g_uGridsToLoad2079eb0@@3IA",
+        "?GetCellSlot@GridCellArray@@QEBAPEAPEAVTESObjectCELL@@II@Z",
+        "?g_cellLock31df4d0@@3VBSReadWriteLock@@A",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?Function140ce2570@@YAXPEAII@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?g_bufferSize2077768@@3IA",
+        "??1CellReadGuard1aa880@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7bd77af3750cf5f72bdaf81b9bf8bb04c6840a977b77b6f393e1b00870697237.json",
+  "versions": [
+    {
+      "sha256": "7bd77af3750cf5f72bdaf81b9bf8bb04c6840a977b77b6f393e1b00870697237",
+      "base": null,
+      "added": [
+        "?getCurrentActiveChild@hkbStateMachine_af8c70@@QEAAPEAUhkbGenerator_a718bde7@@XZ"
+      ]
+    }
+  ]
+}

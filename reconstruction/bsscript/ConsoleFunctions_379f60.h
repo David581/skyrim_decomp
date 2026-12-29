@@ -1,6 +1,7 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; sibling source f4_decomp, cited for a resemblance only; names drawn from the included bscore/MemoryManager.h, skyrim/interface/ConsoleLog_90f1b0.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f60000_c_f4_mnipoint3.cpp:247 resembles BSTerrainEffect::operatornew (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // ConsoleFunctions: GUESS(low); a static container for console command handlers; the original owner is unverified
 // ConsoleFunctions::PlayTerrainEffect: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger name without its old-build address suffix
 // SCRIPT_PARAMETER, ScriptData, ScriptLocals: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the parameter types of SCRIPT_FUNCTION::Execute_t (RE/S/SCRIPT_FUNCTION.h)

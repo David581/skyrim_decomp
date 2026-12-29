@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c6e5aad5e44949c6247ff38ab69da2c504fecfbaaa200a939516587e56253783.json",
+  "versions": [
+    {
+      "sha256": "c6e5aad5e44949c6247ff38ab69da2c504fecfbaaa200a939516587e56253783",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1TESObjectLAND@@UEAA@XZ",
+        "??_GTESObjectLAND@@UEAAPEAXI@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7TESObjectLAND@@6BTESForm@@@",
+        "??_7TESObjectLAND@@6BTESChildCell@@@",
+        "?sub_140256770@TESObjectLAND@@QEAA_NXZ",
+        "?g_landCount31dee7c@@3HA",
+        "?ClearData@TESForm@@UEAAXXZ",
+        "??_7TESChildCell@@6B@",
+        "??1TESForm@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

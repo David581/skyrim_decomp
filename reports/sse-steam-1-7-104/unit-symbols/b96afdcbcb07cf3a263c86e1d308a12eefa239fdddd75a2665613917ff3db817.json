@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0NiCullingProcess@@QEAA@PEAVNiVisibleArray@@@Z": {
+      "rva": 15746880,
+      "size": 248
+    },
+    "??_7NiCullingProcess@@6B@": {
+      "rva": 27570528,
+      "size": null
+    },
+    "??0NiFrustum@@QEAA@MMMMMM_N@Z": {
+      "rva": 15698416,
+      "size": null
+    },
+    "??0NiPlane@@QEAA@XZ": {
+      "rva": 15692848,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0NiCullingProcess@@QEAA@PEAVNiVisibleArray@@@Z",
+        "rva": "0xf04740",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NiCullingProcess@@6B@",
+        "rva": "0x1a4b160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiFrustum@@QEAA@MMMMMM_N@Z",
+        "rva": "0xef89f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiPlane@@QEAA@XZ",
+        "rva": "0xef7430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

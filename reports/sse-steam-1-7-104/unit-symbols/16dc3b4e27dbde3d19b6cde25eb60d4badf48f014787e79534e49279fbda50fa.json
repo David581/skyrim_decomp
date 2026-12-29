@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_EnterCriticalSection": {
+      "rva": 24937048,
+      "size": null
+    },
+    "__imp_LeaveCriticalSection": {
+      "rva": 24937040,
+      "size": null
+    },
+    "?Free@AllocEngine_1193bd0@@QEAAXPEAUSegment_1195860@@PEAX@Z": {
+      "rva": 18430928,
+      "size": 438
+    },
+    "?freeSegmentTiny@AllocEngine_1193bd0@@AEAAXPEAUSegment_1195860@@@Z": {
+      "rva": 18437408,
+      "size": null
+    },
+    "?Free@BlockAllocator1193bd0@@QEAAXPEAUSegment_1195860@@PEAX@Z": {
+      "rva": 18506336,
+      "size": null
+    },
+    "?g_heapRoot@@3PEAUHeapRoot11954c0@@EA": {
+      "rva": 53738992,
+      "size": null
+    },
+    "?RemoveSegment@BlockAllocator11953d0@@QEAAXPEAUSegment_1195860@@@Z": {
+      "rva": 18509216,
+      "size": null
+    },
+    "?freeSegment@AllocEngine_1193bd0@@AEAAXPEAUSegment_1195860@@@Z": {
+      "rva": 18436832,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_EnterCriticalSection",
+        "rva": "0x17c8258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_LeaveCriticalSection",
+        "rva": "0x17c8250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@AllocEngine_1193bd0@@QEAAXPEAUSegment_1195860@@PEAX@Z",
+        "rva": "0x1193bd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?freeSegmentTiny@AllocEngine_1193bd0@@AEAAXPEAUSegment_1195860@@@Z",
+        "rva": "0x1195520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@BlockAllocator1193bd0@@QEAAXPEAUSegment_1195860@@PEAX@Z",
+        "rva": "0x11a6260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_heapRoot@@3PEAUHeapRoot11954c0@@EA",
+        "rva": "0x333fdf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveSegment@BlockAllocator11953d0@@QEAAXPEAUSegment_1195860@@@Z",
+        "rva": "0x11a6da0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?freeSegment@AllocEngine_1193bd0@@AEAAXPEAUSegment_1195860@@@Z",
+        "rva": "0x11952e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

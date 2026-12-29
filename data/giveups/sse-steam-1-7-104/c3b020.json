@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc3b020",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "raw intrinsics with four-float rows: 369/379 bytes",
+        "128-bit row fields, unsigned index shift, loop-local four: 366/379 bytes"
+      ],
+      "still_differs": "candidate is 13 bytes shorter and register scheduling differs",
+      "suspected_cause": "Havok target uses the 19.00 compiler while this machine has 19.16 only",
+      "best_similarity": 78.36,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac05b143fddee3d570cca6f85f703a19e84be457bbb52fac64eb18a0823dcb5a.json",
+  "versions": [
+    {
+      "sha256": "ac05b143fddee3d570cca6f85f703a19e84be457bbb52fac64eb18a0823dcb5a",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?sub_140B88D90@hkDataObjectNative_c64e30@@QEAA_JPEBD@Z",
+        "??0hkClassMemberAccessor@@QEAA@AEAVhkClassAccessor@@PEBD@Z",
+        "?Functionab01d0@hkClassMemberAccessor_c65260@@QEBAAEBVhkClassMember_c65260@@XZ",
+        "?Functionab0390@hkClassMemberAccessor_c64e30@@QEAAPEACH@Z",
+        "?Functionab03a0@hkClassMemberAccessor_c64e30@@QEAAPEAEH@Z",
+        "?Functionab0350@hkClassMemberAccessor_c64e30@@QEAAPEAFH@Z",
+        "?Functionab0370@hkClassMemberAccessor_c64e30@@QEAAPEAGH@Z",
+        "?Functionab02b0@hkClassMemberAccessor_c64e30@@QEAAPEAHH@Z",
+        "?Functionab02d0@hkClassMemberAccessor_c64e30@@QEAAPEAIH@Z",
+        "?Functionab02f0@hkClassMemberAccessor_c64e30@@QEAAPEA_JH@Z",
+        "?Functionab0310@hkClassMemberAccessor_c64e30@@QEAAPEA_KH@Z",
+        "?Functionab0330@hkClassMemberAccessor_c64e30@@QEAAPEA_KH@Z"
+      ]
+    }
+  ]
+}

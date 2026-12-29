@@ -10,7 +10,7 @@
 class Counted130a360
 {
 public:
-    // The count is read and dropped; guess: what is left of a debug check.
+    // NOTE: original quirk, the count is read here but not used. guess: a check that it is zero was left out of the release build.
     virtual ~Counted130a360() { references.load(); }
 
     std::atomic<std::int32_t> references;  // 08

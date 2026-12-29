@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6021a6a4358bfe18aea290b5150d44ca36ba48e9b5ede207131591f56b0f4a3e.json",
+  "versions": [
+    {
+      "sha256": "6021a6a4358bfe18aea290b5150d44ca36ba48e9b5ede207131591f56b0f4a3e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Unk_02@HeightFieldWeldingTasklet@CellMopp_3fb2f0@@UEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?sub_140A59560@hkpTriSampledHeightFieldCollection@@QEAAXPEAVHeightFieldShape@@PEAX_N2@Z",
+        "?RemoveReference@hkReferencedObject@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

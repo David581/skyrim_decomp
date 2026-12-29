@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7317476aaacb4cf4ac72c3e3dd3e07ac1716d4ea040cb63bff7a7a61746c732d.json",
+  "versions": [
+    {
+      "sha256": "7317476aaacb4cf4ac72c3e3dd3e07ac1716d4ea040cb63bff7a7a61746c732d",
+      "base": null,
+      "added": [
+        "?_libpadDeleteDevice@@YAHH@Z",
+        "?LibpadLock_ea4a00@@YAHXZ",
+        "?g_libpadDevices_ea4000@@3PAULibpadDevice_ea4000@@A",
+        "?LibpadUnlock_ea4a30@@YAHXZ"
+      ]
+    }
+  ]
+}

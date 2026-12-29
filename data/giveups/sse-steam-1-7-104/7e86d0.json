@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7e86d0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "the test on the record at hand: one operand differs, all else matches",
+        "no third test: a shorter function",
+        "nested ifs with one exit, which gives the right unwind states"
+      ],
+      "still_differs": "the match needs the last test of the second loop on the chosen record, where it can never hold; the project review rejected it as unreachable",
+      "suspected_cause": "probably a slip in the original source, or a visitor object whose method cannot see the loop condition; that shape is untried",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

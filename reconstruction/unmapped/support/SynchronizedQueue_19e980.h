@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // SynchronizedQueue, InterfacedClass: EXE_RTTI
 // ThreadSpecificInterfaceManager, ThreadSpecificInterface, LockFreeQueueInterface, LockFreeQueueNode, AllocateInterface, IncrementCount, DecrementCount, GetCount, GetMaxThreads, ScanForDeletedNodes, GetNextDelete, SetNextDelete: SYMBOLS(tesv-2013-map); the map calls the queue LockFreeQueue
-// threadID, threadInterface, maxThreads, tlsIndex, interfaces, usedInterfaces, kHazardsPerThread, next, value, nextDelete, queue, headHazard, nextHazard, deletedCount, deletedNodes, head, tail, deleteBatchSize, hazardPointers, interfaceManager, count, unk34, unk38: GUESS(low)
+// threadID, threadInterface, maxThreads, tlsIndex, interfaces, usedInterfaces, kHazardsPerThread, next, value, queue, headHazard, nextHazard, deletedCount, deletedNodes, head, tail, deleteBatchSize, hazardPointers, interfaceManager, count, unk34, unk38: GUESS(low)
 #pragma once
 
 #include "../../bscore/AutoMemContext.h"
@@ -50,18 +50,14 @@ public:
     class LockFreeQueueNode
     {
     public:
-        ~LockFreeQueueNode() { value.~T(); }
 
-        LockFreeQueueNode* GetNextDelete() { return nextDelete; }
-        void SetNextDelete(LockFreeQueueNode* a_node) { nextDelete = a_node; }
+        // A removed node has given up its value, so the room of the value holds the link of the delete list. guess: a null
+        // link then stands for an empty value, which can be destroyed with the node.
+        LockFreeQueueNode* GetNextDelete() { return *reinterpret_cast<LockFreeQueueNode**>(&value); }
+        void SetNextDelete(LockFreeQueueNode* a_node) { *reinterpret_cast<LockFreeQueueNode**>(&value) = a_node; }
 
         LockFreeQueueNode* next;  // 00
-        // A removed node has given up its value, and the link of the delete list takes the place of the value.
-        union
-        {
-            T value;                        // 08
-            LockFreeQueueNode* nextDelete;  // 08
-        };
+        T value;                  // 08
     };
 
     // One thread's access to the queue.

@@ -20,6 +20,8 @@
 // 0xffd860 BSProceduralLightningController::Functionffd860
 // 0xffe000 LightningDataffe000::LightningDataffe000
 // CI hash: 0xffe000 ??0LightningDataffe000@@QEAA@XZ
+// 0xffca50 BSProceduralLightningController::IsEqual
+// CI hash: 0xffca50 ?IsEqual@BSProceduralLightningController@@UEAA_NPEAVNiObject@@@Z
 // Reconstructed from the pinned image listing.
 #include "BSProceduralLightningController.h"
 
@@ -157,4 +159,23 @@ void BSProceduralLightningController::Functionffdb70(float a_time)
         interpolators[4]->Update5(a_time, nullptr, value);
         subA.unk04 = static_cast<std::int16_t>(static_cast<std::int32_t>(value));
     }
+}
+
+// RVA 0xffca50, 345 bytes.
+bool BSProceduralLightningController::IsEqual(NiObject* a_object)
+{
+    auto* other = static_cast<BSProceduralLightningController*>(a_object);
+    bool result = NiTimeController_IsEqual(this, a_object);
+    for (int i = 0; i < 9; ++i) {
+        result = result & (interpolators[i] == other->interpolators[i]);
+    }
+    result = result & CompareSubA(&subA, &other->subA);
+    bool equal = result & CompareSubB(subB, other->subB);
+    if (object100 && object100->IsEqual(other->object100)) {
+        return equal;
+    }
+    if (!object100 && !other->object100) {
+        return equal;
+    }
+    return false;
 }

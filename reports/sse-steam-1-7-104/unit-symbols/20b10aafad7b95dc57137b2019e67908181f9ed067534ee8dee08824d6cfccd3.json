@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??RRemoveControllersFunctor_bdfee0@@QEAA?AW4BSVisitControl@@PEAVControlledObject_bdfee0@@@Z": {
+      "rva": 12451552,
+      "size": 71
+    },
+    "?g_removedControllerRTTI_331ec58@@3VNiRTTI@@B": {
+      "rva": 53603416,
+      "size": null
+    },
+    "?GetController@NiAVObject@@QEBAPEAVNiTimeController@@PEBVNiRTTI@@@Z": {
+      "rva": 15644576,
+      "size": null
+    },
+    "?RemoveController_eeb3a0@ControlledObject_bdfee0@@QEAAXPEAVNiTimeController@@@Z": {
+      "rva": 15643552,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??RRemoveControllersFunctor_bdfee0@@QEAA?AW4BSVisitControl@@PEAVControlledObject_bdfee0@@@Z",
+        "rva": "0xbdfee0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_removedControllerRTTI_331ec58@@3VNiRTTI@@B",
+        "rva": "0x331ec58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetController@NiAVObject@@QEBAPEAVNiTimeController@@PEBVNiRTTI@@@Z",
+        "rva": "0xeeb7a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveController_eeb3a0@ControlledObject_bdfee0@@QEAAXPEAVNiTimeController@@@Z",
+        "rva": "0xeeb3a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

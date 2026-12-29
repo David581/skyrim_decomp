@@ -1,8 +1,8 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (the pinned image listing; community declarations and more through skyrim_shared/refs/BSPointerHandleLookup.h and skyrim_shared/refs/TESObjectREFR_2f0b70.h, as their exposure lines name).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x81bac0 Function81bac0
-// CI hash: 0x81bac0 ?Function81bac0@@YAPEAVActor_81bac0@@PEBUCombatGroup_81bac0@@PEBUVec3_81bac0@@PEBV1@M@Z
+// CI hash: 0x81bac0 ?Function81bac0@@YAPEAVActor_81bac0@@PEBUCombatGroup_81bac0@@PEBUNiPoint3@@PEBV1@M@Z
 // Recipe: reconstruction/recipes/o2-fpfast-reconstruction.json
 // Adapted bodies: none.
 #include "FreeFunction_81bac0.h"
@@ -10,7 +10,7 @@
 #include <cfloat>
 
 // Finds the closest combat-engaged member within a_maxDist of a_pos, excluding a_ignore and the player.
-Actor_81bac0* Function81bac0(const CombatGroup_81bac0* a_self, const Vec3_81bac0* a_pos, const Actor_81bac0* a_ignore, float a_maxDist)
+Actor_81bac0* Function81bac0(const CombatGroup_81bac0* a_self, const NiPoint3* a_pos, const Actor_81bac0* a_ignore, float a_maxDist)
 {
     float bestDistSq = FLT_MAX;
     if (a_maxDist != FLT_MAX) {
@@ -26,9 +26,9 @@ Actor_81bac0* Function81bac0(const CombatGroup_81bac0* a_self, const Vec3_81bac0
         if (!actor || actor == a_ignore || actor == g_player_81bac0 || !actor->EngagingInCombat()) {
             continue;
         }
-        Vec3_81bac0 pos;
-        actor->GetPos(&pos);
-        const float distSq = CalcDistSq_81bac0(a_pos, &pos);
+        ReferencePositionInSpace place;
+        actor->GetPos(place);
+        const float distSq = CalcDistSq_2a0ef0(a_pos, &place.position);
         if (distSq < bestDistSq) {
             bestDistSq = distSq;
             best = actor;

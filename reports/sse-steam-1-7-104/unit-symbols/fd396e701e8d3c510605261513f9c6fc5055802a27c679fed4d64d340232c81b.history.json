@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fd396e701e8d3c510605261513f9c6fc5055802a27c679fed4d64d340232c81b.json",
+  "versions": [
+    {
+      "sha256": "fd396e701e8d3c510605261513f9c6fc5055802a27c679fed4d64d340232c81b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0MovementTweenerArbiter@@QEAA@XZ",
+        "_Init_thread_epoch",
+        "??0MovementArbiter@@QEAA@XZ",
+        "??_7MovementTweenerArbiter@@6BMovementArbiter@@@",
+        "??_7MovementTweenerArbiter@@6BIMovementSetTweener@@@",
+        "??_7MovementTweenerArbiter@@6BIMovementQueryTweener@@@",
+        "?g_defaultPosition@@3UNiPoint3@@B",
+        "?MakeIdentity@NiTransform@@QEAAXXZ",
+        "??0TweenerOutput1230990@@QEAA@XZ",
+        "??0ArrayStorage11d31c0@@QEAA@XZ",
+        "??0ArrayCount11d31c0@@QEAA@XZ",
+        "?$TSS0@?1???$QInstance@V?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@@@YAAEAV?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@XZ@4HA",
+        "?instance@?1???$QInstance@V?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@@@YAAEAV?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@XZ@4V1@A",
+        "_Init_thread_header",
+        "??_7?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@6B@",
+        "??__Finstance@?1???$QInstance@V?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@@@YAAEAV?$MovementAgentNullTracker@UIMovementTweenerAgent@@UMovementTweenerAgentOutputData@@@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1MovementArbiter@@UEAA@XZ",
+        "??1IMovementSetTweener@@UEAA@XZ",
+        "??1IMovementQueryTweener@@UEAA@XZ",
+        "??1TweenerOutput1230990@@QEAA@XZ",
+        "??1ArrayStorage11d31c0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

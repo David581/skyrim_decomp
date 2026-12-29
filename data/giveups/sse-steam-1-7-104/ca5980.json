@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xca5980",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed four-wide batched transform multiplication under the Havok no-exception recipe",
+        "Matched exact 1075-byte size, unwind metadata, zero general register renames, and 97.02 percent aligned shape"
+      ],
+      "still_differs": "Exact 1075-byte size, unwind metadata, and general registers match, while vector register coloring differs in the transposed quaternion-rotation loop",
+      "suspected_cause": "Vector temporary live ranges inside the inlined four-wide quaternion-vector rotation shift register allocation phase",
+      "best_similarity": 86.6,
+      "similarity_basis": "exact byte match (97.02 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ca5980.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c76d42a78926f2a51fee2acd1a34e447b3ba2aae1940c5a7d024435571b33d4a.json",
+  "versions": [
+    {
+      "sha256": "c76d42a78926f2a51fee2acd1a34e447b3ba2aae1940c5a7d024435571b33d4a",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?CreateEntry@BSEffectShaderProperty_11899b0@@QEAAPEAVRenderEntry@@XZ",
+        "?ReleaseObjects@BSEffectShaderProperty_11899b0@@QEAAXXZ",
+        "?Function118eaf0@BSEffectShaderProperty_11899b0@@QEAAXXZ",
+        "?g_3275ae0@@3PEAUAllocator_11a4130@@EA",
+        "??0RenderEntryBase@@QEAA@PEAUEntryList@@@Z",
+        "??_7RenderEntry@@6B@"
+      ]
+    }
+  ]
+}

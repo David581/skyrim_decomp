@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5e21677910647628c01479a144e72aa262e17ad5a7eecf18867bc873e7521d77.json",
+  "versions": [
+    {
+      "sha256": "5e21677910647628c01479a144e72aa262e17ad5a7eecf18867bc873e7521d77",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__real@c0000000",
+        "__imp_GetTickCount",
+        "__real@5f800000",
+        "__real@447a0000",
+        "__CxxFrameHandler3",
+        "?ProcessMessage@LockpickingMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@AEAVUIMessage@@@Z",
+        "?ProcessMessage@IMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@AEAVUIMessage@@@Z",
+        "?g_userEvents32048d0@@3PEAVUserEvents@@EA",
+        "?liveInstance@?$BSTSingletonSDM@VInterfaceStrings@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAVInterfaceStrings@@EA",
+        "?g_messageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "?Function94eb10@LockpickingMenu@@QEAAXXZ",
+        "?g_main3230530@@3PEAVMain@@EA",
+        "?Function94dde0@LockpickingMenu@@QEAAXXZ",
+        "?Function94e440@LockpickingMenu@@QEAAXXZ",
+        "?Function94f2e0@LockpickingMenu@@QEAAXPEAVNiControllerManager@@PEAVNiControllerSequence@@@Z",
+        "?Function94f000@LockpickingMenu@@QEAAXXZ",
+        "?RotateLockpickModel@LockpickingMenu@@QEAAXM@Z",
+        "?Function94f380@LockpickingMenu@@QEAAXXZ",
+        "?g_unk3257ff8@@3_KA",
+        "?g_lockTurnSpeed20bafc8@@3MA",
+        "?g_frameTime327560c@@3MA",
+        "?RotateLock@LockpickingMenu@@QEAAXM@Z",
+        "?g_openDelaySeconds20bb0a0@@3MA",
+        "?Function94f0c0@LockpickingMenu@@QEAAXXZ",
+        "?Stop@BSSoundHandle@@QEAA_NXZ",
+        "?g_rumbleId20baf5c@@3IA",
+        "?Function_cee410@@YAXIM@Z",
+        "?g_rumbleId20baf58@@3IA",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

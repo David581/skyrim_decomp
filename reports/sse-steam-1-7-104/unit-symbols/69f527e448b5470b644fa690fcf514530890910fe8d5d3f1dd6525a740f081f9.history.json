@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/69f527e448b5470b644fa690fcf514530890910fe8d5d3f1dd6525a740f081f9.json",
+  "versions": [
+    {
+      "sha256": "69f527e448b5470b644fa690fcf514530890910fe8d5d3f1dd6525a740f081f9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SaveGame@BGSStoryEvent@@QEBAXPEAVBGSSaveGameBuffer@@@Z",
+        "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ",
+        "?GetEventData@BGSStoryEventManager@@QEBAPEBUBGSRegisteredStoryEvent@@I@Z",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

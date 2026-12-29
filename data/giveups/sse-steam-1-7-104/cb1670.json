@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcb1670",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed four-wide 48-bit quaternion unpacking kernel under the Havok no-exception recipe",
+        "Reached 71.07 percent aligned shape and 44.43 percent exact bytes across 1006 bytes"
+      ],
+      "still_differs": "Four-lane bit extraction, largest-lane scatter, and fourth-component square-root reconstruction diverge in loop layout and spills",
+      "suspected_cause": "Unpacked lane reconstruction helpers and integer-to-float conversion schedule differ from target",
+      "best_similarity": 44.43,
+      "similarity_basis": "exact byte match (71.07 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/cb1670.cpp"
+      }
+    }
+  ]
+}

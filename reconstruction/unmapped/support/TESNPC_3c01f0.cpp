@@ -3,7 +3,9 @@
 // Code origin: original reconstruction from the pinned image listing.
 // Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
 // 0x3c01f0 TESNPC::UpdateMorphs
+// CI hash: 0x3c01f0 ?UpdateMorphs@TESNPC@@QEAAXPEAX0@Z
 // Adapted bodies: none.
+// index, selection, value, slider, key: GUESS(low)
 #include "TESNPC_3c01f0.h"
 
 // Apply the selected presets and slider magnitudes, using the race for the final weight.

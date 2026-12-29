@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc4e5b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed cubic B-spline vector interpolation from four control points and six knot values",
+        "Reached 88.82 percent aligned shape and 61.39 percent exact bytes at 478 versus 474 bytes"
+      ],
+      "still_differs": "Candidate is 4 bytes larger than the 474-byte target with unwind mismatch and three general register renames in the Cox-de Boor basis weights",
+      "suspected_cause": "Knot difference reciprocal ordering and basis-weight combination schedule differ slightly from target",
+      "best_similarity": 61.39,
+      "similarity_basis": "exact byte match (88.82 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c4e5b0.cpp"
+      }
+    }
+  ]
+}

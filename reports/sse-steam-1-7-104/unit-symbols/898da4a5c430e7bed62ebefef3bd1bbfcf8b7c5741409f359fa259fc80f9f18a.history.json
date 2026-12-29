@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/898da4a5c430e7bed62ebefef3bd1bbfcf8b7c5741409f359fa259fc80f9f18a.json",
+  "versions": [
+    {
+      "sha256": "898da4a5c430e7bed62ebefef3bd1bbfcf8b7c5741409f359fa259fc80f9f18a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FindPort@PortTable_141b6c0@@QEAA?AUOptionalPort_141b6c0@@PEBD@Z",
+        "?Acquire@Lock_141b6c0@@QEAAXXZ",
+        "?Find@PortMap_141b6c0@@QEAAPEAUEntry_141b6c0@@AEBQEBD@Z",
+        "?Release@Lock_141b6c0@@QEAAXXZ",
+        "??1LockGuard_141b6c0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

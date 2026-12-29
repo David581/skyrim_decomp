@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RestoreCameraState@UI3DSceneManager_98afe0@@QEAAXXZ": {
+      "rva": 10006496,
+      "size": 229
+    },
+    "?SetViewFrustum_eefae0@NiCamera_98afe0@@QEAAXAEBUFrustum@@@Z": {
+      "rva": 15661792,
+      "size": null
+    },
+    "?g_origin331c458@@3UPoint3@@A": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?UpdateObjectUpwards_ee0930@NiCamera_98afe0@@QEAAXAEAUUpdateData_98afe0@@@Z": {
+      "rva": 15599920,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RestoreCameraState@UI3DSceneManager_98afe0@@QEAAXXZ",
+        "rva": "0x98afe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetViewFrustum_eefae0@NiCamera_98afe0@@QEAAXAEBUFrustum@@@Z",
+        "rva": "0xeefae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_origin331c458@@3UPoint3@@A",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateObjectUpwards_ee0930@NiCamera_98afe0@@QEAAXAEAUUpdateData_98afe0@@@Z",
+        "rva": "0xee0930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

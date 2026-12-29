@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4de5582981c576cb3ef1f90dc2fba1e6a126cbadf40daf93e4270e5310f185a6.json",
+  "versions": [
+    {
+      "sha256": "4de5582981c576cb3ef1f90dc2fba1e6a126cbadf40daf93e4270e5310f185a6",
+      "base": null,
+      "added": [
+        "?getQueueIndexForJob@hkJobQueue_bf9f00@@QEAAHAEBUhkJob@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0BSFaceGenBaseMorphExtraData@@QEAA@PEAVBSGeometry@@AEBUTriFileData@@@Z": {
+      "rva": 4426320,
+      "size": 499
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_baseMorphDataName31e76a8@@3VBSFixedString@@B": {
+      "rva": 52328104,
+      "size": null
+    },
+    "??0NiExtraData@@QEAA@AEBVBSFixedString@@@Z": {
+      "rva": 15702688,
+      "size": null
+    },
+    "??_7BSFaceGenBaseMorphExtraData@@6B@": {
+      "rva": 25952928,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0CompactingStoreAccessor@@QEAA@XZ": {
+      "rva": 13518848,
+      "size": null
+    },
+    "?LockDynamicData@BSDynamicTriShape@@QEAAPEAXXZ": {
+      "rva": 15718064,
+      "size": null
+    },
+    "?UnpackVertices_1018b60@@YAXPEBXPEAUNiPoint3@@I@Z": {
+      "rva": 16878432,
+      "size": null
+    },
+    "?UnlockDynamicData@BSDynamicTriShape@@QEAAXXZ": {
+      "rva": 15718160,
+      "size": null
+    },
+    "memcpy": {
+      "rva": 22714348,
+      "size": null
+    },
+    "??1CompactingStoreAccessor@@QEAA@XZ": {
+      "rva": 13519040,
+      "size": null
+    },
+    "??1NiExtraData@@UEAA@XZ": {
+      "rva": 15702784,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFaceGenBaseMorphExtraData@@QEAA@PEAVBSGeometry@@AEBUTriFileData@@@Z",
+        "rva": "0x438a50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_baseMorphDataName31e76a8@@3VBSFixedString@@B",
+        "rva": "0x31e76a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiExtraData@@QEAA@AEBVBSFixedString@@@Z",
+        "rva": "0xef9aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSFaceGenBaseMorphExtraData@@6B@",
+        "rva": "0x18c02a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CompactingStoreAccessor@@QEAA@XZ",
+        "rva": "0xce4800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockDynamicData@BSDynamicTriShape@@QEAAPEAXXZ",
+        "rva": "0xefd6b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnpackVertices_1018b60@@YAXPEBXPEAUNiPoint3@@I@Z",
+        "rva": "0x1018b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockDynamicData@BSDynamicTriShape@@QEAAXXZ",
+        "rva": "0xefd710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memcpy",
+        "rva": "0x15a97ec",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CompactingStoreAccessor@@QEAA@XZ",
+        "rva": "0xce48c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiExtraData@@UEAA@XZ",
+        "rva": "0xef9b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

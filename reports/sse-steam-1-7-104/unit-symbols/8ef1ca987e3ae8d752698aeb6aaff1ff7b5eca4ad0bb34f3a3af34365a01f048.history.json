@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8ef1ca987e3ae8d752698aeb6aaff1ff7b5eca4ad0bb34f3a3af34365a01f048.json",
+  "versions": [
+    {
+      "sha256": "8ef1ca987e3ae8d752698aeb6aaff1ff7b5eca4ad0bb34f3a3af34365a01f048",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VMovementPlannerAgentDirectControl@@VMovementAgent@@@@UEBAPEAVMovementAgent@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MovementPlannerAgent@@QEAA@XZ",
+        "??_7MovementPlannerAgentDirectControl@@6BMovementAgent@@@",
+        "??_7MovementPlannerAgentDirectControl@@6BIMovementPlannerAgent@@@",
+        "??0BSReadWriteLock@@QEAA@XZ",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "??3@YAXPEAX_K@Z",
+        "??1MovementPlannerAgent@@UEAA@XZ"
+      ]
+    }
+  ]
+}

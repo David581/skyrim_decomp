@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8599aac1c628beb096de84f9863ffdc8c3ecd89ca631896e2848ca9282d113f6.json",
+  "versions": [
+    {
+      "sha256": "8599aac1c628beb096de84f9863ffdc8c3ecd89ca631896e2848ca9282d113f6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0BSMultiStreamInstanceTriShape@@QEAA@XZ",
+        "??1BSMultiStreamInstanceTriShape@@UEAA@XZ",
+        "??0BSInstanceTriShape@@QEAA@XZ",
+        "??_7BSMultiStreamInstanceTriShape@@6B@",
+        "??0GroupStorage@@QEAA@XZ",
+        "??0GroupCount@@QEAA@XZ",
+        "??1BSInstanceTriShape@@UEAA@XZ",
+        "??1GroupStorage@@QEAA@XZ",
+        "??_7NiRefObject@@6B@",
+        "?g_shapeRenderer331d7c0@@3PEAVShapeRenderer@@EA",
+        "?ms_totalObjects@NiRefObject@@2JA",
+        "??3@YAXPEAX_K@Z",
+        "?Free@GroupStorage@@QEAAXXZ",
+        "??1GroupCount@@QEAA@XZ"
+      ]
+    }
+  ]
+}

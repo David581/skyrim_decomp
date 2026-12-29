@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb41240",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "plain and no-exception recipes",
+        "polymorphic partial base",
+        "array-style local with allocator free"
+      ],
+      "still_differs": "the target aligns a code view dynamically in the frame and passes other locals to the query helper",
+      "suspected_cause": "the local code and result objects are other Havok types than the stand-ins; the target has no exception frame",
+      "best_similarity": 44.24,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

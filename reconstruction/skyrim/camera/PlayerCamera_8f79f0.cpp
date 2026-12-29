@@ -3,6 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x8f79f0 PlayerCamera::PlayerCamera
 // 0x8f9330 PlayerCamera::ToggleFreeCameraMode
+// 0x8fa160 PlayerCamera::Function8fa160
+// CI hash: 0x8fa160 ?Function8fa160@PlayerCamera@@QEAAXXZ
 // Adapted bodies: none
 #include "PlayerCamera_8f79f0.h"
 
@@ -55,5 +57,20 @@ void PlayerCamera::ToggleFreeCameraMode(bool a_freezeTime)
         Main::singleton->freezeTime = true;
     } else {
         Main::singleton->freezeTime = false;
+    }
+}
+
+// RVA 0x8fa160, 108 bytes.
+void PlayerCamera::Function8fa160()
+{
+    if (IsThirdPersonOrLater()
+        || currentState->id == static_cast<std::uint32_t>(CameraState::kAnimated)) {
+        static_cast<ThirdPersonState*>(currentState.get())->Function8fdfe0(
+            nullptr, currentState->id != static_cast<std::uint32_t>(CameraState::kAnimated));
+        if (currentState->id != static_cast<std::uint32_t>(CameraState::kAnimated)) {
+            return;
+        }
+        allowAutoVanityMode = !g_autoVanityMode20ba3f0;
+        SetState(PopParentCameraState());
     }
 }

@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Unk_2E@bhkMoppBvTreeShape@@UEAAXPEAUbhkCinfo@@@Z": {
+      "rva": 17509728,
+      "size": 550
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "??0Owner10ec5f0@@QEAA@XZ": {
+      "rva": 17745392,
+      "size": null
+    },
+    "?BuildCode_10ec6c0@@YAPEBVhkpMoppCode@@PEBVhkpShapeContainer@@AEBVOwner10ec5f0@@PEAX@Z": {
+      "rva": 17745600,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??_7hkpMoppCode@@6B@": {
+      "rva": 25299936,
+      "size": null
+    },
+    "??0hkpMoppBvTreeShape@@QEAA@PEBVhkpShapeCollection@@PEBVhkpMoppCode@@@Z": {
+      "rva": 11801376,
+      "size": null
+    },
+    "??_7hkScaledMoppBvTreeShape@@6B@": {
+      "rva": 27842888,
+      "size": null
+    },
+    "?addReference@hkpMoppCode@@QEBAXXZ": {
+      "rva": 11151024,
+      "size": null
+    },
+    "?ComputeWelding@hkpCompressedMeshShape@@QEAAXPEBVhkpMoppBvTreeShape@@H_N1@Z": {
+      "rva": 11761984,
+      "size": null
+    },
+    "?Function10a9c00@bhkCompressedMeshShape@@QEAAXXZ": {
+      "rva": 17472512,
+      "size": null
+    },
+    "?removeReference@hkpMoppCode@@QEBAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?removeReference@hkScaledMoppBvTreeShape@@QEBAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3hkScaledMoppBvTreeShape@@SAXPEAX_K@Z": {
+      "rva": 17511504,
+      "size": null
+    },
+    "??1hkpMoppBvTreeShape@@UEAA@XZ": {
+      "rva": 11801456,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "?removeReference@hkpMoppCode@@QEBAXXZ",
+      "?removeReference@hkScaledMoppBvTreeShape@@QEBAXXZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Unk_2E@bhkMoppBvTreeShape@@UEAAXPEAUbhkCinfo@@@Z",
+        "rva": "0x10b2d60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Owner10ec5f0@@QEAA@XZ",
+        "rva": "0x10ec5f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BuildCode_10ec6c0@@YAPEBVhkpMoppCode@@PEBVhkpShapeContainer@@AEBVOwner10ec5f0@@PEAX@Z",
+        "rva": "0x10ec6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpMoppCode@@6B@",
+        "rva": "0x1820be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpMoppBvTreeShape@@QEAA@PEBVhkpShapeCollection@@PEBVhkpMoppCode@@@Z",
+        "rva": "0xb41320",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkScaledMoppBvTreeShape@@6B@",
+        "rva": "0x1a8d948",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?addReference@hkpMoppCode@@QEBAXXZ",
+        "rva": "0xaa26b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ComputeWelding@hkpCompressedMeshShape@@QEAAXPEBVhkpMoppBvTreeShape@@H_N1@Z",
+        "rva": "0xb37940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function10a9c00@bhkCompressedMeshShape@@QEAAXXZ",
+        "rva": "0x10a9c00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkpMoppCode@@QEBAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkScaledMoppBvTreeShape@@QEBAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3hkScaledMoppBvTreeShape@@SAXPEAX_K@Z",
+        "rva": "0x10b3450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpMoppBvTreeShape@@UEAA@XZ",
+        "rva": "0xb41370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?AddEffect91e750@@YAXAEAVEffectArray91e750@@AEBUEffect_91e750@@@Z": {
+      "rva": 9561936,
+      "size": 102
+    },
+    "?AddItem@EffectArray91e750@@QEAAIAEBUEffect_91e750@@@Z": {
+      "rva": 9530144,
+      "size": null
+    },
+    "?GetMagnitude@Effect_91e750@@QEBAMXZ": {
+      "rva": 1345696,
+      "size": null
+    },
+    "?SetMagnitude@Effect_91e750@@QEAA_NM@Z": {
+      "rva": 1345728,
+      "size": null
+    },
+    "?GetDuration@Effect_91e750@@QEBAIXZ": {
+      "rva": 1345888,
+      "size": null
+    },
+    "?SetDuration@Effect_91e750@@QEAA_NH@Z": {
+      "rva": 1345920,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?AddEffect91e750@@YAXAEAVEffectArray91e750@@AEBUEffect_91e750@@@Z",
+        "rva": "0x91e750",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddItem@EffectArray91e750@@QEAAIAEBUEffect_91e750@@@Z",
+        "rva": "0x916b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMagnitude@Effect_91e750@@QEBAMXZ",
+        "rva": "0x1488a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMagnitude@Effect_91e750@@QEAA_NM@Z",
+        "rva": "0x1488c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDuration@Effect_91e750@@QEBAIXZ",
+        "rva": "0x148960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetDuration@Effect_91e750@@QEAA_NH@Z",
+        "rva": "0x148980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

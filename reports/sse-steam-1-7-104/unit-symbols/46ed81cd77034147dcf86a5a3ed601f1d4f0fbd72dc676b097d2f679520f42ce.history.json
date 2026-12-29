@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46ed81cd77034147dcf86a5a3ed601f1d4f0fbd72dc676b097d2f679520f42ce.json",
+  "versions": [
+    {
+      "sha256": "46ed81cd77034147dcf86a5a3ed601f1d4f0fbd72dc676b097d2f679520f42ce",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0CraftingSubMenu@CraftingSubMenus@@QEAA@AEBV?$GPtr@VGFxMovieView@@@@PEAVTESFurniture@@AEBVGFxValue@@@Z",
+        "??_7GRefCountImplCore@@6B@",
+        "??_7CraftingSubMenu@CraftingSubMenus@@6BFxDelegateHandler@@@",
+        "??_7CraftingSubMenu@CraftingSubMenus@@6B?$BSTEventSink@UTESFurnitureEvent@@@@@",
+        "?AddRef@GFxMovieView@@QEAAHXZ",
+        "?kText_17f0de4@@3QBDB",
+        "?kText_1973910@@3QBDB",
+        "?Invoke@ObjectInterface@GFxValue@@QEAA_NPEAXPEAV2@PEBDPEBV2@_K_N@Z",
+        "?kText_1973920@@3QBDB",
+        "?kText_1973930@@3QBDB",
+        "?kText_1973940@@3QBDB",
+        "?kText_1973950@@3QBDB",
+        "?kText_1973968@@3QBDB",
+        "?kText_1973988@@3QBDB",
+        "?kText_1973998@@3QBDB",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ItemCard@@QEAA@AEBV?$GPtr@VGFxMovieView@@@@@Z",
+        "??0BottomBar@@QEAA@AEBV?$GPtr@VGFxMovieView@@@@@Z",
+        "?g_setting20abe68@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?SetElement@ObjectInterface@GFxValue@@QEAA_NPEAXIAEBV2@@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_setting20abe08@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_setting20afa50@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?kText_19739a8@@3QBDB",
+        "?g_inventory3DManager@@3PEAVInventory3DManager@@EA",
+        "?Begin3D@Inventory3DManager@@QEAAXI@Z",
+        "?GetScriptEventSourceHolder@@YAPEAVScriptEventSourceHolder@@XZ",
+        "?AddEventSink@?$BSTEventSource@UTESFurnitureEvent@@@@QEAAXPEAV?$BSTEventSink@UTESFurnitureEvent@@@@@Z",
+        "??1FxDelegateHandler@@UEAA@XZ",
+        "??1?$BSTEventSink@UTESFurnitureEvent@@@@UEAA@XZ",
+        "??1?$GPtr@VGFxMovieView@@@@QEAA@XZ",
+        "??1GFxValue@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

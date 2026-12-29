@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d3de13ab1461e6eb88679a9b2755c07f3cfc631746cac54db8e8f07de9bdad9c.json",
+  "versions": [
+    {
+      "sha256": "d3de13ab1461e6eb88679a9b2755c07f3cfc631746cac54db8e8f07de9bdad9c",
+      "base": null,
+      "added": [
+        "??$_Move_unchecked@PEAUVectorElement11cb40_15bd0a0@@PEAU1@@std@@YAPEAUVectorElement11cb40_15bd0a0@@PEAU1@00@Z",
+        "??4VectorElement11cb40_15bd0a0@@QEAAAEAU0@AEBU0@@Z"
+      ]
+    }
+  ]
+}

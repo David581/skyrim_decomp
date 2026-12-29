@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/98cf3fb8b6a44c09ba2947aea9e9e900a018868fe062058d6838dd0ffe028fc2.json",
+  "versions": [
+    {
+      "sha256": "98cf3fb8b6a44c09ba2947aea9e9e900a018868fe062058d6838dd0ffe028fc2",
+      "base": null,
+      "added": [
+        "?RequestPreview@RequestManager@@QEAA_KIPEBUPreviewItem_5f55d0@@PEBX1I@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?GetSessionState_1598ef0@@YAPEAUSessionState_5f55d0@@XZ",
+        "?ReportFailure@RequestManager@@QEAAXIPEBDI@Z",
+        "??_7?$_Func_impl_no_alloc@P6AXW4BNetResult@BSPlatform@@_K$$QEAVBundlePreviewInfo@Vccs@2@@ZXW412@_K$$QEAV342@@std@@6B@",
+        "?g_bnetService31e0138@@3PEAVBNetService_5f55d0@@EA",
+        "?OnPreviewReceived_5faca0@@YAXW4BNetResult@BSPlatform@@_K$$QEAVBundlePreviewInfo@Vccs@2@@Z",
+        "?RequestPreview@BNetService_5f55d0@@QEAA?AURequestTicket_5f55d0@@PEBX0IV?$function@$$A6AXW4BNetResult@BSPlatform@@_K$$QEAVBundlePreviewInfo@Vccs@2@@Z@std@@@Z",
+        "?Add@PendingRequests_5f55d0@@QEAAXIPEBD_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/741108282dea1e3a55bed708d9e150a8da44a3ec0b11008c8950cf4580affd65.json",
+  "versions": [
+    {
+      "sha256": "741108282dea1e3a55bed708d9e150a8da44a3ec0b11008c8950cf4580affd65",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessEvent@BGSImpactManager@@UEAA?AW4BSEventNotifyControl@@PEBUBGSCombatImpactEvent@@PEAV?$BSTEventSource@UBGSCombatImpactEvent@@@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetEquippedWeapon@Actor@@QEAAPEAVTESObjectWEAP@@_N@Z",
+        "?GetEquippedShield@Actor@@QEAAPEAVTESObjectARMO@@XZ",
+        "?g_actor31df300@@3PEAVActor@@EA",
+        "?g_weapon31df2c0@@3PEAVTESObjectWEAP@@EA",
+        "?Function31e680@BGSImpactDataSet@@QEAAPEAXPEBX@Z",
+        "?PlayImpactDataSounds@BGSImpactManager@@QEAA_NAEAUImpactSoundData@1@AEAUImpactSoundDebugData@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

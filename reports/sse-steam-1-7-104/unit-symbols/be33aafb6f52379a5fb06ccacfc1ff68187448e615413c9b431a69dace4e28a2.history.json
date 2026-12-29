@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/be33aafb6f52379a5fb06ccacfc1ff68187448e615413c9b431a69dace4e28a2.json",
+  "versions": [
+    {
+      "sha256": "be33aafb6f52379a5fb06ccacfc1ff68187448e615413c9b431a69dace4e28a2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CastAndSetVariable@CodeTasklet@Internal@BSScript@@AEAA_NAEBVArgument@ByteCode@3@AEBVVariable@3@@Z",
+        "?GetVarForArgument@CodeTasklet@Internal@BSScript@@AEBA_NAEBVArgument@ByteCode@3@AEA_N1AEAPEAVVariable@3@@Z",
+        "?g_selfReadOnlyError@@3QBDB",
+        "?FormatError@BSScript@@YAXPEBVStack@1@PEBDW4Severity@ErrorLogger@1@PEADI@Z",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "?AsObject@Variable@BSScript@@QEBAAEBV?$BSTSmartPointer@VObject@BSScript@@@@XZ",
+        "?CastVariable@CodeTasklet@Internal@BSScript@@AEBA?AVVariable@3@AEBVTypeInfo@3@AEBV43@@Z",
+        "?AsString@Variable@BSScript@@QEBAAEBVBSFixedString@@XZ",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "??4Variable@BSScript@@QEAAAEAV01@AEBV01@@Z",
+        "??1Variable@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

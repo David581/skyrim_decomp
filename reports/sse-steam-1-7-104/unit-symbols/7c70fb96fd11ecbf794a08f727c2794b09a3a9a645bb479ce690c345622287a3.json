@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetFaceNodeSkinned@Character@@UEAAPEAVBSFaceGenNiNode@@XZ": {
+      "rva": 7578192,
+      "size": 149
+    },
+    "?GetFaceSkinnedNode727ae0@ActorProcess@@QEBAPEAVBSFaceGenNiNode@@XZ": {
+      "rva": 7502560,
+      "size": null
+    },
+    "?Instance1544f0@FixedStrings@@SAPEAV1@XZ": {
+      "rva": 1393904,
+      "size": null
+    },
+    "?Get3D2@TESObjectREFR@@UEBAPEAVNiAVObject@@XZ": {
+      "rva": 3063008,
+      "size": null
+    },
+    "?GetBoneFromName@NiAVObject@@SAPEAV1@PEAV1@AEBVBSFixedString@@_N@Z": {
+      "rva": 16636608,
+      "size": null
+    },
+    "?StoreHeadNodes73a160@Actor@@QEAAXPEAVNiAVObject@@PEAVBSFaceGenNiNode@@@Z": {
+      "rva": 7577952,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetFaceNodeSkinned@Character@@UEAAPEAVBSFaceGenNiNode@@XZ",
+        "rva": "0x73a250",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFaceSkinnedNode727ae0@ActorProcess@@QEBAPEAVBSFaceGenNiNode@@XZ",
+        "rva": "0x727ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Instance1544f0@FixedStrings@@SAPEAV1@XZ",
+        "rva": "0x1544f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get3D2@TESObjectREFR@@UEBAPEAVNiAVObject@@XZ",
+        "rva": "0x2ebce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBoneFromName@NiAVObject@@SAPEAV1@PEAV1@AEBVBSFixedString@@_N@Z",
+        "rva": "0xfddac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StoreHeadNodes73a160@Actor@@QEAAXPEAVNiAVObject@@PEAVBSFaceGenNiNode@@@Z",
+        "rva": "0x73a160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

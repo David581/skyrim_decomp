@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; names from the 2013 linker map; sibling bodies named below).
+// Source exposure: mixed (the pinned image listing; names from the 2013 linker map; sibling bodies named below; Fallout 4 sibling (f4_decomp) body named by the origin check only, not opened).
 // Code origin: original reconstruction written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // hkThreadLocalData: SYMBOLS(tesv-2013-map)
@@ -6,6 +6,7 @@
 // m_slot, a_slot: GUESS(low)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e include/hkThreadLocalData.h -- hkThreadLocalData destructor; independently reconstructed overlap, CC0-1.0.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00960000_od.cpp -- hkThreadLocalData destructor; independently reconstructed overlap, CC0-1.0.
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/hkPlanarPrelude.h:3129 resembles hkThreadLocalData::~hkThreadLocalData (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 #include <cstdint>
 

@@ -1,7 +1,13 @@
-// Source exposure: mixed (community headers and sibling declarations through bscore/MemoryManager.h and bscore/BSTArray_ce0a20.h; the pinned image listing).
+// Source exposure: mixed (the pinned image listing; through bscore/MemoryManager.h and bscore/BSTArray_ce0a20.h, what their exposure lines name; sibling decompilations, for a resemblance).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Function12ec9a0, BSString_12ec9a0, Entry_12ec9a0, FindEntry_12ed340, g_entries_12ec9a0: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400872f0.cpp:10 resembles operator new (found by the origin check; not opened for this file; CC0-1.0)
+// operator new: GUESS(low); the way of this unit to the merged MemoryManager
+// Function12ec9a0, BSString_12ec9a0, Entry_12ec9a0, FindEntry_12ed340, g_entries_12ec9a0, a_key, a_val: GUESS(low)
+// Add, BSTArray, BSTArrayHeapAllocator: from bscore/BSTArray_ce0a20.h, labelled there
+// data00, length08, capacity0A, key00, value10: GUESS(low)
+// Instance, MemoryManager, Allocate: from bscore/MemoryManager.h, labelled there
+// a_len, a_size, a_str, a_value, entry, existing: GUESS(low) STANDIN; placeholder names
 #pragma once
 
 #include <cstddef>

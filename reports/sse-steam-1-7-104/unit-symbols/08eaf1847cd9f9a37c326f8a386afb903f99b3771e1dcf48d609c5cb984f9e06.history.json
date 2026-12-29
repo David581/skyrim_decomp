@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/08eaf1847cd9f9a37c326f8a386afb903f99b3771e1dcf48d609c5cb984f9e06.json",
+  "versions": [
+    {
+      "sha256": "08eaf1847cd9f9a37c326f8a386afb903f99b3771e1dcf48d609c5cb984f9e06",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1BSNavmesh@@UEAA@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7BSNavmesh@@6B@",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "?Clear@BSNavmeshGrid@@QEAAXXZ",
+        "??1ObstacleTable@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArray@V?$NiPointer@UBSNavmeshObstacleUndoData@@@@@@QEAA@XZ",
+        "??1?$BSTArray@UBSNavmeshClosedDoorInfo@@@@QEAA@XZ",
+        "??1?$BSTArray@UBSNavmeshTriangleDoorPortal@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

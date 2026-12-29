@@ -1,27 +1,24 @@
 // 0x3a4f30 BGSRelationship::SaveGame
 // CI hash: 0x3a4f30 ?SaveGame@BGSRelationship@@UEAAXPEAVBGSSaveFormBuffer@@@Z
-// Source exposure: mixed (pinned image analysis and community declarations).
+// Source exposure: mixed (pinned image analysis and community declarations; the run-time type information of the image).
 // Code origin: project-authored reconstruction restored from an archived draft.
 // BGSRelationship::SaveGame: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
+// a_buf: GUESS(low)
 #include "BGSRelationship_3a4f30.h"
 
-bool RelationshipFlagged(void*);
-
-void SaveHandle(void*, void*, bool);
-
-static bool TestBit(std::uint32_t word, unsigned bit) { return (word >> bit) & 1; }
-
-void BGSRelationship::SaveGame(BGSSaveFormBuffer* buf)
+// Saves the two persons and the association when the relationship has a temporary form id, and the level when it has changed.
+void BGSRelationship::SaveGame(BGSSaveFormBuffer* a_buf)
 {
-    TESForm::SaveGame(buf);
-    if (RelationshipFlagged(this)) {
-        SaveHandle(buf, unk20, false);
-        SaveHandle(buf, unk28, false);
-        SaveHandle(buf, unk30, false);
+    TESForm::SaveGame(a_buf);
+    if (IsTemporaryFormID()) {
+        a_buf->SaveForm(npc1, false);
+        a_buf->SaveForm(npc2, false);
+        a_buf->SaveForm(assocType, false);
     }
-    const auto flags = *reinterpret_cast<const std::uint32_t*>(reinterpret_cast<const std::uint8_t*>(buf) + 0x1b);
-    if (TestBit(flags, 1)) buf->SaveDataEndian(&unk38, 4, 4, 0);
+    if (a_buf->IsChanged(kRelationshipDataBit)) {
+        a_buf->SaveDataEndian(&level, 4, 4, 0);
+    }
 }

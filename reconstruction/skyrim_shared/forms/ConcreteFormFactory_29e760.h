@@ -1,7 +1,9 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; the public Fallout 4 sibling only as similar bodies the origin check reports, not opened; ConcreteFormFactory.h and TESForm_2636c0.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_2636c0.h and ConcreteFormFactory.h, labelled there
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140060000_9_f4.cpp:216 resembles Data::Data (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// FormType, ReferenceEffect, TESForm: from skyrim_shared/forms/TESForm_2636c0.h, labelled there
 // BGSReferenceEffect: EXE_RTTI; the product named by the factory's type descriptor
 // BGSReferenceEffect::BGSReferenceEffect: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger calls the separate copy at 0x29e8f0 BGSReferenceEffect::BGSReferenceEffect
 // BGSReferenceEffect::Data: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -11,6 +13,8 @@
 // unk14: GUESS(low); the community header treats it as padding
 // formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
+
+#include <cstddef>
 
 #include "ConcreteFormFactory.h"
 #include "TESForm_2636c0.h"

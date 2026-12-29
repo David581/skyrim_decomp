@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/29425f09af5b9d6dac3ea14c5c4d953b3f5aa79fad0decbec89cad910c1fc7cf.json",
+  "versions": [
+    {
+      "sha256": "29425f09af5b9d6dac3ea14c5c4d953b3f5aa79fad0decbec89cad910c1fc7cf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSComputeShader@@QEAA@PEBD@Z",
+        "??_7NiRefObject@@6B@",
+        "?ms_totalObjects@NiRefObject@@2JC",
+        "??_7BSComputeShader@@6BNiRefObject@@@",
+        "??_7BSComputeShader@@6BBSReloadShaderI@@@",
+        "?s_sentinel@?$BSShaderTechniqueIDMap@PEAUComputeShader@BSGraphics@@@@2IA",
+        "?RegisterReloadShader@@YAXPEBDPEAVBSReloadShaderI@@@Z",
+        "??1NiRefObject@@UEAA@XZ",
+        "??1?$BSShaderTechniqueIDMap@PEAUComputeShader@BSGraphics@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

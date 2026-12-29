@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d4563664ed17b0b6011eec5acdb70049dd1883522c7e8c35f18b6c7cb7a47d90.json",
+  "versions": [
+    {
+      "sha256": "d4563664ed17b0b6011eec5acdb70049dd1883522c7e8c35f18b6c7cb7a47d90",
+      "base": null,
+      "added": [
+        "__real@bf800000",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CalculateScore@CombatInventoryItemMagic@@SAMPEAUCombatController_82eaf0@@PEAVMagicItem@@W4TYPE@CombatInventoryItem@@M@Z",
+        "??0CombatMagicItemData@@QEAA@PEAVMagicItem@@PEAUCombatController_82eaf0@@@Z",
+        "?Evaluate@CombatMagicItemData@@QEAA_NXZ",
+        "?fCombatRangedDistance@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?fCombatInventoryRangedScoreMult@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "??1CombatMagicItemData@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // Adapted bodies: none.
 // 0x639f80 BGSSaveGameBuffer::SaveBlock16
-// CI hash: 0x639f80 ?SaveBlock16@BGSSaveGameBuffer@@QEAAXXZ
+// CI hash: 0x639f80 ?SaveBlock16@BGSSaveGameBuffer@@QEAAXPEBXII@Z
 // 0x63a250 BGSSaveGameBuffer::dtor_deleting
 // CI hash: 0x63a250 ??_GBGSSaveGameBuffer@@UEAAPEAXI@Z
 // 0x63a2e0 BGSSaveGameBuffer::GetActor
@@ -45,10 +45,10 @@ BGSSaveGameBuffer::~BGSSaveGameBuffer()
 
 // Builds a sixteen-byte block, makes room for it past the current position, appends it unless the
 // save manager suppresses payload bytes, and advances the position past the block.
-void BGSSaveGameBuffer::SaveBlock16()
+void BGSSaveGameBuffer::SaveBlock16(const void* a_rotation, std::uint32_t, std::uint32_t)
 {
     Block16 block;
-    ProduceBlock16(&block);
+    ProduceBlock16(&block, a_rotation);
     SaveBytes(&block, sizeof(block));
 }
 

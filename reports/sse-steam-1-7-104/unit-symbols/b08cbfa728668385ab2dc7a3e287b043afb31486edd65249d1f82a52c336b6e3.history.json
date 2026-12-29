@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b08cbfa728668385ab2dc7a3e287b043afb31486edd65249d1f82a52c336b6e3.json",
+  "versions": [
+    {
+      "sha256": "b08cbfa728668385ab2dc7a3e287b043afb31486edd65249d1f82a52c336b6e3",
+      "base": null,
+      "added": [
+        "?Slot06@hkBsdSocket_ababb0@@UEAAHPEBXH@Z",
+        "send",
+        "WSAGetLastError"
+      ]
+    }
+  ]
+}

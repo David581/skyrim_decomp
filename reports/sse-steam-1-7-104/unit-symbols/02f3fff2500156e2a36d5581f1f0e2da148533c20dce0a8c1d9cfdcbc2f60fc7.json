@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function94f000@LockpickingMenu_94f000@@QEAAXXZ": {
+      "rva": 9760768,
+      "size": 177
+    },
+    "?GetDefaultObject@@YAPEAVTESBoundObject@@H@Z": {
+      "rva": 1393728,
+      "size": null
+    },
+    "?g_lockpick31df2b0@@3PEAVTESBoundObject@@EA": {
+      "rva": 52294320,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?GetItemCount@PlayerCharacter@@QEAAHPEAVTESBoundObject@@@Z": {
+      "rva": 3049008,
+      "size": null
+    },
+    "?g_outOfLockpicks20ac1a0@@3PEBDEB": {
+      "rva": 34259360,
+      "size": null
+    },
+    "?ShowNotification991a30@@YAXPEBD0_N@Z": {
+      "rva": 10033712,
+      "size": null
+    },
+    "?g_interfaceStrings@@3PEAUInterfaceStrings@@EA": {
+      "rva": 35259848,
+      "size": null
+    },
+    "?g_uiMessageQueue@@3PEAVUIMessageQueue@@EA": {
+      "rva": 35259840,
+      "size": null
+    },
+    "?AddMessage@UIMessageQueue@@QEAAXAEBUBSFixedString@@IPEAX@Z": {
+      "rva": 1787888,
+      "size": null
+    },
+    "?sub_140898020@LockpickingMenu_94f000@@QEAAXPEAVNiControllerManager@@PEAVNiControllerSequence@@@Z": {
+      "rva": 9761504,
+      "size": null
+    },
+    "?kPickEntersSound1979af8@@3QBDB": {
+      "rva": 26712824,
+      "size": null
+    },
+    "?PlaySound@@YAXPEBD@Z": {
+      "rva": 10035360,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function94f000@LockpickingMenu_94f000@@QEAAXXZ",
+        "rva": "0x94f000",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDefaultObject@@YAPEAVTESBoundObject@@H@Z",
+        "rva": "0x154440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lockpick31df2b0@@3PEAVTESBoundObject@@EA",
+        "rva": "0x31df2b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetItemCount@PlayerCharacter@@QEAAHPEAVTESBoundObject@@@Z",
+        "rva": "0x2e8630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_outOfLockpicks20ac1a0@@3PEBDEB",
+        "rva": "0x20ac1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShowNotification991a30@@YAXPEBD0_N@Z",
+        "rva": "0x991a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_interfaceStrings@@3PEAUInterfaceStrings@@EA",
+        "rva": "0x21a05c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_uiMessageQueue@@3PEAVUIMessageQueue@@EA",
+        "rva": "0x21a05c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddMessage@UIMessageQueue@@QEAAXAEBUBSFixedString@@IPEAX@Z",
+        "rva": "0x1b47f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_140898020@LockpickingMenu_94f000@@QEAAXPEAVNiControllerManager@@PEAVNiControllerSequence@@@Z",
+        "rva": "0x94f2e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPickEntersSound1979af8@@3QBDB",
+        "rva": "0x1979af8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlaySound@@YAXPEBD@Z",
+        "rva": "0x9920a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

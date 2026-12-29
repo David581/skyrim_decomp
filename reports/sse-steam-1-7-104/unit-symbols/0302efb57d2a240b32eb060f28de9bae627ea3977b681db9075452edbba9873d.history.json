@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0302efb57d2a240b32eb060f28de9bae627ea3977b681db9075452edbba9873d.json",
+  "versions": [
+    {
+      "sha256": "0302efb57d2a240b32eb060f28de9bae627ea3977b681db9075452edbba9873d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?InitActorLocation@BGSProcedurePatrol_479480@@UEBAXAEAVBGSProcessContext_479480@@AEAVBGSVisitProceduresInitActorLocation_479480@@@Z",
+        "?Function7bc510@PatrolActorPackageData@@QEAA_NXZ",
+        "?Function7bc520@PatrolActorPackageData_479480@@QEBA?AV?$BSPointerHandle@VTESObjectREFR_479480@@@@XZ",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR_479480@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_479480@@@@AEAV?$NiPointer@VTESObjectREFR_479480@@@@@Z",
+        "?SetReference_496510@BGSVisitProceduresInitActorLocation_479480@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR_479480@@@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR_479480@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR_479480@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

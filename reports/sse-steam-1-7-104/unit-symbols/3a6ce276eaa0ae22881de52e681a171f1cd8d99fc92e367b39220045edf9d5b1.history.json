@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3a6ce276eaa0ae22881de52e681a171f1cd8d99fc92e367b39220045edf9d5b1.json",
+  "versions": [
+    {
+      "sha256": "3a6ce276eaa0ae22881de52e681a171f1cd8d99fc92e367b39220045edf9d5b1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0TESCustomPackageData@@QEAA@PEAVTESFile@@UPACK_CUSTOM_DATA@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7TESCustomPackageData@@6B@",
+        "??0BGSPackageDataList@@QEAA@XZ",
+        "?Load@BGSPackageDataList@@QEAAXPEAVTESFile@@I@Z",
+        "?LoadProcedureTree_48a1f0@@YAPEAVIProcedureTreeItem@@PEAVTESFile@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BGSPackageDataNameMap@@QEAA@XZ",
+        "??1NameTable_49ed10@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?Load@BGSPackageDataNameMap@@QEAAXPEAVTESFile@@@Z",
+        "??1TESPackageData@@UEAA@XZ",
+        "??1BGSPackageDataList@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBGSPackageDataNameMap@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -6,6 +6,60 @@
     {
       "category": "eh-frame",
       "tried": [
+        "deleting destructor with the body inlined",
+        "release declared noexcept",
+        "member owner whose destructor makes the call",
+        "class-scope sized delete"
+      ],
+      "still_differs": "code identical; the target's terminate region covers the final delete call, the draft ends it before",
+      "suspected_cause": "a source structure that keeps the delete inside the terminate region; deleting form of the destructor matched at 0x423ae0",
+      "best_similarity": 51.03,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "class-specific operator delete",
+        "including the standard new header"
+      ],
+      "still_differs": "the draft leaves the terminate state before the final delete; the target stays in it to the end",
+      "suspected_cause": "the original deallocates inside the noexcept region",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "opus",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "inline, noexcept and plain class operator delete (longer code)",
+        "destructor defined in the class",
+        "visible destructors of the members"
+      ],
+      "still_differs": "all 243 code bytes match; the target stays in the terminate state until the final delete, ours leaves it before",
+      "suspected_cause": "a form that frees the object inside the noexcept region",
+      "best_similarity": 51.03,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
         "defaulted, inline and out-of-line destructor, class-level and sized global operator delete, noexcept members; all instructions right"
       ],
       "still_differs": "the original keeps the terminate state over the final operator delete call",

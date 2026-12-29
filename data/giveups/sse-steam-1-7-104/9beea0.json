@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9beea0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "inline forwarder on the owner",
+        "reference to the owner",
+        "count-down loop"
+      ],
+      "still_differs": "the draft computes the address of the embedded binding list before the loop, the target at the call",
+      "suspected_cause": "unknown source form of the access to the owner",
+      "best_similarity": 68.76,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

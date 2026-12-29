@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x961a90",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "one flat else-if chain where each command repeats the full condition: 787 bytes, the last repeat is folded",
+        "the same chain with the conditions of the last command in another order: 827 of 829 bytes, 629 aligned (best)",
+        "the event compared first in all or some commands",
+        "the condition in a helper, negated, or with the first three commands nested"
+      ],
+      "still_differs": "the target tests the four open conditions again, in the same order, before the fourth command; ours keeps that test only when the order is changed",
+      "suspected_cause": "a source shape that keeps the repeated condition, for instance a getter that decides with a statement as in 0x49d800",
+      "best_similarity": 75.87,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

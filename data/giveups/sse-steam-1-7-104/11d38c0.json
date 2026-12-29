@@ -20,6 +20,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "write lock guard with a plain clear, a clear with a flag and an array of trivial elements"
+      ],
+      "still_differs": "one more clean-up state in the target",
+      "suspected_cause": "guess: clearing an array destroys its elements in a loop that is removed",
+      "best_similarity": 0.88,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

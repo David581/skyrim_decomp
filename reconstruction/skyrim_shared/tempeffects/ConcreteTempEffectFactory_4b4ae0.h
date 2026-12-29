@@ -1,10 +1,11 @@
-// Source exposure: mixed (community headers; the image's run-time type information; the pinned image listing).
+// Source exposure: mixed (community headers; the image's run-time type information; the pinned image listing; sibling source).
 // Code origin: original reconstruction from the pinned image listing; the node creation follows the merged unit for 0x1002670 and the constructor the merged unit for 0x4b4bd0
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Note: the merged factory headers pair the factory with an empty effect class, and the merged views of BSTempEffectSPG lack the inline constructor and the heap.
 // ITempEffectFactory, ConcreteTempEffectFactory, BSTempEffectSPG: EXE_RTTI
 // BSTempEffectSPG::data, BSTempEffectSPG::spg3D, BSTempEffectSPG::unk40, BSTempEffectSPG::unk44, BSTempEffectSPG::unk48, BGSShaderParticleGeometryData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ITempEffectFactory::Create, ConcreteTempEffectFactory::Create, kSPGEffect: GUESS(low); the value is the one in the factory's type name
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140730000_7_f4.cpp:330 holds the same helper as BSTempEffectSPG::operatornew (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6554bc9ec92631ee70852585d53131712eb03bf1e83c4eba0bc91c534d6f7cc7.json",
+  "versions": [
+    {
+      "sha256": "6554bc9ec92631ee70852585d53131712eb03bf1e83c4eba0bc91c534d6f7cc7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Func1_140BFA0E0@BSNullImplAudio_cd60c0@@UEAA_NPEAX@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSNullImplAudioListener@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

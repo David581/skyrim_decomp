@@ -19,7 +19,7 @@
 
 #include "CombatPathT.h"
 
-// The next three bodies are repeated from the units that own them (0x85d190, 0x85d1f0, 0x85d210): the compiler expands them here, and calls them from the flanking policy's unit.
+// The next three bodies are those of 0x85d190, 0x85d1f0 and 0x85d210, which have units of their own. guess: they were inline in the source file of this policy.
 
 // The chosen place, or the location when there is no list.
 inline bool CombatPathingGoalPolicyFindTargetLocation::GetGoalPosition(NiPoint3& a_position) const

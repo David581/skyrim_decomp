@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d4a1538284721660f638970b361e4853afe52bea294e5e428ec1dbaa132a5412.json",
+  "versions": [
+    {
+      "sha256": "d4a1538284721660f638970b361e4853afe52bea294e5e428ec1dbaa132a5412",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1TESRegionList@@UEAA@XZ",
+        "??_7TESRegionList@@6B@",
+        "??1RegionNode255150@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?regionListCount255150@@3IA",
+        "?regionCache255150@@3PAURegionPair255150@@A"
+      ]
+    }
+  ]
+}

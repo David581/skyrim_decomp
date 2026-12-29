@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/04cafd17f475bf875670ee5c0d7dc3cf0ffa1a029955a436b4f2724c534909b9.json",
+  "versions": [
+    {
+      "sha256": "04cafd17f475bf875670ee5c0d7dc3cf0ffa1a029955a436b4f2724c534909b9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VBGSMovableStatic@@$0CE@@@UEAAPEAVTESForm@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7TESFullName@@6B@",
+        "??0Unk20d030@@QEAA@XZ",
+        "??0BGSDestructibleObjectForm@@QEAA@XZ",
+        "??0TESObjectSTAT@@QEAA@XZ",
+        "??_7BGSMovableStatic@@6BTESFullName@@@",
+        "??_7BGSMovableStatic@@6BBGSDestructibleObjectForm@@@",
+        "??_7BGSMovableStatic@@6BTESBoundObject@@@",
+        "??_7BGSMovableStatic@@6BTESModelTextureSwap@@@",
+        "??3@YAXPEAX_K@Z",
+        "??1TESFullName@@UEAA@XZ",
+        "??1BGSDestructibleObjectForm@@UEAA@XZ",
+        "??1BaseFormComponent@@UEAA@XZ"
+      ]
+    }
+  ]
+}

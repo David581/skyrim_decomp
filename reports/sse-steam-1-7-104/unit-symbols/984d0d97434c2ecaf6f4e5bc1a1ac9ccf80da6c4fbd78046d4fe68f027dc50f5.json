@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?CheckStartCast@CombatMagicCasterCloak@@UEAA_NPEAVCombatController_834000@@@Z": {
+      "rva": 8611024,
+      "size": 475
+    },
+    "?CheckCost@CombatMagicCaster_834000@@QEAA_NPEAVCombatController_834000@@@Z": {
+      "rva": 8600048,
+      "size": null
+    },
+    "?CheckAlreadyCast@CombatMagicCaster_834000@@QEAA_NPEAVCombatController_834000@@@Z": {
+      "rva": 8600496,
+      "size": null
+    },
+    "?g_cloakRangeScale20a87b0@@3MB": {
+      "rva": 34244528,
+      "size": null
+    },
+    "?GetMagnitude@Effect@@QEBAMXZ": {
+      "rva": 1345696,
+      "size": null
+    },
+    "?g_cloakRangeBase20a2e48@@3MB": {
+      "rva": 34221640,
+      "size": null
+    },
+    "?g_cloakMinimumDuration20a2a88@@3MB": {
+      "rva": 34220680,
+      "size": null
+    },
+    "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z": {
+      "rva": 2520768,
+      "size": null
+    },
+    "?CalculateDesiredAttackRange@CombatUtilities@@SAMPEAVActor@@0@Z": {
+      "rva": 8828368,
+      "size": null
+    },
+    "??1CombatActorLock@@QEAA@XZ": {
+      "rva": 5631056,
+      "size": null
+    },
+    "??1?$NiPointer@VActor@@@@QEAA@XZ": {
+      "rva": 1633056,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckStartCast@CombatMagicCasterCloak@@UEAA_NPEAVCombatController_834000@@@Z",
+        "rva": "0x8364d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckCost@CombatMagicCaster_834000@@QEAA_NPEAVCombatController_834000@@@Z",
+        "rva": "0x8339f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckAlreadyCast@CombatMagicCaster_834000@@QEAA_NPEAVCombatController_834000@@@Z",
+        "rva": "0x833bb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cloakRangeScale20a87b0@@3MB",
+        "rva": "0x20a87b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMagnitude@Effect@@QEBAMXZ",
+        "rva": "0x1488a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cloakRangeBase20a2e48@@3MB",
+        "rva": "0x20a2e48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cloakMinimumDuration20a2a88@@3MB",
+        "rva": "0x20a2a88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "rva": "0x2676c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateDesiredAttackRange@CombatUtilities@@SAMPEAVActor@@0@Z",
+        "rva": "0x86b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatActorLock@@QEAA@XZ",
+        "rva": "0x55ec50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "rva": "0x18eb20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

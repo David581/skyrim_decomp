@@ -38,6 +38,7 @@
 // boolBits, updateTargetTimer, criticalStage, currentProcess, dialogueItemTarget, currentCombatTarget, myKiller, checkMyDeadBodyTimer, voiceTimer, underWaterTimer, thiefCrimeStamp, actionValue, timerOnAction, editorLocCoord, editorLocRot, editorLocForm, editorLocation, actorMover, movementController, combatController, vendorFaction, calculateVendorFactionTimer, emotionType, emotionValue, intimidateBribeDayStamp, magicCasters, selectedSpells, selectedPower, race, equippedWeight, boolFlags, avStorage, exclusiveBranch, healthModifiers, magickaModifiers, staminaModifiers, voicePointsModifiers, lastUpdate, lastSeenTime, biped, armorRating, armorBaseFactorSum, soundCallBackSet: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); Actor members, eight bytes further than in the oldest build
 // AITimeStamp, timeStamp: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Actor::ModActorValue, DamageCanBePositive, GetModifiers, AddModifiers, IsDeleted, IsSkyMarker, IsCasting, Repath, SetupGraphTweener: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Actor::Function6a2460, a_other, a_kind: GUESS(low); declared as skyrim/ai/ActorProcess_6f6560.h declares it; skyrim_shared/actors/Character_6a2460.cpp compares that address as a member of Character
 // IsBeingRidden, QMountCanEnterCombat, IsInSittingSleepingState, UpdateCombatData, StartFlight, StopFlight: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // RemoveModifiers, NotifyActorValueListeners, SendActorValueUpdate, GetWorldSpace, GetOwnerActor, UpdateProcessLevel, SetSneaking, GetCurrentTarget: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetActorMover, GetInventoryChanges: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); the merged skyrim_shared/refs/TESObjectREFR_22b2c0.h gives the second a form type that its body ignores and that no caller in the merged units passes
@@ -939,6 +940,7 @@ public:
     bool IsInSittingSleepingState(bool a_includeTransitions);  // callee at 0x679460
     ObjectRefHandle GetCurrentTarget();  // callee at 0x67f470
     void UpdateProcessLevel(bool* a_outDelete, bool a_flagB, bool a_flagC);  // callee at 0x688740; tells through a_outDelete whether the actor should go again
+    bool Function6a2460(Actor* a_other, std::int32_t a_kind);  // callee at 0x6a2460
     void StartFlight(FLY_STATE a_flyState);  // callee at 0x6a4530
     void StopFlight(bool a_now);  // callee at 0x6a46b0
     ActorMover* GetActorMover();  // callee at 0x6a5540

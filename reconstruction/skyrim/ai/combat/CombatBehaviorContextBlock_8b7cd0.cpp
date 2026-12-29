@@ -2,9 +2,9 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: CC0-1.0
 // CI hash: 0x8b7cd0 ??1CombatBehaviorContextBlock_8b7cd0@@QEAA@XZ
-// 0x8b7cd0 CombatBehaviorContextBlock::~CombatBehaviorContextBlock
+// 0x8b7cd0 CombatBehaviorContextBlock_8b7cd0::~CombatBehaviorContextBlock_8b7cd0
 // Adapted bodies: none
 #include "CombatBehaviorContextBlock_8b7cd0.h"
 
-// Releases the object at 38, then the storage of the array at 18.
+// Releases the object at 38, then the storage of the attacks.
 CombatBehaviorContextBlock_8b7cd0::~CombatBehaviorContextBlock_8b7cd0() = default;

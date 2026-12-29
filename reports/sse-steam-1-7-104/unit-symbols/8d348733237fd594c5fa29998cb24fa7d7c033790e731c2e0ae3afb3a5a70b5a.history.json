@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8d348733237fd594c5fa29998cb24fa7d7c033790e731c2e0ae3afb3a5a70b5a.json",
+  "versions": [
+    {
+      "sha256": "8d348733237fd594c5fa29998cb24fa7d7c033790e731c2e0ae3afb3a5a70b5a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?EndAction@BGSSceneActionTimer_3acf60@@QEAAXPEAVBGSScene@@@Z",
+        "_Init_thread_epoch",
+        "?g_369ac98@@3IA",
+        "?g_369a810@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetBlock@MemoryManager@@QEAAPEAX_KI_N@Z",
+        "??_7SceneActionResultsCallBack@?A0xe257f973@@6B@",
+        "?$TSS0@?1??GetSingleton@ReferenceEvents@@SAAEAV2@XZ@4HA",
+        "?singleton@?1??GetSingleton@ReferenceEvents@@SAAEAV2@XZ@4V2@A",
+        "?Send_3ad4e0@SceneEventSource@@QEAAXAEBUSceneActionEvent@@@Z",
+        "_Init_thread_header",
+        "??0ReferenceEvents@@QEAA@XZ",
+        "??__Fsingleton@?1??GetSingleton@ReferenceEvents@@SAAEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1?$BSTSmartPointer@VIEventCallback@@@@QEAA@XZ",
+        "??1SceneActionEvent@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

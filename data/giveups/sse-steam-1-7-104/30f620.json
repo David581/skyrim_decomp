@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x30f620",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "explicit and implicit string temporaries",
+        "helpers for naming a node, making a node and making a map",
+        "block scopes and local pointers",
+        "class and global operator new and delete, and forms that cannot throw"
+      ],
+      "still_differs": "the size agrees and the code is in the same order; the pointer each allocation keeps for clean-up sits in another place, with the two name strings around it. Exception data was not compared.",
+      "suspected_cause": "the original shares one place between all the allocations, perhaps through a helper or another way to hold the new nodes",
+      "best_similarity": 95.43,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

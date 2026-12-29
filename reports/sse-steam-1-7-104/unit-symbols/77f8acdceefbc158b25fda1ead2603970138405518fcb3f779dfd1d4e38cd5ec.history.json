@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/77f8acdceefbc158b25fda1ead2603970138405518fcb3f779dfd1d4e38cd5ec.json",
+  "versions": [
+    {
+      "sha256": "77f8acdceefbc158b25fda1ead2603970138405518fcb3f779dfd1d4e38cd5ec",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?LoadGame@ExtraAliasInstanceArray@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?ReadElementCount@BGSLoadGameBuffer@@QEAAIXZ",
+        "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?ReadFormID@BGSLoadGameBuffer@@QEAA_NAEAI@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??_R0?AVTESQuest@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?GetAlias@TESQuest@@QEBAPEAVBGSBaseAlias@@I@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?g_table209a440@@3V?$BSTHashMap@PEAVBGSBaseAlias@@PEAV?$BSTArray@PEAVTESPackage@@VBSTArrayHeapAllocator@@@@@@A",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

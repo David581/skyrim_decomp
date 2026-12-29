@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/30ea17af6370875e54ed77afd70c32bfbc652b58097b237a24c4ceebf9054576.json",
+  "versions": [
+    {
+      "sha256": "30ea17af6370875e54ed77afd70c32bfbc652b58097b237a24c4ceebf9054576",
+      "base": null,
+      "added": [
+        "?Initialize3D@ScratchImage@DirectX@@QEAAHW4DXGI_FORMAT@@_K111@Z",
+        "?_CalculateMipLevels3D@DirectX@@YA_N_K00AEA_K@Z",
+        "?Release@ScratchImage@DirectX@@QEAAXXZ",
+        "?_DetermineImageArray@DirectX@@YAXAEBUTexMetadata@1@IAEA_K1@Z",
+        "??_U@YAPEAX_K@Z",
+        "memset",
+        "?AllocateAlignedPixels@@YAPEAXI_K@Z",
+        "?_SetupImageArray@DirectX@@YA_NPEAE_KAEBUTexMetadata@1@IPEAUImage@1@1@Z"
+      ]
+    }
+  ]
+}

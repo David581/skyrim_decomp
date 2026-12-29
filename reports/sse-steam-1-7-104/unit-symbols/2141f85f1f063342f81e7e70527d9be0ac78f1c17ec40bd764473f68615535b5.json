@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$TraverseScenegraphObjects@UWaterAddRequest@@@@YA?AW4BSVisitControl@@PEAVNiAVObject@@AEAUWaterAddRequest@@@Z": {
+      "rva": 5432896,
+      "size": 334
+    },
+    "?rtti@BSWaterShaderProperty@@2VNiRTTI@@B": {
+      "rva": 54746088,
+      "size": null
+    },
+    "?g_waterSystem21a05e8@@3PEAVTESWaterSystem@@EA": {
+      "rva": 35259880,
+      "size": null
+    },
+    "?AddWater@TESWaterSystem@@QEAAXPEAVNiAVObject@@PEAVTESWaterForm@@MPEAX_N3@Z": {
+      "rva": 5418928,
+      "size": null
+    },
+    "?g_waterAudio3203fe0@@3PEAVBGSWaterAudio@@EA": {
+      "rva": 52445152,
+      "size": null
+    },
+    "?IsSoundNode@BGSWaterAudio@@QEBA_NPEBVNiNode@@@Z": {
+      "rva": 5390416,
+      "size": null
+    },
+    "?Function523ac0@BGSWaterAudio@@QEAAXPEAVNiNode@@PEAVBGSSoundDescriptorForm@@@Z": {
+      "rva": 5388992,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$TraverseScenegraphObjects@UWaterAddRequest@@@@YA?AW4BSVisitControl@@PEAVNiAVObject@@AEAUWaterAddRequest@@@Z",
+        "rva": "0x52e640",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?rtti@BSWaterShaderProperty@@2VNiRTTI@@B",
+        "rva": "0x3435be8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_waterSystem21a05e8@@3PEAVTESWaterSystem@@EA",
+        "rva": "0x21a05e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddWater@TESWaterSystem@@QEAAXPEAVNiAVObject@@PEAVTESWaterForm@@MPEAX_N3@Z",
+        "rva": "0x52afb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_waterAudio3203fe0@@3PEAVBGSWaterAudio@@EA",
+        "rva": "0x3203fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsSoundNode@BGSWaterAudio@@QEBA_NPEBVNiNode@@@Z",
+        "rva": "0x524050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function523ac0@BGSWaterAudio@@QEAAXPEAVNiNode@@PEAVBGSSoundDescriptorForm@@@Z",
+        "rva": "0x523ac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

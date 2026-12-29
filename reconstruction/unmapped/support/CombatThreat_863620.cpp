@@ -1,40 +1,43 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (community headers; CrashLogger PDB names; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x863620 CombatThreat::InitFromRef
+// CI hash: 0x863620 ?InitFromRef@CombatThreat@@QEAAXPEAVTESObjectREFR@@MMM@Z
 // Adapted bodies: none
 #include "CombatThreat_863620.h"
 
-void CombatThreat::InitFromRef(CombatThreatRef* a_ref, float a_param2, float a_param3, float a_duration)
+// Records where the threatening reference is and until when the threat counts; for a flame
+// projectile also how far and how wide it reaches, for a cone projectile only how wide.
+void CombatThreat::InitFromRef(TESObjectREFR* a_ref, float a_unk30, float a_unk34, float a_duration)
 {
-    formID10 = a_ref->formID14;
+    formid = a_ref->formID;
 
-    std::uint32_t refHandle;
-    handle14 = *GetCombatThreatRefHandle(a_ref, &refHandle);
+    ObjectRefHandle refHandle;
+    handle = *a_ref->CreateRefHandle(&refHandle);
 
-    pos18.x = a_ref->pos54.x;
-    pos18.y = a_ref->pos54.y;
-    pos18.z = a_ref->pos54.z;
-    rot24.x = a_ref->rot48.x;
-    rot24.y = a_ref->rot48.y;
-    rot24.z = a_ref->rot48.z;
-    field38 = 0.0f;
-    field3C = 0.0f;
-    field30 = a_param2;
-    field34 = a_param3;
-    expireTime40 = g_combatThreatTime + a_duration;
+    location.x = a_ref->location.x;
+    location.y = a_ref->location.y;
+    location.z = a_ref->location.z;
+    angle.x = a_ref->angle.x;
+    angle.y = a_ref->angle.y;
+    angle.z = a_ref->angle.z;
+    reach = 0.0f;
+    spread = 0.0f;
+    unk30 = a_unk30;
+    unk34 = a_unk34;
+    expireTime = g_currentAITime324430c + a_duration;
 
     UpdateThreat(a_ref);
 
-    CombatThreatProjectile* proj = a_ref->vtable00->asProjectile478(a_ref);
-    if (proj != nullptr) {
-        field44 = proj->field128;
-        if (proj->vtable00->isAreaEffect520(proj)) {
-            field38 = proj->baseObj40->field8C;
-            field3C = proj->field1E4;
-        } else if (proj->formType1A == 0x44u) {
+    Projectile* projectile = a_ref->AsProjectile();
+    if (projectile != nullptr) {
+        source = projectile->shooter;
+        if (projectile->IsFlameProjectile()) {
+            reach = projectile->objectReference->range;
+            spread = static_cast<FlameProjectile*>(projectile)->coneAngle;
+        } else if (projectile->formType == FormType::ProjectileCone) {
             constexpr float kDegToRad = 0.017453292f;
-            field3C = proj->baseObj40->fieldE8 * kDegToRad;
+            spread = projectile->objectReference->coneSpread * kDegToRad;
         }
     }
 }

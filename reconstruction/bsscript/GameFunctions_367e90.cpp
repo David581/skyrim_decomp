@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x367e90 GameFunctions::ModCrimeGold
+// CI hash: 0x367e90 ?ModCrimeGold@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z
 // Adapted bodies: none
 #include "GameFunctions_367e90.h"
 
@@ -26,7 +27,7 @@ bool GameFunctions::ModCrimeGold(const SCRIPT_PARAMETER* a_paramInfo, ScriptData
                         return true;
                     }
                 }
-                // Set by a test rather than from the comparison directly; only this form gives the original code.
+                // Any violent argument above zero makes this violent crime.
                 bool isViolent = false;
                 if (violent > 0) {
                     isViolent = true;

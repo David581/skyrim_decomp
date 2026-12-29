@@ -3,12 +3,12 @@
 // SPDX-License-Identifier: CC0-1.0
 // BoolVal_cbd1f0, value, TempString_cbd1f0, data, CStr, ClassInfo_cbd1f0, GetName, IsSuperClass, AttrEntry_cbd1f0, GetObjectName, valuePtr, MemberInfo_cbd1f0, GetClass, GetAttribute, Node_cbd1f0, IsNull, GetTypeName, ClassRegistry_cbd1f0, Unk_00, Unk_01, Unk_02, Unk_03, GetClassByName, CompareStrings_cbd1f0, gDataObjectTypeAttr_cbd1f0, ClassResolver_cbd1f0, registry, ResolveClass: GUESS(low)
 // GetObjectSize, MemberType, kVoid, kBool, kChar, kInt8, kUint8, kInt16, kUint16, kInt32, kUint32, kInt64, kUint64, kReal, kVector4, kQuaternion, kMatrix3, kRotation, kQsTransform, kMatrix4, kTransform, kPointer, kArray, kStruct, kVariant, kCString, kUlong, kHalf, kStringPtr: GUESS(low)
-// kNotOwned, m_type, m_subtype, m_flags, LoadArray, LoadStruct, LoadValue, ownsMemory: GUESS(low)
+// kNotOwned, m_type, m_subtype, m_flags, LoadArray, LoadRelativeArray, LoadStruct, LoadValue, ownsMemory: GUESS(low)
 // unk00, unk08, unk10, unk1A: unknown fields, named by offset
 // hkArrayUtil: SYMBOLS(tesv-2013-map); reached through TaggedEntrycbdb30.h, declared and labelled in hkArrayUtil.h
-// Handlec5adb0: from TaggedEntrycbdb30.h, labelled there; ArrayView_c6f280, ElemHandle_c6f280: from XmlRealArrayReader_c6f280.h, labelled there; LoadTracker_cbb230: from ClassResolver_cbd1f0_cbb230.h, labelled there
+// Handlec5adb0: from TaggedEntrycbdb30.h, labelled there; ArrayView_c6f280, ElemHandle_c6f280: from XmlRealArrayReader_c6f280.h, labelled there; LoadTracker_cbb230: from ClassResolver_cbd1f0_cbb230.h, labelled there; RelativeArray_cbc460, FreeSpace_cbc460: from ClassResolver_cbd1f0_cbc460.h, labelled there
 // hkArray: from bshavok/hkArray.h, labelled there
-// a_member, a_node, a_name, a_lhs, a_rhs, a_other, a_to, a_object, a_type, a_class, a_owned, a_out, a_array, a_value: GUESS(low)
+// a_member, a_node, a_name, a_lhs, a_rhs, a_other, a_to, a_object, a_type, a_class, a_owned, a_out, a_array, a_value, a_space: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -18,6 +18,8 @@
 #include "hkArray.h"
 
 struct LoadTracker_cbb230;
+struct RelativeArray_cbc460;
+struct FreeSpace_cbc460;
 
 struct BoolVal_cbd1f0
 {
@@ -148,6 +150,9 @@ struct ClassResolver_cbd1f0
 
     // Writes the elements of a data array to new memory in the form the member asks for.
     std::int32_t LoadArray(hkArray<void>& a_out, const MemberInfo_cbd1f0& a_member, const ArrayView_c6f280& a_array, LoadTracker_cbb230& a_tracker);  // compared: 0xcbb230
+    // Writes the elements of a data array behind an object, for a member that holds only their number and the way to them.
+    std::int32_t LoadRelativeArray(RelativeArray_cbc460& a_out, const MemberInfo_cbd1f0& a_member, const ArrayView_c6f280& a_array, LoadTracker_cbb230& a_tracker,
+        FreeSpace_cbc460& a_space, const void* a_object);  // compared: 0xcbc460
     // Writes one object of a known class.
     std::int32_t LoadStruct(void* a_to, const Node_cbd1f0& a_object, LoadTracker_cbb230& a_tracker);  // callee at 0xcbaa00
     // Writes one value of the given type.

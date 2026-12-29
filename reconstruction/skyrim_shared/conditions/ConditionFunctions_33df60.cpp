@@ -1,7 +1,9 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; sibling source f4_decomp, cited for a resemblance only).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1401f0000_b_f4.cpp:275 resembles TESObjectREFR::AsActor (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // 0x33df60 ConditionFunctions::GetLastBumpDirection
+// CI hash: 0x33df60 ?GetLastBumpDirection@ConditionFunctions@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // Recipe reason: the below-zero test of the angle wrapping ignores the unordered (not-a-number) case, which matches only under the fast floating-point recipe.
 // Adapted bodies: none

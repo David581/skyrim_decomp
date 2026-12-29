@@ -39,6 +39,8 @@ public:
 
     // Gives the number of bytes of the current subrecord.
     std::uint32_t GetChunkSize() const { return actualChunkSize; }
+    // Tells whether the file keeps its numbers in the other byte order.
+    bool          IsBigEndian() const { return isBigEndian; }
     bool          IsActive() const;                             // callee at 0x1ce5b0
     bool          IsOptimizedFile() const;                      // callee at 0x1ce4c0
 

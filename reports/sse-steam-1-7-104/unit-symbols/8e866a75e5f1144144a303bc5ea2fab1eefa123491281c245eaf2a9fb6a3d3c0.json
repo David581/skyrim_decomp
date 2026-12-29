@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkpConvexTransformShapeBase_b37830@@QEAA@IMPEBVhkpConvexShape@@W4ReferencePolicy_b37830@@@Z": {
+      "rva": 11761712,
+      "size": 81
+    },
+    "??_7hkpConvexTransformShapeBase_b37830@@6B@": {
+      "rva": 27160224,
+      "size": null
+    },
+    "??_7ChildContainer_b37830@@6B@": {
+      "rva": 27159480,
+      "size": null
+    },
+    "?AddReference_aa26b0@ChildContainer_b37830@@SAXPEBVhkReferencedObject@@@Z": {
+      "rva": 11151024,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkpConvexTransformShapeBase_b37830@@QEAA@IMPEBVhkpConvexShape@@W4ReferencePolicy_b37830@@@Z",
+        "rva": "0xb37830",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpConvexTransformShapeBase_b37830@@6B@",
+        "rva": "0x19e6ea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ChildContainer_b37830@@6B@",
+        "rva": "0x19e6bb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddReference_aa26b0@ChildContainer_b37830@@SAXPEBVhkReferencedObject@@@Z",
+        "rva": "0xaa26b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

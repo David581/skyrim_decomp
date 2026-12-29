@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_EnterCriticalSection": {
+      "rva": 24937048,
+      "size": null
+    },
+    "__imp_LeaveCriticalSection": {
+      "rva": 24937040,
+      "size": null
+    },
+    "?GetResource@GFxObj_d80d40@@QEAAPEAXPEBD@Z": {
+      "rva": 14159168,
+      "size": 261
+    },
+    "??0GString@@QEAA@PEBD@Z": {
+      "rva": 13617248,
+      "size": null
+    },
+    "?FindIndex@ExportMap_d80d40@@QEAA_JAEBUNameKey@1@@Z": {
+      "rva": 14134880,
+      "size": null
+    },
+    "?Resolve@ResourceHandle_d80d40@@QEAAPEAXPEAX@Z": {
+      "rva": 14159440,
+      "size": null
+    },
+    "?g_globalHeap@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_EnterCriticalSection",
+        "rva": "0x17c8258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_LeaveCriticalSection",
+        "rva": "0x17c8250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetResource@GFxObj_d80d40@@QEAAPEAXPEBD@Z",
+        "rva": "0xd80d40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GString@@QEAA@PEBD@Z",
+        "rva": "0xcfc860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindIndex@ExportMap_d80d40@@QEAA_JAEBUNameKey@1@@Z",
+        "rva": "0xd7ae60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Resolve@ResourceHandle_d80d40@@QEAAPEAXPEAX@Z",
+        "rva": "0xd80e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

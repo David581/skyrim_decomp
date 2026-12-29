@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1470f60",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "own clock and duration classes, clock function noexcept",
+        "the standard time header instead of own classes: equal in the local variant checker, but that header is not on the allowed list"
+      ],
+      "still_differs": "order of the products and register of the last sum",
+      "suspected_cause": "steady clock and duration classes of the C++ library",
+      "best_similarity": 0.92,
+      "similarity_basis": "share of equal instructions in a local variant checker, from 0 to 1",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

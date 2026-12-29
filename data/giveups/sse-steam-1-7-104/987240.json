@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x987240",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "plain binary search",
+        "found-flag search",
+        "reversed compare",
+        "function-local static"
+      ],
+      "still_differs": "search loop shape, compare orientation, index width and static-init block placement",
+      "suspected_cause": "an inlined sorted-array search with insertion point plus a magic static",
+      "best_similarity": 36.25,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fa2e161f7db6ac51f6d475c76f271478f86e5b8e0cea30b1bbb3c91a0d4dd127.json",
+  "versions": [
+    {
+      "sha256": "fa2e161f7db6ac51f6d475c76f271478f86e5b8e0cea30b1bbb3c91a0d4dd127",
+      "base": null,
+      "added": [
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "?Function5a9420@@YA_NV?$shared_ptr@USource_5a9420@@@std@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "??0Request_5a9420@@QEAA@PEBD@Z",
+        "?Reset@Text_5a9420@@QEAAXXZ",
+        "?Set@Text_5a9420@@QEAA_NPEBDI@Z",
+        "?Format_5a9420@@YAXURequest_5a9420@@AEAUText_5a9420@@@Z",
+        "??$_Emplace_reallocate@AEBQEAUText_5a9420@@@?$vector@PEAUText_5a9420@@V?$allocator@PEAUText_5a9420@@@std@@@std@@QEAAPEAPEAUText_5a9420@@QEAPEAU2@AEBQEAU2@@Z",
+        "?Submit_5a9420@@YAXIAEAV?$vector@PEAUText_5a9420@@V?$allocator@PEAUText_5a9420@@@std@@@std@@H@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1Text_5a9420@@QEAA@XZ",
+        "??1Request_5a9420@@QEAA@XZ",
+        "??1?$shared_ptr@USource_5a9420@@@std@@QEAA@XZ",
+        "??1Message_5a9420@@QEAA@XZ",
+        "??1?$vector@PEAUText_5a9420@@V?$allocator@PEAUText_5a9420@@@std@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

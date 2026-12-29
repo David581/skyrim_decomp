@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SaveTo@BGSUnloadedFormBuffer_63a790@@QEAAXPEAVWin32FileType@@II@Z": {
+      "rva": 6530960,
+      "size": 277
+    },
+    "?SetNumericID@BGSNumericIDIndex@@QEAAII@Z": {
+      "rva": 6499600,
+      "size": null
+    },
+    "?LoadGameSizeFromBuffer@@YAIPEADAEAIW4SIZE_TYPE@@@Z": {
+      "rva": 6374272,
+      "size": null
+    },
+    "?sub_1405790E0@Win32FileType@@QEAAXII@Z": {
+      "rva": 6373856,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SaveTo@BGSUnloadedFormBuffer_63a790@@QEAAXPEAVWin32FileType@@II@Z",
+        "rva": "0x63a790",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetNumericID@BGSNumericIDIndex@@QEAAII@Z",
+        "rva": "0x632d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGameSizeFromBuffer@@YAIPEADAEAIW4SIZE_TYPE@@@Z",
+        "rva": "0x614380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_1405790E0@Win32FileType@@QEAAXII@Z",
+        "rva": "0x6141e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

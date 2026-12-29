@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/af68c2f02cf4f86de631670ea42d2ce6ea30b3fba7ce2def42a361ae32910066.json",
+  "versions": [
+    {
+      "sha256": "af68c2f02cf4f86de631670ea42d2ce6ea30b3fba7ce2def42a361ae32910066",
+      "base": null,
+      "added": [
+        "__imp__getcwd",
+        "?GetCurrentWorkingDirectory@NiPath@@SA_NPEAD_K@Z"
+      ]
+    }
+  ]
+}

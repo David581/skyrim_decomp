@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfbcb20",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling body",
+        "product by operator, assigned back, in a block, through an inverse helper",
+        "a length-returning unitize helper"
+      ],
+      "still_differs": "the target writes the product straight into the transform of the target system and keeps one small constant in memory",
+      "suspected_cause": "the shape of the transform product and of the inline unitize; it is NiPSysVortexFieldModifier::UpdateNoAttenuationNoDist",
+      "best_similarity": 43.69,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

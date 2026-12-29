@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0d5c73f4d8ff6840f1fa172600169c8145d7b7bafd27a9e7375ab48ef6dbc22.json",
+  "versions": [
+    {
+      "sha256": "f0d5c73f4d8ff6840f1fa172600169c8145d7b7bafd27a9e7375ab48ef6dbc22",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__imp_strcat_s",
+        "__CxxFrameHandler3",
+        "?DeleteFromDisk@TESFile@@QEAA_NXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?CloseTES@TESFile@@QEAA_N_N@Z",
+        "?DeleteFileA@BSSystemFile@@SA?AW4ErrorCode@1@PEBD@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

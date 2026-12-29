@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x68b0e0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a form that passes the compare at 1332/1332 bytes, withheld per Mudcrab-Team/skyrim_decomp#5164 (Claim #6045)",
+        "14 MSVC 19.16 variants tested on the FormType::Weapon (0x29) and FormType::Ammo switch at 0x68b0e0+0x2a0..0x2b5",
+        "empty Weapon case, braced empty case, explicit default break, void-cast break, and Weapon grouped with default all fold to 1323/1332 bytes",
+        "if/else-if chains and combined != Weapon && == Ammo forms emit 1342/1332 bytes",
+        "helper returning bool combined with && or if (!...), three-way switch into local, and object-taking helper emit 1331/1341/1344 bytes",
+        "separate-return inline helper AddOptionFor, direct switch with unread weapon local/cast, and local flag set match 1332/1332 but keep a dead Weapon arm"
+      ],
+      "still_differs": "The 1332/1332 byte-exact form for Actor::PickUpObject is withheld under Mudcrab-Team/skyrim_decomp#5164 (same precedent as 0x1da110). At 0x68b0e0+0x2a0..0x2b5 the FormType::Weapon (0x29) switch arm jumps to the same join as default with identical live state, so it can never matter; across 14 MSVC 19.16 variants every zero-steering form drops to 1323/1332 or grows to 1331..1344 bytes.",
+      "suspected_cause": "Original Skyrim dead-arm quirk inherited from FNV Actor::PickUpObject (momusdigital/fnv_decomp@2b07cb3e src/fallout/ai/actor_magic.cpp:3632), where FormType::Weapon tracked thrown weapons for redraw; Skyrim PlayerCharacter::PickUpObject (0x74c560) still keeps active weapon-arm work, while Actor::PickUpObject removed the body and left an empty-effect FormType::Weapon branch.",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-opus-5-6 + gemini-4-neon-high + gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3c8efa35": {
+      "rva": 25240008,
+      "size": null
+    },
+    "?StartRotateTowardsPathState@MovementAgentPathFollowerStandard@@QEAAXAEBUPathFollowerStateUpdateData@@@Z": {
+      "rva": 18678832,
+      "size": 214
+    },
+    "?g_zeroPoint331c458@@3VNiPoint3@@A": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?ComputePathDirection1246500@@YAXAEBUPathFollowerStateUpdateData@@AEAVNiPoint3@@@Z": {
+      "rva": 19162368,
+      "size": null
+    },
+    "?g_turnToleranceDegrees20d3e60@@3MA": {
+      "rva": 34422368,
+      "size": null
+    },
+    "?GetZAngleFromVector@NiPoint3@@QEBAMXZ": {
+      "rva": 15580608,
+      "size": null
+    },
+    "?g_unsetPoint20ced88@@3VNiPoint3@@A": {
+      "rva": 34401672,
+      "size": null
+    },
+    "?Init@PathFollowerStateTurnToAngle@@QEAAXAEBUBSPathingFaceTarget@@@Z": {
+      "rva": 19163392,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3c8efa35",
+        "rva": "0x18121c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StartRotateTowardsPathState@MovementAgentPathFollowerStandard@@QEAAXAEBUPathFollowerStateUpdateData@@@Z",
+        "rva": "0x11d0430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3VNiPoint3@@A",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ComputePathDirection1246500@@YAXAEBUPathFollowerStateUpdateData@@AEAVNiPoint3@@@Z",
+        "rva": "0x1246500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_turnToleranceDegrees20d3e60@@3MA",
+        "rva": "0x20d3e60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetZAngleFromVector@NiPoint3@@QEBAMXZ",
+        "rva": "0xedbdc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unsetPoint20ced88@@3VNiPoint3@@A",
+        "rva": "0x20ced88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@PathFollowerStateTurnToAngle@@QEAAXAEBUBSPathingFaceTarget@@@Z",
+        "rva": "0x1246900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

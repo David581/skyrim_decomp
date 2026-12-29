@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b2e0966df4d99f42d8736fa70fef5fd825f7c2c62b4c82c18e5a083d412af918.json",
+  "versions": [
+    {
+      "sha256": "b2e0966df4d99f42d8736fa70fef5fd825f7c2c62b4c82c18e5a083d412af918",
+      "base": null,
+      "added": [
+        "?GetMemoryBlocks@hkaMirroredSkeleton@@QEBAXPEAUMemoryBlockbfca40@@@Z",
+        "?GetNumBones@hkaMirroredSkeleton@@QEBAHXZ"
+      ]
+    }
+  ]
+}

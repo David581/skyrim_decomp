@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x90b9d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "swapped branch order",
+        "const smart-pointer local",
+        "pointer-taking callee",
+        "flag-bit helper",
+        "format text as a data declaration"
+      ],
+      "still_differs": "the target keeps the looked-up object in a register to the end; the draft reloads it after each call",
+      "suspected_cause": "the original keeps the smart-pointer value in a register across later calls; compare the 0x150e090 cookbook note on visible callee bodies",
+      "best_similarity": 60.17,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

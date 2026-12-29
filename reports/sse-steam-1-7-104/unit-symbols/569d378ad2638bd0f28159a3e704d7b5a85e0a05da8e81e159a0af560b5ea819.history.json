@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/569d378ad2638bd0f28159a3e704d7b5a85e0a05da8e81e159a0af560b5ea819.json",
+  "versions": [
+    {
+      "sha256": "569d378ad2638bd0f28159a3e704d7b5a85e0a05da8e81e159a0af560b5ea819",
+      "base": null,
+      "added": [
+        "?removeCharacterProxyListener@hkpCharacterProxy_b9e470@@QEAAXPEAVhkpCharacterProxyListener@@@Z"
+      ]
+    }
+  ]
+}

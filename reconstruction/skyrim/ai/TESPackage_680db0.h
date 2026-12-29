@@ -14,7 +14,7 @@
 // BGSIdleCollection::Load, PackageSchedule::Copy, TESCondition::Load, PackageEventAction::Load, PackageTargetRecord, ShortPackageTargetRecord, a_file, a_record, a_data, a_type, a_location, a_target, a_schedule: GUESS(low)
 // PackageTarget::Copy: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the name in the merged unit for 0x4a5d10
 // kFind, kFollow, kEscort, kEat, kSleep, kWander, kTravel, kAccompany, kUseItemAt, kAmbush, kFleeNotCombat, kCastMagic, kSandbox, kPatrol, kGuard, kFind2, kPackage, kPackageTemplate, kWeaponDrawn: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GetPackageSecondLocation: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// GetPackageSecondLocation, GetOrCreateUseWeaponPackageData, TESUseWeaponPackageData: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // GetTargType, SetTargType: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the names in the merged unit for 0x6ed650
 // PackageTarget::SetTargReference: CRASHLOGGER_PDB(59818@2026.10.24)
 // PackageTarget::SetTargValue, TESPackage::GetLocationRadius: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged units skyrim/ai/ActorProcess_6f3370.h and skyrim/ai/AIProcess_7197d0.h
@@ -194,6 +194,8 @@ public:
 };
 static_assert(sizeof(PackageEventAction) == 0x20, "PackageEventAction size");
 
+class TESUseWeaponPackageData;
+
 // What an actor is told to do, where, when and at what.
 class TESPackage : public TESForm
 {
@@ -211,6 +213,7 @@ public:
     PackageLocation* GetPackageSecondLocation() const;                 // callee at 0x497530
     void SetPackageTarget(const PackageTarget* a_target);              // the function at 0x4982d0; defined in TESPackage_4989d0.h
     void SetPackageSchedule(const PackageSchedule* a_schedule);        // the function at 0x498390; defined in TESPackage_4989d0.h
+    TESUseWeaponPackageData* GetOrCreateUseWeaponPackageData();        // the function at 0x499ac0; defined in TESPackage_497e90.h
     std::uint32_t GetLocationRadius(Actor* a_actor);                   // callee at 0x49a4b0
 
     PACKAGE_DATA       packData;        // 20

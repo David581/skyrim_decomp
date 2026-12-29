@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4173f0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "three merged string classes",
+        "ten forms of the destructor",
+        "other scopes and orders of the locals"
+      ],
+      "still_differs": "1 to 2 bytes long; all else lines up",
+      "suspected_cause": "the compiler may not reuse the tested pointer; the real string class is not known",
+      "best_similarity": 94.26,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

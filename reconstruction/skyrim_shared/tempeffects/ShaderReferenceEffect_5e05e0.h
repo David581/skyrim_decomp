@@ -13,6 +13,11 @@
 // SetFlag, a_on, TextureRequest::handle, TextureRequest::texture, Function26c030, Function5e1440, ModelHandle, kTexturesLoaded, kStarted, kReplaceEmitters, unk05, a_bit, a_texture, a_handle, a_emitter, a_property: GUESS(low)
 // TESEffectShader, NiTexture, NiProperty, NiShadeProperty, BSShaderProperty, BSParticleShaderEmitter: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI; partial views
 // ShaderReferenceEffect::ShaderReferenceEffect, a_controller: GUESS(low); the constructor the load of an active effect calls
+// ShaderReferenceEffect::Update: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSParticleShaderEmitter::property, BSParticleShaderEmitter::emitterType, BSParticleShaderEmitter::particleCount, BSParticleShaderEmitter::alpha, BSParticleShaderEmitter::generateReminder, BSParticleShaderEmitter::maxParticleRatio: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESEffectShader::addonModelsFadeInTime, TESEffectShader::addonModelsFadeOutTime, TESEffectShader::addonModelsScaleStart, TESEffectShader::addonModelsScaleEnd, TESEffectShader::addonModelsScaleInTime, TESEffectShader::addonModelsScaleOutTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESEffectShader::AnimateEffectShader: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// kResume, kStopWithoutController, TESEffectShader::GetTotalDuration, TESEffectShader::GetFadeInAndFullDuration, TESEffectShader::EdgeEnvelopeAlpha26cef0, BSParticleShaderObjectEmitter::Function15351a0, unk020, a_time, a_delta, a_count, a_ending, a_data, a_age, a_fade: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -52,17 +57,39 @@ class BSParticleShaderProperty : public BSShaderProperty
 
 class BSParticleShaderEmitter : public NiRefObject
 {
+public:
+    BSParticleShaderProperty* property;          // 10
+    std::uint16_t             emitterType;       // 18
+    std::uint16_t             particleCount;     // 1A
+    float                     alpha;             // 1C
+    float                     generateReminder;  // 20
+    float                     maxParticleRatio;  // 24
 };
+static_assert(offsetof(BSParticleShaderEmitter, maxParticleRatio) == 0x24, "BSParticleShaderEmitter::maxParticleRatio offset");
 
 class BSParticleShaderObjectEmitter : public BSParticleShaderEmitter
 {
+public:
+    void Function15351a0(float a_delta);  // callee at 0x15351a0
 };
 
-// Partial view: the members are left out.
+// Partial view: only the times and scales of the addon models.
 class TESEffectShader : public TESForm
 {
 public:
     void Function26c030(BSParticleShaderObjectEmitter* a_emitter);  // 0x26c030; guess: ends the work of an emitter
+    float GetTotalDuration() const;          // callee at 0x26cfd0
+    float GetFadeInAndFullDuration() const;  // callee at 0x26d000
+    float EdgeEnvelopeAlpha26cef0(float a_count, float a_delta, float a_time, bool a_ending);  // callee at 0x26cef0
+    void  AnimateEffectShader(BSEffectShaderData* a_data, float a_delta, float a_time, float a_age, bool a_fade);  // callee at 0x26c830
+
+    std::uint8_t unk020[0x124];            // 020
+    float        addonModelsFadeInTime;    // 144
+    float        addonModelsFadeOutTime;   // 148
+    float        addonModelsScaleStart;    // 14C
+    float        addonModelsScaleEnd;      // 150
+    float        addonModelsScaleInTime;   // 154
+    float        addonModelsScaleOutTime;  // 158
 };
 
 // Holds a use of a texture's resource entry.
@@ -115,12 +142,15 @@ public:
     {
         kTexturesLoaded = 3,
         kStarted = 4,
-        kReplaceEmitters = 5
+        kReplaceEmitters = 5,
+        kResume = 6,
+        kStopWithoutController = 7
     };
 
     explicit ShaderReferenceEffect(ReferenceEffectController* a_controller);  // callee at 0x5de270
 
-    bool CheckTextures();  // compared: 0x5e05e0
+    bool Update(float a_time) override;  // 28, compared: 0x5de900
+    bool CheckTextures();                // compared: 0x5e05e0
 
     // Whether a bit of the flag word is set.
     bool Flag(std::uint32_t a_bit) const { return ((flags >> a_bit) & 1) != 0; }

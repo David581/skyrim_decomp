@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ad6c293b53500ace87fa625307affe846bcd6ef7a3df9c5836b182d4e0ceed5d.json",
+  "versions": [
+    {
+      "sha256": "ad6c293b53500ace87fa625307affe846bcd6ef7a3df9c5836b182d4e0ceed5d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0ActorAndProcess@@QEAA@AEBV?$NiPointer@VActor@@@@PEAVAIProcess@@M@Z",
+        "?g_scale3275608@@3MA",
+        "?g_vats31a5720@@3PEAVVATS@@EA",
+        "?GetGlobalTimeMultiplier@VATS@@QEAAMXZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

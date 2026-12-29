@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing; community declarations and sibling locations through the included headers).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
-// ConvexHull10f3f10, GetNearestVertex, HullSource10f3f10, kSource, kInternal, HullData10f3f10, HullVertex10f3f10, next, previous, position, gridPosition, side, firstVertex, origin, scale, impl, unk00, unk30, unk110, kFarthest10f3f10, DistanceSquared10f3f10, GetSourcePosition, GetInternalPosition, a_source, a_point, a_nearest, a_vertex, a_first, a_second, nearestDistance, vertex, distance, difference: GUESS(low) STANDIN; the owner is probably the convex hull class of the merged units near it
+// ConvexHull10f3f10, GetFarthestVertex, a_farthest, GetNearestVertex, HullSource10f3f10, kSource, kInternal, HullData10f3f10, HullVertex10f3f10, next, previous, position, gridPosition, side, firstVertex, origin, scale, impl, unk00, unk30, unk110, kFarthest10f3f10, DistanceSquared10f3f10, GetSourcePosition, GetInternalPosition, a_source, a_point, a_nearest, a_vertex, a_first, a_second, nearestDistance, vertex, distance, difference: GUESS(low) STANDIN; the owner is probably the convex hull class of the merged units near it
 // hkVector4, hkSimdReal, Dot3: from bshavok/ConvexHullView_10f3d30.h, labelled there
 // Adapted bodies: none.
 #pragma once
@@ -73,6 +73,9 @@ class ConvexHull10f3f10
 public:
     // Finds the corner next to a point; gives the point itself when the hull has no corner.
     void GetNearestVertex(HullSource10f3f10 a_source, const hkVector4& a_point, hkVector4& a_nearest) const;  // compared: 0x10f3f10
+
+    // Finds the corner farthest from a point; gives the point itself when the hull has no corner.
+    void GetFarthestVertex(HullSource10f3f10 a_source, const hkVector4& a_point, hkVector4& a_farthest) const;  // compared: 0x10f4020
 
     std::uint8_t     unk00[0x10];  // 00
     HullData10f3f10* impl;         // 10

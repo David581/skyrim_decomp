@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/770f932d364e6c46a7c4ab6cd09019b93f14955999fc91cc7cb7736e2f5d6ec2.json",
+  "versions": [
+    {
+      "sha256": "770f932d364e6c46a7c4ab6cd09019b93f14955999fc91cc7cb7736e2f5d6ec2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?LookupByEditorID@@YAPEAVTESForm@@PEBD@Z",
+        "?g_formsByEditorID21a3c60@@3PEAVEditorIDTable@@EA",
+        "?g_editorIDLock21a3ca0@@3VBSReadWriteLock@@A",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?Find_1e7bf0@EditorIDTable@@QEAA_NPEBDPEAPEAVTESForm@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "??1EditorIDKey@@QEAA@XZ"
+      ]
+    }
+  ]
+}

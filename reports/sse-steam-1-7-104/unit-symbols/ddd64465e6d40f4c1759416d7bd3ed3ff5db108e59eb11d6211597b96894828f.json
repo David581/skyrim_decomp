@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Cast@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z": {
+      "rva": 3479136,
+      "size": 404
+    },
+    "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ": {
+      "rva": 3427488,
+      "size": null
+    },
+    "?Function6d6d40@Actor@@QEAAXHPEAVMagicItem@@@Z": {
+      "rva": 7171392,
+      "size": null
+    },
+    "?g_tes32303b8@@3PEAVTES@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?Function1a2200@TES@@QEBA_NPEAVTESObjectCELL@@_N@Z": {
+      "rva": 1712640,
+      "size": null
+    },
+    "?InterruptCast@MagicCaster@@QEAAX_N@Z": {
+      "rva": 6073056,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Cast@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "rva": "0x351660",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "rva": "0x344ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6d6d40@Actor@@QEAAXHPEAVMagicItem@@@Z",
+        "rva": "0x6d6d40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tes32303b8@@3PEAVTES@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1a2200@TES@@QEBA_NPEAVTESObjectCELL@@_N@Z",
+        "rva": "0x1a2200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InterruptCast@MagicCaster@@QEAAX_N@Z",
+        "rva": "0x5caae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3fa2ba0e812f5a9180ef85675460ffc3b31496bafb282fe6e7f5899bfa9074b7.json",
+  "versions": [
+    {
+      "sha256": "3fa2ba0e812f5a9180ef85675460ffc3b31496bafb282fe6e7f5899bfa9074b7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?UpdatePath@BSPathBuilder@@QEAA?AW4UpdateResult@1@IAEBUNiPoint3@@@Z",
+        "?GetLog@BSPathBuilder@@QEAAPEAVIPathBuilderTracker@@XZ",
+        "?g_updatePathText@@3QBDB",
+        "?Report@IPathBuilderTracker@@QEAAXPEBDZZ",
+        "?FindLoadedNodeIndices@BSPathBuilder@@QEAA_NIAEAH0@Z",
+        "?ClearCurrentDetailedPath@BSPathingSolution@@QEAAXXZ",
+        "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV0@@Z",
+        "?SetLocation@BSVirtualPathingNode@@QEAAXAEAVBSPathingLocation@@@Z",
+        "?RemoveItems@BSPathingNodeArray@@QEAAXII@Z",
+        "?BuildDetailedPathForLoadedVirtualNodes@BSPathBuilder@@QEAA_NXZ",
+        "??1BSPathingNode@@QEAA@XZ",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "?BuildDetailedPath@BSPathBuilder@@QEAA_NI@Z"
+      ]
+    }
+  ]
+}

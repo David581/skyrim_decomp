@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Func23_140A386B0@hkbMirrorModifier_b14650@@QEAAXAEBUhkbContext@@AEAUhkbGeneratorOutput@@@Z": {
+      "rva": 11617872,
+      "size": 104
+    },
+    "?GetMirroredSkeleton@hkbCharacterSetup_b14650@@QEAAPEAUhkaMirroredSkeleton@@XZ": {
+      "rva": 11534000,
+      "size": null
+    },
+    "?Mirror@hkbMirrorModifier_b14650@@QEAAXPEAUhkaMirroredSkeleton@@PEAXPEAUhkReferencedObject@@AEAUhkbGeneratorOutput@@@Z": {
+      "rva": 11697808,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Func23_140A386B0@hkbMirrorModifier_b14650@@QEAAXAEBUhkbContext@@AEAUhkbGeneratorOutput@@@Z",
+        "rva": "0xb14650",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMirroredSkeleton@hkbCharacterSetup_b14650@@QEAAPEAUhkaMirroredSkeleton@@XZ",
+        "rva": "0xaffeb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Mirror@hkbMirrorModifier_b14650@@QEAAXPEAUhkaMirroredSkeleton@@PEAXPEAUhkReferencedObject@@AEAUhkbGeneratorOutput@@@Z",
+        "rva": "0xb27e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

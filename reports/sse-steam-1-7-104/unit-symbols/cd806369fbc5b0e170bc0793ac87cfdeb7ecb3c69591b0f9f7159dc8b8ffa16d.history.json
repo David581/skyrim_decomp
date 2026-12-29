@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cd806369fbc5b0e170bc0793ac87cfdeb7ecb3c69591b0f9f7159dc8b8ffa16d.json",
+  "versions": [
+    {
+      "sha256": "cd806369fbc5b0e170bc0793ac87cfdeb7ecb3c69591b0f9f7159dc8b8ffa16d",
+      "base": null,
+      "added": [
+        "?Reallocate_eac850@@YAPEAXPEAX_K@Z",
+        "?g_memManager_3281328@@3PEAVNiMemManager@@EA"
+      ]
+    }
+  ]
+}

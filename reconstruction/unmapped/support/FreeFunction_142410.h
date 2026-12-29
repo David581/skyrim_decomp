@@ -1,13 +1,16 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// Record_142410, storage, Assign_142410, destination, source, Function142410, first, last, end: GUESS(low)
+// Code origin: an explicit instantiation of the compiler's standard header template; the element type is ours.
+// Adapted bodies: none; the body is the standard header's own.
+// std::move_backward: GUESS(low); the standard algorithm whose instance for this element type gives the image's function
+// VectorElement11cb40_15bd0a0: declared in the included VectorElement11cb40_15bd0a0.h, labelled there
 #pragma once
 
-struct Record_142410 {
-    unsigned char storage[0x170];
-};
+#include "std/VectorElement11cb40_15bd0a0.h"
 
-extern "C" void Assign_142410(Record_142410* destination, const Record_142410* source);
+#include <algorithm>
 
-Record_142410* Function142410(const Record_142410* first, const Record_142410* last, Record_142410* end);
+namespace std
+{
+extern template VectorElement11cb40_15bd0a0* move_backward(VectorElement11cb40_15bd0a0*, VectorElement11cb40_15bd0a0*, VectorElement11cb40_15bd0a0*);
+}

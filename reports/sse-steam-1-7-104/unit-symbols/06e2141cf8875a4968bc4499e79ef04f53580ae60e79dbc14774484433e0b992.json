@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@3c23d70a3f7c28f63f19999a3dcccccd": {
+      "rva": 28611728,
+      "size": null
+    },
+    "__xmm@3d4ccccd3f7c28f63f19999a3ecccccd": {
+      "rva": 28611744,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0ImageSpaceEffectWaterDisplacement@@QEAA@XZ": {
+      "rva": 22392640,
+      "size": 203
+    },
+    "??0ImageSpaceEffect@@QEAA@XZ": {
+      "rva": 22362448,
+      "size": null
+    },
+    "??_7ImageSpaceEffectWaterDisplacement@@6B@": {
+      "rva": 28611592,
+      "size": null
+    },
+    "?SetSize@TextureArray@@QEAAXI@Z": {
+      "rva": 22067440,
+      "size": null
+    },
+    "?g_waterDisplacementEffect@@3PEAVImageSpaceEffectWaterDisplacement@@EA": {
+      "rva": 55077144,
+      "size": null
+    },
+    "?g_rippleTimer@@3MA": {
+      "rva": 55077112,
+      "size": null
+    },
+    "?g_rainRipples@@3URippleSettings@@A": {
+      "rva": 55077240,
+      "size": null
+    },
+    "?g_wadeRipples@@3URippleSettings@@A": {
+      "rva": 55077256,
+      "size": null
+    },
+    "??1ImageSpaceEffect@@UEAA@XZ": {
+      "rva": 22362672,
+      "size": null
+    },
+    "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ": {
+      "rva": 2842560,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@3c23d70a3f7c28f63f19999a3dcccccd",
+        "rva": "0x1b49490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@3d4ccccd3f7c28f63f19999a3ecccccd",
+        "rva": "0x1b494a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ImageSpaceEffectWaterDisplacement@@QEAA@XZ",
+        "rva": "0x155af40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ImageSpaceEffect@@QEAA@XZ",
+        "rva": "0x1553950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ImageSpaceEffectWaterDisplacement@@6B@",
+        "rva": "0x1b49408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSize@TextureArray@@QEAAXI@Z",
+        "rva": "0x150b8f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_waterDisplacementEffect@@3PEAVImageSpaceEffectWaterDisplacement@@EA",
+        "rva": "0x3486918",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_rippleTimer@@3MA",
+        "rva": "0x34868f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_rainRipples@@3URippleSettings@@A",
+        "rva": "0x3486978",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_wadeRipples@@3URippleSettings@@A",
+        "rva": "0x3486988",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ImageSpaceEffect@@UEAA@XZ",
+        "rva": "0x1553a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ",
+        "rva": "0x2b5fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

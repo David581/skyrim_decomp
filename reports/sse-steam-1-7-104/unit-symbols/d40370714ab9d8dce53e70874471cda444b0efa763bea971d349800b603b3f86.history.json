@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d40370714ab9d8dce53e70874471cda444b0efa763bea971d349800b603b3f86.json",
+  "versions": [
+    {
+      "sha256": "d40370714ab9d8dce53e70874471cda444b0efa763bea971d349800b603b3f86",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?Function8f5c40@@YAXPEAUPitchState_8f5c40@@@Z",
+        "?g_controls_8f5c40@@3PEAUControls_8f5c40@@EA",
+        "?Function7ae0e0@Controls_8f5c40@@QEAA_NXZ",
+        "?g_easeAccel_8f5c40@@3MA",
+        "?g_easeLimit_8f5c40@@3MA",
+        "?g_inputDevice_8f5c40@@3PEAUInputDevice_8f5c40@@EA",
+        "?Functioncf97b0@InputDevice_8f5c40@@QEAA_NXZ",
+        "?g_followRate_8f5c40@@3MA",
+        "?g_frameDelta_8f5c40@@3MA",
+        "?g_followLimit_8f5c40@@3MA"
+      ]
+    }
+  ]
+}

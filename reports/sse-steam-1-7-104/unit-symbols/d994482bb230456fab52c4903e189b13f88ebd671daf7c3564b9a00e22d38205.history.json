@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d994482bb230456fab52c4903e189b13f88ebd671daf7c3564b9a00e22d38205.json",
+  "versions": [
+    {
+      "sha256": "d994482bb230456fab52c4903e189b13f88ebd671daf7c3564b9a00e22d38205",
+      "base": null,
+      "added": [
+        "__real@42b40000",
+        "__real@40000000",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Update@BleedoutCameraState@@UEAAXAEAV?$BSTSmartPointer@VTESCameraState@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "_Init_thread_epoch",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?CallPlayer748d10@PlayerCharacter@@QEAAX_N@Z",
+        "?$TSS0@?1??GetSingleton@FixedStrings@@SAPEAV2@XZ@4HA",
+        "?singleton@?1??GetSingleton@FixedStrings@@SAPEAV2@XZ@4V2@A",
+        "?GetBoneFromName@NiAVObject@@SAPEAV1@PEAV1@AEBVBSFixedString@@_N@Z",
+        "__xmm@80000000800000008000000080000000",
+        "?g_identityMatrix20ced98@@3VNiMatrix3@@B",
+        "?FromEulerAnglesXYZ@NiQuaternion@@QEAAXMMM@Z",
+        "?Function8fb240@PlayerCamera@@QEBA_NAEAV?$NiPointer@VActor@@@@@Z",
+        "?Function687450@Actor@@QEAAMXZ",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?Function8fa5d0@PlayerCamera@@QEAA_NAEAVNiPoint3@@_N@Z",
+        "?GetNode@TESCamera@@QEAA_NAEAV?$NiPointer@VNiNode@@@@@Z",
+        "?Update@NiAVObject@@QEAAXAEAUNiUpdateData@@@Z",
+        "_Init_thread_header",
+        "??0FixedStrings@@QEAA@XZ",
+        "??__Fsingleton@?1??GetSingleton@FixedStrings@@SAPEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiNode@@@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

@@ -13,6 +13,8 @@
 // BGSLocation, TESWorldSpace, bhkWorld: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named
 // kInteriorCell, unk044: GUESS(low)
 // TESForm, TESFullName: from skyrim_shared/forms/TESForm_3f2180.h; BSSpinLock: from bscore/BSSpinLock.h; labelled there
+// TESObjectCELL::GetLand: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESObjectLAND: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named
 #pragma once
 
 #include <cstddef>
@@ -22,6 +24,7 @@
 #include "skyrim_shared/forms/TESForm_3f2180.h"
 
 class BGSLocation;
+class TESObjectLAND;
 class TESWorldSpace;
 class bhkWorld;
 
@@ -36,6 +39,7 @@ public:
 
     ~TESObjectCELL() override;  // 00
 
+    TESObjectLAND* GetLand();                                // callee at 0x2bcbf0
     BGSLocation*   GetLocation() const;                      // callee at 0x2bb180
     bhkWorld*      GetbhkWorld() const;                      // callee at 0x2be9b0
     float          GetExteriorWaterHeight() const;           // callee at 0x2bee00

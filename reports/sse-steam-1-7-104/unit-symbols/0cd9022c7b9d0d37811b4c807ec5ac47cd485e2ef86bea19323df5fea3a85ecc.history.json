@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0cd9022c7b9d0d37811b4c807ec5ac47cd485e2ef86bea19323df5fea3a85ecc.json",
+  "versions": [
+    {
+      "sha256": "0cd9022c7b9d0d37811b4c807ec5ac47cd485e2ef86bea19323df5fea3a85ecc",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?GetKeywordForm@BGSKeywordForm@@SAPEAV1@PEAVTESForm@@@Z"
+      ]
+    }
+  ]
+}

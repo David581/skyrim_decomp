@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f260836be083476c3f73e5c833da7c20d92e9ded32027b7c943af5c91cdddc92.json",
+  "versions": [
+    {
+      "sha256": "f260836be083476c3f73e5c833da7c20d92e9ded32027b7c943af5c91cdddc92",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?OpenDistantTrees@@YAXAEBQEAVStream@BSResource@@PEBDAEBUTreeArgs50a660@@AEAPEAVBGSDistantTreeBlock@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0TerrainInput510440@@QEAA@AEBQEAVStream@BSResource@@_N1@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TreeArrayStorage50a660@@QEAA@XZ",
+        "??0TreeArrayCount50a660@@QEAA@XZ",
+        "?g_sentinel20b3358@@3IA",
+        "?g_sentinel20b3354@@3IA",
+        "?g_treeLevel31f4de0@@3IA",
+        "?Function50b670@BGSDistantTreeBlock@@QEAAXAEAVNiBinaryStream@@@Z",
+        "?Notify@TerrainGrid510440@@QEAAXAEBH0@Z",
+        "??1TerrainInput510440@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1TreeArrayStorage50a660@@QEAA@XZ"
+      ]
+    }
+  ]
+}

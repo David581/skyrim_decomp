@@ -2,6 +2,7 @@
 // Code origin: Original reconstruction from local observations.
 // SPDX-License-Identifier: CC0-1.0
 // 0x9bb470 SkyrimScript::FindActiveEffectFunctor::operator()
+// CI hash: 0x9bb470 ??RFindActiveEffectFunctor@SkyrimScript@@UEAA?AW4ForEachResult@BSContainer@@PEAVActiveEffect@@@Z
 // Adapted bodies: none.
 // local and parameter names: GUESS(low)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json

@@ -1,7 +1,7 @@
 // Source exposure: mixed (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing
 // SPDX-License-Identifier: CC0-1.0
-// Function421cc0, FloatSettingEntry, FloatSettingEntry::unk00, FloatSettingEntry::value, gDifficultyMultByPC, gDifficultyMultToPC: GUESS(low)
+// Function421cc0, FloatSettingEntry, FloatSettingEntry::unk00, FloatSettingEntry::value, gDifficultyMultByPC, gDifficultyMultToPC, a_difficulty, a_actorValue, a_byPC: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6189e735aca2e0d7e6cf5ddd3247343f8f76ac249ff75f3d2e5d5f5e2d00fbe1.json",
+  "versions": [
+    {
+      "sha256": "6189e735aca2e0d7e6cf5ddd3247343f8f76ac249ff75f3d2e5d5f5e2d00fbe1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CopyMembers@NiPSysData@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z",
+        "?CopyMembers@NiObject@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z",
+        "?NiMalloc@@YAPEAX_K@Z",
+        "memset",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "memcpy",
+        "?Functionf14ca0@NiPSysData@@QEAAXPEAX@Z",
+        "?Functionf14c70@NiPSysData@@QEAAXPEAM@Z",
+        "?Functionf14c40@NiPSysData@@QEAAXPEAM@Z",
+        "?Functionf14d10@NiPSysData@@QEAAXPEAM@Z",
+        "?Functionf14d40@NiPSysData@@QEAAXPEAX@Z",
+        "?Functionf14db0@NiPSysData@@QEAAXPEAE@Z",
+        "?SetSubtextureOffsets@NiPSysData@@QEAAXPEAXI@Z",
+        "??0NiParticleInfo@@QEAA@XZ",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?NiFree@@YAXPEAX@Z",
+        "??_VNiMemObject@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

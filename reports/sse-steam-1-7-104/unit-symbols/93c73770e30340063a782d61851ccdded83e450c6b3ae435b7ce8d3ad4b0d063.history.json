@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/93c73770e30340063a782d61851ccdded83e450c6b3ae435b7ce8d3ad4b0d063.json",
+  "versions": [
+    {
+      "sha256": "93c73770e30340063a782d61851ccdded83e450c6b3ae435b7ce8d3ad4b0d063",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BGSMusicType@@QEAA@XZ",
+        "??0TESForm@@QEAA@XZ",
+        "??_7BSIMusicType@@6B@",
+        "??0BSTArrayAllocator@@QEAA@XZ",
+        "??0BSTArraySize@@QEAA@XZ",
+        "??_7BGSMusicType@@6BTESForm@@@",
+        "??_7BGSMusicType@@6BBSIMusicType@@@",
+        "??1TESForm@@UEAA@XZ",
+        "??1BSTArray@@QEAA@XZ",
+        "??1BSTArrayAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

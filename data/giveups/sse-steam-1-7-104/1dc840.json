@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1dc840",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "explicit entry pointer loop",
+        "begin and end iterator loop (best)",
+        "cached count"
+      ],
+      "still_differs": "register choice for the memory context and loop cursor, and where the array size is read again",
+      "suspected_cause": "the original array iterator helper differs slightly",
+      "best_similarity": 66.18,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "local-kqmtrl2v-q5mjyubx-vkdudufn-otbb47ve-w4rqhm76-cg4ibari-zqsa": {
+      "rva": 937920,
+      "size": 33
+    },
+    "?g_streamLock331c580@@3UBSCriticalSection@@A": {
+      "rva": 53593472,
+      "size": null
+    },
+    "__imp_InitializeCriticalSection": {
+      "rva": 24937056,
+      "size": null
+    },
+    "local-2xbdfmml-wlfujfly-7tiddbkp-543rvvk5-olgatgg4-wsq3htw4-qwra": {
+      "rva": 24845776,
+      "size": null
+    },
+    "atexit": {
+      "rva": 22706480,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "local-kqmtrl2v-q5mjyubx-vkdudufn-otbb47ve-w4rqhm76-cg4ibari-zqsa",
+        "rva": "0xe4fc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_streamLock331c580@@3UBSCriticalSection@@A",
+        "rva": "0x331c580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_InitializeCriticalSection",
+        "rva": "0x17c8260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "local-2xbdfmml-wlfujfly-7tiddbkp-543rvvk5-olgatgg4-wsq3htw4-qwra",
+        "rva": "0x17b1dd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "atexit",
+        "rva": "0x15a7930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

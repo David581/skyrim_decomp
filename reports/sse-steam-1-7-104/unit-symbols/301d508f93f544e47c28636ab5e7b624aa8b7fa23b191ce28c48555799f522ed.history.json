@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/301d508f93f544e47c28636ab5e7b624aa8b7fa23b191ce28c48555799f522ed.json",
+  "versions": [
+    {
+      "sha256": "301d508f93f544e47c28636ab5e7b624aa8b7fa23b191ce28c48555799f522ed",
+      "base": null,
+      "added": [
+        "__real@38d1b717",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CheckShouldHide@CombatState@@QEBA_NXZ",
+        "?g_hideFlag32551e0@@3IA",
+        "?gFloat324430c@@3MA",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_rangedDistance20a1f48@@3MB",
+        "?GetDistance86b240@@YAMPEBVActor@@0@Z",
+        "?CalculateViewDelta@@YAMPEBVActor@@AEBUNiPoint3@@@Z",
+        "?g_viewCone19216d4@@3MB",
+        "?g_hideDistanceMin20a16a8@@3MB",
+        "?g_hideDistanceMax20a16c0@@3MB",
+        "?MapRangeClamped@@YAMMMMMM@Z",
+        "?GetAttackerTargetExtents@CombatUtilities@@SAMPEBVActor@@0@Z",
+        "?CalculateDistanceSquared@CombatUtilities@@SAMPEBVActor@@0@Z",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

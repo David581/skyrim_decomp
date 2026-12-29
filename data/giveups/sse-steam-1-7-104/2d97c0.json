@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2d97c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a raw pointer and a smart pointer",
+        "the test on the smart pointer",
+        "a copy of the handle"
+      ],
+      "still_differs": "control flow and calls line up; the target keeps the reference in a register up to its release",
+      "suspected_cause": "the form of the smart pointer to the reference",
+      "best_similarity": 20.43,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

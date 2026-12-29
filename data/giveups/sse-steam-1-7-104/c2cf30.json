@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc2cf30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed simplex solver stepping loop across moving plane constraints under the fast floating-point recipe",
+        "Reached 968 versus 989 bytes with 71.39 percent aligned shape across the multi-plane iteration loop"
+      ],
+      "still_differs": "Candidate is 21 bytes shorter than the 989-byte target with unwind mismatch, six general register renames, and divergent plane-count dispatch cases",
+      "suspected_cause": "Active plane set management, inner constraint-count switch arms, and time-step clamping branches differ from target",
+      "best_similarity": 48.94,
+      "similarity_basis": "exact byte match (71.39 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c2cf30.cpp"
+      }
+    }
+  ]
+}

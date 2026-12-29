@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1533bf0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "plain ifs",
+        "std min and max",
+        "64-bit vertex-size division",
+        "named byte sizes"
+      ],
+      "still_differs": "one temporary register choice in the two clamp computations; sizes equal",
+      "suspected_cause": "register allocation of a clamp constant shared by two minimums",
+      "best_similarity": 87.77,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 // Code origin: adapted from the merged array headers and the cited sibling bodies, checked against the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: BSTArray::Add, AddUninitialized and ConstructItems, from the merged bsscript/SkyrimVM_9d96a0.h; BSTArray::~BSTArray and BSTArray::Clear, from the merged bscore/BSTArray.h; BSTArray::DestructItems, after f4g_140400c00.cpp:174 (CC0-1.0); BSTArrayAllocatorFunctor, from the merged bscore/BSTArray_73c7e0.h; BSTArray::Reserve, after the merged bscore/BSTArray2d3e00.h; BSTArrayHeapAllocator::QBuffer, from the merged bscore/BSTArray_3aa130.h
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1425c0000_a_o2_mbstarray.cpp:64 resembles BSTArray::PushBack (found by the origin check after drafting; not opened; CC0-1.0); nothing was adapted from it
+// BSTArray::PushBack: GUESS(low)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140690000_5_o2.cpp:45 (BSTArray::Clear and DestructItems)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142520000_4_f4_mbstarray.cpp:444
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1405d0000_d_o2.cpp:939 ForEachTopicFunctor::operator()
@@ -151,6 +153,12 @@ public:
         return index;
     }
 
+    // Appends a copy of a_item without looking at the index.
+    void PushBack(T a_item)
+    {
+        const std::uint32_t index = BSTArrayBase::AddUninitialized(BSTArrayAllocatorFunctor<Allocator>(this), this->_capacity, sizeof(T));
+        ConstructItems(index, 1, a_item);
+    }
     // Makes room for a number of elements; false without memory.
     bool Reserve(std::uint32_t a_newCapacity)
     {

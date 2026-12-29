@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8abe45783cfc3d1335f0af63ebe0073bad04899d6ebd305c41bbaa51c10823bb.json",
+  "versions": [
+    {
+      "sha256": "8abe45783cfc3d1335f0af63ebe0073bad04899d6ebd305c41bbaa51c10823bb",
+      "base": null,
+      "added": [
+        "?GetCollisionLayerFromIndex@BGSCollisionLayer@@SAPEAV1@I@Z",
+        "??0BSCRC32@@QEAA@I@Z",
+        "?collisionLayerTable@@3UCollisionLayerTable@@A"
+      ]
+    }
+  ]
+}

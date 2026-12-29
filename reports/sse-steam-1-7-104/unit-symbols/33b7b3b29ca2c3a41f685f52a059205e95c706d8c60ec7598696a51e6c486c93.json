@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?applyAngularImpulseAsCriticalOperation@hkpRigidBody_b4d260@@QEAAXAEBUhkVector4@@@Z": {
+      "rva": 11850336,
+      "size": 131
+    },
+    "?queueOperation@hkpWorld@@QEAAXAEBUBaseOperation@hkWorldOperation@@@Z": {
+      "rva": 11911808,
+      "size": null
+    },
+    "?activate@hkpRigidBody@@QEAAXXZ": {
+      "rva": 11841520,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?applyAngularImpulseAsCriticalOperation@hkpRigidBody_b4d260@@QEAAXAEBUhkVector4@@@Z",
+        "rva": "0xb4d260",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?queueOperation@hkpWorld@@QEAAXAEBUBaseOperation@hkWorldOperation@@@Z",
+        "rva": "0xb5c280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?activate@hkpRigidBody@@QEAAXXZ",
+        "rva": "0xb4aff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

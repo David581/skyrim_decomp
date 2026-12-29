@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/19b8bd779c6035f6a8f5ff60294a490d8cca84ad54e9f4f0cea2d72c9ef1cec4.json",
+  "versions": [
+    {
+      "sha256": "19b8bd779c6035f6a8f5ff60294a490d8cca84ad54e9f4f0cea2d72c9ef1cec4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?OnActorCollision@Actor@@QEAA?AW4ForEachResult@@AEBVMovementMessageActorCollision@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetSmartPointer@?$HandleManager18ff80@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetPolarAngle@NiPoint3@@QEBAMXZ",
+        "?GetRunOncePackage@ActorProcess@@QEAAPEAVTESPackage@@XZ",
+        "?GetBumpState@ActorProcess@@QEBA?AW4BumpState@1@XZ",
+        "?SetBumpState@ActorProcess@@QEAAXW4BumpState@1@@Z",
+        "?SetLastBumpDirection@ActorProcess@@QEAAXM@Z",
+        "?SetPlayerActionReaction@ActorProcess@@QEAAXI@Z",
+        "?IsBeingRidden@Actor@@QEBA_NXZ",
+        "?g_player@@3PEAVPlayerCharacter@@EA",
+        "?GetMount@Actor@@QEBA_NAEAV?$NiPointer@VActor@@@@@Z",
+        "?fBigBumpSpeed@@3USetting@@A",
+        "?DoGetMoveModeBits@ActorState@@QEBA_NG@Z",
+        "?RespondToSmallBump@ActorProcess@@QEAAXPEAVActor@@0@Z",
+        "?InitiateBumpReactionPackage@Actor@@QEAAXPEAVTESObjectREFR@@_N1@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,11 +1,13 @@
-// Source exposure: mixed (names and declarations from the sibling decompilation; the pinned image listing).
-// Code origin: adapted from the sibling decompilation; adapted bodies: DirectX::ScratchImage_1020b60::Initialize.
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (DirectXTex, the sibling decompilation and the pinned image).
+// Code origin: the DirectXTex initialization routine via the sibling below, checked against DirectXTex/DirectXTexImage.cpp.
+// SPDX-License-Identifier: MIT (DirectXTex, Copyright (c) Microsoft Corporation; full text: licenses/DirectXTex.txt)
+// ScratchImage::Initialize: COMMUNITY(microsoft/DirectXTex@8fe9c87, MIT)
+// ScratchImage::Initialize: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x1020b60 DirectX::ScratchImage_1020b60::Initialize
 // CI hash: 0x1020b60 ?Initialize@ScratchImage_1020b60@DirectX@@QEAAJAEBUTexMetadata_1020b60@2@@Z
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141d30000_e_o2.cpp:779
-// Adapted bodies: DirectX::ScratchImage_1020b60::Initialize.
+// Adapted bodies: ScratchImage::Initialize from the sibling above, an earlier DirectXTex variant without a flags parameter.
 #include "ScratchImage_1020b60.h"
 
 namespace DirectX
@@ -82,7 +84,7 @@ long ScratchImage_1020b60::Initialize(const TexMetadata_1020b60& mdata)
     _nimages = nimages;
     memset(_image, 0, sizeof(Image_1020b60) * nimages);
 
-    _memory = reinterpret_cast<std::uint8_t*>(AllocAligned_1020b60(16, pixelSize));
+    _memory = static_cast<std::uint8_t*>(AllocAligned_1021e50(16, pixelSize));
     if (!_memory)
     {
         Release();

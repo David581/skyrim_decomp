@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1e66e2af54cd0d9af85c8a91b6057aa51a655b28bf7411db2dc345f6a88eced8.json",
+  "versions": [
+    {
+      "sha256": "1e66e2af54cd0d9af85c8a91b6057aa51a655b28bf7411db2dc345f6a88eced8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0SpectatorPackage@@QEAA@XZ",
+        "??0TESPackage@@QEAA@XZ",
+        "??_7SpectatorPackage@@6B@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7ArrayAllocatorFunctor@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@@II@Z",
+        "?SetProcedureType@TESPackage@@QEAAXI@Z",
+        "??1TESPackage@@UEAA@XZ",
+        "??1?$BSTArray@USpectatorThreatInfo@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiAVObject@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1ArrayAllocatorFunctor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

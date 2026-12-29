@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cc8c8f142e86d9453445b09ab39e521e5c3b04a1072aa1f9b07637bec6b266c1.json",
+  "versions": [
+    {
+      "sha256": "cc8c8f142e86d9453445b09ab39e521e5c3b04a1072aa1f9b07637bec6b266c1",
+      "base": null,
+      "added": [
+        "?SetStateOfStateMachine@BShkbUtils__SaveDataRestoreFunctor@@QEAAXAEAUhkbContext_c40d00@@AEAVhkbStateMachine@@H@Z",
+        "?getNodeClone_ace660@hkbBehaviorGraph_c40d00@@QEBAPEAVhkbStateMachine@@PEAV2@@Z",
+        "?setStateOfStateMachine_ace690@hkbBehaviorGraph_c40d00@@QEAAXPEAV1@PEAVhkbStateMachine@@HAEBUhkbContext_c40d00@@_N33@Z"
+      ]
+    }
+  ]
+}

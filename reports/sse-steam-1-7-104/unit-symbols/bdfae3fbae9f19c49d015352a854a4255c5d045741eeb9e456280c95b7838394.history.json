@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bdfae3fbae9f19c49d015352a854a4255c5d045741eeb9e456280c95b7838394.json",
+  "versions": [
+    {
+      "sha256": "bdfae3fbae9f19c49d015352a854a4255c5d045741eeb9e456280c95b7838394",
+      "base": null,
+      "added": [
+        "__real@38d1b717",
+        "?IsValid@hkbFootIkDriverInfo@@QEBA_NPEBUhkaSkeleton@@AEAVhkStringPtr@@@Z",
+        "?IsNormalized3@VectorCheck@@QEBA?AUhkBool@@M@Z",
+        "?g_boneOrder19e3ee0@@3QBDB",
+        "??4hkStringPtr@@QEAAAEAV0@PEBD@Z",
+        "?g_heightOrder19e3e80@@3QBDB",
+        "?g_raisedHeight19e3e20@@3QBDB",
+        "?g_plantedHeight19e3dc0@@3QBDB",
+        "?g_kneeAngles19e3d70@@3QBDB",
+        "?g_kneeAxis19e3d48@@3QBDB",
+        "?g_duplicate_19e3d08@@3QBDB",
+        "?g_noBones19e3cd8@@3QBDB"
+      ]
+    }
+  ]
+}

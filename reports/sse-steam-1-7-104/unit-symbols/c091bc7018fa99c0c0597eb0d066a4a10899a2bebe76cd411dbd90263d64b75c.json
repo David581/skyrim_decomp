@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__real@3a83126f": {
+      "rva": 28687812,
+      "size": null
+    },
+    "?AddTexturePercent@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z": {
+      "rva": 2799296,
+      "size": 879
+    },
+    "?LoadLand@TESObjectLAND@@QEAA_N_N0@Z": {
+      "rva": 2806960,
+      "size": null
+    },
+    "?GetTexturePercent@TESObjectLAND@@QEBAMEGG@Z": {
+      "rva": 2797312,
+      "size": null
+    },
+    "?Function2aaf70@TESObjectLAND@@QEAAXEGGM@Z": {
+      "rva": 2797424,
+      "size": null
+    },
+    "?Function2aad90@TESObjectLAND@@QEBAHE@Z": {
+      "rva": 2796944,
+      "size": null
+    },
+    "?ReadWeight@TESObjectLAND@@QEAAMEG@Z": {
+      "rva": 2802128,
+      "size": null
+    },
+    "?ClearWeight2ac140@@YAXEGPEAX@Z": {
+      "rva": 2841936,
+      "size": null
+    },
+    "?Refresh@TESObjectLAND@@QEAAXXZ": {
+      "rva": 2797536,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3a83126f",
+        "rva": "0x1b5bdc4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddTexturePercent@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z",
+        "rva": "0x2ab6c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadLand@TESObjectLAND@@QEAA_N_N0@Z",
+        "rva": "0x2ad4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTexturePercent@TESObjectLAND@@QEBAMEGG@Z",
+        "rva": "0x2aaf00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2aaf70@TESObjectLAND@@QEAAXEGGM@Z",
+        "rva": "0x2aaf70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2aad90@TESObjectLAND@@QEBAHE@Z",
+        "rva": "0x2aad90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadWeight@TESObjectLAND@@QEAAMEG@Z",
+        "rva": "0x2ac1d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearWeight2ac140@@YAXEGPEAX@Z",
+        "rva": "0x2b5d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Refresh@TESObjectLAND@@QEAAXXZ",
+        "rva": "0x2aafe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

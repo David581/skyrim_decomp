@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7bf82fc1d8d26441e3ad78fa6382be65daff438532396b68bef7d0cdac58de4a.json",
+  "versions": [
+    {
+      "sha256": "7bf82fc1d8d26441e3ad78fa6382be65daff438532396b68bef7d0cdac58de4a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSTerrainEffect@@QEAA@XZ",
+        "??0BSTempEffect@@QEAA@PEAVTESObjectCELL@@M@Z",
+        "??_7BSTerrainEffect@@6BBSTempEffect@@@",
+        "??_7BSTerrainEffect@@6B?$BSTEventSink@UPositionPlayerEvent@@@@@",
+        "?g_identityRotation331d790@@3UNiQuaternion@@B",
+        "?g_originPoint20ced88@@3UNiPoint3@@B",
+        "??0BSTArrayAllocator@@QEAA@XZ",
+        "??0BSTArraySize@@QEAA@XZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?AddEventSink@?$BSTEventSource@UPositionPlayerEvent@@@@QEAAXPEAV?$BSTEventSink@UPositionPlayerEvent@@@@@Z",
+        "??1BSTempEffect@@UEAA@XZ",
+        "??1?$BSTEventSink@UPositionPlayerEvent@@@@UEAA@XZ",
+        "??1BSTArray@@QEAA@XZ",
+        "??1?$NiObjectPointer@VNiNode@@@@QEAA@XZ",
+        "??1?$NiObjectPointer@VbhkWorld@@@@QEAA@XZ",
+        "??1?$NiObjectPointer@VNiAVObject@@@@QEAA@XZ",
+        "??1BSTArrayAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

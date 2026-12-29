@@ -10,7 +10,7 @@
 void CombatBehaviorFlankDistant::Update()
 {
     PathOf(object00)->Function8d8da0();
-    if (PathOf(object00)->unk14 == 5) {
+    if (PathOf(object00)->HasFailed()) {
         CombatBehaviorThread* const thread = g_currentThread_tls_0x6a0;
         thread->SetFailed(true);
         thread->Ascend();

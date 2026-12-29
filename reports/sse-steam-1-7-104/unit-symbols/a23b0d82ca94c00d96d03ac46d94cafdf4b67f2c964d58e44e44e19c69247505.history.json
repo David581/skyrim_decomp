@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a23b0d82ca94c00d96d03ac46d94cafdf4b67f2c964d58e44e44e19c69247505.json",
+  "versions": [
+    {
+      "sha256": "a23b0d82ca94c00d96d03ac46d94cafdf4b67f2c964d58e44e44e19c69247505",
+      "base": null,
+      "added": [
+        "??$Add@PEAVNamedFont_df9920@@@?$GHashSetBase@UFontPtr@HashTypes_df9920@@UFontHash@2@U?$AutoHashAllocator@$01@@VFontEntry@2@@@QEAAXPEAXAEBQEAVNamedFont_df9920@@@Z",
+        "?BernsteinHashFunctionCIS@GString@@SA_KPEBX_K1@Z",
+        "?SetRawCapacity@?$GHashSetBase@UFontPtr@HashTypes_df9920@@UFontHash@2@U?$AutoHashAllocator@$01@@VFontEntry@2@@@QEAAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

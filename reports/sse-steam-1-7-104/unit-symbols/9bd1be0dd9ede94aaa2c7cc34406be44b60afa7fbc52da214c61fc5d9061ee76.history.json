@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9bd1be0dd9ede94aaa2c7cc34406be44b60afa7fbc52da214c61fc5d9061ee76.json",
+  "versions": [
+    {
+      "sha256": "9bd1be0dd9ede94aaa2c7cc34406be44b60afa7fbc52da214c61fc5d9061ee76",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@41200000",
+        "__CxxFrameHandler3",
+        "?SetViewDistanceBasedOnFrameRate@BSSceneGraph@@UEAAXM@Z",
+        "_Init_thread_epoch",
+        "?bAutoViewDistance@@3_NA",
+        "?$TSS0@?1??SetViewDistanceBasedOnFrameRate@BSSceneGraph@@UEAAXM@Z@4HA",
+        "?iAutoViewLowFrameRate@@3HA",
+        "?iAutoViewHiFrameRate@@3HA",
+        "?iAutoViewMinDistance@@3HA",
+        "?currentDistance@?1??SetViewDistanceBasedOnFrameRate@BSSceneGraph@@UEAAXM@Z@4MA",
+        "?SetViewFrustum@NiCamera@@QEAAXAEBUNiFrustum@@@Z",
+        "_Init_thread_header",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

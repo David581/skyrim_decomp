@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1098c90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "locked step inline and as a proxy method",
+        "bit-field flag test"
+      ],
+      "still_differs": "register-save slots shift by one, and the flag test is a shift and test where the draft masks",
+      "suspected_cause": "an unidentified extra local object in the original; the flag read may use another accessor",
+      "best_similarity": 81.84,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

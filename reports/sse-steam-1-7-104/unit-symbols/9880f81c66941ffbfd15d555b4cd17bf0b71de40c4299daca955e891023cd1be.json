@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?saveContactPointsOfEntities@hkpSaveContactPointsUtil@@SAXAEBUInput@1@AEBUIsland@1@PEBQEAVhkpEntity@@H@Z": {
+      "rva": 12228992,
+      "size": 218
+    },
+    "??_7hkEntitySelectorListed@?A0xf2242abe@@6B@": {
+      "rva": 27243728,
+      "size": null
+    },
+    "?clear@EntitySet_ba9980@@QEAAXXZ": {
+      "rva": 11167360,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?reserve@EntitySet_ba9980@@QEAAXAEAVhkMemoryAllocator@@H@Z": {
+      "rva": 11169040,
+      "size": null
+    },
+    "?insert@EntitySet_ba9980@@QEAAXAEAVhkMemoryAllocator@@PEBVhkpEntity@@_K@Z": {
+      "rva": 11168352,
+      "size": null
+    },
+    "?saveContactPoints@hkpSaveContactPointsUtil@@SAXAEBUInput@1@AEBUIsland@1@PEAVhkpWorld@@PEAVEntitySelector@1@@Z": {
+      "rva": 12235056,
+      "size": null
+    },
+    "?clearAndDeallocate@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@@Z": {
+      "rva": 11167408,
+      "size": null
+    },
+    "?destroy@hkPointerMap@@QEAAXXZ": {
+      "rva": 11166992,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?saveContactPointsOfEntities@hkpSaveContactPointsUtil@@SAXAEBUInput@1@AEBUIsland@1@PEBQEAVhkpEntity@@H@Z",
+        "rva": "0xba9980",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkEntitySelectorListed@?A0xf2242abe@@6B@",
+        "rva": "0x19fb4d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@EntitySet_ba9980@@QEAAXXZ",
+        "rva": "0xaa6680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?reserve@EntitySet_ba9980@@QEAAXAEAVhkMemoryAllocator@@H@Z",
+        "rva": "0xaa6d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?insert@EntitySet_ba9980@@QEAAXAEAVhkMemoryAllocator@@PEBVhkpEntity@@_K@Z",
+        "rva": "0xaa6a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?saveContactPoints@hkpSaveContactPointsUtil@@SAXAEBUInput@1@AEBUIsland@1@PEAVhkpWorld@@PEAVEntitySelector@1@@Z",
+        "rva": "0xbab130",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clearAndDeallocate@hkPointerMap@@QEAAXAEAVhkMemoryAllocator@@@Z",
+        "rva": "0xaa66b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?destroy@hkPointerMap@@QEAAXXZ",
+        "rva": "0xaa6510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

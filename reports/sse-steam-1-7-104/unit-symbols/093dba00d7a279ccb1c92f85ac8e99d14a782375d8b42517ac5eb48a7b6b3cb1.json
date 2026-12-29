@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strcpy_s": {
+      "rva": 24941040,
+      "size": null
+    },
+    "?GetFileName@TESResponse_3ece30@@QEBAXPEADPEBVTESTopic@@PEBVTESTopicInfo@@@Z": {
+      "rva": 4116016,
+      "size": 447
+    },
+    "?g_format1862354@@3QBDB": {
+      "rva": 25568084,
+      "size": null
+    },
+    "?PrintText_118990@@YAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?GetFormFile_1e5ae0@@YAPEAVTESFile@@PEBVTESForm@@H@Z": {
+      "rva": 1989344,
+      "size": null
+    },
+    "?IsLightFile_1ce420@@YA_NPEBVTESFile@@@Z": {
+      "rva": 1893408,
+      "size": null
+    },
+    "?g_format1862360@@3QBDB": {
+      "rva": 25568096,
+      "size": null
+    },
+    "?g_string1862370@@3QBDB": {
+      "rva": 25568112,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strcpy_s",
+        "rva": "0x17c91f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFileName@TESResponse_3ece30@@QEBAXPEADPEBVTESTopic@@PEBVTESTopicInfo@@@Z",
+        "rva": "0x3ece30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format1862354@@3QBDB",
+        "rva": "0x1862354",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PrintText_118990@@YAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFormFile_1e5ae0@@YAPEAVTESFile@@PEBVTESForm@@H@Z",
+        "rva": "0x1e5ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsLightFile_1ce420@@YA_NPEBVTESFile@@@Z",
+        "rva": "0x1ce420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format1862360@@3QBDB",
+        "rva": "0x1862360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string1862370@@3QBDB",
+        "rva": "0x1862370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

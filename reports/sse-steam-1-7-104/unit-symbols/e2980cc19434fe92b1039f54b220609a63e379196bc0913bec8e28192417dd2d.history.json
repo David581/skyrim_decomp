@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e2980cc19434fe92b1039f54b220609a63e379196bc0913bec8e28192417dd2d.json",
+  "versions": [
+    {
+      "sha256": "e2980cc19434fe92b1039f54b220609a63e379196bc0913bec8e28192417dd2d",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function2841d0@@YAXXZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?Function782c90@ProcessLists_2841d0@@QEAAXPEAVActor@@AEAV?$BSTArray@V?$BSPointerHandle@VActor@@@@VBSTArrayHeapAllocator@@@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEAV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?Function6a6050@Actor_2841d0@@QEAAXM@Z",
+        "?g_calendar21a05d0@@3PEAVCalendar@@EA",
+        "?GetHour@Calendar@@QEBAMXZ",
+        "?Deallocate@ActorHandleList_2841d0@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1ScopedMemoryContext@@QEAA@XZ",
+        "??1ActorHandleList_2841d0@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "?g_tlsMemoryContext@@3IA"
+      ]
+    }
+  ]
+}

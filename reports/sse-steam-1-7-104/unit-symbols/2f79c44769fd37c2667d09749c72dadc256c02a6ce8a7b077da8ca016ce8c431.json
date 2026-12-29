@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function686fa0@Actor@@QEAAXAEBUNiPoint3@@PEAVTESObjectCELL@@PEAVTESWorldSpace@@@Z": {
+      "rva": 6844320,
+      "size": 208
+    },
+    "?Function169a90@ExtraDataList@@QEAAXXZ": {
+      "rva": 1481360,
+      "size": null
+    },
+    "?MoveToPosition6845f0@Actor@@QEAAXAEBUNiPoint3@@MMPEAVTESObjectCELL@@PEAVTESWorldSpace@@_N33@Z": {
+      "rva": 6833648,
+      "size": null
+    },
+    "?Function164c50@ExtraDataList@@QEAAPEAUWORLD_LOCATION@@XZ": {
+      "rva": 1461328,
+      "size": null
+    },
+    "?GetPackageThatIsRunning@AIProcess@@QEAAPEAVTESPackage@@XZ": {
+      "rva": 7248512,
+      "size": null
+    },
+    "?GetWorldspace@Actor@@QEAAPEAVTESWorldSpace@@XZ": {
+      "rva": 3096064,
+      "size": null
+    },
+    "?Function303ba0@Actor@@QEAAXPEAVTESWorldSpace@@PEAVTESObjectCELL@@AEBUNiPoint3@@M@Z": {
+      "rva": 3160992,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function686fa0@Actor@@QEAAXAEBUNiPoint3@@PEAVTESObjectCELL@@PEAVTESWorldSpace@@@Z",
+        "rva": "0x686fa0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function169a90@ExtraDataList@@QEAAXXZ",
+        "rva": "0x169a90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveToPosition6845f0@Actor@@QEAAXAEBUNiPoint3@@MMPEAVTESObjectCELL@@PEAVTESWorldSpace@@_N33@Z",
+        "rva": "0x6845f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function164c50@ExtraDataList@@QEAAPEAUWORLD_LOCATION@@XZ",
+        "rva": "0x164c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPackageThatIsRunning@AIProcess@@QEAAPEAVTESPackage@@XZ",
+        "rva": "0x6e9a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWorldspace@Actor@@QEAAPEAVTESWorldSpace@@XZ",
+        "rva": "0x2f3e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function303ba0@Actor@@QEAAXPEAVTESWorldSpace@@PEAVTESObjectCELL@@AEBUNiPoint3@@M@Z",
+        "rva": "0x303ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

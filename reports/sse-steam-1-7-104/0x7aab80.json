@@ -1,0 +1,229 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "000483964864031f5c509eeeb7fa4d3feb484bbd7c77589cf1aedc4d6283e61d",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim/ai/movement/IPipelineStageInterface.h",
+          "reconstruction/skyrim/ai/movement/MovementAgent.h",
+          "reconstruction/skyrim/ai/movement/MovementTweenerAgentAnimationDriven_7aab80.cpp",
+          "reconstruction/skyrim/ai/movement/MovementTweenerAgentAnimationDriven_7aab80.h",
+          "reconstruction/skyrim/ai/movement/MovementTweenerAgent_1232e30.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "553e8defdd718720d6f15e04016eaaa73a38ffa1",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "3ea726af156755e81b44d62749a4f365b54e7f0a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "8492a9ee23855dfacddf791ea38bb32ade8a4938f78003a7e0de63b7c98cbf7a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "b0312dadd31c91d1a520f4247ec2eae8be21472eb79308500ef4ffd86cda9890",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52373980081,
+    "rva": "0x7aab80",
+    "schema": 2,
+    "source_sha256": "2396e7e1067518b560c1d8bb702416c7a5c8cb44aa9feb34f601c13219f1005e",
+    "status": "pass",
+    "symbols": [
+      "?Slot06_7aab80@MovementTweenerAgentAnimationDriven@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "8492a9ee23855dfacddf791ea38bb32ade8a4938f78003a7e0de63b7c98cbf7a",
+      "normalized_sha256": "b0312dadd31c91d1a520f4247ec2eae8be21472eb79308500ef4ffd86cda9890",
+      "rva": 8039296,
+      "size": 149
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/movement/MovementTweenerAgentAnimationDriven_7aab80.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0x7aab80",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "fc10167da16b7a9873e8ae6104b07b92a1752d80d0f5d22ed20d5722ff3eb20e",
+          "code_sections": 2,
+          "object_sha256": "000483964864031f5c509eeeb7fa4d3feb484bbd7c77589cf1aedc4d6283e61d"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 12,
+          "code_bytes_exact": 137,
+          "code_bytes_total": 149,
+          "eh": {
+            "bytes": 108,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23726384,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 4
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 8039296,
+          "size": 149,
+          "symbol": "?Slot06_7aab80@MovementTweenerAgentAnimationDriven@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/movement/MovementTweenerAgentAnimationDriven_7aab80.cpp",
+          "source_revision": "2396e7e1067518b560c1d8bb702416c7a5c8cb44aa9feb34f601c13219f1005e"
+        },
+        "symbol_map_sha256": "26d5c1c003a75f71bffab4a03bf52c7fd01599aa9ff7035f8b83343a6b41b275",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x7aab80"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/movement/MovementTweenerAgentAnimationDriven_7aab80.cpp",
+    "digest": "2396e7e1067518b560c1d8bb702416c7a5c8cb44aa9feb34f601c13219f1005e",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim/ai/movement/IPipelineStageInterface.h",
+      "reconstruction/skyrim/ai/movement/MovementAgent.h",
+      "reconstruction/skyrim/ai/movement/MovementTweenerAgentAnimationDriven_7aab80.cpp",
+      "reconstruction/skyrim/ai/movement/MovementTweenerAgentAnimationDriven_7aab80.h",
+      "reconstruction/skyrim/ai/movement/MovementTweenerAgent_1232e30.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/26d5c1c003a75f71bffab4a03bf52c7fd01599aa9ff7035f8b83343a6b41b275.json",
+    "sha256": "26d5c1c003a75f71bffab4a03bf52c7fd01599aa9ff7035f8b83343a6b41b275"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

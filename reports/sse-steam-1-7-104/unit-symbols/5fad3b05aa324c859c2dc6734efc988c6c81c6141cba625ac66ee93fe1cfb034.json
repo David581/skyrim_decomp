@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Abort@CombatBehaviorThread@@QEAAXXZ": {
+      "rva": 8860000,
+      "size": 70
+    },
+    "?SetAborted@CombatBehaviorThread@@QEAAXXZ": {
+      "rva": 8860976,
+      "size": null
+    },
+    "?QueueThread@CombatBehaviorController@@QEAAXPEAVCombatBehaviorThread@@@Z": {
+      "rva": 8839616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Abort@CombatBehaviorThread@@QEAAXXZ",
+        "rva": "0x873160",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetAborted@CombatBehaviorThread@@QEAAXXZ",
+        "rva": "0x873530",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueueThread@CombatBehaviorController@@QEAAXPEAVCombatBehaviorThread@@@Z",
+        "rva": "0x86e1c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

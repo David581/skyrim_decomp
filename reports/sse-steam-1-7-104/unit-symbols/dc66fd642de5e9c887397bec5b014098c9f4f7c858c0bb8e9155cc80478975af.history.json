@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dc66fd642de5e9c887397bec5b014098c9f4f7c858c0bb8e9155cc80478975af.json",
+  "versions": [
+    {
+      "sha256": "dc66fd642de5e9c887397bec5b014098c9f4f7c858c0bb8e9155cc80478975af",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?UnequipObject@ActorEquipManager@@QEAA_NPEAVActor@@PEAVTESBoundObject@@PEAVExtraDataList@@IPEBVBGSEquipSlot@@_N4443@Z",
+        "?g_slotBeingReplaced_tls_0x680@@3PEBVBGSEquipSlot@@EB",
+        "?g_equipLock@@3VBSSpinLock@@A",
+        "?IsWorn@ExtraDataList@@QEBA_N_N0@Z",
+        "?GetLeftHandEquip@BGSDefaultObjectManager@@SAPEBVBGSEquipSlot@@XZ",
+        "?GetRightHandEquip@BGSDefaultObjectManager@@SAPEBVBGSEquipSlot@@XZ",
+        "?GetItemEquipSlot@ActorEquipManager@@AEAAPEBVBGSEquipSlot@@PEAVActor@@PEAVTESBoundObject@@@Z",
+        "?Unequip@ActorEquipManager@@AEAAXPEAVActor@@PEAVTESBoundObject@@AEAUObjectEquipParams@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

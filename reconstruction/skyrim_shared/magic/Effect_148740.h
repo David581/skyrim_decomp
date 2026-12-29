@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; the pinned image listing and its RTTI).
+// Source exposure: mixed (community declarations; the pinned image listing and its RTTI; sibling source).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Effect, TESForm::LookupByID, effectItem, magnitude, area, duration, baseEffect, conditions: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -8,6 +8,7 @@
 // Effect::Save, Effect::Load, LoadForm, LoadValue, unk0C, unk18, unk1C: GUESS(low)
 // The merged Effect_148680.h has an EffectSetting that is not a form, so it cannot be the target of the cast in Load;
 // the merged BGSLoadGameBuffer.h gives LoadDataEndian two parameters, and this function passes three.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140090000_d_f4_mbstarray-nipoint3.cpp:381 holds the same helper as BGSLoadGameBuffer::LoadForm (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

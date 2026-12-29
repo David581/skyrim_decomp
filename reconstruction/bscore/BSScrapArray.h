@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // The counted pointer and the arrays with their constructors and growth step. bscore/BSTArray.h and bscore/BSTSmartPointer.h
 // leave those out and have many users, so a file includes either them or this one.
-// Adapted bodies: BSIntrusiveRefCounted::IncRef and DecRef, with the atomic_ref they use (SKSE/Impl/PCH.h there), the BSTSmartPointer constructors, get, operator-> and operator bool, and BSTArrayBase::size and empty, BSTArray::data, begin, end, operator[] and back and BSTSmallArray::front follow CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSIntrusiveRefCounted.h, BSTSmartPointer.h and BSTArray.h (MIT); the BSTSmartPointer destructor has the body of the one in bscore/BSTSmartPointer.h; clear has the body of BSTArray::clear in bscore/BSTArray_78be20.h, which is solved there at 0x78be20, and the BSScrapArray destructor calls it; ForEach follows OwnedPointerArray_2f7390::ForEach in bscore/OwnedPointerArray_2f7390.h; BSTSmartPointer::operator= follows NiPointer::operator= in bscore/BSPointerHandleManagerInterface.h; Add follows bscore/BSTArray_3aa130.h, which adapted it from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), here with constructor arguments taken by reference; BSScrapArray's sized constructor follows skyrim_shared/actors/Character_3b9a20.h; ReserveMore follows gamebryo/nimain/BSFurnitureMarkerArray29bc20_29bc20.cpp, and Reserve makes the same call without the test
+// Adapted bodies: BSIntrusiveRefCounted::IncRef and DecRef, with the atomic_ref they use (SKSE/Impl/PCH.h there), the BSTSmartPointer constructors, get, operator-> and operator bool, and BSTArrayBase::size and empty, BSTArray::capacity, data, begin, end, operator[] and back and BSTSmallArray::front follow CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSIntrusiveRefCounted.h, BSTSmartPointer.h and BSTArray.h (MIT); the BSTSmartPointer destructor has the body of the one in bscore/BSTSmartPointer.h; clear has the body of BSTArray::clear in bscore/BSTArray_78be20.h, which is solved there at 0x78be20, and the BSScrapArray destructor calls it; ForEach follows OwnedPointerArray_2f7390::ForEach in bscore/OwnedPointerArray_2f7390.h; BSTSmartPointer::operator= follows NiPointer::operator= in bscore/BSPointerHandleManagerInterface.h; Add follows bscore/BSTArray_3aa130.h, which adapted it from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), here with constructor arguments taken by reference; BSScrapArray's sized constructor follows skyrim_shared/actors/Character_3b9a20.h; ReserveMore follows gamebryo/nimain/BSFurnitureMarkerArray29bc20_29bc20.cpp, and Reserve makes the same call without the test
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (BSTArray::Add, by way of the solved unit bscore/BSTArray_3aa130.h; the file itself was not used)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14124b860.cpp:63 resembles BSTSmartPointer::BSTSmartPointer (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d80000_9_o2.cpp:154 resembles BSTSmartPointer::~BSTSmartPointer (not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -28,7 +28,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140956f10.cpp:65 resembles BSTSmallArray::back (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // BSIntrusiveRefCounted, _refCount, IncRef, DecRef, BSTSmartPointer, _ptr, get, operator->, operator[], a_rhs, a_pos: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArray, BSTArrayBase, BSTArrayHeapAllocator, BSScrapArrayAllocator, ScrapHeap, _allocator, _data, _capacity, _size, size, empty, data, begin, end, back: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSTArray::capacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); here only BSScrapArray has it, which is an alias of BSTArray there
+// BSTArray::capacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArray::clear, BSScrapArray::clear: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); without a parameter there
 // BSTSmallArray, BSTSmallArrayHeapAllocator, heap, local: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); BSTSmallArray is an alias of BSTArray there, and front, which it has here, is a member of BSTArray there
 // BSScrapArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); an alias of its BSTArray there, a class of its own here
@@ -257,6 +257,9 @@ public:
     ~BSTArray();  // declared only
 
     bool Resize(std::uint32_t a_items);  // callee at 0x4f3df0 for BSPathingLocation
+
+    // How many elements fit.
+    std::uint32_t capacity() const { return _capacity; }
 
     // The first element.
     T* data() const { return static_cast<T*>(_data); }

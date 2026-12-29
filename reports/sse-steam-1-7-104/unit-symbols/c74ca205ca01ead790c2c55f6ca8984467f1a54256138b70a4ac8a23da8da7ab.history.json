@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c74ca205ca01ead790c2c55f6ca8984467f1a54256138b70a4ac8a23da8da7ab.json",
+  "versions": [
+    {
+      "sha256": "c74ca205ca01ead790c2c55f6ca8984467f1a54256138b70a4ac8a23da8da7ab",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0DialoguePackage@@QEAA@AEBV?$BSPointerHandle@VActor@@@@0_N@Z",
+        "??0TESPackage@@QEAA@XZ",
+        "??_7DialoguePackage@@6B@",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetSmartPointer@?$HandleManager18ff80@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?CheckForClosestConversation@PlayerCharacter@@QEAAXPEAVActor@@0PEAVDialoguePackage@@@Z",
+        "??1TESPackage@@UEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

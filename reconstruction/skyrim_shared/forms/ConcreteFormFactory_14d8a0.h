@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; permitted sibling game code; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; permitted sibling game code; sibling-build symbol names through the included shared header; the pinned image listing; ConcreteFormFactory.h and TESForm_264530.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; EnchantmentItem::InitializeData is adapted from the sibling source named here, through the merged unit for 0x14dba0; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_264530.h and ConcreteFormFactory.h, labelled there
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// BGSKeywordForm, BSTArray, Enchantment, FormType, TESBoundObject, TESForm, TESFullName: from skyrim_shared/forms/TESForm_264530.h, labelled there
 // Sibling source: fo4-private@1b765c70 src/Shared/Magic/EnchantmentItem.cpp:25
 // EnchantmentItem::InitializeData: SIBLING(fo4-private@1b765c70, author-permission); the body is adapted from the sibling, the name is also in CommonLibSSE-NG
 // EnchantmentItem, data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -14,6 +15,8 @@
 // BGSListForm, EffectSetting, QueuedFile, Effect: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named as pointer types
 // unk74, unk84, unk1C: GUESS(low); the community header treats them as padding
 #pragma once
+
+#include <cstddef>
 
 #include "ConcreteFormFactory.h"
 #include "TESForm_264530.h"

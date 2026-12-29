@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x68c170",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the handle of the commander through a helper",
+        "accessors that test bits",
+        "a method that stores the time",
+        "a single return",
+        "other orders of the declarations"
+      ],
+      "still_differs": "the size agrees and 938 of 1125 bytes agree; the target and the knowledge of it are in exchanged registers, and one comparison loads its values in the other order",
+      "suspected_cause": "the order in which the locals are first used",
+      "best_similarity": 83.38,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

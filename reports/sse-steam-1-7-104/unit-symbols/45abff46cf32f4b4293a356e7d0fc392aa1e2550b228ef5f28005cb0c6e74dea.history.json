@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/45abff46cf32f4b4293a356e7d0fc392aa1e2550b228ef5f28005cb0c6e74dea.json",
+  "versions": [
+    {
+      "sha256": "45abff46cf32f4b4293a356e7d0fc392aa1e2550b228ef5f28005cb0c6e74dea",
+      "base": null,
+      "added": [
+        "?Functionb707f0@LocalPoints_b707f0@@QEBAXPEAX0PEBUBody_b707f0@@PEAUVelocity_b707f0@@12@Z"
+      ]
+    }
+  ]
+}

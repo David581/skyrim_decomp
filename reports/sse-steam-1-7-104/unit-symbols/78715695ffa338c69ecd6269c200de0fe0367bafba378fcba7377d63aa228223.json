@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?AttackPlayerOnSight@Actor@@QEAA_NXZ": {
+      "rva": 6885040,
+      "size": 407
+    },
+    "?GetCrimeFaction@Actor@@QEBAPEAVTESFaction@@XZ": {
+      "rva": 6810176,
+      "size": null
+    },
+    "?Function3b4a90@TESFaction@@QEBA_NXZ": {
+      "rva": 3885712,
+      "size": null
+    },
+    "?GetPlayerCrimeList@ExtraDataList@@QEBAPEAU?$SimpleListNode@PEAVCrime@@@@XZ": {
+      "rva": 1461744,
+      "size": null
+    },
+    "?g_nullHandle@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?CreateActorHandle@@YA?AVActorHandle@@PEAVActor@@@Z": {
+      "rva": 1565872,
+      "size": null
+    },
+    "?DoesActorKnowAboutCrime@Crime@@QEBA_NVActorHandle@@@Z": {
+      "rva": 8089984,
+      "size": null
+    },
+    "?CalculateValueOfStolenItem@Crime@@QEBAHXZ": {
+      "rva": 8093152,
+      "size": null
+    },
+    "?iCrimeValueAttackValue@@3USetting@@A": {
+      "rva": 34246320,
+      "size": null
+    },
+    "?g_player@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?iAttackOnSightViolent@@3USetting@@A": {
+      "rva": 34211840,
+      "size": null
+    },
+    "?iAttackOnSightNonViolent@@3USetting@@A": {
+      "rva": 34211816,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?AttackPlayerOnSight@Actor@@QEAA_NXZ",
+        "rva": "0x690eb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCrimeFaction@Actor@@QEBAPEAVTESFaction@@XZ",
+        "rva": "0x67ea40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3b4a90@TESFaction@@QEBA_NXZ",
+        "rva": "0x3b4a90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPlayerCrimeList@ExtraDataList@@QEBAPEAU?$SimpleListNode@PEAVCrime@@@@XZ",
+        "rva": "0x164df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nullHandle@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateActorHandle@@YA?AVActorHandle@@PEAVActor@@@Z",
+        "rva": "0x17e4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoesActorKnowAboutCrime@Crime@@QEBA_NVActorHandle@@@Z",
+        "rva": "0x7b7180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateValueOfStolenItem@Crime@@QEBAHXZ",
+        "rva": "0x7b7de0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?iCrimeValueAttackValue@@3USetting@@A",
+        "rva": "0x20a8eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?iAttackOnSightViolent@@3USetting@@A",
+        "rva": "0x20a0800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?iAttackOnSightNonViolent@@3USetting@@A",
+        "rva": "0x20a07e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

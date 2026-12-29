@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ade923f01bd3737952d3b5ba77c01d964f2bf0f4a70fa6d21be805224cd1fe6c.json",
+  "versions": [
+    {
+      "sha256": "ade923f01bd3737952d3b5ba77c01d964f2bf0f4a70fa6d21be805224cd1fe6c",
+      "base": null,
+      "added": [
+        "?DuplicateNPCStats@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "??_R0?AVTESNPC@@@8",
+        "??_R0?AVTESBoundObject@@@8",
+        "__RTDynamicCast",
+        "?SetClass@TESNPC@@QEAA_NPEAVTESClass@@@Z",
+        "?GetLevel@TESActorBaseData@@QEBAGXZ",
+        "?Function1dd430@TESActorBaseData@@QEAAXG@Z"
+      ]
+    }
+  ]
+}

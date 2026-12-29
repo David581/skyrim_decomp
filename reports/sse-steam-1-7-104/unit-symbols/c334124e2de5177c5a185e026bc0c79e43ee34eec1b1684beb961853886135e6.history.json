@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c334124e2de5177c5a185e026bc0c79e43ee34eec1b1684beb961853886135e6.json",
+  "versions": [
+    {
+      "sha256": "c334124e2de5177c5a185e026bc0c79e43ee34eec1b1684beb961853886135e6",
+      "base": null,
+      "added": [
+        "?Func15_140DE6C30@hkAvoidBox@@QEAAXXZ"
+      ]
+    }
+  ]
+}

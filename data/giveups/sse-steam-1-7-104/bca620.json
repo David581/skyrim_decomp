@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbca620",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "early return on an empty array",
+        "outer size test",
+        "size member"
+      ],
+      "still_differs": "the target reads the count from memory twice; the draft keeps it in a register and holds a base pointer",
+      "suspected_cause": "the shape of the inlined find-and-remove helpers, which the shared small-array header lacks",
+      "best_similarity": 66.54,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,6 +1,8 @@
-// Source exposure: mixed (the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; CrashLogger PDB names and layout; community declarations; sibling-build symbol names).
+// Source exposure: mixed (the pinned image listing; the image's run-time type information; the creator template from the sibling declarations through BSTDerivedCreator.h; CrashLogger PDB names and layout; community declarations; sibling-build symbol names through the included headers; the public Fallout 4 sibling only as similar bodies the origin check reports, not opened; BSTArray_73c7e0.h and MemoryManager.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14087ff20.cpp:143 resembles BSPathingSolution::operator new (operatornew) (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Allocate, Instance: from bscore/MemoryManager.h, labelled there
 // BSPathingSolution, BSVirtualPathingNode, BSPathingNode, virtualPathingNodes, firstLoadedVirtualNodeIndex, lastLoadedVirtualNodeIndex, currentPathingNodes, bIncompletePath, bRequestGoalUnused: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger layout of the class, which its own creator builds
 // BSTArray: from bscore/BSTArray_73c7e0.h, labelled there
 // BSIntrusiveRefCounted, _refCount, BSTSmallArrayHeapAllocator, capacity, heap, local: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

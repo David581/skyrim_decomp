@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9f074b0af8c9d3abe17f35b1969926d539b62279b7aa7aadce985f5ce0a6dc1e.json",
+  "versions": [
+    {
+      "sha256": "9f074b0af8c9d3abe17f35b1969926d539b62279b7aa7aadce985f5ce0a6dc1e",
+      "base": null,
+      "added": [
+        "?ProcessMessage@CursorMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z",
+        "?g_menuControls31dfd78@@3PEAVMenuControls@@EA",
+        "?AddHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z",
+        "?g_menuCursor3210e38@@3PEAUMenuCursor@@EA",
+        "?RemoveHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z",
+        "?g_controlMap31a5690@@3PEAVControlMap@@EA",
+        "?PopInputContext@ControlMap@@QEAA_NW4InputContextID@1@@Z",
+        "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA",
+        "?ResetCursorContext@CursorMenu@@QEAAXXZ",
+        "?ProcessMessage@IMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z"
+      ]
+    }
+  ]
+}

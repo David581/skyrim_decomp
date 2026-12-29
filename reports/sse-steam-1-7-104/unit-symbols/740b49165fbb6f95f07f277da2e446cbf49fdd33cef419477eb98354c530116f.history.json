@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/740b49165fbb6f95f07f277da2e446cbf49fdd33cef419477eb98354c530116f.json",
+  "versions": [
+    {
+      "sha256": "740b49165fbb6f95f07f277da2e446cbf49fdd33cef419477eb98354c530116f",
+      "base": null,
+      "added": [
+        "__real@41f00000",
+        "__real@40a00000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function7625f0@@YAXI@Z",
+        "?GetDefaultMessage_154440@@YAPEAVForm7625f0@@I@Z",
+        "?GetDescription@TESDescription@@QEAAXAEAVBSString@@PEAVTESForm@@I@Z",
+        "??_C@_00CNPNBAHC@@",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?g_bindings762730@@3PEAUBindings762730@@EA",
+        "?g_hintManager3245338@@3PEAVHintManager7625f0@@EA",
+        "?Show@HintManager7625f0@@QEAAXPEBXAEBVBSFixedString@@MMI@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1BSString@@QEAA@XZ",
+        "?Default762730@@YAPEBUBinding762730@@XZ"
+      ]
+    }
+  ]
+}

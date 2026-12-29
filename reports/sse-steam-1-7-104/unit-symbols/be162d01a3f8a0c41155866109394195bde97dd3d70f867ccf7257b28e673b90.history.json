@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/be162d01a3f8a0c41155866109394195bde97dd3d70f867ccf7257b28e673b90.json",
+  "versions": [
+    {
+      "sha256": "be162d01a3f8a0c41155866109394195bde97dd3d70f867ccf7257b28e673b90",
+      "base": null,
+      "added": [
+        "?UnreserveCover@CombatCoverReservation@@QEAA_NPEAVCombatCoverLocation@@@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
-// Source exposure: mixed (the executable's run-time type information; the pinned image listing; sibling body through a matched unit; community headers).
-// Code origin: original reconstruction from the pinned image listing, except BSTArray::Add in the header (see there).
+// Source exposure: mixed (the executable's run-time type information; the pinned image listing; sibling body through BSScrapArray.h; community headers).
+// Code origin: original reconstruction from the pinned image listing, except the array members of BSScrapArray.h named in the header.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x14fc9a0 BSImagespaceShaderISDepthOfFieldBlurHCS::BSImagespaceShaderISDepthOfFieldBlurHCS
@@ -32,7 +32,7 @@
 // CI hash: 0x1506710 ??0BSImagespaceShaderWaterSmoothHeightmap@@QEAA@XZ
 // 0x1506990 BSImagespaceShaderWaterWadingHeightmap::BSImagespaceShaderWaterWadingHeightmap
 // CI hash: 0x1506990 ??0BSImagespaceShaderWaterWadingHeightmap@@QEAA@XZ
-// Adapted bodies: none in this file; BSTArray::Add is in the header (see there).
+// Adapted bodies: none in this file; BSTArray::Add, BSTArray::capacity and BSTArrayBase::size come through reconstruction/bscore/BSScrapArray.h (named in the header).
 #include "BSImagespaceShader_14fc9a0.h"
 
 // Horizontal blur pass that runs as a compute shader.
@@ -42,7 +42,7 @@ BSImagespaceShaderISDepthOfFieldBlurHCS::BSImagespaceShaderISDepthOfFieldBlurHCS
     effectTextures.SetSize(3);
     className = kDepthOfFieldBlurHCSClassName;
     fileName = kBlurComputeFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 2));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 2));
     constants.Add(kOutputScreenInfosConstant);
     constants.Add(kDynamicResolutionRangeConstant);
     textures.Add(kImageTexture);
@@ -60,7 +60,7 @@ BSImagespaceShaderISDepthOfFieldBlurVCS::BSImagespaceShaderISDepthOfFieldBlurVCS
     effectTextures.SetSize(3);
     className = kDepthOfFieldBlurVCSClassName;
     fileName = kBlurComputeFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 2));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 2));
     constants.Add(kOutputScreenInfosConstant);
     constants.Add(kDynamicResolutionRangeConstant);
     textures.Add(kImageTexture);
@@ -78,7 +78,7 @@ BSImagespaceShaderISParallaxMaskBlurHCS::BSImagespaceShaderISParallaxMaskBlurHCS
     effectTextures.SetSize(3);
     className = kParallaxMaskBlurHCSClassName;
     fileName = kBlurComputeFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 2));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 2));
     constants.Add(kOutputScreenInfosConstant);
     constants.Add(kDynamicResolutionRangeConstant);
     textures.Add(kImageTexture);
@@ -96,7 +96,7 @@ BSImagespaceShaderISParallaxMaskBlurVCS::BSImagespaceShaderISParallaxMaskBlurVCS
     effectTextures.SetSize(3);
     className = kParallaxMaskBlurVCSClassName;
     fileName = kBlurComputeFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 2));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 2));
     constants.Add(kOutputScreenInfosConstant);
     constants.Add(kDynamicResolutionRangeConstant);
     textures.Add(kImageTexture);
@@ -114,7 +114,7 @@ BSImagespaceShaderISVolumetricLightingBlurHCS::BSImagespaceShaderISVolumetricLig
     effectTextures.SetSize(3);
     className = kVolumetricLightingBlurHCSClassName;
     fileName = kBlurComputeFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 2));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 2));
     constants.Add(kOutputScreenInfosConstant);
     constants.Add(kDynamicResolutionRangeConstant);
     textures.Add(kImageTexture);
@@ -132,7 +132,7 @@ BSImagespaceShaderISVolumetricLightingBlurVCS::BSImagespaceShaderISVolumetricLig
     effectTextures.SetSize(3);
     className = kVolumetricLightingBlurVCSClassName;
     fileName = kBlurComputeFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 2));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 2));
     constants.Add(kOutputScreenInfosConstant);
     constants.Add(kDynamicResolutionRangeConstant);
     textures.Add(kImageTexture);
@@ -150,7 +150,7 @@ BSImagespaceShaderReflectionBlurHCS::BSImagespaceShaderReflectionBlurHCS() :
     effectTextures.SetSize(3);
     className = kReflectionBlurHCSClassName;
     fileName = kBlurComputeFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 2));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 2));
     constants.Add(kOutputScreenInfosConstant);
     constants.Add(kDynamicResolutionRangeConstant);
     textures.Add(kImageTexture);
@@ -168,7 +168,7 @@ BSImagespaceShaderReflectionBlurVCS::BSImagespaceShaderReflectionBlurVCS() :
     effectTextures.SetSize(3);
     className = kReflectionBlurVCSClassName;
     fileName = kBlurComputeFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 2));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 2));
     constants.Add(kOutputScreenInfosConstant);
     constants.Add(kDynamicResolutionRangeConstant);
     textures.Add(kImageTexture);
@@ -186,7 +186,7 @@ BSImagespaceShaderNoiseNormalmap::BSImagespaceShaderNoiseNormalmap() :
     effectTextures.SetSize(2);
     className = kNoiseNormalmapClassName;
     fileName = kNoiseFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 6));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 6));
     constants.Add(kTexScroll0Constant);
     constants.Add(kTexScroll1Constant);
     constants.Add(kTexScroll2Constant);
@@ -205,7 +205,7 @@ BSImagespaceShaderNoiseScrollAndBlend::BSImagespaceShaderNoiseScrollAndBlend() :
     effectTextures.SetSize(2);
     className = kNoiseScrollAndBlendClassName;
     fileName = kNoiseFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 6));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 6));
     constants.Add(kTexScroll0Constant);
     constants.Add(kTexScroll1Constant);
     constants.Add(kTexScroll2Constant);
@@ -224,7 +224,7 @@ BSImagespaceShaderWaterDisplacementNormals::BSImagespaceShaderWaterDisplacementN
     effectTextures.SetSize(2);
     className = kWaterDisplacementNormalsClassName;
     fileName = kWaterDisplacementFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 6));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 6));
     constants.Add(kTimeConstant);
     constants.Add(kBlendAmountConstant);
     constants.Add(kTextureOffsetConstant);
@@ -243,7 +243,7 @@ BSImagespaceShaderWaterDisplacementTexOffset::BSImagespaceShaderWaterDisplacemen
     effectTextures.SetSize(2);
     className = kWaterDisplacementTexOffsetClassName;
     fileName = kWaterDisplacementFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 6));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 6));
     constants.Add(kTimeConstant);
     constants.Add(kBlendAmountConstant);
     constants.Add(kTextureOffsetConstant);
@@ -262,7 +262,7 @@ BSImagespaceShaderWaterRainHeightmap::BSImagespaceShaderWaterRainHeightmap() :
     effectTextures.SetSize(2);
     className = kWaterRainHeightmapClassName;
     fileName = kWaterDisplacementFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 6));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 6));
     constants.Add(kTimeConstant);
     constants.Add(kBlendAmountConstant);
     constants.Add(kTextureOffsetConstant);
@@ -281,7 +281,7 @@ BSImagespaceShaderWaterSmoothHeightmap::BSImagespaceShaderWaterSmoothHeightmap()
     effectTextures.SetSize(2);
     className = kWaterSmoothHeightmapClassName;
     fileName = kWaterDisplacementFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 6));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 6));
     constants.Add(kTimeConstant);
     constants.Add(kBlendAmountConstant);
     constants.Add(kTextureOffsetConstant);
@@ -300,7 +300,7 @@ BSImagespaceShaderWaterWadingHeightmap::BSImagespaceShaderWaterWadingHeightmap()
     effectTextures.SetSize(2);
     className = kWaterWadingHeightmapClassName;
     fileName = kWaterDisplacementFile;
-    constants.Reserve(Larger(constants.QAllocSize(), constants.QSize() + 6));
+    constants.Reserve(Larger(constants.capacity(), constants.size() + 6));
     constants.Add(kTimeConstant);
     constants.Add(kBlendAmountConstant);
     constants.Add(kTextureOffsetConstant);

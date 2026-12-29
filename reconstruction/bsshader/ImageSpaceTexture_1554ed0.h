@@ -6,6 +6,11 @@
 // Adapted bodies: NiRefObject and NiPointer, from reconstruction/bsshader/BSLightingShaderMaterialLandscape_1527270.h; the shared NiPointer.h reads the incoming pointer first, the compared assignment reads its own first.
 // NiRefObject, NiRefObject::IncRefCount, NiRefObject::DecRefCount, NiRefObject::DeleteThis, NiRefObject::_refCount, NiPointer, NiPointer::_ptr: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiSourceTexture: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only its reference-counted base is declared
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141c1b240.cpp:29 holds the same helper as NiRefObject::IncRefCount (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1408b0000_6_o2.cpp:1102 holds the same helper as NiRefObject::DecRefCount (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140300000_4_o2.cpp:963 holds the same helper as NiPointer::~NiPointer (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140b1f0d0.cpp:45 holds the same helper as NiPointer::operator= (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1405e0000_e_f4.cpp:36 holds the same helper as NiPointer::operator= (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

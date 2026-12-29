@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6899a067a02143c2152c1218819c5011b0b4faf1f66f5ed28b7d69ac4f861be4.json",
+  "versions": [
+    {
+      "sha256": "6899a067a02143c2152c1218819c5011b0b4faf1f66f5ed28b7d69ac4f861be4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function58b080@@YA_NVOwner125ad10@@@Z",
+        "?FindContent5869a0@@YAPEAVMarketplaceContent@@AEBVOwner125ad10@@@Z",
+        "??1Owner125ad10@@QEAA@XZ"
+      ]
+    }
+  ]
+}

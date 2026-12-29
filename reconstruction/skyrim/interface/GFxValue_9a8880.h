@@ -16,6 +16,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include <type_traits>
 
 // A script value. Declared again because the merged bsscaleform/GFxValue.h can hold neither a text nor a truth value
 // and lacks the member and array calls of the object interface.
@@ -88,6 +89,15 @@ public:
         _type(kNumber)
     {
         _value.number = a_number;
+    }
+
+    // Starts as a number of another kind, kept as a floating-point one.
+    template <class T, class = std::enable_if_t<std::is_arithmetic_v<T>>>
+    explicit GFxValue(T a_number) :
+        _objectInterface(nullptr),
+        _type(kNumber)
+    {
+        _value.number = static_cast<double>(a_number);
     }
 
     // Gives back the reference that a managed value holds.

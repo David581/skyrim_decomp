@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "3be74662ad8f034c8bf355dc7b8ca324596495d30a1d5c01fb817826ad357eff",
+        "object_sha256": "98cb25e946dbe31e16e0b7f25f72d3bb8c0f08886bfdd01ce01de0d88b825ad4",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTSmartPointer.h",
@@ -44,7 +44,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "60f6de8299f00987675018e88a8a65185b673ef6",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -55,7 +55,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "d8d5059115f85266653964b43d80928b2a544d3b",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -68,10 +68,10 @@
     "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52432752382,
     "rva": "0x8b5230",
     "schema": 2,
-    "source_sha256": "564457a262722ea48b9391534de9d7e38c81c0b6b45ed4215af530253c487ec7",
+    "source_sha256": "2497418fc323c937331b4db1fa3179c9e7feda42838e8e636b35be1fc696c688",
     "status": "pass",
     "symbols": [
       "?Update@CombatBehaviorCastImmediateSpell_8b5230@@QEAAXXZ"
@@ -107,7 +107,7 @@
         "candidate": {
           "code_section_sha256": "039ff7e6acf285b40994d98349205e98ed2939c7a228a391782e76f1fb982f62",
           "code_sections": 1,
-          "object_sha256": "3be74662ad8f034c8bf355dc7b8ca324596495d30a1d5c01fb817826ad357eff"
+          "object_sha256": "98cb25e946dbe31e16e0b7f25f72d3bb8c0f08886bfdd01ce01de0d88b825ad4"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -171,7 +171,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/combat/CombatBehaviorCastImmediateSpell_8b5230.cpp",
-          "source_revision": "564457a262722ea48b9391534de9d7e38c81c0b6b45ed4215af530253c487ec7"
+          "source_revision": "2497418fc323c937331b4db1fa3179c9e7feda42838e8e636b35be1fc696c688"
         },
         "symbol_map_sha256": "6c73804f87eb6d81591b095a2e1c4ba9d51eaada2b85344d64da8ec84e1063e3",
         "target": {
@@ -184,7 +184,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/combat/CombatBehaviorCastImmediateSpell_8b5230.cpp",
-    "digest": "564457a262722ea48b9391534de9d7e38c81c0b6b45ed4215af530253c487ec7",
+    "digest": "2497418fc323c937331b4db1fa3179c9e7feda42838e8e636b35be1fc696c688",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTSmartPointer.h",

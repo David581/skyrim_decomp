@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3f3300",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the copy and the append of the list inline",
+        "the idle lookup as a helper and written out",
+        "the ID variables in several scopes"
+      ],
+      "still_differs": "control flow and calls line up; the saved memory contexts, the new object and the thread pointer have other places",
+      "suspected_cause": "the scopes of the two memory contexts",
+      "best_similarity": 72.08,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

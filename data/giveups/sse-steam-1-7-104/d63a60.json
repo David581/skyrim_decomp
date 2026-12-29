@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd63a60",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the event by value, by reference and as a local in each branch",
+        "the entry handed to a helper, and all steps written out",
+        "different forms in the two branches",
+        "the condition in a local",
+        "the other exception recipe"
+      ],
+      "still_differs": "the target has the whole queue step twice, each with its own event object; the draft joins them after choosing the priority. The rest lines up.",
+      "suspected_cause": "something makes the two event objects distinct for the compiler, such as two different inlined functions",
+      "best_similarity": 34.46,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

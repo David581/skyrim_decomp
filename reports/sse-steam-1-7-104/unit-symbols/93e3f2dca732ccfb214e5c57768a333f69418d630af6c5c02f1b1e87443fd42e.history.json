@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/93e3f2dca732ccfb214e5c57768a333f69418d630af6c5c02f1b1e87443fd42e.json",
+  "versions": [
+    {
+      "sha256": "93e3f2dca732ccfb214e5c57768a333f69418d630af6c5c02f1b1e87443fd42e",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?Function940f50@@YA_NPEBURecord940f50@@@Z"
+      ]
+    }
+  ]
+}

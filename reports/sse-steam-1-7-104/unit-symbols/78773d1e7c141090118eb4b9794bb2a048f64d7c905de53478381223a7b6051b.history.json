@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/78773d1e7c141090118eb4b9794bb2a048f64d7c905de53478381223a7b6051b.json",
+  "versions": [
+    {
+      "sha256": "78773d1e7c141090118eb4b9794bb2a048f64d7c905de53478381223a7b6051b",
+      "base": null,
+      "added": [
+        "?sub_140B840C0@hkDataObjectDict_c60160@@QEAAXPEBXPEAVhkDataValue_c60160@@@Z",
+        "?FindMember@hkDataObjectDict@@QEAAXPEAUFindResult@1@PEBXI@Z"
+      ]
+    }
+  ]
+}

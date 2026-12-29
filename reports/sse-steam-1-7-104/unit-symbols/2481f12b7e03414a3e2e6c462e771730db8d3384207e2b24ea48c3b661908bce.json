@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Functionff3d10@@YAXPEAUNode_ff3d10@@@Z": {
+      "rva": 16727312,
+      "size": 344
+    },
+    "?g_key_ff3d10@@3_KA": {
+      "rva": 53666784,
+      "size": null
+    },
+    "?FindExtraData_eeae90@Node_ff3d10@@QEAAPEAUExtraMap_ff3d10@@PEB_K@Z": {
+      "rva": 15642256,
+      "size": null
+    },
+    "?Destroy_f00b30@Entry_ff3d10@@QEAAXPEA_K@Z": {
+      "rva": 15731504,
+      "size": null
+    },
+    "?ReleaseKey_eb1100@Entry_ff3d10@@QEAAXXZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "?Populate_ff3ea0@Node_ff3d10@@QEAAXPEAPEAUMap_ff3d10@@@Z": {
+      "rva": 16727712,
+      "size": null
+    },
+    "?g_memInit_ff3d10@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memMgr_ff3d10@@3UMemoryManager_ff3d10@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?Init_cde810@MemoryManager_ff3d10@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Alloc_cde250@MemoryManager_ff3d10@@QEAAPEAX_KI_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0ExtraDataBase_ff3d10@@QEAA@PEB_K@Z": {
+      "rva": 15702688,
+      "size": null
+    },
+    "??_7ExtraMap_ff3d10@@6B@": {
+      "rva": 27721720,
+      "size": null
+    },
+    "?g_sentinel_ff3d10@@3IA": {
+      "rva": 34402444,
+      "size": null
+    },
+    "?AddExtraData_eeac90@Node_ff3d10@@QEAAXPEB_KPEAUExtraDataBase_ff3d10@@@Z": {
+      "rva": 15641744,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1ExtraDataBase_ff3d10@@UEAA@XZ": {
+      "rva": 15702784,
+      "size": null
+    },
+    "??1Map_ff3d10@@QEAA@XZ": {
+      "rva": 15730704,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionff3d10@@YAXPEAUNode_ff3d10@@@Z",
+        "rva": "0xff3d10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_key_ff3d10@@3_KA",
+        "rva": "0x332e3e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindExtraData_eeae90@Node_ff3d10@@QEAAPEAUExtraMap_ff3d10@@PEB_K@Z",
+        "rva": "0xeeae90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Destroy_f00b30@Entry_ff3d10@@QEAAXPEA_K@Z",
+        "rva": "0xf00b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseKey_eb1100@Entry_ff3d10@@QEAAXXZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Populate_ff3ea0@Node_ff3d10@@QEAAXPEAPEAUMap_ff3d10@@@Z",
+        "rva": "0xff3ea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memInit_ff3d10@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memMgr_ff3d10@@3UMemoryManager_ff3d10@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init_cde810@MemoryManager_ff3d10@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Alloc_cde250@MemoryManager_ff3d10@@QEAAPEAX_KI_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ExtraDataBase_ff3d10@@QEAA@PEB_K@Z",
+        "rva": "0xef9aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ExtraMap_ff3d10@@6B@",
+        "rva": "0x1a6fff8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_sentinel_ff3d10@@3IA",
+        "rva": "0x20cf08c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddExtraData_eeac90@Node_ff3d10@@QEAAXPEB_KPEAUExtraDataBase_ff3d10@@@Z",
+        "rva": "0xeeac90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ExtraDataBase_ff3d10@@UEAA@XZ",
+        "rva": "0xef9b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Map_ff3d10@@QEAA@XZ",
+        "rva": "0xf00810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?GetText399b70@BGSQuestInstanceText@@QEBAXPEAVTESQuest@@PEAVBSString@@@Z": {
+      "rva": 3775344,
+      "size": 191
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?Function3d8d30@TESQuest@@QEAAXPEAVBSString@@GE@Z": {
+      "rva": 4033840,
+      "size": null
+    },
+    "?Function3d8b10@TESQuest@@QEBAPEBVBGSQuestInstanceText@@I@Z": {
+      "rva": 4033296,
+      "size": null
+    },
+    "?Function399d40@@YAXPEAVBSString@@AEAUTextContext399b70@@@Z": {
+      "rva": 3775808,
+      "size": null
+    },
+    "??1BSString@@QEAA@XZ": {
+      "rva": 1103520,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1TextContext399b70@@QEAA@XZ": {
+      "rva": 3777984,
+      "size": null
+    },
+    "?UpdateValueForAlias@BGSQuestInstanceText@@QEAAXPEBVBGSBaseAlias@@PEBVTESQuest@@@Z": {
+      "rva": 3775184,
+      "size": 123
+    },
+    "?GetFullNameFormIDForAlias@BGSQuestInstanceText@@SAIPEBVBGSBaseAlias@@PEBVTESQuest@@@Z": {
+      "rva": 3774464,
+      "size": null
+    },
+    "?AddAlias@BGSQuestInstanceText@@QEAAXPEBVBGSBaseAlias@@PEBVTESQuest@@@Z": {
+      "rva": 3774080,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetText399b70@BGSQuestInstanceText@@QEBAXPEAVTESQuest@@PEAVBSString@@@Z",
+        "rva": "0x399b70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3d8d30@TESQuest@@QEAAXPEAVBSString@@GE@Z",
+        "rva": "0x3d8d30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function3d8b10@TESQuest@@QEBAPEBVBGSQuestInstanceText@@I@Z",
+        "rva": "0x3d8b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function399d40@@YAXPEAVBSString@@AEAUTextContext399b70@@@Z",
+        "rva": "0x399d40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSString@@QEAA@XZ",
+        "rva": "0x10d6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TextContext399b70@@QEAA@XZ",
+        "rva": "0x39a5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateValueForAlias@BGSQuestInstanceText@@QEAAXPEBVBGSBaseAlias@@PEBVTESQuest@@@Z",
+        "rva": "0x399ad0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFullNameFormIDForAlias@BGSQuestInstanceText@@SAIPEBVBGSBaseAlias@@PEBVTESQuest@@@Z",
+        "rva": "0x399800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddAlias@BGSQuestInstanceText@@QEAAXPEBVBGSBaseAlias@@PEBVTESQuest@@@Z",
+        "rva": "0x399680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

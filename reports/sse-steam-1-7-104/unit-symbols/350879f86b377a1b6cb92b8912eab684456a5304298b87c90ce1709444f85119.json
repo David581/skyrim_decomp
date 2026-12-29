@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?OnConfirm@SleepWaitMenu_9752a0@@SAXAEBUArgs_9752a0@@@Z": {
+      "rva": 9917088,
+      "size": 188
+    },
+    "?g_strings_21a05c8@@3PEAUStrings_9752a0@@EA": {
+      "rva": 35259848,
+      "size": null
+    },
+    "?g_messageQueue_21a05c0@@3PEAUMessageQueue_21a05c0@@EA": {
+      "rva": 35259840,
+      "size": null
+    },
+    "?HasMessage_116e0d0@MessageQueue_21a05c0@@QEAA_NPEBUString_9752a0@@I@Z": {
+      "rva": 18276560,
+      "size": null
+    },
+    "?PlaySound@@YAXPEBD@Z": {
+      "rva": 10035360,
+      "size": null
+    },
+    "?g_fadeDuration_20bb900@@3MA": {
+      "rva": 34322688,
+      "size": null
+    },
+    "?SendFade_98dd00@@YAX_N0M0M@Z": {
+      "rva": 10018048,
+      "size": null
+    },
+    "?g_player_3230778@@3PEAUPlayer_3230778@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?StartSleeping_741370@Player_3230778@@QEAAXH@Z": {
+      "rva": 7607152,
+      "size": null
+    },
+    "?StartWaiting@Player_3230778@@QEAAXH@Z": {
+      "rva": 7607488,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?OnConfirm@SleepWaitMenu_9752a0@@SAXAEBUArgs_9752a0@@@Z",
+        "rva": "0x9752a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_strings_21a05c8@@3PEAUStrings_9752a0@@EA",
+        "rva": "0x21a05c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_messageQueue_21a05c0@@3PEAUMessageQueue_21a05c0@@EA",
+        "rva": "0x21a05c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasMessage_116e0d0@MessageQueue_21a05c0@@QEAA_NPEBUString_9752a0@@I@Z",
+        "rva": "0x116e0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlaySound@@YAXPEBD@Z",
+        "rva": "0x9920a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fadeDuration_20bb900@@3MA",
+        "rva": "0x20bb900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendFade_98dd00@@YAX_N0M0M@Z",
+        "rva": "0x98dd00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player_3230778@@3PEAUPlayer_3230778@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StartSleeping_741370@Player_3230778@@QEAAXH@Z",
+        "rva": "0x741370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StartWaiting@Player_3230778@@QEAAXH@Z",
+        "rva": "0x7414c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

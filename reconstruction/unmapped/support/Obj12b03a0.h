@@ -1,12 +1,15 @@
-// Source exposure: binary-analysis (the matched 0x1284590 was reconstructed from the pinned image listing; for this instance only automated local comparisons with the pinned build, no listing read).
-// Code origin: generated from the matched 0x1284590 (unmapped/support/Obj1284590): a tool copied its source with placeholder names and set payload size, flag offset and object size from operand differences it found in an automated local shape comparison with the pinned build.
+// Source exposure: mixed (pinned image, type names and declarations from the included headers).
+// Code origin: generated from this project's Obj1284590, revised using the payload move identified in AcceptHandler_12af8a0.h.
 // SPDX-License-Identifier: CC0-1.0
-// Obj12b03a0, Base12b03a0, Callable12b03a0, Holder12b03a0, Inner12b03a0, Payload12b03a0, Function12b03a0, MoveInto, Reset, Slot00, Slot01, Slot02, data, release, Release, holder, buffer, callable, payload, flag, unk00, a_other, Release12b03a0: GUESS(low) STANDIN; original owner is unknown
+// Obj12b03a0, Base12b03a0, Callable12b03a0, Holder12b03a0, Inner12b03a0, Payload12b03a0, Function12b03a0, MoveInto, Reset, Slot00, Slot01, Slot02, data, release, Release, holder, buffer, callable, payload, flag, a_other, a_data, a_release, a_buffer, a_size, memory, Release12b03a0: GUESS(low) STANDIN; original owner is unknown
+// bnet::AcceptDocumentsCallback: declared and labelled in Callback_12ad380.h
+// g_allocator3356368, acquire: declared and labelled in Allocator3356368.h
 #pragma once
 #include <cstddef>
 #include <cstdint>
 #include <utility>
 #include "Allocator3356368.h"
+#include "Callback_12ad380.h"
 
 // A pointer and the function that releases it; destroying it releases.
 class Holder12b03a0
@@ -34,12 +37,10 @@ public:
 
     ~Holder12b03a0() { Reset(); }
 
-    // noexcept: in the matched 0x1284590 it is declared as on the matched holder
-    // assignment 0x1282540 (unmapped/support/Obj1282540.h); not separately established for this instance.
+    // noexcept: holder assignment at 0x12acb10 runs within the callable move terminate state.
     Holder12b03a0& operator=(Holder12b03a0&& a_other) noexcept;  // declared only; a callee
 
-    // noexcept: in the matched 0x1284590 the target's exception data has a terminate state covering the
-    // release call; not separately established for this instance.
+    // noexcept: a nested terminate state covers the release call.
     // Reset leaves `release` set: if it is set, destroying the holder afterwards calls it once more,
     // with nullptr.
     void Reset() noexcept
@@ -68,12 +69,10 @@ public:
 class Callable12b03a0
 {
 public:
-    // noexcept: in the matched 0x1284590 the target's exception data has no unwind state for the holder
-    // while this runs; not separately established for this instance.
+    // noexcept: only terminate states cover the move, with no separate holder cleanup.
     Callable12b03a0(Callable12b03a0&& a_other) noexcept { *this = std::move(a_other); }
 
-    // noexcept: in the matched 0x1284590 the target's exception data has a terminate state covering the
-    // virtual move and the holder assignment; not separately established for this instance.
+    // noexcept: a terminate state covers the virtual move and holder assignment.
     Callable12b03a0& operator=(Callable12b03a0&& a_other) noexcept
     {
         if (this != &a_other) {
@@ -96,13 +95,12 @@ public:
 };
 static_assert(sizeof(Callable12b03a0) == 0x70, "Callable12b03a0 size");
 
-class Payload12b03a0
+// The parameter move at 0x12ab7b0 and the position of the flag identify this layout.
+class Payload12b03a0 : public bnet::AcceptDocumentsCallback::Params
 {
 public:
-    // noexcept: in the matched 0x1284590 the target's exception data has no unwind state for the moved
-    // callable while this runs; not separately established for this instance.
-    Payload12b03a0(Payload12b03a0&& a_other) noexcept;  // declared only; a callee
-    std::uint8_t unk00[7584];
+    // noexcept: the terminate states leave no cleanup of the moved callable on this path.
+    Payload12b03a0(Payload12b03a0&& a_other) noexcept;  // callee at 0x12ab7b0
 };
 static_assert(sizeof(Payload12b03a0) == 7584, "payload size");
 

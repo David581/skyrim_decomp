@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b44974f62b6516efed1d302c517e790f5f19311044997acdf676331df629a3ef.json",
+  "versions": [
+    {
+      "sha256": "b44974f62b6516efed1d302c517e790f5f19311044997acdf676331df629a3ef",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?CreateObject@GFxMovieRoot@@UEAAXPEAVGFxValue@@PEBDPEBV2@I@Z",
+        "__security_cookie",
+        "?GFxValueToASValue@GFxMovieRoot@@QEAAXAEBVGFxValue@@PEAVGASValue@@@Z",
+        "?EnterPage@?$PagedStackcf69d0@VGASValue@@@@QEAAXXZ",
+        "?AssignFrom_d0b700@GASValue@@QEAAXAEBV1@@Z",
+        "??1GASValue@@QEAA@XZ",
+        "strchr",
+        "memcpy",
+        "?CreateNode_d09c80@GASStringManager@@QEAAPEAUGASStringNode@@PEBD@Z",
+        "?ToObject_d0e3b0@GASValue@@QEBAPEAVGASObject@@PEAVGASEnvironment@@@Z",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "?ReleaseNode@GASStringNode@@QEAAXXZ",
+        "?NewObject_d2c5e0@GASEnvironment@@QEAAPEAVGASObject@@PEAV2@AEBVASConstString@@HH@Z",
+        "?CleanManaged@GFxValue@@QEAAXXZ",
+        "??0GASValue@@QEAA@PEAVGASObject@@@Z",
+        "?ASValueToGFxValue@GFxMovieRoot@@QEBAXPEAVGASEnvironment@@AEBVGASValue@@PEAVGFxValue@@@Z",
+        "?LeavePage@?$PagedStackcf69d0@VGASValue@@@@QEAAXXZ",
+        "__security_check_cookie",
+        "__report_rangecheckfailure"
+      ]
+    }
+  ]
+}

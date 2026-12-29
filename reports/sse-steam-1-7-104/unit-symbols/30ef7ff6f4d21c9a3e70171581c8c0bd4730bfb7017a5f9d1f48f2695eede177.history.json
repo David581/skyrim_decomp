@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/30ef7ff6f4d21c9a3e70171581c8c0bd4730bfb7017a5f9d1f48f2695eede177.json",
+  "versions": [
+    {
+      "sha256": "30ef7ff6f4d21c9a3e70171581c8c0bd4730bfb7017a5f9d1f48f2695eede177",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?AddMultiBoundRef@TESWorldSpace@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?g_multiBoundBase31df240@@3PEAVTESBoundObject@@EA",
+        "?g_multiBoundBase31df250@@3PEAVTESBoundObject@@EA",
+        "?GetHandle@TESObjectREFR@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?Function301a50@TESObjectREFR@@QEAAPEAUNiPoint3@@XZ",
+        "??_7?$NiTMapBase@V?$NiTPointerAllocator@_K@@IPEAV?$BSSimpleList@PEAVTESObjectREFR@@@@@@6B@",
+        "??_7?$NiTPointerMap@IPEAV?$BSSimpleList@PEAVTESObjectREFR@@@@@@6B@",
+        "?MultiBoundIntersectsCell@MultiBoundMarkerData@@SA_NV?$BSPointerHandle@VTESObjectREFR@@@@HH@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?NiMalloc@@YAPEAX_K@Z",
+        "memset",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

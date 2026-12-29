@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1912a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the column times the number and the number times the column",
+        "products by component",
+        "helpers for the columns",
+        "both float recipes"
+      ],
+      "still_differs": "18 bytes longer; the half extent is in other registers and the copy of the centre lies elsewhere",
+      "suspected_cause": "the form of the matrix columns",
+      "best_similarity": 48.4,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

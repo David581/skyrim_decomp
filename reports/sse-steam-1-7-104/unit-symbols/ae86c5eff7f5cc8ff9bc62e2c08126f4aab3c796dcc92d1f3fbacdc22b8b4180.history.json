@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ae86c5eff7f5cc8ff9bc62e2c08126f4aab3c796dcc92d1f3fbacdc22b8b4180.json",
+  "versions": [
+    {
+      "sha256": "ae86c5eff7f5cc8ff9bc62e2c08126f4aab3c796dcc92d1f3fbacdc22b8b4180",
+      "base": null,
+      "added": [
+        "?UpdateAddonNodeSounds@TESObjectREFR@@QEAAX_N@Z",
+        "?tlsOverrideRef_tls_0x5f8@@3PEBVTESObjectREFR@@EB",
+        "?tlsOverrideNode_tls_0x5f0@@3PEAVNiAVObject@@EA",
+        "?UpdateAddonNodeSoundsRecursive@TESObjectREFR@@QEAAXPEAVNiAVObject@@_N@Z"
+      ]
+    }
+  ]
+}

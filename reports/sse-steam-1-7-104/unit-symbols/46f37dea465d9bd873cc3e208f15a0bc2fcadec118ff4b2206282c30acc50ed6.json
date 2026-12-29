@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?CheckPreconditions@BGSQueuedObjectUpgrade@@QEAA_NXZ": {
+      "rva": 5359104,
+      "size": 69
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?CheckPreconditions@BGSQueuedObjectUpgrade@@QEAA_NXZ",
+        "rva": "0x51c600",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

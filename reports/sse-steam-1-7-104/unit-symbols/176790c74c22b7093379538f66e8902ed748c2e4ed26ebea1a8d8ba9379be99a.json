@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25089728,
+      "size": null
+    },
+    "?UpdateWorldData@NiParticleMeshes_f15d80@@UEAAXPEAVNiUpdateData@@@Z": {
+      "rva": 15818112,
+      "size": 154
+    },
+    "?UpdateWorldData@NiAVObject@@UEAAXPEAVNiUpdateData@@@Z": {
+      "rva": 15646528,
+      "size": null
+    },
+    "?UpdateMeshes@MeshesData_f15d80@@QEAAXXZ": {
+      "rva": 15816736,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17ed6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateWorldData@NiParticleMeshes_f15d80@@UEAAXPEAVNiUpdateData@@@Z",
+        "rva": "0xf15d80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateWorldData@NiAVObject@@UEAAXPEAVNiUpdateData@@@Z",
+        "rva": "0xeebf40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateMeshes@MeshesData_f15d80@@QEAAXXZ",
+        "rva": "0xf15820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

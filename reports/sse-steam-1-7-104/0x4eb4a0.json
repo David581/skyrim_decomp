@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "4a0f8058f2d42c6b4e65d0eea3ad35f31cb6bd0a9ff3c5c7c352b999d49bb141",
+        "object_sha256": "1062009ee4bd4c1dfa9b795722083d1f038d1cbb87e110f93f21c71d0e84c817",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSFixedString.h",
@@ -46,7 +46,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a8616cea1aaadcabd8ed200690711c4963fce238",
+    "base_sha": "928e6f525ccf96122a148fdf25bb8c79c5da3979",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -57,7 +57,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "3d068453f09dd56dd3f8bb45a133108313ab7497",
+    "head_sha": "b5ba20d0250c5d5975a07dec2235bdc1e04cdc97",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -70,10 +70,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52318014156,
+    "run_id": 52394969033,
     "rva": "0x4eb4a0",
     "schema": 2,
-    "source_sha256": "a341a06b236fc8f581602f429ecdac32581ffc62ae53177293e2f7a521d468f4",
+    "source_sha256": "fee0589b3593acff9c23df6f23de664664de28421efae83a65cc24946ebcde3f",
     "status": "pass",
     "symbols": [
       "??$GetPathToNode@VBSTArrayHeapAllocator@@@?$AStarSearch@UBSFastNavmeshTriLocation@@PEAX$02@@QEAAXPEBV?$AStarNode@UBSFastNavmeshTriLocation@@PEAX@@AEAV?$BSTArray@UBSFastNavmeshTriLocation@@VBSTArrayHeapAllocator@@@@AEAV?$BSTArray@PEAXVBSTArrayHeapAllocator@@@@@Z"
@@ -89,15 +89,15 @@
     "unit": "reconstruction/skyrim_shared/pathfinding/AStarSearch_4eb4a0.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
-  "drafter_model": "claude-opus-5-6",
+  "drafter_model": "claude-sonnet-5-6",
   "function_id": "sse-steam-1-7-104-0x4eb4a0",
   "match_record_schema": 2,
   "matchers": [
     {
-      "handle": "david581"
+      "handle": "schmuck176"
     },
     {
-      "handle": "schmuck176"
+      "handle": "david581"
     },
     {
       "handle": "bencorbin91"
@@ -123,7 +123,7 @@
         "candidate": {
           "code_section_sha256": "6588802efa359d09c30da228a58f80154b15a1fa77294bff5ab318ffd2936910",
           "code_sections": 5,
-          "object_sha256": "4a0f8058f2d42c6b4e65d0eea3ad35f31cb6bd0a9ff3c5c7c352b999d49bb141"
+          "object_sha256": "1062009ee4bd4c1dfa9b795722083d1f038d1cbb87e110f93f21c71d0e84c817"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -212,7 +212,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/pathfinding/AStarSearch_4eb4a0.cpp",
-          "source_revision": "a341a06b236fc8f581602f429ecdac32581ffc62ae53177293e2f7a521d468f4"
+          "source_revision": "fee0589b3593acff9c23df6f23de664664de28421efae83a65cc24946ebcde3f"
         },
         "symbol_map_sha256": "b242f9ec0a420569e5713815549b928c11de1484ee0c726a95e804e4aa8821f6",
         "target": {
@@ -225,7 +225,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/pathfinding/AStarSearch_4eb4a0.cpp",
-    "digest": "a341a06b236fc8f581602f429ecdac32581ffc62ae53177293e2f7a521d468f4",
+    "digest": "fee0589b3593acff9c23df6f23de664664de28421efae83a65cc24946ebcde3f",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSFixedString.h",
@@ -241,7 +241,7 @@
       "reconstruction/unmapped/support/Modifiers_6e2a10.h"
     ]
   },
-  "submitter": "david581",
+  "submitter": "schmuck176",
   "symbol_map": {
     "path": "reports/sse-steam-1-7-104/unit-symbols/b242f9ec0a420569e5713815549b928c11de1484ee0c726a95e804e4aa8821f6.json",
     "sha256": "b242f9ec0a420569e5713815549b928c11de1484ee0c726a95e804e4aa8821f6"

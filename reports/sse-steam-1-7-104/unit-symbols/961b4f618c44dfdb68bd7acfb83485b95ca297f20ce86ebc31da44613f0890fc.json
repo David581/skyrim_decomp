@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@42c80000": {
+      "rva": 28688148,
+      "size": null
+    },
+    "__real@3c23d70a": {
+      "rva": 28687824,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?DetectionFormula_41d230@@YAHPEAVActor@@0MHMHH_NHHHH1@Z": {
+      "rva": 4313648,
+      "size": 427
+    },
+    "?g_fSneakBaseValue_209eb58@@3MA": {
+      "rva": 34204504,
+      "size": null
+    },
+    "?g_player31df300@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?g_fPlayerDetectionSneakMult_20a1180@@3MA": {
+      "rva": 34214272,
+      "size": null
+    },
+    "?g_fPlayerDetectionSneakBase_20a1168@@3MA": {
+      "rva": 34214248,
+      "size": null
+    },
+    "?HandleEntryPoint_38cff0@@YAXIPEAVActor@@0PEAM@Z": {
+      "rva": 3723248,
+      "size": null
+    },
+    "?g_iSoundLevelVeryLoud_209ef30@@3HA": {
+      "rva": 34205488,
+      "size": null
+    },
+    "?g_fDetectEventSneakDistanceVeryLoud_209efc0@@3MA": {
+      "rva": 34205632,
+      "size": null
+    },
+    "?g_fSneakMaxDistance_209eb70@@3MA": {
+      "rva": 34204528,
+      "size": null
+    },
+    "?g_fSneakExteriorDistanceMult_209ed98@@3MA": {
+      "rva": 34205080,
+      "size": null
+    },
+    "?g_fSneakDistanceAttenuationExponent_209edc8@@3MA": {
+      "rva": 34205128,
+      "size": null
+    },
+    "powf": {
+      "rva": 22714570,
+      "size": null
+    },
+    "?g_fSneakSoundLosMult_209ebd0@@3MA": {
+      "rva": 34204624,
+      "size": null
+    },
+    "?g_fSneakActionMult_209eca8@@3MA": {
+      "rva": 34204840,
+      "size": null
+    },
+    "?g_fSneakSoundsMult_209ec30@@3MA": {
+      "rva": 34204720,
+      "size": null
+    },
+    "?g_fSneakLightExteriorMult_209ec18@@3MA": {
+      "rva": 34204696,
+      "size": null
+    },
+    "?g_fSneakLightMult_209ec00@@3MA": {
+      "rva": 34204672,
+      "size": null
+    },
+    "?g_fDetectionSneakLightMod_209ecc0@@3MA": {
+      "rva": 34204864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@42c80000",
+        "rva": "0x1b5bf14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3c23d70a",
+        "rva": "0x1b5bdd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DetectionFormula_41d230@@YAHPEAVActor@@0MHMHH_NHHHH1@Z",
+        "rva": "0x41d230",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakBaseValue_209eb58@@3MA",
+        "rva": "0x209eb58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player31df300@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fPlayerDetectionSneakMult_20a1180@@3MA",
+        "rva": "0x20a1180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fPlayerDetectionSneakBase_20a1168@@3MA",
+        "rva": "0x20a1168",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HandleEntryPoint_38cff0@@YAXIPEAVActor@@0PEAM@Z",
+        "rva": "0x38cff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_iSoundLevelVeryLoud_209ef30@@3HA",
+        "rva": "0x209ef30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fDetectEventSneakDistanceVeryLoud_209efc0@@3MA",
+        "rva": "0x209efc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakMaxDistance_209eb70@@3MA",
+        "rva": "0x209eb70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakExteriorDistanceMult_209ed98@@3MA",
+        "rva": "0x209ed98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakDistanceAttenuationExponent_209edc8@@3MA",
+        "rva": "0x209edc8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "powf",
+        "rva": "0x15a98ca",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakSoundLosMult_209ebd0@@3MA",
+        "rva": "0x209ebd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakActionMult_209eca8@@3MA",
+        "rva": "0x209eca8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakSoundsMult_209ec30@@3MA",
+        "rva": "0x209ec30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakLightExteriorMult_209ec18@@3MA",
+        "rva": "0x209ec18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fSneakLightMult_209ec00@@3MA",
+        "rva": "0x209ec00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fDetectionSneakLightMod_209ecc0@@3MA",
+        "rva": "0x209ecc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

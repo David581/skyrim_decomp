@@ -55,6 +55,7 @@
 // ProcessLists::StopCombatAndAlarmOnActor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) CRASHLOGGER_PDB(59818@2026.10.24)
 // ProcessLists::MoveFollowersOnToPlayer, ProcessLists::GetAlarmRunningOnPlayer, ProcessLists::GetActorRefInHigh, ProcessLists::UpdateFollowerTempList, ProcessLists::GetActorTargetinganObject, ProcessLists::IsActorTargetingREFinPackage, ProcessLists::NullOutActorsPackage, ProcessLists::ChangeProcessLevel, ProcessLists::AddActorToTempChangeList, ProcessLists::SaveTempEffects, ProcessLists::LoadGame, ProcessLists::Revert, ProcessLists::AddActorToInitPackageLocationsQueue, ProcessLists::LowMovementMessages, ProcessLists::CalculateAliveActorList, ProcessLists::StopCombatandAlarmonPlayerTeammates, ProcessLists::FindOwnerSellsObject, ProcessLists::SpawnReferenceMuzzleFlash, ProcessLists::UpdateReferenceMuzzleFlashes, ProcessLists::RemoveReferenceMuzzleFlash, ProcessLists::AlertActorsToDoorOpen: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // ProcessLists::Function77cd80, ProcessLists::Function77df10, ProcessLists::Function781460, ProcessLists::Function785670, ProcessLists::Function7b8550, ProcessLists::Function781620, ProcessLists::Function782b50, ProcessLists::Function782fa0: GUESS(low); named by address or slot, purpose unknown
+// ProcessLists::ForgetReference: GUESS(low); from what the function does
 // ProcessLists::RemoveReference: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // ProcessLists::AddTempEffect, ProcessLists::PopStackableEffects, ProcessLists::IsInInitAnimPositionQueue, ProcessLists::EndStackableEffect, ProcessLists::PushStackableEffects: GUESS(low)
 // ProcessLists::UpdateLowActorBatch, ProcessLists::UpdateNonHighActors, ProcessLists::UpdateHighActors: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -548,6 +549,7 @@ class ProcessLists
 {
 public:
     void        MoveFollowersOnToPlayer();       // compared: 0x781b40
+    void        ForgetReference(TESObjectREFR* a_ref);  // compared: 0x780240
     bool        GetAlarmRunningOnPlayer();       // compared: 0x7811d0
     ActorHandle GetActorRefInHigh(TESNPC* a_npc);  // compared: 0x77fb90
     void        UpdateFollowerTempList();        // compared: 0x77b2a0

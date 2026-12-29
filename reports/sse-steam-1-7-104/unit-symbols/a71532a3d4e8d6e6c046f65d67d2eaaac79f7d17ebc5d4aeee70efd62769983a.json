@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function11d1740@MovementAgentPathFollowerStandard@@QEBA_NAEBVBSPathingLocation@@@Z": {
+      "rva": 18683712,
+      "size": 336
+    },
+    "??0BSPathingLocation@@QEAA@XZ": {
+      "rva": 18572736,
+      "size": null
+    },
+    "?GetSpace@BSPathingLocation@@QEBAAEBUPathingSpacePointer@@XZ": {
+      "rva": 18575472,
+      "size": null
+    },
+    "?CanMoveTowards120eb90@@YA_NAEBVBSPathingLocation@@0MMAEBUMaxSpeeds@Movement@@@Z": {
+      "rva": 18934672,
+      "size": null
+    },
+    "??1BSPathingLocation@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11d1740@MovementAgentPathFollowerStandard@@QEBA_NAEBVBSPathingLocation@@@Z",
+        "rva": "0x11d1740",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b65c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSpace@BSPathingLocation@@QEBAAEBUPathingSpacePointer@@XZ",
+        "rva": "0x11b7070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CanMoveTowards120eb90@@YA_NAEBVBSPathingLocation@@0MMAEBUMaxSpeeds@Movement@@@Z",
+        "rva": "0x120eb90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

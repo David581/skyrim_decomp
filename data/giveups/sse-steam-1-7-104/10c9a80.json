@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10c9a80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "shuffles, unions, scalar helpers, both compilers"
+      ],
+      "still_differs": "register of the scale",
+      "suspected_cause": "guess: another vector accessor",
+      "best_similarity": 0.73,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

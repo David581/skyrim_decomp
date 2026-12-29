@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46f37dea465d9bd873cc3e208f15a0bc2fcadec118ff4b2206282c30acc50ed6.json",
+  "versions": [
+    {
+      "sha256": "46f37dea465d9bd873cc3e208f15a0bc2fcadec118ff4b2206282c30acc50ed6",
+      "base": null,
+      "added": [
+        "?CheckPreconditions@BGSQueuedObjectUpgrade@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

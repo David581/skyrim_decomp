@@ -1,0 +1,228 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "0cc4d3fb358a8f7a5771345774c0ea1806dd154a55b34caa2efb6fbfdb7ee30f",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bsscript/BSTHashMap_14b0e40.h",
+          "reconstruction/bsscript/CodeTasklet_14d16e0.h",
+          "reconstruction/bsscript/ErrorLogger_149a140.h",
+          "reconstruction/bsscript/ObjectTypeInfo_1492e00.h",
+          "reconstruction/bsscript/RawFuncCallQuery_14c8a10.cpp",
+          "reconstruction/bsscript/RawFuncCallQuery_14c8a10.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a5e33552384c90b61b93707e0b7ae8c29d87def1",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "958d2a3320161e1cd6119590e2eacee9aa75b556",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "e8b70202a8d9d2409dc5d88d96197020fe24859ba6f9e2677cdd2df9179cec10",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "08896fb7f4d1149fc3138e430ab4c2409a2faf5a9be15b090f4167f97b81fd70",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52412666231,
+    "rva": "0x14c8a10",
+    "schema": 2,
+    "source_sha256": "ddde9dbb98495e496a367a9c7d4b7a864aeafaf161b2a24979005c73db21d2b2",
+    "status": "pass",
+    "symbols": [
+      "??_GRawFuncCallQuery@Internal@BSScript@@UEAAPEAXI@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "e8b70202a8d9d2409dc5d88d96197020fe24859ba6f9e2677cdd2df9179cec10",
+      "normalized_sha256": "08896fb7f4d1149fc3138e430ab4c2409a2faf5a9be15b090f4167f97b81fd70",
+      "rva": 21793296,
+      "size": 155
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bsscript/RawFuncCallQuery_14c8a10.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x14c8a10",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "91f28472ea04206e7c77fcb3f40fa504c1d76f76432bb4cabf264eea65a2752e",
+          "code_sections": 1,
+          "object_sha256": "0cc4d3fb358a8f7a5771345774c0ea1806dd154a55b34caa2efb6fbfdb7ee30f"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 28,
+          "code_bytes_exact": 127,
+          "code_bytes_total": 155,
+          "eh": {
+            "bytes": 80,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 8,
+            "ref_fields": 8,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 1,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 7
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 21793296,
+          "size": 155,
+          "symbol": "??_GRawFuncCallQuery@Internal@BSScript@@UEAAPEAXI@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bsscript/RawFuncCallQuery_14c8a10.cpp",
+          "source_revision": "ddde9dbb98495e496a367a9c7d4b7a864aeafaf161b2a24979005c73db21d2b2"
+        },
+        "symbol_map_sha256": "a385f43f19f4e0561deccf9445dcadca393524cd0c608e5a098b65dd314f04c9",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x14c8a10"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bsscript/RawFuncCallQuery_14c8a10.cpp",
+    "digest": "ddde9dbb98495e496a367a9c7d4b7a864aeafaf161b2a24979005c73db21d2b2",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bsscript/BSTHashMap_14b0e40.h",
+      "reconstruction/bsscript/CodeTasklet_14d16e0.h",
+      "reconstruction/bsscript/ErrorLogger_149a140.h",
+      "reconstruction/bsscript/ObjectTypeInfo_1492e00.h",
+      "reconstruction/bsscript/RawFuncCallQuery_14c8a10.cpp",
+      "reconstruction/bsscript/RawFuncCallQuery_14c8a10.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/a385f43f19f4e0561deccf9445dcadca393524cd0c608e5a098b65dd314f04c9.json",
+    "sha256": "a385f43f19f4e0561deccf9445dcadca393524cd0c608e5a098b65dd314f04c9"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

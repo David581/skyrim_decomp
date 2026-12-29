@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2832dac79353c61f5dded574068530b3b9490374a0959ae170e70146efb1a12d.json",
+  "versions": [
+    {
+      "sha256": "2832dac79353c61f5dded574068530b3b9490374a0959ae170e70146efb1a12d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetTeleportHelper@@YAPEAVLatentPlayerMover@SkyrimScript@@XZ",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??GetTeleportHelper@@YAPEAVLatentPlayerMover@SkyrimScript@@XZ@4HA",
+        "?mover@?1??GetTeleportHelper@@YAPEAVLatentPlayerMover@SkyrimScript@@XZ@4V23@A",
+        "_Init_thread_header",
+        "?InitializeFrequency@Timer_a228a0@@SAXXZ",
+        "??__Fmover@?1??GetTeleportHelper@@YAPEAVLatentPlayerMover@SkyrimScript@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "??1?$BSTEventSink@UBGSActorCellEvent@@@@UEAA@XZ",
+        "??1?$BSTSmartPointer@VCountedVirtualMachine_a228a0@@@@QEAA@XZ",
+        "??_7LatentPlayerMover@SkyrimScript@@6B@",
+        "??_7?$BSTEventSink@UBGSActorCellEvent@@@@6B@"
+      ]
+    }
+  ]
+}

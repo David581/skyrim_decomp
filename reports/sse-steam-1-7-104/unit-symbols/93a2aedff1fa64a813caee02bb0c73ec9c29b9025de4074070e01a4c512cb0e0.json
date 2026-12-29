@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?appendToGeometry@hkgpMesh@@QEBAXAEAUhkGeometry@@_N@Z": {
+      "rva": 18104528,
+      "size": 458
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "?_reserve@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXHH@Z": {
+      "rva": 11155184,
+      "size": null
+    },
+    "?reserve@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXAEAVhkMemoryAllocator@@H@Z": {
+      "rva": 11169040,
+      "size": null
+    },
+    "?insert@?$hkMapBase@_K_KUPointerKeyOperations@@@@QEAAHAEAVhkMemoryAllocator@@_K1@Z": {
+      "rva": 11168352,
+      "size": null
+    },
+    "?getWithDefault@?$hkMapBase@_K_KUPointerKeyOperations@@@@QEBA_K_K0@Z": {
+      "rva": 11168096,
+      "size": null
+    },
+    "?clearAndDeallocate@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXAEAVhkMemoryAllocator@@@Z": {
+      "rva": 11167408,
+      "size": null
+    },
+    "?destroy@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXXZ": {
+      "rva": 11166992,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?appendToGeometry@hkgpMesh@@QEBAXAEAUhkGeometry@@_N@Z",
+        "rva": "0x11440d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_reserve@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXHH@Z",
+        "rva": "0xaa36f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?reserve@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXAEAVhkMemoryAllocator@@H@Z",
+        "rva": "0xaa6d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?insert@?$hkMapBase@_K_KUPointerKeyOperations@@@@QEAAHAEAVhkMemoryAllocator@@_K1@Z",
+        "rva": "0xaa6a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getWithDefault@?$hkMapBase@_K_KUPointerKeyOperations@@@@QEBA_K_K0@Z",
+        "rva": "0xaa6960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clearAndDeallocate@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXAEAVhkMemoryAllocator@@@Z",
+        "rva": "0xaa66b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?destroy@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXXZ",
+        "rva": "0xaa6510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

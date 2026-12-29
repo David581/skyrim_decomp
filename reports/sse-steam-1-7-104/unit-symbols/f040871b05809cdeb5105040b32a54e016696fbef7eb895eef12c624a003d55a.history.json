@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f040871b05809cdeb5105040b32a54e016696fbef7eb895eef12c624a003d55a.json",
+  "versions": [
+    {
+      "sha256": "f040871b05809cdeb5105040b32a54e016696fbef7eb895eef12c624a003d55a",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__CxxFrameHandler3",
+        "??0BSFile@@QEAA@PEBDW4OpenMode@NiFile@@_K_N@Z",
+        "??0NiFile@@QEAA@XZ",
+        "??_7BSFile@@6B@",
+        "?set_endian_swap@NiBinaryStream@@QEAAX_N@Z",
+        "?FileExists@BSFile@@QEAA_NXZ",
+        "?Open@BSFile@@QEAA_N_N0@Z",
+        "??1NiFile@@UEAA@XZ"
+      ]
+    }
+  ]
+}

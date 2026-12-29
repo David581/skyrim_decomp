@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfef790",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "lock guard with a local smart pointer and detach",
+        "assignment from the local and from its raw pointer"
+      ],
+      "still_differs": "the order of the old-value and new-pointer loads in the pointer assignment is swapped",
+      "suspected_cause": "the shared smart-pointer assignment loads the new pointer first where the target compares the old one first",
+      "best_similarity": 97.22,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

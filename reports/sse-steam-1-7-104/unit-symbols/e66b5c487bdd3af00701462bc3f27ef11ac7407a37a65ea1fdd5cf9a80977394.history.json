@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e66b5c487bdd3af00701462bc3f27ef11ac7407a37a65ea1fdd5cf9a80977394.json",
+  "versions": [
+    {
+      "sha256": "e66b5c487bdd3af00701462bc3f27ef11ac7407a37a65ea1fdd5cf9a80977394",
+      "base": null,
+      "added": [
+        "?IsRoomVisible@Main@@QEAA_NPEAVNiNode@@@Z",
+        "?g_multiBoundRoomRTTI@@3UNiRTTI@@B",
+        "?g_portalSharedNodeRTTI@@3UNiRTTI@@B",
+        "?g_shadowSceneNodes@@3PEAPEAVShadowSceneNode@@EA",
+        "?FindVisibility@BSPortalGraphEntry@@QEBAPEAVBSCompoundFrustum@@PEAVNiNode@@@Z"
+      ]
+    }
+  ]
+}

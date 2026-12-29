@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/643d209a80e45fa83f4e8e87d83464a9b7e9d722d14cdbf204d2b2ccad14eb03.json",
+  "versions": [
+    {
+      "sha256": "643d209a80e45fa83f4e8e87d83464a9b7e9d722d14cdbf204d2b2ccad14eb03",
+      "base": null,
+      "added": [
+        "?SetupTexture@BSLightingShader@@SAXIPEBUTextureSlot@@PEBUSamplerState@@@Z",
+        "?g_shadowState20cfc00@@3URendererShadowState@@A"
+      ]
+    }
+  ]
+}

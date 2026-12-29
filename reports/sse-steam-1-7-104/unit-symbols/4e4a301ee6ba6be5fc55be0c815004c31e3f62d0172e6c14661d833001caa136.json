@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0BSProceduralLightningController@@QEAA@XZ": {
+      "rva": 16763984,
+      "size": 292
+    },
+    "??0NiInterpController@@QEAA@XZ": {
+      "rva": 16120320,
+      "size": null
+    },
+    "??0BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13503664,
+      "size": null
+    },
+    "??0BSTArrayBase@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "??_7BSProceduralLightningController@@6B@": {
+      "rva": 27729456,
+      "size": null
+    },
+    "??0Instance@Lightning@BSProceduralGeometry@@QEAA@XZ": {
+      "rva": 16769024,
+      "size": null
+    },
+    "??1?$NiPointer@VNiInterpolator@@@@QEAA@XZ": {
+      "rva": 16101376,
+      "size": null
+    },
+    "??0?$NiPointer@VNiInterpolator@@@@QEAA@XZ": {
+      "rva": 16257296,
+      "size": null
+    },
+    "??_L@YAXPEAX_K1P6AX0@Z2@Z": {
+      "rva": 22708164,
+      "size": null
+    },
+    "??1NiInterpController@@UEAA@XZ": {
+      "rva": 16101760,
+      "size": null
+    },
+    "??1?$BSTEventSource@UBSProceduralGeomEvent@@@@QEAA@XZ": {
+      "rva": 16769344,
+      "size": null
+    },
+    "??1?$NiPointer@VBSDynamicTriShape@@@@QEAA@XZ": {
+      "rva": 16769536,
+      "size": null
+    },
+    "??1Instance@Lightning@BSProceduralGeometry@@QEAA@XZ": {
+      "rva": 16769664,
+      "size": null
+    },
+    "??1?$NiPointer@VNiShadeProperty@@@@QEAA@XZ": {
+      "rva": 16769584,
+      "size": null
+    },
+    "??1EventSinkArray@@QEAA@XZ": {
+      "rva": 16769216,
+      "size": null
+    },
+    "??1BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSProceduralLightningController@@QEAA@XZ",
+        "rva": "0xffcc50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiInterpController@@QEAA@XZ",
+        "rva": "0xf5fa00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSProceduralLightningController@@6B@",
+        "rva": "0x1a71e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Instance@Lightning@BSProceduralGeometry@@QEAA@XZ",
+        "rva": "0xffe000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VNiInterpolator@@@@QEAA@XZ",
+        "rva": "0xf5b000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$NiPointer@VNiInterpolator@@@@QEAA@XZ",
+        "rva": "0xf81110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "rva": "0x15a7fc4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiInterpController@@UEAA@XZ",
+        "rva": "0xf5b180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTEventSource@UBSProceduralGeomEvent@@@@QEAA@XZ",
+        "rva": "0xffe140",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VBSDynamicTriShape@@@@QEAA@XZ",
+        "rva": "0xffe200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Instance@Lightning@BSProceduralGeometry@@QEAA@XZ",
+        "rva": "0xffe280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VNiShadeProperty@@@@QEAA@XZ",
+        "rva": "0xffe230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1EventSinkArray@@QEAA@XZ",
+        "rva": "0xffe0c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

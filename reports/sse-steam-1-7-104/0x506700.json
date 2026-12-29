@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "3930d09e00e513c02873e1d79394437fff1c49876e850144006a9966e3f81b0b",
+        "object_sha256": "c9246acc78a05654f96ee5115f39f01af44ffa872af40dac853959a30ee04dbc",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/MemoryManager.h",
@@ -45,7 +45,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e9c68a04b50007d115bd0776bb276366790b21cc",
+    "base_sha": "d9d5eaf0501fd9354efefada09b697f5ddfb9d63",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -56,7 +56,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "7b7ca09b0ba6d989e0b17f5c264ea21e70818e8a",
+    "head_sha": "a4cee3424467abc690652ebd0a5180a4a9671cc7",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -69,10 +69,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52294132569,
+    "run_id": 52435951297,
     "rva": "0x506700",
     "schema": 2,
-    "source_sha256": "05453a678fdd8fcc7380d9589e669508e07a894c3a7ba075e89f17b4502828a1",
+    "source_sha256": "22e213d97fe78e048a5e564e466cda48b543d762e6dba80c1c9fee9a0190876d",
     "status": "pass",
     "symbols": [
       "?ForEach506700@Member110Visibility@@QEAAXAEAPEAUTestVisitor506700@@@Z"
@@ -108,7 +108,7 @@
         "candidate": {
           "code_section_sha256": "d0031a7b614932542cd0adf3154de2b0d78721aa7465f2fd4d196133c6019d21",
           "code_sections": 2,
-          "object_sha256": "3930d09e00e513c02873e1d79394437fff1c49876e850144006a9966e3f81b0b"
+          "object_sha256": "c9246acc78a05654f96ee5115f39f01af44ffa872af40dac853959a30ee04dbc"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -184,7 +184,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/Member110Visibility_506700.cpp",
-          "source_revision": "05453a678fdd8fcc7380d9589e669508e07a894c3a7ba075e89f17b4502828a1"
+          "source_revision": "22e213d97fe78e048a5e564e466cda48b543d762e6dba80c1c9fee9a0190876d"
         },
         "symbol_map_sha256": "25d0937e417e7fd318fac890c3be33e76fce93dd278c4c5870c9b1db235a7bb9",
         "target": {
@@ -197,7 +197,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/Member110Visibility_506700.cpp",
-    "digest": "05453a678fdd8fcc7380d9589e669508e07a894c3a7ba075e89f17b4502828a1",
+    "digest": "22e213d97fe78e048a5e564e466cda48b543d762e6dba80c1c9fee9a0190876d",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/MemoryManager.h",

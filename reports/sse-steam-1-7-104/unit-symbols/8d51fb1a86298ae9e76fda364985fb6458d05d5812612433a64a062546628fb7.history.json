@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8d51fb1a86298ae9e76fda364985fb6458d05d5812612433a64a062546628fb7.json",
+  "versions": [
+    {
+      "sha256": "8d51fb1a86298ae9e76fda364985fb6458d05d5812612433a64a062546628fb7",
+      "base": null,
+      "added": [
+        "?RestoreCameraState@UI3DSceneManager_98afe0@@QEAAXXZ",
+        "?SetViewFrustum_eefae0@NiCamera_98afe0@@QEAAXAEBUFrustum@@@Z",
+        "?g_origin331c458@@3UPoint3@@A",
+        "?UpdateObjectUpwards_ee0930@NiCamera_98afe0@@QEAAXAEAUUpdateData_98afe0@@@Z"
+      ]
+    }
+  ]
+}

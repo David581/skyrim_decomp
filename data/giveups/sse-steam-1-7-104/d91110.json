@@ -22,6 +22,23 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/d91110.cpp"
       }
+    },
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "Used an inline listener forwarding a value with a trivial or explicit copy",
+        "Passed a named snapshot by reference while keeping the known helper signatures"
+      ],
+      "still_differs": "The compiler removed the copy in these versions. The existing draft has a better score",
+      "suspected_cause": "The listener state lifetime and the operation consuming the copy are not established",
+      "best_similarity": 16.1,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

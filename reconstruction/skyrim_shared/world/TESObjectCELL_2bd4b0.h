@@ -23,6 +23,10 @@
 // MemoryManager, Instance, Allocate: from bscore/MemoryManager.h, labelled there
 // BGSSaveLoadGame, Function615af0, flags340: from skyrim_shared/saveload/BGSSaveLoadGame_617030.h, labelled there
 // NiPointer, NiRefObject: from gamebryo/nimain/NiPointer.h, labelled there
+// TESObjectCELL::FindParentMultiBoundNode, ::GetMultiBoundNode: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declared there in src/f4staging/f4blk_1403e0000_2_f2.cpp:205
+// TESObjectCELL::Function2cb160: GUESS(low); the name of the merged unmapped/support/Obj2cb160.h, which returns the map as an untyped pointer; Fallout 4 calls it GetMultiboundRefMap
+// NiTMap, BSPointerHandle, TESObjectREFR: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the type of LOADED_CELL_DATA::multiboundRefMap there; skyrim_shared/world/TESObjectCELL_2daa80.h defines them
+// MultiBoundRefMap, a_reference, a_handle: GUESS(low)
 #include <cstddef>
 #include <cstdint>
 
@@ -33,8 +37,19 @@
 #include "../../gamebryo/nimain/NiPointer.h"
 #include "../saveload/BGSSaveLoadGame_617030.h"
 
+class BSMultiBoundNode;
 class BSPortalGraph;
+class TESObjectREFR;
 struct INTERIOR_DATA;
+
+template <class T>
+class BSPointerHandle;
+
+template <class Key, class T>
+class NiTMap;
+
+// The multi-bound nodes of the references that have one.
+using MultiBoundRefMap = NiTMap<BSPointerHandle<TESObjectREFR>, NiPointer<BSMultiBoundNode>>;
 
 // The place of an exterior cell in its world space.
 struct EXTERIOR_DATA {
@@ -75,6 +90,10 @@ public:
     void           Function2cbf50();  // callee at 0x2cbf50, declared only
     void           Function2dac90();  // callee at 0x2dac90, declared only
     void           Function2c7d20();  // callee at 0x2c7d20, declared only
+
+    BSMultiBoundNode* FindParentMultiBoundNode(TESObjectREFR* a_reference);              // compared: 0x2daa80
+    BSMultiBoundNode* GetMultiBoundNode(BSPointerHandle<TESObjectREFR> a_handle);        // callee at 0x2da8d0, declared only
+    MultiBoundRefMap* Function2cb160() const;                                            // callee at 0x2cb160, declared only
 
     std::uint8_t      unk000[0x14];  // 000
     std::uint32_t     formID;        // 014

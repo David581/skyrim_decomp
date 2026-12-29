@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc531d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed 48-bit quaternion packing under the Update 1 Havok compiler recipe",
+        "Tested seven bit-mask, shift, and division formulations for the packed index and sign bits",
+        "Reached 97.93 percent exact byte match at one byte short of the 387-byte target size"
+      ],
+      "still_differs": "One byte shorter than target in the bit-packing mask sequence while direct mask forms hoist a separate mask constant",
+      "suspected_cause": "Unsigned short packing expression or bit-field layout differs subtly from the original Havok encoder",
+      "best_similarity": 97.93,
+      "similarity_basis": "exact byte match (97.93 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c531d0.cpp"
+      }
+    }
+  ]
+}

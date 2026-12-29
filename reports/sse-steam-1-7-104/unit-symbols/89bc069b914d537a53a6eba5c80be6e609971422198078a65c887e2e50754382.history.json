@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/89bc069b914d537a53a6eba5c80be6e609971422198078a65c887e2e50754382.json",
+  "versions": [
+    {
+      "sha256": "89bc069b914d537a53a6eba5c80be6e609971422198078a65c887e2e50754382",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_G?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@UEAAPEAXI@Z",
+        "??_7?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@6B@",
+        "?Flush@?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@QEAAX_N@Z",
+        "?singleton@?$BSTSingletonSDM@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAV?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@EA",
+        "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "??1IEntryDB@BSResource@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?Release@?$OpaqueLoadArgsPool@UDBTraits@TRI@BSFaceGenDB@@$0CAA@U?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@2@@Z"
+      ]
+    }
+  ]
+}

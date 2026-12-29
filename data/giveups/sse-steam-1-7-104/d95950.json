@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd95950",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "both exception recipes",
+        "the array base of the merged headers",
+        "an array in two levels",
+        "a helper method for the queue",
+        "several forms of the return"
+      ],
+      "still_differs": "the draft keeps a zero in a register and uses a frame pointer, the target does neither; the draft is 10 to 15 bytes short",
+      "suspected_cause": "the shape of the array class of the library",
+      "best_similarity": 45.32,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c1813d4bd2c4001338ad97790c63b2e3cda6370931c18d1a416de930badedc56.json",
+  "versions": [
+    {
+      "sha256": "c1813d4bd2c4001338ad97790c63b2e3cda6370931c18d1a416de930badedc56",
+      "base": null,
+      "added": [
+        "?Modify@hkbCharacterControllerSceneModifier@@UEAAXAEAUCharacterScene@@M@Z",
+        "?Step@PhysicsWorld@@QEAAXM@Z"
+      ]
+    }
+  ]
+}

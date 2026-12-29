@@ -5,7 +5,7 @@
 // CombatBehaviorCastImmediateSpell_8b53a0::Exit: GUESS(low); named after the node slot with the same body; the function lies between other bodies of the class, right after its enter at 0x8b5180
 #pragma once
 
-#include "CombatBehaviorSavedData.h"
+#include "CombatBehaviorContextMagic.h"
 
 // The merged CombatBehaviorCastImmediateSpell lacks an out-of-line Exit.
 class CombatBehaviorCastImmediateSpell_8b53a0 : public CombatBehaviorCastImmediateSpell

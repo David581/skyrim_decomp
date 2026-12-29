@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3670a4128aabc6b829f7e7c7c99119815a22061dfbf358eca80b844d978fa0f8.json",
+  "versions": [
+    {
+      "sha256": "3670a4128aabc6b829f7e7c7c99119815a22061dfbf358eca80b844d978fa0f8",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__CxxFrameHandler3",
+        "?SetFaceTarget@ConsoleFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?Function6a51b0@Actor@@QEAAAEAV?$BSTSmartPointer@VMovementControllerNPC@@@@XZ",
+        "?g_3350900@@3DB",
+        "?g_20ced88@@3UNiPoint3@@A",
+        "?g_format1841d70@@3QBDB",
+        "?g_format1841db0@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?g_format1841df0@@3QBDB",
+        "?g_format1841e20@@3QBDB",
+        "??1?$BSTSmartPointer@VMovementControllerNPC@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

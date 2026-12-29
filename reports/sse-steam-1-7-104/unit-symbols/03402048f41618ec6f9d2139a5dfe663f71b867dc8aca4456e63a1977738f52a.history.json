@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/03402048f41618ec6f9d2139a5dfe663f71b867dc8aca4456e63a1977738f52a.json",
+  "versions": [
+    {
+      "sha256": "03402048f41618ec6f9d2139a5dfe663f71b867dc8aca4456e63a1977738f52a",
+      "base": null,
+      "added": [
+        "?SetText@Paragraph_e45e90@@QEAAXPEAUTextAllocator_e45e90@@PEB_W_K@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "memcpy"
+      ]
+    }
+  ]
+}

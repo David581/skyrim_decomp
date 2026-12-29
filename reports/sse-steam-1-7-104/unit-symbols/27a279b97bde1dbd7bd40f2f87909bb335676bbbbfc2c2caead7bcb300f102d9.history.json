@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/27a279b97bde1dbd7bd40f2f87909bb335676bbbbfc2c2caead7bcb300f102d9.json",
+  "versions": [
+    {
+      "sha256": "27a279b97bde1dbd7bd40f2f87909bb335676bbbbfc2c2caead7bcb300f102d9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Invoke@?$CallableBase@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VExternalAccountInfoResult@Account@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@UAccountInfoHandler_12afe20@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VExternalAccountInfoResult@Account@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@UEAAX$$QEAU?$CallbackParams@V?$UniquePtr@VExternalAccountInfoResult@Account@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z",
+        "??0AccountInfoReply_12afe20@@QEAA@$$QEAU?$CallbackParams@V?$UniquePtr@VExternalAccountInfoResult@Account@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z",
+        "?g_logTag1ad8c40@@3QBDB",
+        "?Log_12b1ed0@@YAX_K0PEBD@Z",
+        "?Function12b2b60@@YAPEAX_K@Z",
+        "??_R0?AV?$BSAsyncRequest@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KPEBD2@Z@std@@@BSPlatform@@@8",
+        "??_R0?AVBSAsyncRequestBase@BSPlatform@@@8",
+        "__RTDynamicCast",
+        "?Function12b4840@@YAIPEBX@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?FreeFunction_1317430@@YAPEBDH@Z",
+        "?Forward_1257f80@@YAXPEAVObj1252f90@@_K@Z",
+        "??1AccountInfoReply_12afe20@@QEAA@XZ",
+        "??1?$Optional1277fb0@H@@QEAA@XZ"
+      ]
+    }
+  ]
+}

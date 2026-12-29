@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f2f84320383597a333781f8c659b1562d1d70d5cd476acc44faf12f3d5a7891.json",
+  "versions": [
+    {
+      "sha256": "3f2f84320383597a333781f8c659b1562d1d70d5cd476acc44faf12f3d5a7891",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0Pathing@@QEAA@XZ",
+        "?g_pathing31df208@@3PEAVPathing@@EA",
+        "??0BSPathing@@QEAA@XZ",
+        "?g_pathingCellManager31eccb8@@3PEAVBSPathingCellManager@@EA",
+        "??_7BSPathingCellManager@@6B@",
+        "??0MovementManager@@QEAA@XZ",
+        "??_7Pathing@@6BBSPathing@@@",
+        "??_7Pathing@@6BBSPathingCellManager@@@",
+        "??_7Pathing@@6B?$BSTEventSink@UCellAttachDetachEvent@@@@@",
+        "?g_scatterTableSentinel20b32a8@@3UCellMapEntry@@A",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0RecentCellAllocator@@QEAA@XZ",
+        "??0RecentCellSize@@QEAA@XZ",
+        "??_7HeapBlockSource@@6B@",
+        "?InitialReserve@RecentCellSize@@QEAAXPEAVBlockSource@@II@Z",
+        "??_7BlockSource@@6B@",
+        "?Function11cba70@@YAXXZ",
+        "??1BSTSingletonSDM_4dea60@@QEAA@XZ",
+        "??1BSPathing@@UEAA@XZ",
+        "??1BSPathingCellManager@@UEAA@XZ",
+        "??1MovementManager@@QEAA@XZ",
+        "??1?$BSTEventSink@UCellAttachDetachEvent@@@@UEAA@XZ",
+        "??1CellMap_4de960@@QEAA@XZ",
+        "??1RecentCellArray_4de820@@QEAA@XZ",
+        "??1RecentCellAllocator@@QEAA@XZ",
+        "??1RecentCellSize@@QEAA@XZ",
+        "??1HeapBlockSource@@UEAA@XZ"
+      ]
+    }
+  ]
+}

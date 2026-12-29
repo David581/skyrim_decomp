@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b44b6eefa6eb66f3c9dd61ef3ed01e75149d4853c0c5a92348780b42e98e8da2.json",
+  "versions": [
+    {
+      "sha256": "b44b6eefa6eb66f3c9dd61ef3ed01e75149d4853c0c5a92348780b42e98e8da2",
+      "base": null,
+      "added": [
+        "?Function78f0d0@Obj78f0d0@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z"
+      ]
+    }
+  ]
+}

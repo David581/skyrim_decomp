@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2fcb80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a plain null test",
+        "not equal to null",
+        "the pointer as a number"
+      ],
+      "still_differs": "the test of the holder of the event before the last call",
+      "suspected_cause": "the member may be a number or a handle and not a pointer",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf49ec0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "struct copy layout",
+        "nine-float array with copy loop",
+        "reordered statements",
+        "operator-based vector maths"
+      ],
+      "still_differs": "scheduling of the centre and vertex float stores; the copy shape matches",
+      "suspected_cause": "centre and vertex probably built through helper expressions scheduled differently",
+      "best_similarity": 66.16,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

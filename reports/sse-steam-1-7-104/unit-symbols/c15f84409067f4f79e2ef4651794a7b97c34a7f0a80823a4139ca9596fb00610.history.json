@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c15f84409067f4f79e2ef4651794a7b97c34a7f0a80823a4139ca9596fb00610.json",
+  "versions": [
+    {
+      "sha256": "c15f84409067f4f79e2ef4651794a7b97c34a7f0a80823a4139ca9596fb00610",
+      "base": null,
+      "added": [
+        "?Function68b6b0@Actor@@QEAAPEAVInventoryEntryData@@XZ",
+        "?GetCurrentWeapon@AIProcess@@QEAAPEAVInventoryEntryData@@_N@Z",
+        "?IsQuestObject@InventoryEntryData@@QEBA_NXZ"
+      ]
+    }
+  ]
+}

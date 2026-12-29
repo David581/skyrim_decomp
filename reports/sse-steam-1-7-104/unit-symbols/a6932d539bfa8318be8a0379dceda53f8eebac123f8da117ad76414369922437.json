@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetAllocatedSize@hkThreadMemory_10e1320@@UEAAHPEBXH@Z": {
+      "rva": 17699616,
+      "size": 83
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetAllocatedSize@hkThreadMemory_10e1320@@UEAAHPEBXH@Z",
+        "rva": "0x10e1320",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

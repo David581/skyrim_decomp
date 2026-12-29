@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/39a927fababcf86b4f30dde2f41a0a2229b9dfc45e41a522c0229fc5f473518b.json",
+  "versions": [
+    {
+      "sha256": "39a927fababcf86b4f30dde2f41a0a2229b9dfc45e41a522c0229fc5f473518b",
+      "base": null,
+      "added": [
+        "?Function15e4200@@YAXPEAUEnabler15e4200@@@Z",
+        "?g_callbacks369ae78@@3V?$BSTArray@PEAUNode15e4800@@VBSTArrayHeapAllocator@@@@A",
+        "?Move@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

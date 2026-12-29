@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0008a84a19f76d0d278d59fb032ef1b7ef65bda2b2b5df7458d65302481b10c2.json",
+  "versions": [
+    {
+      "sha256": "0008a84a19f76d0d278d59fb032ef1b7ef65bda2b2b5df7458d65302481b10c2",
+      "base": null,
+      "added": [
+        "?Functionc41240@@YAXPEAUItemArray_c41240@@@Z",
+        "?Callee_bad530@@YAXPEAUItem_c41240@@@Z"
+      ]
+    }
+  ]
+}

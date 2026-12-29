@@ -1,21 +1,20 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; through FreeFunction_1186a0.h, community names and sibling game-code declarations).
 // Code origin: original reconstruction from the pinned image listing.
-// Function117db0, Item117db0, Vector117db0, Destroy117db0, storage, first, last, limit: GUESS(low)
+// Function117db0, Vector117db0, first, last, limit: GUESS(low)
+// BSString, Callee117ce0: from the merged header FreeFunction_1186a0.h, labelled there
 #pragma once
 
+#include <cstddef>
 #include <memory>
 
-struct Item117db0 {
-    unsigned char storage[16];
-};
+#include "FreeFunction_1186a0.h"
 
+// The three pointers of a vector of strings.
 struct Vector117db0 {
-    Item117db0* first;
-    Item117db0* last;
-    Item117db0* limit;
+    BSString* first;
+    BSString* last;
+    BSString* limit;
 };
 
-void Destroy117db0(Item117db0* first, Item117db0* last);
-
-void Function117db0(Vector117db0* items, Item117db0* replacement, std::size_t size, std::size_t capacity);  // compared: 0x117db0
+void Function117db0(Vector117db0* items, BSString* replacement, std::size_t size, std::size_t capacity);  // compared: 0x117db0

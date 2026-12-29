@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9ba8225e70ff51a1f553b5f2a879a08662474892f622caba0867b003ee5a5730.json",
+  "versions": [
+    {
+      "sha256": "9ba8225e70ff51a1f553b5f2a879a08662474892f622caba0867b003ee5a5730",
+      "base": null,
+      "added": [
+        "__real@bf800000",
+        "__real@3f800000",
+        "__real@3fc90fdb",
+        "__real@bfc90fdb",
+        "?ToEulerAnglesXYZ@NiMatrix3@@QEBA_NAEAVNiPoint3@@@Z",
+        "asinf",
+        "__xmm@80000000800000008000000080000000",
+        "atan2f"
+      ]
+    }
+  ]
+}

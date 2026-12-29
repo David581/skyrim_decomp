@@ -1,6 +1,7 @@
 // Source exposure: mixed (community headers; the executable's run-time type information; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x650b50 PathManagerPositionPlayerAdapter_650a90::ProcessEvent
 // CI hash: 0x650b50 ?ProcessEvent@PathManagerPositionPlayerAdapter_650a90@@UEAA?AW4BSEventNotifyControl@@PEBUTESWaitStartEvent@@PEAV?$BSTEventSource@UTESWaitStartEvent@@@@@Z
 // Adapted bodies: none

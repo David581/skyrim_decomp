@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/01658982c63f7a144598fcb22bc9ca21b3a2584dada1b89cc354abf769d07327.json",
+  "versions": [
+    {
+      "sha256": "01658982c63f7a144598fcb22bc9ca21b3a2584dada1b89cc354abf769d07327",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BGSBodyPart@@QEAA@XZ",
+        "??0BGSLocalizedString@@QEAA@XZ",
+        "??0TESModel@@QEAA@XZ",
+        "??_7TESModelPSA@@6B@",
+        "memset",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1BGSLocalizedString@@QEAA@XZ",
+        "??1TESModel@@UEAA@XZ",
+        "??1TESModelPSA@@UEAA@XZ"
+      ]
+    }
+  ]
+}

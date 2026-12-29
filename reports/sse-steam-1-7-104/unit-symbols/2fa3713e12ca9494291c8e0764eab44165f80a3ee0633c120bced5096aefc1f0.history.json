@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2fa3713e12ca9494291c8e0764eab44165f80a3ee0633c120bced5096aefc1f0.json",
+  "versions": [
+    {
+      "sha256": "2fa3713e12ca9494291c8e0764eab44165f80a3ee0633c120bced5096aefc1f0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Add@?$BSQueuedResourceCollection@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@$01@@QEAAX$$QEAV?$EntryHandle42bf50@UDatabase42bf50@@@@_NAEBVBSFixedString@@@Z",
+        "?Add@?$BSQueuedResourceCollection@V?$EntryDB@UDBTraits@BShkbHkxDB@@@BSResource@@$01@@QEAAX$$QEAV?$EntryHandle42bf50@UDatabasebc7470@@@@_NAEBVBSFixedString@@@Z",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "?unk@Global31e1180@@2PEAXEA",
+        "?Function42ee60@ReleaseQueue42bf50@@QEAAXPEAVEntry42bf50@@H@Z",
+        "??1?$QueuedEntry42bf50@V?$EntryHandle42bf50@UDatabase42bf50@@@@@@QEAA@XZ",
+        "??1?$EntryHandle42bf50@UDatabase42bf50@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0CA@@@@@UEAA@XZ",
+        "?unk@Global32045f0@@2PEAXEA",
+        "?Functionbc8620@Queuebeb180@@QEAAXPEAVEntrybeb180@@H@Z",
+        "??1?$QueuedEntry42bf50@V?$EntryHandle42bf50@UDatabasebc7470@@@@@@QEAA@XZ",
+        "??1?$EntryHandle42bf50@UDatabasebc7470@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

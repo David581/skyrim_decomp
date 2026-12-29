@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7fd39e3cd727969e1ceaebc0564d0e83e44ece4c2ef62744bd05e722ba61a53d.json",
+  "versions": [
+    {
+      "sha256": "7fd39e3cd727969e1ceaebc0564d0e83e44ece4c2ef62744bd05e722ba61a53d",
+      "base": null,
+      "added": [
+        "?QUsesCurrLoc@BGSPackageDataList@@QEAA_NXZ"
+      ]
+    }
+  ]
+}

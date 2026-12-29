@@ -8,7 +8,8 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140b40000_a_o2.cpp:754 resembles GFxValue::GetMember (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140b40000_c_o2.cpp:47 resembles GFxValue::Invoke (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // GFxValue, GFxValue::ValueType, ValueType::kUndefined, ValueType::kBoolean, ValueType::kObject, ValueType::kArray, ValueType::kDisplayObject, ValueType::kTypeMask, GFxValue::ObjectInterface, ObjectInterface::GetMember, ObjectInterface::ObjectRelease, GFxValue::kManagedBit, GFxValue::IsManagedValue, GFxValue::GetType, GFxValue::IsBool, GFxValue::GetBool, GFxValue::IsDisplayObject, GFxValue::IsObject, GFxValue::GetMember, GFxValue::Invoke, GFxValue::unk*, GFxValue::boolean, a_name, a_val, a_result, a_args, a_numArgs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ObjectInterface::Invoke: CRASHLOGGER_PDB(59818@2026.10.24)
+// ObjectInterface::Invoke, ObjectInterface::PushBack, ObjectInterface::RemoveElements: CRASHLOGGER_PDB(59818@2026.10.24)
+// GFxValue::PushBack, GFxValue::ClearElements, a_val, a_index, a_count: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GFxValue::objectInterface, GFxValue::type, GFxValue::object, a_isDisplayObject, a_object: GUESS(low)
 #pragma once
 
@@ -34,6 +35,8 @@ public:
     public:
         bool GetMember(void* a_object, const char* a_name, GFxValue* a_val, bool a_isDisplayObject);  // callee at 0xcf5a40
         bool Invoke(void* a_object, GFxValue* a_result, const char* a_name, const GFxValue* a_args, std::uint64_t a_numArgs, bool a_isDisplayObject);  // callee at 0xcf6160
+        bool PushBack(void* a_object, const GFxValue& a_val);                                // callee at 0xcf6ab0
+        bool RemoveElements(void* a_object, std::uint32_t a_index, std::int32_t a_count);  // callee at 0xcf6f40; a negative count takes all that follow
         void ObjectRelease(GFxValue* a_val, void* a_object);  // callee at 0xcf6890
     };
 
@@ -71,6 +74,11 @@ public:
     {
         return GetType() == ValueType::kObject || GetType() == ValueType::kArray || GetType() == ValueType::kDisplayObject;
     }
+
+    // Adds an element at the end of the array.
+    bool PushBack(const GFxValue& a_val) { return objectInterface->PushBack(object, a_val); }
+    // Takes all elements out of the array.
+    bool ClearElements() { return objectInterface->RemoveElements(object, 0, -1); }
 
     // Reads a member of the object.
     bool GetMember(const char* a_name, GFxValue* a_val) const

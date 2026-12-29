@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1eb730d7a0a25964af1ee2f13b19fd48ea948adedb714f4775a9c72714beb573.json",
+  "versions": [
+    {
+      "sha256": "1eb730d7a0a25964af1ee2f13b19fd48ea948adedb714f4775a9c72714beb573",
+      "base": null,
+      "added": [
+        "?updateEnumSizeAndTypeZero@@YAXAEAUhkClassMember_c01520@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1530 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0BSImagespaceShaderISDepthOfFieldBlurHCS@@QEAA@XZ": {
+      "rva": 22006176,
+      "size": 542
+    },
+    "??0BSImagespaceShaderISDepthOfFieldBlurVCS@@QEAA@XZ": {
+      "rva": 22006720,
+      "size": 542
+    },
+    "??0BSImagespaceShaderISParallaxMaskBlurHCS@@QEAA@XZ": {
+      "rva": 22015504,
+      "size": 542
+    },
+    "??0BSImagespaceShaderISParallaxMaskBlurVCS@@QEAA@XZ": {
+      "rva": 22016048,
+      "size": 542
+    },
+    "??0BSImagespaceShaderISVolumetricLightingBlurHCS@@QEAA@XZ": {
+      "rva": 22028944,
+      "size": 542
+    },
+    "??0BSImagespaceShaderISVolumetricLightingBlurVCS@@QEAA@XZ": {
+      "rva": 22029488,
+      "size": 542
+    },
+    "??0BSImagespaceShaderNoiseNormalmap@@QEAA@XZ": {
+      "rva": 22030624,
+      "size": 633
+    },
+    "??0BSImagespaceShaderNoiseScrollAndBlend@@QEAA@XZ": {
+      "rva": 22031264,
+      "size": 633
+    },
+    "??0BSImagespaceShaderReflectionBlurHCS@@QEAA@XZ": {
+      "rva": 22039152,
+      "size": 542
+    },
+    "??0BSImagespaceShaderReflectionBlurVCS@@QEAA@XZ": {
+      "rva": 22039696,
+      "size": 542
+    },
+    "??0BSImagespaceShaderWaterDisplacementNormals@@QEAA@XZ": {
+      "rva": 22043760,
+      "size": 633
+    },
+    "??0BSImagespaceShaderWaterDisplacementTexOffset@@QEAA@XZ": {
+      "rva": 22044400,
+      "size": 633
+    },
+    "??0BSImagespaceShaderWaterRainHeightmap@@QEAA@XZ": {
+      "rva": 22045840,
+      "size": 633
+    },
+    "??0BSImagespaceShaderWaterSmoothHeightmap@@QEAA@XZ": {
+      "rva": 22046480,
+      "size": 633
+    },
+    "??0BSImagespaceShaderWaterWadingHeightmap@@QEAA@XZ": {
+      "rva": 22047120,
+      "size": 633
+    },
+    "?kDepthOfFieldBlurHCSName@@3QBDB": {
+      "rva": 28546248,
+      "size": null
+    },
+    "??0BSImagespaceShader@@QEAA@PEBD@Z": {
+      "rva": 22431360,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISDepthOfFieldBlurHCS@@6BNiRefObject@@@": {
+      "rva": 28546000,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISDepthOfFieldBlurHCS@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28546128,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISDepthOfFieldBlurHCS@@6BBSReloadShaderI@@@": {
+      "rva": 28546152,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISDepthOfFieldBlurHCS@@6B@": {
+      "rva": 28546168,
+      "size": null
+    },
+    "?SetSize@?$NiTPrimitiveArray@PEAX@@QEAAXI@Z": {
+      "rva": 22067440,
+      "size": null
+    },
+    "?kDepthOfFieldBlurHCSClassName@@3QBDB": {
+      "rva": 28546272,
+      "size": null
+    },
+    "?kBlurComputeFile@@3QBDB": {
+      "rva": 28544112,
+      "size": null
+    },
+    "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@": {
+      "rva": 25040616,
+      "size": null
+    },
+    "?Functionce0c10@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@III@Z": {
+      "rva": 13503504,
+      "size": null
+    },
+    "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z": {
+      "rva": 13503008,
+      "size": null
+    },
+    "?kOutputScreenInfosConstant@@3QBDB": {
+      "rva": 28544128,
+      "size": null
+    },
+    "?kDynamicResolutionRangeConstant@@3QBDB": {
+      "rva": 28544152,
+      "size": null
+    },
+    "?kImageTexture@@3QBDB": {
+      "rva": 28519896,
+      "size": null
+    },
+    "?kDepthTexture@@3QBDB": {
+      "rva": 25103320,
+      "size": null
+    },
+    "?kOutputBuffer@@3QBDB": {
+      "rva": 28544184,
+      "size": null
+    },
+    "?CreateShaders@BSImagespaceShader@@QEAAXXZ": {
+      "rva": 22434304,
+      "size": null
+    },
+    "??1BSImagespaceShader@@UEAA@XZ": {
+      "rva": 22431728,
+      "size": null
+    },
+    "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ": {
+      "rva": 1113344,
+      "size": null
+    },
+    "?kDepthOfFieldBlurVCSName@@3QBDB": {
+      "rva": 28546584,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISDepthOfFieldBlurVCS@@6BNiRefObject@@@": {
+      "rva": 28546336,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISDepthOfFieldBlurVCS@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28546464,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISDepthOfFieldBlurVCS@@6BBSReloadShaderI@@@": {
+      "rva": 28546488,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISDepthOfFieldBlurVCS@@6B@": {
+      "rva": 28546504,
+      "size": null
+    },
+    "?kDepthOfFieldBlurVCSClassName@@3QBDB": {
+      "rva": 28546608,
+      "size": null
+    },
+    "?kParallaxMaskBlurHCSName@@3QBDB": {
+      "rva": 28545576,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISParallaxMaskBlurHCS@@6BNiRefObject@@@": {
+      "rva": 28545328,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISParallaxMaskBlurHCS@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28545456,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISParallaxMaskBlurHCS@@6BBSReloadShaderI@@@": {
+      "rva": 28545480,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISParallaxMaskBlurHCS@@6B@": {
+      "rva": 28545496,
+      "size": null
+    },
+    "?kParallaxMaskBlurHCSClassName@@3QBDB": {
+      "rva": 28545600,
+      "size": null
+    },
+    "?kParallaxMaskBlurVCSName@@3QBDB": {
+      "rva": 28545928,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISParallaxMaskBlurVCS@@6BNiRefObject@@@": {
+      "rva": 28545680,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISParallaxMaskBlurVCS@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28545808,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISParallaxMaskBlurVCS@@6BBSReloadShaderI@@@": {
+      "rva": 28545832,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISParallaxMaskBlurVCS@@6B@": {
+      "rva": 28545848,
+      "size": null
+    },
+    "?kParallaxMaskBlurVCSClassName@@3QBDB": {
+      "rva": 28545952,
+      "size": null
+    },
+    "?kVolumetricLightingBlurHCSName@@3QBDB": {
+      "rva": 28544032,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISVolumetricLightingBlurHCS@@6BNiRefObject@@@": {
+      "rva": 28543784,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISVolumetricLightingBlurHCS@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28543912,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISVolumetricLightingBlurHCS@@6BBSReloadShaderI@@@": {
+      "rva": 28543936,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISVolumetricLightingBlurHCS@@6B@": {
+      "rva": 28543952,
+      "size": null
+    },
+    "?kVolumetricLightingBlurHCSClassName@@3QBDB": {
+      "rva": 28544064,
+      "size": null
+    },
+    "?kVolumetricLightingBlurVCSName@@3QBDB": {
+      "rva": 28544576,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISVolumetricLightingBlurVCS@@6BNiRefObject@@@": {
+      "rva": 28544328,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISVolumetricLightingBlurVCS@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28544456,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISVolumetricLightingBlurVCS@@6BBSReloadShaderI@@@": {
+      "rva": 28544480,
+      "size": null
+    },
+    "??_7BSImagespaceShaderISVolumetricLightingBlurVCS@@6B@": {
+      "rva": 28544496,
+      "size": null
+    },
+    "?kVolumetricLightingBlurVCSClassName@@3QBDB": {
+      "rva": 28544608,
+      "size": null
+    },
+    "?kNoiseNormalmapName@@3QBDB": {
+      "rva": 28536544,
+      "size": null
+    },
+    "??_7BSImagespaceShaderNoiseNormalmap@@6BNiRefObject@@@": {
+      "rva": 28536296,
+      "size": null
+    },
+    "??_7BSImagespaceShaderNoiseNormalmap@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28536424,
+      "size": null
+    },
+    "??_7BSImagespaceShaderNoiseNormalmap@@6BBSReloadShaderI@@@": {
+      "rva": 28536448,
+      "size": null
+    },
+    "??_7BSImagespaceShaderNoiseNormalmap@@6B@": {
+      "rva": 28536464,
+      "size": null
+    },
+    "?kNoiseNormalmapClassName@@3QBDB": {
+      "rva": 28536568,
+      "size": null
+    },
+    "?kNoiseFile@@3QBDB": {
+      "rva": 28536144,
+      "size": null
+    },
+    "?kTexScroll0Constant@@3QBDB": {
+      "rva": 28536152,
+      "size": null
+    },
+    "?kTexScroll1Constant@@3QBDB": {
+      "rva": 28536168,
+      "size": null
+    },
+    "?kTexScroll2Constant@@3QBDB": {
+      "rva": 28536184,
+      "size": null
+    },
+    "?kNoiseScaleConstant@@3QBDB": {
+      "rva": 28536200,
+      "size": null
+    },
+    "?kTexScaleConstant@@3QBDB": {
+      "rva": 28536216,
+      "size": null
+    },
+    "?kAmplitudeConstant@@3QBDB": {
+      "rva": 28536232,
+      "size": null
+    },
+    "?kNoiseMapTexture@@3QBDB": {
+      "rva": 28536248,
+      "size": null
+    },
+    "?kNoiseScrollAndBlendName@@3QBDB": {
+      "rva": 28536080,
+      "size": null
+    },
+    "??_7BSImagespaceShaderNoiseScrollAndBlend@@6BNiRefObject@@@": {
+      "rva": 28535832,
+      "size": null
+    },
+    "??_7BSImagespaceShaderNoiseScrollAndBlend@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28535960,
+      "size": null
+    },
+    "??_7BSImagespaceShaderNoiseScrollAndBlend@@6BBSReloadShaderI@@@": {
+      "rva": 28535984,
+      "size": null
+    },
+    "??_7BSImagespaceShaderNoiseScrollAndBlend@@6B@": {
+      "rva": 28536000,
+      "size": null
+    },
+    "?kNoiseScrollAndBlendClassName@@3QBDB": {
+      "rva": 28536104,
+      "size": null
+    },
+    "?kReflectionBlurHCSName@@3QBDB": {
+      "rva": 28544936,
+      "size": null
+    },
+    "??_7BSImagespaceShaderReflectionBlurHCS@@6BNiRefObject@@@": {
+      "rva": 28544688,
+      "size": null
+    },
+    "??_7BSImagespaceShaderReflectionBlurHCS@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28544816,
+      "size": null
+    },
+    "??_7BSImagespaceShaderReflectionBlurHCS@@6BBSReloadShaderI@@@": {
+      "rva": 28544840,
+      "size": null
+    },
+    "??_7BSImagespaceShaderReflectionBlurHCS@@6B@": {
+      "rva": 28544856,
+      "size": null
+    },
+    "?kReflectionBlurHCSClassName@@3QBDB": {
+      "rva": 28544960,
+      "size": null
+    },
+    "?kReflectionBlurVCSName@@3QBDB": {
+      "rva": 28545256,
+      "size": null
+    },
+    "??_7BSImagespaceShaderReflectionBlurVCS@@6BNiRefObject@@@": {
+      "rva": 28545008,
+      "size": null
+    },
+    "??_7BSImagespaceShaderReflectionBlurVCS@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28545136,
+      "size": null
+    },
+    "??_7BSImagespaceShaderReflectionBlurVCS@@6BBSReloadShaderI@@@": {
+      "rva": 28545160,
+      "size": null
+    },
+    "??_7BSImagespaceShaderReflectionBlurVCS@@6B@": {
+      "rva": 28545176,
+      "size": null
+    },
+    "?kReflectionBlurVCSClassName@@3QBDB": {
+      "rva": 28545280,
+      "size": null
+    },
+    "?kWaterDisplacementNormalsName@@3QBDB": {
+      "rva": 28541088,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterDisplacementNormals@@6BNiRefObject@@@": {
+      "rva": 28540840,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterDisplacementNormals@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28540968,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterDisplacementNormals@@6BBSReloadShaderI@@@": {
+      "rva": 28540992,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterDisplacementNormals@@6B@": {
+      "rva": 28541008,
+      "size": null
+    },
+    "?kWaterDisplacementNormalsClassName@@3QBDB": {
+      "rva": 28541120,
+      "size": null
+    },
+    "?kWaterDisplacementFile@@3QBDB": {
+      "rva": 28538240,
+      "size": null
+    },
+    "?kTimeConstant@@3QBDB": {
+      "rva": 27436476,
+      "size": null
+    },
+    "?kBlendAmountConstant@@3QBDB": {
+      "rva": 28538608,
+      "size": null
+    },
+    "?kTextureOffsetConstant@@3QBDB": {
+      "rva": 28538624,
+      "size": null
+    },
+    "?kDampConstant@@3QBDB": {
+      "rva": 28538640,
+      "size": null
+    },
+    "?kRainVarsConstant@@3QBDB": {
+      "rva": 28538648,
+      "size": null
+    },
+    "?kWadingVarsConstant@@3QBDB": {
+      "rva": 28538664,
+      "size": null
+    },
+    "?kDisplacementTexture@@3QBDB": {
+      "rva": 28541152,
+      "size": null
+    },
+    "?kWaterDisplacementTexOffsetName@@3QBDB": {
+      "rva": 28538544,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterDisplacementTexOffset@@6BNiRefObject@@@": {
+      "rva": 28538296,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterDisplacementTexOffset@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28538424,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterDisplacementTexOffset@@6BBSReloadShaderI@@@": {
+      "rva": 28538448,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterDisplacementTexOffset@@6B@": {
+      "rva": 28538464,
+      "size": null
+    },
+    "?kWaterDisplacementTexOffsetClassName@@3QBDB": {
+      "rva": 28538576,
+      "size": null
+    },
+    "?kDisplacementSamplerTexture@@3QBDB": {
+      "rva": 28538680,
+      "size": null
+    },
+    "?kWaterRainHeightmapName@@3QBDB": {
+      "rva": 28540064,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterRainHeightmap@@6BNiRefObject@@@": {
+      "rva": 28539816,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterRainHeightmap@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28539944,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterRainHeightmap@@6BBSReloadShaderI@@@": {
+      "rva": 28539968,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterRainHeightmap@@6B@": {
+      "rva": 28539984,
+      "size": null
+    },
+    "?kWaterRainHeightmapClassName@@3QBDB": {
+      "rva": 28540088,
+      "size": null
+    },
+    "?kHeightTexture@@3QBDB": {
+      "rva": 28539768,
+      "size": null
+    },
+    "?kWaterSmoothHeightmapName@@3QBDB": {
+      "rva": 28540752,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterSmoothHeightmap@@6BNiRefObject@@@": {
+      "rva": 28540504,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterSmoothHeightmap@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28540632,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterSmoothHeightmap@@6BBSReloadShaderI@@@": {
+      "rva": 28540656,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterSmoothHeightmap@@6B@": {
+      "rva": 28540672,
+      "size": null
+    },
+    "?kWaterSmoothHeightmapClassName@@3QBDB": {
+      "rva": 28540776,
+      "size": null
+    },
+    "?kWaterWadingHeightmapName@@3QBDB": {
+      "rva": 28539712,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterWadingHeightmap@@6BNiRefObject@@@": {
+      "rva": 28539464,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterWadingHeightmap@@6BNiBoneMatrixSetterI@@@": {
+      "rva": 28539592,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterWadingHeightmap@@6BBSReloadShaderI@@@": {
+      "rva": 28539616,
+      "size": null
+    },
+    "??_7BSImagespaceShaderWaterWadingHeightmap@@6B@": {
+      "rva": 28539632,
+      "size": null
+    },
+    "?kWaterWadingHeightmapClassName@@3QBDB": {
+      "rva": 28539736,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderISDepthOfFieldBlurHCS@@QEAA@XZ",
+        "rva": "0x14fc9a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderISDepthOfFieldBlurVCS@@QEAA@XZ",
+        "rva": "0x14fcbc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderISParallaxMaskBlurHCS@@QEAA@XZ",
+        "rva": "0x14fee10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderISParallaxMaskBlurVCS@@QEAA@XZ",
+        "rva": "0x14ff030",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderISVolumetricLightingBlurHCS@@QEAA@XZ",
+        "rva": "0x1502290",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderISVolumetricLightingBlurVCS@@QEAA@XZ",
+        "rva": "0x15024b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderNoiseNormalmap@@QEAA@XZ",
+        "rva": "0x1502920",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderNoiseScrollAndBlend@@QEAA@XZ",
+        "rva": "0x1502ba0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderReflectionBlurHCS@@QEAA@XZ",
+        "rva": "0x1504a70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderReflectionBlurVCS@@QEAA@XZ",
+        "rva": "0x1504c90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderWaterDisplacementNormals@@QEAA@XZ",
+        "rva": "0x1505c70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderWaterDisplacementTexOffset@@QEAA@XZ",
+        "rva": "0x1505ef0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderWaterRainHeightmap@@QEAA@XZ",
+        "rva": "0x1506490",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderWaterSmoothHeightmap@@QEAA@XZ",
+        "rva": "0x1506710",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShaderWaterWadingHeightmap@@QEAA@XZ",
+        "rva": "0x1506990",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDepthOfFieldBlurHCSName@@3QBDB",
+        "rva": "0x1b394c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSImagespaceShader@@QEAA@PEBD@Z",
+        "rva": "0x1564680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISDepthOfFieldBlurHCS@@6BNiRefObject@@@",
+        "rva": "0x1b393d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISDepthOfFieldBlurHCS@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b39450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISDepthOfFieldBlurHCS@@6BBSReloadShaderI@@@",
+        "rva": "0x1b39468",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISDepthOfFieldBlurHCS@@6B@",
+        "rva": "0x1b39478",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSize@?$NiTPrimitiveArray@PEAX@@QEAAXI@Z",
+        "rva": "0x150b8f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDepthOfFieldBlurHCSClassName@@3QBDB",
+        "rva": "0x1b394e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBlurComputeFile@@3QBDB",
+        "rva": "0x1b38c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "rva": "0x17e16e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionce0c10@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@III@Z",
+        "rva": "0xce0c10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "rva": "0xce0a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kOutputScreenInfosConstant@@3QBDB",
+        "rva": "0x1b38c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDynamicResolutionRangeConstant@@3QBDB",
+        "rva": "0x1b38c98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kImageTexture@@3QBDB",
+        "rva": "0x1b32dd8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDepthTexture@@3QBDB",
+        "rva": "0x17f0bd8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kOutputBuffer@@3QBDB",
+        "rva": "0x1b38cb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateShaders@BSImagespaceShader@@QEAAXXZ",
+        "rva": "0x1565200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSImagespaceShader@@UEAA@XZ",
+        "rva": "0x15647f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "rva": "0x10fd00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDepthOfFieldBlurVCSName@@3QBDB",
+        "rva": "0x1b39618",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISDepthOfFieldBlurVCS@@6BNiRefObject@@@",
+        "rva": "0x1b39520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISDepthOfFieldBlurVCS@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b395a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISDepthOfFieldBlurVCS@@6BBSReloadShaderI@@@",
+        "rva": "0x1b395b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISDepthOfFieldBlurVCS@@6B@",
+        "rva": "0x1b395c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDepthOfFieldBlurVCSClassName@@3QBDB",
+        "rva": "0x1b39630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kParallaxMaskBlurHCSName@@3QBDB",
+        "rva": "0x1b39228",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISParallaxMaskBlurHCS@@6BNiRefObject@@@",
+        "rva": "0x1b39130",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISParallaxMaskBlurHCS@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b391b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISParallaxMaskBlurHCS@@6BBSReloadShaderI@@@",
+        "rva": "0x1b391c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISParallaxMaskBlurHCS@@6B@",
+        "rva": "0x1b391d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kParallaxMaskBlurHCSClassName@@3QBDB",
+        "rva": "0x1b39240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kParallaxMaskBlurVCSName@@3QBDB",
+        "rva": "0x1b39388",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISParallaxMaskBlurVCS@@6BNiRefObject@@@",
+        "rva": "0x1b39290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISParallaxMaskBlurVCS@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b39310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISParallaxMaskBlurVCS@@6BBSReloadShaderI@@@",
+        "rva": "0x1b39328",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISParallaxMaskBlurVCS@@6B@",
+        "rva": "0x1b39338",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kParallaxMaskBlurVCSClassName@@3QBDB",
+        "rva": "0x1b393a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVolumetricLightingBlurHCSName@@3QBDB",
+        "rva": "0x1b38c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISVolumetricLightingBlurHCS@@6BNiRefObject@@@",
+        "rva": "0x1b38b28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISVolumetricLightingBlurHCS@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b38ba8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISVolumetricLightingBlurHCS@@6BBSReloadShaderI@@@",
+        "rva": "0x1b38bc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISVolumetricLightingBlurHCS@@6B@",
+        "rva": "0x1b38bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVolumetricLightingBlurHCSClassName@@3QBDB",
+        "rva": "0x1b38c40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVolumetricLightingBlurVCSName@@3QBDB",
+        "rva": "0x1b38e40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISVolumetricLightingBlurVCS@@6BNiRefObject@@@",
+        "rva": "0x1b38d48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISVolumetricLightingBlurVCS@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b38dc8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISVolumetricLightingBlurVCS@@6BBSReloadShaderI@@@",
+        "rva": "0x1b38de0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderISVolumetricLightingBlurVCS@@6B@",
+        "rva": "0x1b38df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVolumetricLightingBlurVCSClassName@@3QBDB",
+        "rva": "0x1b38e60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoiseNormalmapName@@3QBDB",
+        "rva": "0x1b36ee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderNoiseNormalmap@@6BNiRefObject@@@",
+        "rva": "0x1b36de8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderNoiseNormalmap@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b36e68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderNoiseNormalmap@@6BBSReloadShaderI@@@",
+        "rva": "0x1b36e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderNoiseNormalmap@@6B@",
+        "rva": "0x1b36e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoiseNormalmapClassName@@3QBDB",
+        "rva": "0x1b36ef8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoiseFile@@3QBDB",
+        "rva": "0x1b36d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTexScroll0Constant@@3QBDB",
+        "rva": "0x1b36d58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTexScroll1Constant@@3QBDB",
+        "rva": "0x1b36d68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTexScroll2Constant@@3QBDB",
+        "rva": "0x1b36d78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoiseScaleConstant@@3QBDB",
+        "rva": "0x1b36d88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTexScaleConstant@@3QBDB",
+        "rva": "0x1b36d98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAmplitudeConstant@@3QBDB",
+        "rva": "0x1b36da8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoiseMapTexture@@3QBDB",
+        "rva": "0x1b36db8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoiseScrollAndBlendName@@3QBDB",
+        "rva": "0x1b36d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderNoiseScrollAndBlend@@6BNiRefObject@@@",
+        "rva": "0x1b36c18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderNoiseScrollAndBlend@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b36c98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderNoiseScrollAndBlend@@6BBSReloadShaderI@@@",
+        "rva": "0x1b36cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderNoiseScrollAndBlend@@6B@",
+        "rva": "0x1b36cc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoiseScrollAndBlendClassName@@3QBDB",
+        "rva": "0x1b36d28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReflectionBlurHCSName@@3QBDB",
+        "rva": "0x1b38fa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderReflectionBlurHCS@@6BNiRefObject@@@",
+        "rva": "0x1b38eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderReflectionBlurHCS@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b38f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderReflectionBlurHCS@@6BBSReloadShaderI@@@",
+        "rva": "0x1b38f48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderReflectionBlurHCS@@6B@",
+        "rva": "0x1b38f58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReflectionBlurHCSClassName@@3QBDB",
+        "rva": "0x1b38fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReflectionBlurVCSName@@3QBDB",
+        "rva": "0x1b390e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderReflectionBlurVCS@@6BNiRefObject@@@",
+        "rva": "0x1b38ff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderReflectionBlurVCS@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b39070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderReflectionBlurVCS@@6BBSReloadShaderI@@@",
+        "rva": "0x1b39088",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderReflectionBlurVCS@@6B@",
+        "rva": "0x1b39098",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReflectionBlurVCSClassName@@3QBDB",
+        "rva": "0x1b39100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterDisplacementNormalsName@@3QBDB",
+        "rva": "0x1b380a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterDisplacementNormals@@6BNiRefObject@@@",
+        "rva": "0x1b37fa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterDisplacementNormals@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b38028",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterDisplacementNormals@@6BBSReloadShaderI@@@",
+        "rva": "0x1b38040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterDisplacementNormals@@6B@",
+        "rva": "0x1b38050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterDisplacementNormalsClassName@@3QBDB",
+        "rva": "0x1b380c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterDisplacementFile@@3QBDB",
+        "rva": "0x1b37580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTimeConstant@@3QBDB",
+        "rva": "0x1a2a5bc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBlendAmountConstant@@3QBDB",
+        "rva": "0x1b376f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTextureOffsetConstant@@3QBDB",
+        "rva": "0x1b37700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDampConstant@@3QBDB",
+        "rva": "0x1b37710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kRainVarsConstant@@3QBDB",
+        "rva": "0x1b37718",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWadingVarsConstant@@3QBDB",
+        "rva": "0x1b37728",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDisplacementTexture@@3QBDB",
+        "rva": "0x1b380e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterDisplacementTexOffsetName@@3QBDB",
+        "rva": "0x1b376b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterDisplacementTexOffset@@6BNiRefObject@@@",
+        "rva": "0x1b375b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterDisplacementTexOffset@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b37638",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterDisplacementTexOffset@@6BBSReloadShaderI@@@",
+        "rva": "0x1b37650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterDisplacementTexOffset@@6B@",
+        "rva": "0x1b37660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterDisplacementTexOffsetClassName@@3QBDB",
+        "rva": "0x1b376d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDisplacementSamplerTexture@@3QBDB",
+        "rva": "0x1b37738",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterRainHeightmapName@@3QBDB",
+        "rva": "0x1b37ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterRainHeightmap@@6BNiRefObject@@@",
+        "rva": "0x1b37ba8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterRainHeightmap@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b37c28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterRainHeightmap@@6BBSReloadShaderI@@@",
+        "rva": "0x1b37c40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterRainHeightmap@@6B@",
+        "rva": "0x1b37c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterRainHeightmapClassName@@3QBDB",
+        "rva": "0x1b37cb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kHeightTexture@@3QBDB",
+        "rva": "0x1b37b78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterSmoothHeightmapName@@3QBDB",
+        "rva": "0x1b37f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterSmoothHeightmap@@6BNiRefObject@@@",
+        "rva": "0x1b37e58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterSmoothHeightmap@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b37ed8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterSmoothHeightmap@@6BBSReloadShaderI@@@",
+        "rva": "0x1b37ef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterSmoothHeightmap@@6B@",
+        "rva": "0x1b37f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterSmoothHeightmapClassName@@3QBDB",
+        "rva": "0x1b37f68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterWadingHeightmapName@@3QBDB",
+        "rva": "0x1b37b40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterWadingHeightmap@@6BNiRefObject@@@",
+        "rva": "0x1b37a48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterWadingHeightmap@@6BNiBoneMatrixSetterI@@@",
+        "rva": "0x1b37ac8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterWadingHeightmap@@6BBSReloadShaderI@@@",
+        "rva": "0x1b37ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSImagespaceShaderWaterWadingHeightmap@@6B@",
+        "rva": "0x1b37af0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterWadingHeightmapClassName@@3QBDB",
+        "rva": "0x1b37b58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

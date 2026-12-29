@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0fc29c81869012044736d88ed0eda98f966fd73c32164c945ca77c84d191bb14.json",
+  "versions": [
+    {
+      "sha256": "0fc29c81869012044736d88ed0eda98f966fd73c32164c945ca77c84d191bb14",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0InstantInteractionCallback@@QEAA@PEAVActor@@AEBVBSFixedStringCI@@@Z",
+        "??_7InstantInteractionCallback@@6B@",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??1IAnimationSetCallbackFunctor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

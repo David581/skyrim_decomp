@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1bhkCharacterProxy@@UEAA@XZ": {
+      "rva": 17688016,
+      "size": 132
+    },
+    "??_7bhkCharacterProxy@@6B@": {
+      "rva": 27825008,
+      "size": null
+    },
+    "?LockForWrite@bhkWorldLock@@QEAAXXZ": {
+      "rva": 17104096,
+      "size": null
+    },
+    "?Unk_30_1082b90@bhkRefObject@@QEAAXXZ": {
+      "rva": 17312656,
+      "size": null
+    },
+    "?g_proxyCount_3339990@@3HA": {
+      "rva": 53713296,
+      "size": null
+    },
+    "?UnlockForWrite@bhkWorldLock@@QEAAXXZ": {
+      "rva": 17104128,
+      "size": null
+    },
+    "??1bhkCharacterPointCollector@@QEAA@XZ": {
+      "rva": 17683552,
+      "size": null
+    },
+    "??1bhkSerializable@@UEAA@XZ": {
+      "rva": 17311936,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkCharacterProxy@@UEAA@XZ",
+        "rva": "0x10de5d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkCharacterProxy@@6B@",
+        "rva": "0x1a89370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForWrite@bhkWorldLock@@QEAAXXZ",
+        "rva": "0x104fce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Unk_30_1082b90@bhkRefObject@@QEAAXXZ",
+        "rva": "0x1082b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_proxyCount_3339990@@3HA",
+        "rva": "0x3339990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForWrite@bhkWorldLock@@QEAAXXZ",
+        "rva": "0x104fd00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkCharacterPointCollector@@QEAA@XZ",
+        "rva": "0x10dd460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkSerializable@@UEAA@XZ",
+        "rva": "0x10828c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

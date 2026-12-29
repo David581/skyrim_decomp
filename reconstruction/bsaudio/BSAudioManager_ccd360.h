@@ -1,22 +1,8 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (the pinned image listing; community declarations).
 // Code origin: original; pinned-image observations, inferred ownership
-// Adapted bodies: none
-// BSAudioManager: GUESS(low) STANDIN; owner inferred from nearby named functions and body shape
-// Functionccd360: GUESS(low); provisional member name
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// BSAudioManager: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSAudioManager::PlayByFormID: GUESS(low); the class is declared in BSAudioManager_ccd2c0.h
 #pragma once
-#include <cstdint>
-#include <cstddef>
 
-// Scopeccd360, allocationTagccd360: GUESS(low); audio allocation context
-extern __declspec(thread) unsigned allocationTagccd360;
-struct Scopeccd360 { unsigned saved; Scopeccd360(unsigned value):saved(allocationTagccd360) { allocationTagccd360=value; } ~Scopeccd360() { allocationTagccd360=saved; } };
-
-class BSAudioManager
-{
-public:
-    std::uint8_t unknown00[376];
-    bool (*resolve)(unsigned, void**);
-    void Apply(void*, unsigned);
-
-    void Functionccd360(unsigned identity, unsigned flags);
-};
+#include "BSAudioManager_ccd2c0.h"

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RemoveTarget@CombatGroup@@QEAAXPEAVActor@@@Z": {
+      "rva": 8489936,
+      "size": 116
+    },
+    "?g_invalidHandle219e55c@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?CreateRefHandle17e4b0@@YAPEAUActorHandle@@PEAU1@PEAVActor@@@Z": {
+      "rva": 1565872,
+      "size": null
+    },
+    "?RemoveTarget821480@CombatGroup@@AEAAXI@Z": {
+      "rva": 8524928,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RemoveTarget@CombatGroup@@QEAAXPEAVActor@@@Z",
+        "rva": "0x818bd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_invalidHandle219e55c@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandle17e4b0@@YAPEAUActorHandle@@PEAU1@PEAVActor@@@Z",
+        "rva": "0x17e4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveTarget821480@CombatGroup@@AEAAXI@Z",
+        "rva": "0x821480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

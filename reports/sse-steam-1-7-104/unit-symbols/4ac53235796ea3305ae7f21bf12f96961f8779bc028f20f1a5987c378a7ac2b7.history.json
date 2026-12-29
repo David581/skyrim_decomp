@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4ac53235796ea3305ae7f21bf12f96961f8779bc028f20f1a5987c378a7ac2b7.json",
+  "versions": [
+    {
+      "sha256": "4ac53235796ea3305ae7f21bf12f96961f8779bc028f20f1a5987c378a7ac2b7",
+      "base": null,
+      "added": [
+        "?OnVisible@BSMultiBoundNode@@UEAAXAEAVNiCullingProcess@@H@Z",
+        "?g_geometryRenderer331d7c0@@3PEAVGeometryRenderer331d7c0@@EA",
+        "?Cull@NiAVObject@@QEAAXPEAVNiCullingProcess@@H@Z"
+      ]
+    }
+  ]
+}

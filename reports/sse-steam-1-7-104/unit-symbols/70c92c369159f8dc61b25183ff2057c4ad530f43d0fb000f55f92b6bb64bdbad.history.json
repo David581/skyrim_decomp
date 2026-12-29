@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/70c92c369159f8dc61b25183ff2057c4ad530f43d0fb000f55f92b6bb64bdbad.json",
+  "versions": [
+    {
+      "sha256": "70c92c369159f8dc61b25183ff2057c4ad530f43d0fb000f55f92b6bb64bdbad",
+      "base": null,
+      "added": [
+        "??_GHandleOwnerd07300@@UEAAPEAXI@Z",
+        "?Clear@?$HandleTable@UHandleKeyd7bcc0@@UHandleValued7bcc0@@@@QEAAXXZ",
+        "??_GHandleOwnerdb4bb0@@UEAAPEAXI@Z",
+        "?Clear@?$HandleTable@UHandleKeyde7450@@UHandleValuede7450@@@@QEAAXXZ",
+        "??_GHandleOwnerde7d80@@UEAAPEAXI@Z",
+        "??_GHandleOwnerde7e60@@UEAAPEAXI@Z",
+        "?Clear@?$HandleTable@UHandleKeye346b0@@UHandleValuee346b0@@@@QEAAXXZ",
+        "?Clear@?$HandleTable@UHandleKeye34980@@UHandleValuee34980@@@@QEAAXXZ",
+        "??_GHandleOwnere5a3a0@@UEAAPEAXI@Z",
+        "?Clear@?$HandleTable@UHandleKeye5b230@@UHandleValuee5b230@@@@QEAAXXZ",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "??1OwnerCore@@UEAA@XZ",
+        "?__global_delete@@YAXPEAX_K@Z",
+        "??1LargeOwnerCore@@UEAA@XZ"
+      ]
+    }
+  ]
+}

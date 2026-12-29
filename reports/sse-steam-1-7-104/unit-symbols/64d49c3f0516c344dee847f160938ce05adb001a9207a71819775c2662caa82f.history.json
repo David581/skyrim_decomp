@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/64d49c3f0516c344dee847f160938ce05adb001a9207a71819775c2662caa82f.json",
+  "versions": [
+    {
+      "sha256": "64d49c3f0516c344dee847f160938ce05adb001a9207a71819775c2662caa82f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Copy@TESUseWeaponPackageData@@UEAAXPEAVTESPackageData@@PEAVTESForm@@@Z",
+        "??_R0?AVTESUseWeaponPackageData@@@8",
+        "??_R0?AVTESPackageData@@@8",
+        "__RTDynamicCast",
+        "??1PackageTarget@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0PackageTarget@@QEAA@XZ",
+        "?Function4a5d10@PackageTarget@@QEAAXPEBV1@@Z",
+        "??0PackageLocation@@QEAA@XZ",
+        "?Function4a37a0@PackageLocation@@QEAAXPEBV1@_N@Z"
+      ]
+    }
+  ]
+}

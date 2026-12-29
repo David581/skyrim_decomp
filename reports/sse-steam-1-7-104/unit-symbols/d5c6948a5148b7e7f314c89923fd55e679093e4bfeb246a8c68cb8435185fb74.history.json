@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d5c6948a5148b7e7f314c89923fd55e679093e4bfeb246a8c68cb8435185fb74.json",
+  "versions": [
+    {
+      "sha256": "d5c6948a5148b7e7f314c89923fd55e679093e4bfeb246a8c68cb8435185fb74",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function13090b0@Owner_13090b0@@QEAAX$$QEAV?$UniquePtr@VItem_13090b0@@@bnet@@@Z",
+        "?AcquireSRWLockExclusive_13821f0@@YAXPEAULock13821d0@@@Z",
+        "?ReleaseSRWLockExclusive_1382250@@YAXPEAULock13821d0@@@Z",
+        "?Function1387180@@YAXPEAUSource1387180@@@Z"
+      ]
+    }
+  ]
+}

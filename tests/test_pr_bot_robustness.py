@@ -1427,6 +1427,12 @@ class PoolTests(WorkDir):
         self.assertEqual(self.stuck_on(3, fault.format('d')), [])
         self.assertEqual([c[0] for c in self.stuck_on(4, 'HostFailure: another fault')], ['create'])
 
+    def test_the_issue_quotes_the_whole_stop_line_from_the_ledger(self):
+        line = 'hash check left no result: ValueError: ' + 'x ' * 100 + 'A_75adf0.h is ambiguous'
+        fault = pr_bot.error_signature(pr_bot.Stop(line))
+        (_, body), = self.stuck_on(2, fault, ledger=f'Stop: {line}')
+        self.assertIn('A_75adf0.h is ambiguous', body)
+
     def test_a_closed_issue_of_the_same_fault_is_reopened(self):
         self.stuck_on(2, 'Stop: no disk')
         self.assertEqual([c[0] for c in self.stuck_on(3, 'Stop: no disk', 'CLOSED')], ['reopen', 'comment', 'edit'])

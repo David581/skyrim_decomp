@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Destroy@BSSystemUtility_1599310@@QEAAXXZ": {
+      "rva": 22647568,
+      "size": 165
+    },
+    "?GetSingleton@BSSysInfoSystemUtility@@SAPEAV1@XZ": {
+      "rva": 22667200,
+      "size": null
+    },
+    "?Reset@BSSysInfoSystemUtility@@QEAAXXZ": {
+      "rva": 22667392,
+      "size": null
+    },
+    "?GetSingleton@BSDiscBootSystemUtility@@SAPEAV1@XZ": {
+      "rva": 22671280,
+      "size": null
+    },
+    "?GetSingleton@BSWin32SaveDataSystemUtility@@SAPEAV1@XZ": {
+      "rva": 22653136,
+      "size": null
+    },
+    "?GetSingleton@BSSystemUtilitiesStrings@@SAPEAV1@XZ": {
+      "rva": 22666112,
+      "size": null
+    },
+    "?GetSingleton@BSWin32GameDataSystemUtility@@SAPEAV1@XZ": {
+      "rva": 22649296,
+      "size": null
+    },
+    "?Reset@BSWin32GameDataSystemUtility@@QEAAXXZ": {
+      "rva": 22649728,
+      "size": null
+    },
+    "?GetSingleton@BSCacheDriveSystemUtility@@SAPEAV1@XZ": {
+      "rva": 22670832,
+      "size": null
+    },
+    "?Reset@BSCacheDriveSystemUtility@@QEAAXXZ": {
+      "rva": 22671104,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Destroy@BSSystemUtility_1599310@@QEAAXXZ",
+        "rva": "0x1599310",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BSSysInfoSystemUtility@@SAPEAV1@XZ",
+        "rva": "0x159dfc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reset@BSSysInfoSystemUtility@@QEAAXXZ",
+        "rva": "0x159e080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BSDiscBootSystemUtility@@SAPEAV1@XZ",
+        "rva": "0x159efb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BSWin32SaveDataSystemUtility@@SAPEAV1@XZ",
+        "rva": "0x159a8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BSSystemUtilitiesStrings@@SAPEAV1@XZ",
+        "rva": "0x159db80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BSWin32GameDataSystemUtility@@SAPEAV1@XZ",
+        "rva": "0x15999d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reset@BSWin32GameDataSystemUtility@@QEAAXXZ",
+        "rva": "0x1599b80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BSCacheDriveSystemUtility@@SAPEAV1@XZ",
+        "rva": "0x159edf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reset@BSCacheDriveSystemUtility@@QEAAXXZ",
+        "rva": "0x159ef00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/19a59b1fef9980c360b3338a925c2d563ad9f6c03fb8702e9de9785dd399bbab.json",
+  "versions": [
+    {
+      "sha256": "19a59b1fef9980c360b3338a925c2d563ad9f6c03fb8702e9de9785dd399bbab",
+      "base": null,
+      "added": [
+        "?ComputeCRC32@BSLightingShaderMaterialFacegen@@UEAAII@Z",
+        "?GenerateCRC@BSCRC32@@YAIAEAIPEBDW4ForceCaseMode@1@@Z",
+        "?ComputeCRC32@BSLightingShaderMaterialBase@@UEAAII@Z",
+        "?SizeOfSize@CRC32Calculator@@SAXAEAIPEBXI@Z"
+      ]
+    }
+  ]
+}

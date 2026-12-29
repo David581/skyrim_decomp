@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1631ee627a4c9ebece1d617d471e0974a77bfbd6b7b142f38dd03bbc068edd10.json",
+  "versions": [
+    {
+      "sha256": "1631ee627a4c9ebece1d617d471e0974a77bfbd6b7b142f38dd03bbc068edd10",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?sub_140E24F30@BSStream@@QEAAPEAVhkpConstraintData_1092200@@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?CreateConstraintCinfo@@YAPEAUhkConstraintCinfo_1092200@@I@Z",
+        "?addReference@hkpConstraintData_1092200@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

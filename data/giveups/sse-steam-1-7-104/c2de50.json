@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc2de50",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed simplex solver three-plane velocity intersection with sorted pair fallback",
+        "Reached 749 versus 736 bytes with 73.23 percent aligned shape under the fast floating-point recipe"
+      ],
+      "still_differs": "Candidate is 13 bytes larger than the 736-byte target with unwind mismatch, five general register renames, and extra spills in pair-fallback sorting",
+      "suspected_cause": "Three-plane determinant fallback and pairwise constraint sorting loop differ from the target implementation",
+      "best_similarity": 52.45,
+      "similarity_basis": "exact byte match (73.23 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c2de50.cpp"
+      }
+    }
+  ]
+}

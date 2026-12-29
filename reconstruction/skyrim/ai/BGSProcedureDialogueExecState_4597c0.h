@@ -1,16 +1,19 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the image's run-time type information; the creator template and one class name from the sibling declarations; community declarations; sibling-build symbol names through the included shared header).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the image's run-time type information; the creator template through BSTDerivedCreator.h and one class name from the sibling declarations; community declarations; sibling-build symbol names through the included shared header; the public Fallout 4 sibling only as similar bodies the origin check reports, not opened; BGSPackageDataTopic_454980.h and MemoryManager.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140315e50.cpp:28 resembles BSTArray::BSTArray (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Instance: from bscore/MemoryManager.h, labelled there
 // BGSProcedureDialogueExecState, BGSProcedureTreeSimultaneousExecState, BGSProcedureTreeRandomExecState, BGSProcedureTreeOneChildExecState, IProcedureTreeExecState, BGSTypedItem: EXE_RTTI STANDIN; named by the type descriptors of the creators and of the classes' virtual tables
 // BGSTopicSubtypeUnion: from skyrim/ai/BGSPackageDataTopic_454980.h, labelled there
 // BSTArray, BSTArrayHeapAllocator, BSTArrayBase, _data, _capacity, _size: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // IAllocatorFunctor, Allocate, Reallocate, Deallocate, a_num, a_elemSize, a_minNewSizeInItems, a_frontCopyCount, a_shiftCount, a_backCopyCount, a_capacity: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayAllocatorFunctor: EXE_RTTI STANDIN
 // BSTArrayBase::InitialReserve: CRASHLOGGER_PDB(59818@2026.10.24)
-// _allocator, a_allocator, a_functor, a_count, functor, Allocator, unk04, unk08, unk0C, unk10, unk18, unk28, kFirstCapacity, ChildExecEntry, Item, Base, a_size: GUESS(low)
+// _allocator, a_allocator, a_functor, a_count, functor, Allocator, unk08, unk0C, unk10, unk18, unk28, kFirstCapacity, ChildExecEntry, Item, Base, a_size: GUESS(low)
 // g_invalidHandle219e55c: STANDIN GUESS(low); the merged unit bsscript/GlobalRefs3d8900_3d8900.h uses the same name
 // BSTDerivedCreator: from bssystem/BSTDerivedCreator.h, labelled there
 // MemoryManager: from bscore/MemoryManager.h, labelled there
+// unk00: GUESS(low)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3a03c7554f77d5cc6fe71159cfa4513a12037cb8ec8a36e3c7d68f2e1c405d41.json",
+  "versions": [
+    {
+      "sha256": "3a03c7554f77d5cc6fe71159cfa4513a12037cb8ec8a36e3c7d68f2e1c405d41",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateInputDevice@BSInputDeviceFactory@@SAPEAVBSIInputDevice@@W4INPUT_DEVICE@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSWin32VirtualKeyboardDevice@@QEAA@XZ",
+        "??0BSPCGamepadDeviceHandler@@QEAA@XZ",
+        "??0BSMouseDevice@@QEAA@XZ",
+        "??_7BSWin32MouseDevice@@6B@",
+        "??0BSKeyboardDevice@@QEAA@XZ",
+        "??_7BSWin32KeyboardDevice@@6B@",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

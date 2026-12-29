@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/78ef36073b4d20116381865f9f1529413090e529df733310536545f967655cef.json",
+  "versions": [
+    {
+      "sha256": "78ef36073b4d20116381865f9f1529413090e529df733310536545f967655cef",
+      "base": null,
+      "added": [
+        "?ModActorValue@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?Script_tls_0x600@@3_NA",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "??_R0?AVActor@@@8",
+        "??_R0?AVTESObjectREFR@@@8",
+        "__RTDynamicCast",
+        "?g_actorValueList219dec8@@3PEAVActorValueList@@EA",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function4430e0@ActorValueList@@SAPEBDH@Z",
+        "?g_format183ddb0@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ"
+      ]
+    }
+  ]
+}

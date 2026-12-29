@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x1554150 ImageSpaceEffect::Function1554150
+// CI hash: 0x1554150 ?Function1554150@ImageSpaceEffect@@QEAAXIPEAX0I@Z
 // Adapted bodies: none
 #include "ImageSpaceEffect_1554150.h"
 

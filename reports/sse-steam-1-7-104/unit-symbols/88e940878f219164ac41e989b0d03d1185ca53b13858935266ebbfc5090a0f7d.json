@@ -1,0 +1,683 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@FG@BSFaceGenDB@@V?$EntryDB@UDBTraits@FG@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 4369152,
+      "size": 682
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSTerrainVisibilityDataDB@@V?$EntryDB@UDBTraits@BGSTerrainVisibilityDataDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5366688,
+      "size": 675
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BSTextureDB@@V?$EntryDB@UDBTraits@BSTextureDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 16609984,
+      "size": 677
+    },
+    "??1?$OpaqueLoadArgs@UDBTraits@FG@BSFaceGenDB@@@BSResource@@QEAA@XZ": {
+      "rva": 4370976,
+      "size": null
+    },
+    "??_M@YAXPEAX_K1P6AX0@Z@Z": {
+      "rva": 22707804,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@V?$BSTSmartPointer@VCoordData@FG@BSFaceGenDB@@UBSTSmartPointerIntrusiveRefCount@@@@UCArgs@?$EntryDBTraits@UDBTraits@FG@BSFaceGenDB@@V?$EntryDB@UDBTraits@FG@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 4370512,
+      "size": null
+    },
+    "?FreeTable@BSResource@@YAXPEAX@Z": {
+      "rva": 15530400,
+      "size": null
+    },
+    "?ClearEach@OwnerMaps4297f0@@QEAAXAEAUMapDestroyer4297f0@@_N@Z": {
+      "rva": 4364272,
+      "size": null
+    },
+    "??1DirectoryTable@BSResource@@QEAA@XZ": {
+      "rva": 4367472,
+      "size": null
+    },
+    "?Function51eea0@@YAXPEAUPool51eea0@@PEAUEntry51eea0@@@Z": {
+      "rva": 5369504,
+      "size": null
+    },
+    "??1Entry51eea0@@QEAA@XZ": {
+      "rva": 5367424,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@PEAVBGSTerrainVisibilityData@@UCArgs@?$EntryDBTraits@UDBTraits@BGSTerrainVisibilityDataDB@@V?$EntryDB@UDBTraits@BGSTerrainVisibilityDataDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5367376,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVBGSTerrainVisibilityData@@UCArgs@?$EntryDBTraits@UDBTraits@BGSTerrainVisibilityDataDB@@V?$EntryDB@UDBTraits@BGSTerrainVisibilityDataDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5366144,
+      "size": null
+    },
+    "?Functionfd47d0@@YAXPEAUPoolfd47d0@@PEAUEntryfd47d0@@@Z": {
+      "rva": 16598992,
+      "size": null
+    },
+    "??1Entryfd47d0@@QEAA@XZ": {
+      "rva": 16610720,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@V?$NiPointer@VNiTexture@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSTextureDB@@V?$EntryDB@UDBTraits@BSTextureDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 16610672,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@V?$NiPointer@VNiTexture@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSTextureDB@@V?$EntryDB@UDBTraits@BSTextureDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 16609376,
+      "size": null
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@LipSynchAnimDB@@V?$EntryDB@UDBTraits@LipSynchAnimDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 2380208,
+      "size": 659
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 4369840,
+      "size": 661
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSBtoDB@@V?$EntryDB@UDBTraits@BGSBtoDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5271632,
+      "size": 661
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSBttDB@@V?$EntryDB@UDBTraits@BGSBttDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5297648,
+      "size": 661
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSBtrDB@@V?$EntryDB@UDBTraits@BGSBtrDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5319360,
+      "size": 661
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BShkbHkxDB@@V?$EntryDB@UDBTraits@BShkbHkxDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 12346976,
+      "size": 661
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 16557936,
+      "size": 661
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 18305328,
+      "size": 659
+    },
+    "?Function245d60@@YAXPEAUPool245d60@@PEAUEntry245d60@@@Z": {
+      "rva": 2383200,
+      "size": null
+    },
+    "??1Entry245d60@@QEAA@XZ": {
+      "rva": 2380928,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@PEAVLipSynchAnim@@UCArgs@?$EntryDBTraits@UDBTraits@LipSynchAnimDB@@V?$EntryDB@UDBTraits@LipSynchAnimDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 2380880,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVLipSynchAnim@@UCArgs@?$EntryDBTraits@UDBTraits@LipSynchAnimDB@@V?$EntryDB@UDBTraits@LipSynchAnimDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 2379664,
+      "size": null
+    },
+    "?Release@?$OpaqueLoadArgsPool@UDBTraits@FG@BSFaceGenDB@@$0CAA@U?$OpaqueLoadArgs@UDBTraits@FG@BSFaceGenDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@FG@BSFaceGenDB@@@2@@Z": {
+      "rva": 4376640,
+      "size": null
+    },
+    "?Release@?$OpaqueLoadArgsPool@UDBTraits@TRI@BSFaceGenDB@@$0CAA@U?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@2@@Z": {
+      "rva": 4376800,
+      "size": null
+    },
+    "??1?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@QEAA@XZ": {
+      "rva": 4370992,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@V?$BSTSmartPointer@VTriData@TRI@BSFaceGenDB@@UBSTSmartPointerIntrusiveRefCount@@@@UCArgs@?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 4370528,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@V?$BSTSmartPointer@VTriData@TRI@BSFaceGenDB@@UBSTSmartPointerIntrusiveRefCount@@@@UCArgs@?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 4368256,
+      "size": null
+    },
+    "?Release@?$OpaqueLoadArgsPool@UDBTraits@BGSBtoDB@@$0CAA@U?$OpaqueWideLoadArgs@UDBTraits@BGSBtoDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueWideLoadArgs@UDBTraits@BGSBtoDB@@@2@@Z": {
+      "rva": 5274704,
+      "size": null
+    },
+    "??1?$OpaqueWideLoadArgs@UDBTraits@BGSBtoDB@@@BSResource@@QEAA@XZ": {
+      "rva": 5272384,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@PEAVBGSDistantObjectBlock@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBtoDB@@V?$EntryDB@UDBTraits@BGSBtoDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5272304,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVBGSDistantObjectBlock@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBtoDB@@V?$EntryDB@UDBTraits@BGSBtoDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5271088,
+      "size": null
+    },
+    "?Function50e210@@YAXPEAUPool50e210@@PEAUEntry50e210@@@Z": {
+      "rva": 5300752,
+      "size": null
+    },
+    "??1Entry50e210@@QEAA@XZ": {
+      "rva": 5298416,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@PEAVBGSDistantTreeBlock@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBttDB@@V?$EntryDB@UDBTraits@BGSBttDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5298320,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVBGSDistantTreeBlock@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBttDB@@V?$EntryDB@UDBTraits@BGSBttDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5297104,
+      "size": null
+    },
+    "?Release@?$OpaqueLoadArgsPool@UDBTraits@BGSBtrDB@@$0CAA@U?$OpaqueWideLoadArgs@UDBTraits@BGSBtrDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueWideLoadArgs@UDBTraits@BGSBtrDB@@@2@@Z": {
+      "rva": 5322544,
+      "size": null
+    },
+    "??1?$OpaqueWideLoadArgs@UDBTraits@BGSBtrDB@@@BSResource@@QEAA@XZ": {
+      "rva": 5320160,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@PEAVBGSTerrainChunk@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBtrDB@@V?$EntryDB@UDBTraits@BGSBtrDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5320032,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVBGSTerrainChunk@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBtrDB@@V?$EntryDB@UDBTraits@BGSBtrDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 5318816,
+      "size": null
+    },
+    "?Functionbc7860@@YAXPEAUPoolbc7860@@PEAUEntrybc7860@@@Z": {
+      "rva": 12351584,
+      "size": null
+    },
+    "??1Entrybc7860@@QEAA@XZ": {
+      "rva": 12347696,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@PEAVDBData@BShkbHkxDB@@UCArgs@?$EntryDBTraits@UDBTraits@BShkbHkxDB@@V?$EntryDB@UDBTraits@BShkbHkxDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 12347648,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVDBData@BShkbHkxDB@@UCArgs@?$EntryDBTraits@UDBTraits@BShkbHkxDB@@V?$EntryDB@UDBTraits@BShkbHkxDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 12346432,
+      "size": null
+    },
+    "?Function20b8d0@@YAXPEAUPool20b8d0@@PEAUEntry20b8d0@@@Z": {
+      "rva": 2144464,
+      "size": null
+    },
+    "??1Entry20b8d0@@QEAA@XZ": {
+      "rva": 16558656,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 16558608,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 16557328,
+      "size": null
+    },
+    "?Release@?$OpaqueLoadArgsPool@UDBTraits@ScaleformFile@@$0EA@U?$OpaqueLoadArgs@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@ScaleformFile@@@2@@Z": {
+      "rva": 18309136,
+      "size": null
+    },
+    "??1?$OpaqueLoadArgs@UDBTraits@ScaleformFile@@@BSResource@@QEAA@XZ": {
+      "rva": 18306064,
+      "size": null
+    },
+    "??1?$EntryQueueList@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 18306000,
+      "size": null
+    },
+    "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 18304784,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@FG@BSFaceGenDB@@V?$EntryDB@UDBTraits@FG@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x42ab00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSTerrainVisibilityDataDB@@V?$EntryDB@UDBTraits@BGSTerrainVisibilityDataDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x51e3a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BSTextureDB@@V?$EntryDB@UDBTraits@BSTextureDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xfd72c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$OpaqueLoadArgs@UDBTraits@FG@BSFaceGenDB@@@BSResource@@QEAA@XZ",
+        "rva": "0x42b220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "rva": "0x15a7e5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@V?$BSTSmartPointer@VCoordData@FG@BSFaceGenDB@@UBSTSmartPointerIntrusiveRefCount@@@@UCArgs@?$EntryDBTraits@UDBTraits@FG@BSFaceGenDB@@V?$EntryDB@UDBTraits@FG@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x42b050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FreeTable@BSResource@@YAXPEAX@Z",
+        "rva": "0xecf9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearEach@OwnerMaps4297f0@@QEAAXAEAUMapDestroyer4297f0@@_N@Z",
+        "rva": "0x4297f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1DirectoryTable@BSResource@@QEAA@XZ",
+        "rva": "0x42a470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function51eea0@@YAXPEAUPool51eea0@@PEAUEntry51eea0@@@Z",
+        "rva": "0x51eea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Entry51eea0@@QEAA@XZ",
+        "rva": "0x51e680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@PEAVBGSTerrainVisibilityData@@UCArgs@?$EntryDBTraits@UDBTraits@BGSTerrainVisibilityDataDB@@V?$EntryDB@UDBTraits@BGSTerrainVisibilityDataDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x51e650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVBGSTerrainVisibilityData@@UCArgs@?$EntryDBTraits@UDBTraits@BGSTerrainVisibilityDataDB@@V?$EntryDB@UDBTraits@BGSTerrainVisibilityDataDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x51e180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionfd47d0@@YAXPEAUPoolfd47d0@@PEAUEntryfd47d0@@@Z",
+        "rva": "0xfd47d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Entryfd47d0@@QEAA@XZ",
+        "rva": "0xfd75a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@V?$NiPointer@VNiTexture@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSTextureDB@@V?$EntryDB@UDBTraits@BSTextureDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xfd7570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@V?$NiPointer@VNiTexture@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSTextureDB@@V?$EntryDB@UDBTraits@BSTextureDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xfd7060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@LipSynchAnimDB@@V?$EntryDB@UDBTraits@LipSynchAnimDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x2451b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x42adb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSBtoDB@@V?$EntryDB@UDBTraits@BGSBtoDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x507050",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSBttDB@@V?$EntryDB@UDBTraits@BGSBttDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x50d5f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSBtrDB@@V?$EntryDB@UDBTraits@BGSBtrDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x512ac0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BShkbHkxDB@@V?$EntryDB@UDBTraits@BShkbHkxDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xbc6660",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xfca770",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x1175130",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function245d60@@YAXPEAUPool245d60@@PEAUEntry245d60@@@Z",
+        "rva": "0x245d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Entry245d60@@QEAA@XZ",
+        "rva": "0x245480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@PEAVLipSynchAnim@@UCArgs@?$EntryDBTraits@UDBTraits@LipSynchAnimDB@@V?$EntryDB@UDBTraits@LipSynchAnimDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x245450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVLipSynchAnim@@UCArgs@?$EntryDBTraits@UDBTraits@LipSynchAnimDB@@V?$EntryDB@UDBTraits@LipSynchAnimDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x244f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@?$OpaqueLoadArgsPool@UDBTraits@FG@BSFaceGenDB@@$0CAA@U?$OpaqueLoadArgs@UDBTraits@FG@BSFaceGenDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@FG@BSFaceGenDB@@@2@@Z",
+        "rva": "0x42c840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@?$OpaqueLoadArgsPool@UDBTraits@TRI@BSFaceGenDB@@$0CAA@U?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@2@@Z",
+        "rva": "0x42c8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@QEAA@XZ",
+        "rva": "0x42b230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@V?$BSTSmartPointer@VTriData@TRI@BSFaceGenDB@@UBSTSmartPointerIntrusiveRefCount@@@@UCArgs@?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x42b060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@V?$BSTSmartPointer@VTriData@TRI@BSFaceGenDB@@UBSTSmartPointerIntrusiveRefCount@@@@UCArgs@?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x42a780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@?$OpaqueLoadArgsPool@UDBTraits@BGSBtoDB@@$0CAA@U?$OpaqueWideLoadArgs@UDBTraits@BGSBtoDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueWideLoadArgs@UDBTraits@BGSBtoDB@@@2@@Z",
+        "rva": "0x507c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$OpaqueWideLoadArgs@UDBTraits@BGSBtoDB@@@BSResource@@QEAA@XZ",
+        "rva": "0x507340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@PEAVBGSDistantObjectBlock@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBtoDB@@V?$EntryDB@UDBTraits@BGSBtoDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x5072f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVBGSDistantObjectBlock@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBtoDB@@V?$EntryDB@UDBTraits@BGSBtoDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x506e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function50e210@@YAXPEAUPool50e210@@PEAUEntry50e210@@@Z",
+        "rva": "0x50e210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Entry50e210@@QEAA@XZ",
+        "rva": "0x50d8f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@PEAVBGSDistantTreeBlock@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBttDB@@V?$EntryDB@UDBTraits@BGSBttDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x50d890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVBGSDistantTreeBlock@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBttDB@@V?$EntryDB@UDBTraits@BGSBttDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x50d3d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@?$OpaqueLoadArgsPool@UDBTraits@BGSBtrDB@@$0CAA@U?$OpaqueWideLoadArgs@UDBTraits@BGSBtrDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueWideLoadArgs@UDBTraits@BGSBtrDB@@@2@@Z",
+        "rva": "0x513730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$OpaqueWideLoadArgs@UDBTraits@BGSBtrDB@@@BSResource@@QEAA@XZ",
+        "rva": "0x512de0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@PEAVBGSTerrainChunk@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBtrDB@@V?$EntryDB@UDBTraits@BGSBtrDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x512d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVBGSTerrainChunk@@UCArgs@?$EntryDBTraits@UDBTraits@BGSBtrDB@@V?$EntryDB@UDBTraits@BGSBtrDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x5128a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionbc7860@@YAXPEAUPoolbc7860@@PEAUEntrybc7860@@@Z",
+        "rva": "0xbc7860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Entrybc7860@@QEAA@XZ",
+        "rva": "0xbc6930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@PEAVDBData@BShkbHkxDB@@UCArgs@?$EntryDBTraits@UDBTraits@BShkbHkxDB@@V?$EntryDB@UDBTraits@BShkbHkxDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xbc6900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAVDBData@BShkbHkxDB@@UCArgs@?$EntryDBTraits@UDBTraits@BShkbHkxDB@@V?$EntryDB@UDBTraits@BShkbHkxDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xbc6440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function20b8d0@@YAXPEAUPool20b8d0@@PEAUEntry20b8d0@@@Z",
+        "rva": "0x20b8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Entry20b8d0@@QEAA@XZ",
+        "rva": "0xfcaa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xfcaa10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@V?$NiPointer@VNiNode@@@@UCArgs@?$EntryDBTraits@UDBTraits@BSModelDB@@V?$EntryDB@UDBTraits@BSModelDB@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0xfca510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@?$OpaqueLoadArgsPool@UDBTraits@ScaleformFile@@$0EA@U?$OpaqueLoadArgs@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@ScaleformFile@@@2@@Z",
+        "rva": "0x1176010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$OpaqueLoadArgs@UDBTraits@ScaleformFile@@@BSResource@@QEAA@XZ",
+        "rva": "0x1175410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryQueueList@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x11753d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$Directory@IU?$Directory@UFileID@BSResource@@V?$Entry@PEAUFileData@ScaleformFile@@UCArgs@?$EntryDBTraits@UDBTraits@ScaleformFile@@V?$EntryDB@UDBTraits@ScaleformFile@@@BSResource@@@BSResource@@@2@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x1174f10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "e3f77b633b9310cf93774d2c042e4cac83f9df2c7773c3bc92b7c4ed23c6ffe6",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/declarations/NiAVObject.h",
+          "reconstruction/declarations/NiObject.h",
+          "reconstruction/declarations/NiObjectNET.h",
+          "reconstruction/declarations/NiRefObject.h",
+          "reconstruction/gamebryo/nimain/BSDynamicTriShape.h",
+          "reconstruction/gamebryo/nimain/BSDynamicTriShape_efdd10.cpp",
+          "reconstruction/gamebryo/nimain/BSDynamicTriShape_efdd10.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "22ed52f15b86f49958b7824580f9218c8cb40067",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "ef825e7a467c1e4ef078f09092fc308e8a4d1ad5",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "624695cf1fcc38e45248623db6a94fb88d68b6e1b1a5ad3fb760f3f4ef8f1986",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "24bb14a2d36eeb0efb0febd8d6b3f681e36e8fd9d93eb0c3e48c1b16ebc3affd",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52414268425,
+    "rva": "0xefdd10",
+    "schema": 2,
+    "source_sha256": "5017a454e87b32feb992131fcecd13170b680a86affc6a8c0fe2ad00534c1a3b",
+    "status": "pass",
+    "symbols": [
+      "?SetLandData@@YAXPEAVBSDynamicTriShape@@PEBUNiColorA@@1@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "624695cf1fcc38e45248623db6a94fb88d68b6e1b1a5ad3fb760f3f4ef8f1986",
+      "normalized_sha256": "24bb14a2d36eeb0efb0febd8d6b3f681e36e8fd9d93eb0c3e48c1b16ebc3affd",
+      "rva": 15719696,
+      "size": 523
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nimain/BSDynamicTriShape_efdd10.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0xefdd10",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "2511ad55aa45f8e856212d571867afacd9e5f90535ea03d098298209bbd73812",
+          "code_sections": 1,
+          "object_sha256": "e3f77b633b9310cf93774d2c042e4cac83f9df2c7773c3bc92b7c4ed23c6ffe6"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 36,
+          "code_bytes_exact": 487,
+          "code_bytes_total": 523,
+          "eh": {
+            "bytes": 32,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 9
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 15719696,
+          "size": 523,
+          "symbol": "?SetLandData@@YAXPEAVBSDynamicTriShape@@PEBUNiColorA@@1@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nimain/BSDynamicTriShape_efdd10.cpp",
+          "source_revision": "5017a454e87b32feb992131fcecd13170b680a86affc6a8c0fe2ad00534c1a3b"
+        },
+        "symbol_map_sha256": "f5b85ffd8ff9365d78cd43ef9765a44e58443a1f8c06dbd1d6aee6255980c638",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xefdd10"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nimain/BSDynamicTriShape_efdd10.cpp",
+    "digest": "5017a454e87b32feb992131fcecd13170b680a86affc6a8c0fe2ad00534c1a3b",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/declarations/NiAVObject.h",
+      "reconstruction/declarations/NiObject.h",
+      "reconstruction/declarations/NiObjectNET.h",
+      "reconstruction/declarations/NiRefObject.h",
+      "reconstruction/gamebryo/nimain/BSDynamicTriShape.h",
+      "reconstruction/gamebryo/nimain/BSDynamicTriShape_efdd10.cpp",
+      "reconstruction/gamebryo/nimain/BSDynamicTriShape_efdd10.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f5b85ffd8ff9365d78cd43ef9765a44e58443a1f8c06dbd1d6aee6255980c638.json",
+    "sha256": "f5b85ffd8ff9365d78cd43ef9765a44e58443a1f8c06dbd1d6aee6255980c638"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

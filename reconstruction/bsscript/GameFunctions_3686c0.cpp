@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x3686c0 GameFunctions::DualCast
+// CI hash: 0x3686c0 ?DualCast@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z
 // Adapted bodies: none
 #include "GameFunctions_3686c0.h"
 
@@ -12,12 +13,12 @@ bool GameFunctions::DualCast(const SCRIPT_PARAMETER* a_paramInfo, ScriptData* a_
                              TESObjectREFR* a_containingObj, Script* a_scriptObj, ScriptLocals* a_locals, double&,
                              std::uint32_t& a_opcodeOffsetPtr)
 {
+    // NOTE: original reads the calling reference without a null test
     Actor* const actor = a_thisObj->AsActor();
     if (actor && actor != g_actor31df300) {
         SpellItem*     spell = nullptr;
         TESObjectREFR* castTarget = nullptr;
         std::int32_t   unusedValue = 0;
-        // The success path is written first, the order the compiled code keeps.
         if (Script::ParseParameters(a_paramInfo, a_scriptData, a_opcodeOffsetPtr, a_thisObj, a_containingObj, a_scriptObj,
                                     a_locals, &spell, &unusedValue, &castTarget)) {
             actor->InterruptCast_140631C80(false);

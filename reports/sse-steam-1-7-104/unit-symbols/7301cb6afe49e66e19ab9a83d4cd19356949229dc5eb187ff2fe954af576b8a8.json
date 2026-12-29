@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetBoundMin@TESObjectREFR_2eeec0@@QEBA?AUNiPoint3@@XZ": {
+      "rva": 3075776,
+      "size": 249
+    },
+    "?RefrCurrent_tls_0x5f8@@3PEBVTESObjectREFR_2eeec0@@EB": {
+      "kind": "thread-local",
+      "tls_offset": 1528,
+      "size": null
+    },
+    "?RefrNode_tls_0x5f0@@3PEBVNiAVObject@@EB": {
+      "kind": "thread-local",
+      "tls_offset": 1520,
+      "size": null
+    },
+    "?g_boundName@@3VBSFixedString@@B": {
+      "rva": 53666736,
+      "size": null
+    },
+    "?GetExtraDataByName@NiAVObject@@QEBAPEAVNiExtraData@@AEBVBSFixedString@@@Z": {
+      "rva": 15642256,
+      "size": null
+    },
+    "?g_boundMin31df348@@3UNiPoint3@@A": {
+      "rva": 52294472,
+      "size": null
+    },
+    "?GetBoundMinimum@TESBoundObject_2eeec0@@QEBA?AUNiPoint3@@XZ": {
+      "rva": 2587136,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetBoundMin@TESObjectREFR_2eeec0@@QEBA?AUNiPoint3@@XZ",
+        "rva": "0x2eeec0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RefrCurrent_tls_0x5f8@@3PEBVTESObjectREFR_2eeec0@@EB",
+        "tls_offset": "0x5f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RefrNode_tls_0x5f0@@3PEBVNiAVObject@@EB",
+        "tls_offset": "0x5f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_boundName@@3VBSFixedString@@B",
+        "rva": "0x332e3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetExtraDataByName@NiAVObject@@QEBAPEAVNiExtraData@@AEBVBSFixedString@@@Z",
+        "rva": "0xeeae90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_boundMin31df348@@3UNiPoint3@@A",
+        "rva": "0x31df348",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBoundMinimum@TESBoundObject_2eeec0@@QEBA?AUNiPoint3@@XZ",
+        "rva": "0x277a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

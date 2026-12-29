@@ -1,25 +1,25 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis.
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the string and key classes come from the merged Owner125ad10.h).
 // Code origin: original reconstruction from the pinned image listing.
-// Function58b080: GUESS(low)
-// helper types, members: GUESS(low)
+// MarketplaceContent: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); that the found object is one is a guess, from the neighbouring functions of that class
+// Function58b080, FindContent5869a0, MarketplaceContent::unk00, MarketplaceContent::flag88, a_key: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-struct Data58b080 {
-    std::uint8_t unk00[0x88];
-    bool flag88;
+#include "Owner125ad10.h"
+
+// A downloadable item of the in-game store. Only the flag read here is declared.
+class MarketplaceContent
+{
+public:
+    std::uint8_t unk00[0x88];  // 00
+    bool         flag88;       // 88
 };
-static_assert(offsetof(Data58b080, flag88) == 0x88, "Data58b080::flag88 offset");
+static_assert(offsetof(MarketplaceContent, flag88) == 0x88, "MarketplaceContent::flag88 offset");
 
-struct Obj58b080 {
-    std::uint8_t unk00[0x10];
+// Finds the item by the second text of the key; null when there is none.
+MarketplaceContent* FindContent5869a0(const Owner125ad10& a_key);  // callee at 0x5869a0
 
-    ~Obj58b080();  // external: 0x125ad10
-    Data58b080* Get5869a0();  // external: 0x5869a0
-};
-static_assert(sizeof(Obj58b080) == 0x10, "Obj58b080 size");
-
-bool Function58b080(Obj58b080 a_obj);  // compared: 0x58b080
+bool Function58b080(Owner125ad10 a_key);  // compared: 0x58b080

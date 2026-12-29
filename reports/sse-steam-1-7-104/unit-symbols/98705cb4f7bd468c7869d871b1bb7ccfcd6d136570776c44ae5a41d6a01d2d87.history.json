@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/98705cb4f7bd468c7869d871b1bb7ccfcd6d136570776c44ae5a41d6a01d2d87.json",
+  "versions": [
+    {
+      "sha256": "98705cb4f7bd468c7869d871b1bb7ccfcd6d136570776c44ae5a41d6a01d2d87",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0CombatBehaviorTrackTarget@@QEAA@M_N@Z",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatTrackTargetAimController@@QEAA@PEAVCombatController@@IM_N@Z",
+        "??1?$NiPointer@VCombatAimController@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

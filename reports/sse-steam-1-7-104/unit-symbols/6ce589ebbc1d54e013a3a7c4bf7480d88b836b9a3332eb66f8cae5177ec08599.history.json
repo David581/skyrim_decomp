@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6ce589ebbc1d54e013a3a7c4bf7480d88b836b9a3332eb66f8cae5177ec08599.json",
+  "versions": [
+    {
+      "sha256": "6ce589ebbc1d54e013a3a7c4bf7480d88b836b9a3332eb66f8cae5177ec08599",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Slot06_7ab530@MovementTweenerAgentNodeFollower@@QEAAXXZ",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "?GetHandle_687400@Actor@@QEAA?AUActorHandle@@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

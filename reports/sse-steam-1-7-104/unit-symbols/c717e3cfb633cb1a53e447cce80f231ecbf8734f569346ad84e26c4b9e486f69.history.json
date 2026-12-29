@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c717e3cfb633cb1a53e447cce80f231ecbf8734f569346ad84e26c4b9e486f69.json",
+  "versions": [
+    {
+      "sha256": "c717e3cfb633cb1a53e447cce80f231ecbf8734f569346ad84e26c4b9e486f69",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?futGetLastErrorMessage@@YA_NAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "?lastError@@3UFutError@@A",
+        "?kNoErrorText@@3QBDB",
+        "?kCorruptFileText@@3QBDB",
+        "?kWrongTypeText@@3QBDB",
+        "?kFileNotFoundText@@3QBDB",
+        "?kFileNotReadableText@@3QBDB",
+        "?kFileNotWritableText@@3QBDB",
+        "?kWriteErrorText@@3QBDB",
+        "?kSeekErrorText@@3QBDB",
+        "?kGraphicsStartErrorText@@3QBDB",
+        "?kIncompatibleModelText@@3QBDB",
+        "?kOutOfMemoryText@@3QBDB",
+        "?kErrorText@@3QBDB",
+        "?kWrongDimensionText@@3QBDB",
+        "?kUnknownErrorText@@3QBDB",
+        "?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z",
+        "?kSeparatorText@@3QBDB",
+        "memmove",
+        "??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z"
+      ]
+    }
+  ]
+}

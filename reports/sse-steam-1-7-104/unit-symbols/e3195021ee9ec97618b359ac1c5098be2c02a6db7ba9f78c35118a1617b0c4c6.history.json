@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e3195021ee9ec97618b359ac1c5098be2c02a6db7ba9f78c35118a1617b0c4c6.json",
+  "versions": [
+    {
+      "sha256": "e3195021ee9ec97618b359ac1c5098be2c02a6db7ba9f78c35118a1617b0c4c6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ReturnCharacters@LoadedAreaBound@@QEAAXAEBUhkAabb@@AEBU?$hkArray@PEAVhkpWorldObject@@@@PEAVahkpWorld@@@Z",
+        "?GetOwner@ahkpWorld@@QEAAPEAVbhkSerializable@@XZ",
+        "?LockForRead@bhkWorld@@QEAAXXZ",
+        "?UnlockForRead@bhkWorld@@QEAAXXZ",
+        "?FindCollidableRef@TESHavokUtilities@@YAPEAVTESObjectREFR@@AEBUhkpCollidable@@@Z",
+        "?PlaceInside@LoadedAreaBound@@QEAAXPEAVActor@@AEBVNiPoint3@@AEAV3@@Z",
+        "?Function675310@Actor@@QEBAPEAVbhkCharacterController@@XZ",
+        "??1WorldLock@@QEAA@XZ"
+      ]
+    }
+  ]
+}

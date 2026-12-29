@@ -1,12 +1,15 @@
-// Source exposure: binary-analysis (the matched 0x1284590 was reconstructed from the pinned image listing; for this instance only automated local comparisons with the pinned build, no listing read).
-// Code origin: generated from the matched 0x1284590 (unmapped/support/Obj1284590): a tool copied its source with placeholder names and set payload size, flag offset and object size from operand differences it found in an automated local shape comparison with the pinned build.
+// Source exposure: mixed (pinned image, type names and declarations from the included headers).
+// Code origin: generated from this project's Obj1284590, revised using the payload move identified in Obj12a8a80.h.
 // SPDX-License-Identifier: CC0-1.0
-// Obj12b0ab0, Base12b0ab0, Callable12b0ab0, Holder12b0ab0, Inner12b0ab0, Payload12b0ab0, Function12b0ab0, MoveInto, Reset, Slot00, Slot01, Slot02, data, release, Release, holder, buffer, callable, payload, flag, unk00, a_other, Release12b0ab0: GUESS(low) STANDIN; original owner is unknown
+// Obj12b0ab0, Base12b0ab0, Callable12b0ab0, Holder12b0ab0, Inner12b0ab0, Payload12b0ab0, Function12b0ab0, MoveInto, Reset, Slot00, Slot01, Slot02, data, release, Release, holder, buffer, callable, payload, flag, a_other, a_data, a_release, a_buffer, a_size, memory, Release12b0ab0: GUESS(low) STANDIN; original owner is unknown
+// Payload12a8a80: declared and labelled in Obj12a8a80.h
+// g_allocator3356368, acquire: declared and labelled in Allocator3356368.h
 #pragma once
 #include <cstddef>
 #include <cstdint>
 #include <utility>
 #include "Allocator3356368.h"
+#include "Obj12a8a80.h"
 
 // A pointer and the function that releases it; destroying it releases.
 class Holder12b0ab0
@@ -34,12 +37,10 @@ public:
 
     ~Holder12b0ab0() { Reset(); }
 
-    // noexcept: in the matched 0x1284590 it is declared as on the matched holder
-    // assignment 0x1282540 (unmapped/support/Obj1282540.h); not separately established for this instance.
+    // noexcept: holder assignment at 0x12acdb0 runs within the callable move terminate state.
     Holder12b0ab0& operator=(Holder12b0ab0&& a_other) noexcept;  // declared only; a callee
 
-    // noexcept: in the matched 0x1284590 the target's exception data has a terminate state covering the
-    // release call; not separately established for this instance.
+    // noexcept: a nested terminate state covers the release call.
     // Reset leaves `release` set: if it is set, destroying the holder afterwards calls it once more,
     // with nullptr.
     void Reset() noexcept
@@ -68,12 +69,10 @@ public:
 class Callable12b0ab0
 {
 public:
-    // noexcept: in the matched 0x1284590 the target's exception data has no unwind state for the holder
-    // while this runs; not separately established for this instance.
+    // noexcept: only terminate states cover the move, with no separate holder cleanup.
     Callable12b0ab0(Callable12b0ab0&& a_other) noexcept { *this = std::move(a_other); }
 
-    // noexcept: in the matched 0x1284590 the target's exception data has a terminate state covering the
-    // virtual move and the holder assignment; not separately established for this instance.
+    // noexcept: a terminate state covers the virtual move and holder assignment.
     Callable12b0ab0& operator=(Callable12b0ab0&& a_other) noexcept
     {
         if (this != &a_other) {
@@ -96,14 +95,8 @@ public:
 };
 static_assert(sizeof(Callable12b0ab0) == 0x70, "Callable12b0ab0 size");
 
-class Payload12b0ab0
-{
-public:
-    // noexcept: in the matched 0x1284590 the target's exception data has no unwind state for the moved
-    // callable while this runs; not separately established for this instance.
-    Payload12b0ab0(Payload12b0ab0&& a_other) noexcept;  // declared only; a callee
-    std::uint8_t unk00[1096];
-};
+// The move at 0x12abaf0 and the position of the flag agree with this layout.
+using Payload12b0ab0 = Payload12a8a80;
 static_assert(sizeof(Payload12b0ab0) == 1096, "payload size");
 
 class Base12b0ab0

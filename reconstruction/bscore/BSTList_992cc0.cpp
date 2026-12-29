@@ -1,6 +1,7 @@
 // Source exposure: mixed (the pinned image listing; 2013 map names; CrashLogger PDB names; through BSTList.h, community declarations).
 // Code origin: explicit instantiation of the list template of bscore/BSTList (0x6606a0), for another item type.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x992cc0 BSTList<QueueEntry992cc0*, BSTListHeapAllocator>::~BSTList
 // CI hash: 0x992cc0 ??1?$BSTList@PEAUQueueEntry992cc0@@VBSTListHeapAllocator@@@@QEAA@XZ
 // Adapted bodies: the compared body, from its twin 0x6606a0 (bscore/BSTList)

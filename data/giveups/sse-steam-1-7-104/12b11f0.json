@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x12b11f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Handled nonzero sizes separately and gave unchanged size its own result",
+        "Compared alternate forms of the unchanged size branch"
+      ],
+      "still_differs": "The path for an unchanged size still differs",
+      "suspected_cause": "The original may have factored the common return across resize and allocation checks differently",
+      "best_similarity": 86.97,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

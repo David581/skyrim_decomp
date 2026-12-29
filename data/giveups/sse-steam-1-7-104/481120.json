@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x481120",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "locals in other orders and types",
+        "helpers for the origin",
+        "a switch in nine forms",
+        "a chain of tests"
+      ],
+      "still_differs": "a chain of tests gives the size and the registers but the other order of the two cases; the switch gives the order but not the registers",
+      "suspected_cause": "something else in the switch raises the weight of the form type",
+      "best_similarity": 87.02,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

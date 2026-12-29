@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__GSHandlerCheck": {
+      "rva": 22710484,
+      "size": null
+    },
+    "?SetupStates@GFxDisplayContext@@QEAAXPEAVGFxStateBag@@PEAVGFxResourceWeakLib@@PEAVGFxMovieDef@@MPEBVGMatrix2D@@@Z": {
+      "rva": 14616528,
+      "size": 479
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "?g_drawStateTypes1a3bc58@@3QBW4StateType@GFxState@@B": {
+      "rva": 27507800,
+      "size": null
+    },
+    "?Release@GRefCountImpl@@QEAAXXZ": {
+      "rva": 13578832,
+      "size": null
+    },
+    "?AddRef@GRefCountImpl@@QEAAHXZ": {
+      "rva": 13578720,
+      "size": null
+    },
+    "?g_identityMatrix20cce50@@3VGMatrix2D@@B": {
+      "rva": 34393680,
+      "size": null
+    },
+    "?g_identityCxform20cd868@@3VCxform@@B": {
+      "rva": 34396264,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__GSHandlerCheck",
+        "rva": "0x15a88d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetupStates@GFxDisplayContext@@QEAAXPEAVGFxStateBag@@PEAVGFxResourceWeakLib@@PEAVGFxMovieDef@@MPEBVGMatrix2D@@@Z",
+        "rva": "0xdf07d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_drawStateTypes1a3bc58@@3QBW4StateType@GFxState@@B",
+        "rva": "0x1a3bc58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@GRefCountImpl@@QEAAXXZ",
+        "rva": "0xcf3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddRef@GRefCountImpl@@QEAAHXZ",
+        "rva": "0xcf31e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_identityMatrix20cce50@@3VGMatrix2D@@B",
+        "rva": "0x20cce50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_identityCxform20cd868@@3VCxform@@B",
+        "rva": "0x20cd868",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

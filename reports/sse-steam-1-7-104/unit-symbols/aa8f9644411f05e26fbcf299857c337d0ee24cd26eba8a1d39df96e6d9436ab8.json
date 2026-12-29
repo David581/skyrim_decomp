@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RegisterStreamables@BSDismemberSkinInstance@@UEAA_NAEAVNiStream@@@Z": {
+      "rva": 15688064,
+      "size": 19
+    },
+    "?RegisterStreamables@NiSkinInstance@@UEAA_NAEAVNiStream@@@Z": {
+      "rva": 15767584,
+      "size": null
+    },
+    "?ReadComponents@@YAXAEAVNiStream@@PEAXIPEAII@Z": {
+      "rva": 15690912,
+      "size": 291
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RegisterStreamables@BSDismemberSkinInstance@@UEAA_NAEAVNiStream@@@Z",
+        "rva": "0xef6180",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterStreamables@NiSkinInstance@@UEAA_NAEAVNiStream@@@Z",
+        "rva": "0xf09820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadComponents@@YAXAEAVNiStream@@PEAXIPEAII@Z",
+        "rva": "0xef6ca0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

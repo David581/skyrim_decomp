@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xbac5c0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "a plain function; a class with an array member that makes the compiler emit the helper"
+      ],
+      "still_differs": "nothing in the bytes; a real owner class with a compared destructor is needed",
+      "suspected_cause": "compiler-made helper without a source of its own",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

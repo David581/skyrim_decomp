@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function150e720@ShadowSceneNode_150e720@@QEAAXPEAVBSLight@@@Z": {
+      "rva": 22079264,
+      "size": 83
+    },
+    "?ClearGeometryList@BSLight@@QEAAXXZ": {
+      "rva": 22505584,
+      "size": null
+    },
+    "?EnableLight@ShadowSceneNode@@QEAAXPEAVBSLight@@@Z": {
+      "rva": 22078464,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function150e720@ShadowSceneNode_150e720@@QEAAXPEAVBSLight@@@Z",
+        "rva": "0x150e720",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearGeometryList@BSLight@@QEAAXXZ",
+        "rva": "0x1576870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EnableLight@ShadowSceneNode@@QEAAXPEAVBSLight@@@Z",
+        "rva": "0x150e400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

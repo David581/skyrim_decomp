@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/86ce427caf4750ada9627289503b09479d3d8b0d93c107ffb7c81e442bb1904d.json",
+  "versions": [
+    {
+      "sha256": "86ce427caf4750ada9627289503b09479d3d8b0d93c107ffb7c81e442bb1904d",
+      "base": null,
+      "added": [
+        "?GetWorldTranslate@BSFlattenedBoneSmartRef@@QEBAAEBVNiPoint3@@XZ",
+        "?g_point331c458@@3VNiPoint3@@B"
+      ]
+    }
+  ]
+}

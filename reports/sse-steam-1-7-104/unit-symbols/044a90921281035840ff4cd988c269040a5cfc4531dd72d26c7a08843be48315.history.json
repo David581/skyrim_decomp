@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/044a90921281035840ff4cd988c269040a5cfc4531dd72d26c7a08843be48315.json",
+  "versions": [
+    {
+      "sha256": "044a90921281035840ff4cd988c269040a5cfc4531dd72d26c7a08843be48315",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?PlayActionAtNode@MovementAgentPathFollowerStandard@@QEAAXAEBUPathFollowerStateUpdateData@@I@Z",
+        "?GetActionAtNode@BSPathingNode@@QEBA_NAEAV?$BSTSmartPointer@VMovementMessage@@@@@Z",
+        "?g_messageInterfaceName3350a40@@3UBSFixedString@@B",
+        "??1?$BSTSmartPointer@VMovementMessage@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

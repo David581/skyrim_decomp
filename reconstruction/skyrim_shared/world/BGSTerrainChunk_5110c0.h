@@ -5,6 +5,7 @@
 // NiPointer, NiRefObject: declared in gamebryo/nimain/NiPointer.h, labelled there
 // BGSTerrainNode, pNode, bDoneLoading: named as in the merged BGSTerrainChunk_5113c0.h: GUESS(medium)
 // NoiseTextureHandle_8aaa0, pEntry, g_noiseTexture31fd0a0: named as in the merged NoiseTextureHandle_8aaa0.h, which declares BGSTerrainChunk without its members and cannot be included here: GUESS(low)
+// BGSTerrainChunk::Detach: GUESS(low); as in the merged unmapped/support/BGSTerrainBlock_511400.cpp
 // object08, object10, object18, flag21, s_chunkCount31fd090, ReleaseTextureEntry24dc20, a_entry: GUESS(low)
 #pragma once
 
@@ -34,11 +35,13 @@ class BGSTerrainChunk
 public:
     ~BGSTerrainChunk();  // compared: 0x5110c0
 
+    void Detach();  // callee at 0x511400; its merged unit calls the class BGSTerrainBlock, as the CrashLogger PDB does
+
     BGSTerrainNode*        pNode;         // 00
     NiPointer<NiRefObject> object08;      // 08
     NiPointer<NiRefObject> object10;      // 10
     NiPointer<NiRefObject> object18;      // 18
     std::uint8_t           bDoneLoading;  // 20
-    bool                   flag21;        // 21
+    bool                   flag21;        // 21, guess: whether the land shows the chunk; attached in BGSTerrainBlock
 };
 static_assert(sizeof(BGSTerrainChunk) == 0x28, "BGSTerrainChunk size");

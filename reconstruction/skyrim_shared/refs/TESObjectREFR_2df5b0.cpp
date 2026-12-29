@@ -26,26 +26,16 @@
 // 0x302060 TESObjectREFR::Function302060
 #include "TESObjectREFR_2df5b0.h"
 
-// WorldLookup, worldLookup, Function1a2200: STANDIN GUESS(low)
-class WorldLookup
-{
-public:
-    TESWorldSpace* Function1a2200(TESObjectCELL* cell, const void* context);
-};
-
-extern WorldLookup* worldLookup;
-
+// Tells whether a form type is one of the reference types.
 bool TESObjectREFR::Function2e3a80(std::uint32_t type)
 {
-    constexpr auto first = static_cast<std::uint32_t>(FormType::Reference);
-    constexpr auto last = static_cast<std::uint32_t>(FormType::PlacedHazard);
-    return type - first <= last - first;
+    return type >= static_cast<std::uint32_t>(FormType::Reference) && type <= static_cast<std::uint32_t>(FormType::PlacedHazard);
 }
 
 bool TESObjectREFR::Function2e3bf0() const
 {
     if (data.objectReference->formType == FormType::Light) {
-        return static_cast<std::uint8_t>(formFlags >> 16) & 1u;
+        return (formFlags >> 16) & 1u;
     }
     return false;
 }
@@ -62,13 +52,13 @@ bool TESObjectREFR::Function2e4a20() const
 
 bool TESObjectREFR::Function2e4b10() const
 {
-    return (static_cast<std::uint8_t>(inGameFormFlags) >> 6) & 1u;
+    return (inGameFormFlags >> 6) & 1u;
 }
 
+// Tells whether this reference is anything but an actor.
 bool TESObjectREFR::Function2e6600() const
 {
-    const auto* actor = formType == FormType::ActorCharacter ? this : nullptr;
-    return actor == nullptr;
+    return AsActorReference() == nullptr;
 }
 
 void TESObjectREFR::Function2e6a70()

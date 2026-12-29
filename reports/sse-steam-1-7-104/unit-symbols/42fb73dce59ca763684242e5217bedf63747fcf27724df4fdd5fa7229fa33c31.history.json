@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/42fb73dce59ca763684242e5217bedf63747fcf27724df4fdd5fa7229fa33c31.json",
+  "versions": [
+    {
+      "sha256": "42fb73dce59ca763684242e5217bedf63747fcf27724df4fdd5fa7229fa33c31",
+      "base": null,
+      "added": [
+        "?AttackDataDiffers@@YA_NPEBUBGSAttackData449ed0@@0@Z",
+        "memcmp"
+      ]
+    }
+  ]
+}

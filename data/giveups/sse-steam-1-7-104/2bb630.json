@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2bb630",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the first owner lookup as a call and the second one inlined",
+        "both through one inline helper"
+      ],
+      "still_differs": "the target calls the lookup of the owner once and has it inlined the second time; the draft is 8 bytes longer",
+      "suspected_cause": "the inlining limit of the function, reached at another point",
+      "best_similarity": 39.76,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

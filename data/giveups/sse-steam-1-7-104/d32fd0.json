@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd32fd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the call as a method of the function reference",
+        "the environment by reference",
+        "the index of the top value as a local and on the environment",
+        "the page count with 64 bits and three casts",
+        "the call object as a named local and as a temporary"
+      ],
+      "still_differs": "one byte short; the environment pointer is in another register, so the call object is filled in another order. The loops and the clean-up agree.",
+      "suspected_cause": "the same open question as 0xd32620: the target reads the page count of the stack through the environment, first of all",
+      "best_similarity": 75.71,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

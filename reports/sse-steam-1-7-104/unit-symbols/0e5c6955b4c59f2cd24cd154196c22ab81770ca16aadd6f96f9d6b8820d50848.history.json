@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0e5c6955b4c59f2cd24cd154196c22ab81770ca16aadd6f96f9d6b8820d50848.json",
+  "versions": [
+    {
+      "sha256": "0e5c6955b4c59f2cd24cd154196c22ab81770ca16aadd6f96f9d6b8820d50848",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GEffectSettingCollection@@UEAAPEAXI@Z",
+        "??_7EffectSettingCollection@@6B@",
+        "?Unk14d1d0@EffectSettingCollection@@QEAAXXZ",
+        "??1?$BSSimpleList@PEAUUnk14c550Item@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

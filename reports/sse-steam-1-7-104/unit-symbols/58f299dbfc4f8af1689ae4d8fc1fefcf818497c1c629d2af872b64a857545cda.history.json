@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/58f299dbfc4f8af1689ae4d8fc1fefcf818497c1c629d2af872b64a857545cda.json",
+  "versions": [
+    {
+      "sha256": "58f299dbfc4f8af1689ae4d8fc1fefcf818497c1c629d2af872b64a857545cda",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CreateDuplicateForm@TESObjectREFR@@UEAAPEAVTESForm@@_NPEAX@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?GetExtraDataUnsafe@ExtraDataList@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??_R0?AVExtraTeleport@@@8",
+        "??_R0?AVBSExtraData@@@8",
+        "__RTDynamicCast",
+        "?Remove@ExtraDataListBase@@QEAAXPEAVBSExtraData@@_N@Z",
+        "??_R0?AVExtraEnableStateParent@@@8",
+        "??_R0?AVExtraRandomTeleportMarker@@@8",
+        "??_R0?AVExtraLinkedRef@@@8",
+        "??_R0?AVExtraActivateRef@@@8",
+        "??_R0?AVExtraMultiBoundRef@@@8",
+        "?CreateDuplicateForm@TESForm@@UEAAPEAV1@_NPEAX@Z",
+        "??_R0?AVTESObjectREFR@@@8",
+        "??_R0?AVTESForm@@@8",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?Set3D17fcd0@@YAXPEAVTESObjectREFR@@PEAVNiAVObject@@_N@Z",
+        "?SetRefPersists@TESObjectREFR@@QEAAX_N@Z",
+        "??1BSReadLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

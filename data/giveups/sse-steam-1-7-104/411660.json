@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x411660",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "flag as mask, shift, bit-field and inline getter",
+        "cache clear as member, inline loop, range-for, iterator class and helper"
+      ],
+      "still_differs": "one conditional branch has the long form, and a padding before the join is missing",
+      "suspected_cause": "the inline or exception shape around the sky texture cache clear; it is Sky::SetMode, close to the Fallout 4 sibling",
+      "best_similarity": 45.94,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

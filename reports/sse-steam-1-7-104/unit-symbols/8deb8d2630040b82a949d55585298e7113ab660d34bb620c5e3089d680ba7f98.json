@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0GFxMeshStore@@QEAA@PEAVGMemoryHeap@@@Z": {
+      "rva": 14618656,
+      "size": 320
+    },
+    "??_7GRefCountImplCore@@6B@": {
+      "rva": 26145680,
+      "size": null
+    },
+    "??_7GFxMeshStore@@6B@": {
+      "rva": 27507888,
+      "size": null
+    },
+    "??_7MeshLimitHandler@@6B@": {
+      "rva": 27507848,
+      "size": null
+    },
+    "??0GLock@@QEAA@I@Z": {
+      "rva": 14084880,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0GFxMeshStore@@QEAA@PEAVGMemoryHeap@@@Z",
+        "rva": "0xdf1020",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GRefCountImplCore@@6B@",
+        "rva": "0x18ef390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GFxMeshStore@@6B@",
+        "rva": "0x1a3bcb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MeshLimitHandler@@6B@",
+        "rva": "0x1a3bc88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GLock@@QEAA@I@Z",
+        "rva": "0xd6eb10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

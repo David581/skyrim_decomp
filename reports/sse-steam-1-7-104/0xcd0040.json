@@ -1,0 +1,196 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "2776a6027d1c4d250e43a91d935d2784161293199b4f7522f85e40f0ae9c5e8b",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsaudio/BSAudioManager_cd0040.cpp",
+          "reconstruction/bsaudio/BSAudioManager_cd0040.h",
+          "reconstruction/gamebryo/nimain/NiPointer_4cb130.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "34f01a33b591ce6a837c942edf039977f2bb621c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "ce67e61447dbfd4f3932c6c95aec7bade8b1bba8",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "eb4c87fc33773c1e6ced4e4b8c47153fa9c32898fd3b7fdc761b954cd76e7011",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "ad82544f65384508f6f2112363c2ea3fdbd16a827584b0f0b2708b3dff44070e",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52387548892,
+    "rva": "0xcd0040",
+    "schema": 2,
+    "source_sha256": "679b4decb385db1a9400ff7dc48d1d1240cd8ac9c26c82689d4af5ae1f7f400e",
+    "status": "pass",
+    "symbols": [
+      "?Functioncd0040@BSAudioManager@@QEAAPEAUBSSoundMessage@@W4SOUND_MSG@@IHPEAXAEBV?$NiPointer@VNiAVObject@@@@AEBUNiPoint3@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "eb4c87fc33773c1e6ced4e4b8c47153fa9c32898fd3b7fdc761b954cd76e7011",
+      "normalized_sha256": "ad82544f65384508f6f2112363c2ea3fdbd16a827584b0f0b2708b3dff44070e",
+      "rva": 13434944,
+      "size": 132
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bsaudio/BSAudioManager_cd0040.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "deepseek-v4.1-flash",
+  "function_id": "sse-steam-1-7-104-0xcd0040",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "99aeef2cd0571b2131906a9fd8bc2563280609054cc60fc59f9861dbfd65fde0",
+          "code_sections": 1,
+          "object_sha256": "2776a6027d1c4d250e43a91d935d2784161293199b4f7522f85e40f0ae9c5e8b"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 4,
+          "code_bytes_exact": 128,
+          "code_bytes_total": 132,
+          "eh": {
+            "bytes": 16,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 13434944,
+          "size": 132,
+          "symbol": "?Functioncd0040@BSAudioManager@@QEAAPEAUBSSoundMessage@@W4SOUND_MSG@@IHPEAXAEBV?$NiPointer@VNiAVObject@@@@AEBUNiPoint3@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bsaudio/BSAudioManager_cd0040.cpp",
+          "source_revision": "679b4decb385db1a9400ff7dc48d1d1240cd8ac9c26c82689d4af5ae1f7f400e"
+        },
+        "symbol_map_sha256": "cbe27d33e9a807e7af78a748e4c23d0752896c832f37147246257792668ea750",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xcd0040"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bsaudio/BSAudioManager_cd0040.cpp",
+    "digest": "679b4decb385db1a9400ff7dc48d1d1240cd8ac9c26c82689d4af5ae1f7f400e",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsaudio/BSAudioManager_cd0040.cpp",
+      "reconstruction/bsaudio/BSAudioManager_cd0040.h",
+      "reconstruction/gamebryo/nimain/NiPointer_4cb130.h"
+    ]
+  },
+  "submitter": "sensei-backseater",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/cbe27d33e9a807e7af78a748e4c23d0752896c832f37147246257792668ea750.json",
+    "sha256": "cbe27d33e9a807e7af78a748e4c23d0752896c832f37147246257792668ea750"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

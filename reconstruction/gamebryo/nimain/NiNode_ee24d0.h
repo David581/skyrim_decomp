@@ -1,12 +1,14 @@
-// Build id: sse-steam-1-7-104. Source exposure: mixed (community-headers, binary-analysis of the pinned image).
+// Build id: sse-steam-1-7-104. Source exposure: mixed (community headers, sibling sources cited below and the pinned image).
 // Labels: v2
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // Licence: the class chain and slot names derive from CharmedBaryon/CommonLibSSE-NG (MIT) and
 // powerof3/CommonLibSSE (GPL-3.0, docs/authorizations.md); this header is GPL-3.0 as a result.
+// SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE declarations; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiTArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiTObjectArray: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// NiUpdateData, NiBound, NiTimeController, NiCullingProcess, Update: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiUpdateData, NiBound, NiTimeController, NiCullingProcess: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiTimeController::Update: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0); the overload taking NiUpdateData by reference
 // _data, _capacity, _freeIdx, _size, _growthSize: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NiTArray members at NG's offsets
 // center, radius: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NiBound members
 // SetArraySize: GUESS; non-virtual array resize called by LinkObject, bound by hint to 0x2d6180
@@ -23,6 +25,10 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nigeometry_decls.h:262
 // Sibling source: momusdigital/fnv_decomp@91e1b6e8 src/bsshader/boltshader.cpp:59
 // radiusBits: SIBLING(momusdigital/fnv_decomp@91e1b6e8, no-licence); integer view of the radius, the image tests it as an integer against zero
+// The following resemblances concern short helpers already present in #973.
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 resembles NiPoint3::operator= (not opened while drafting this revision, nothing was adapted from it, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 resembles TestBit (not opened while drafting this revision, nothing was adapted from it, CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141ba0000_4_o2.cpp:109 resembles NiBound::SetCenterAndRadius (not opened while drafting this revision, nothing was adapted from it, CC0-1.0)
 #pragma once
 
 #include <cstdint>
@@ -75,10 +81,7 @@ public:
 	float z;  // 8
 };
 
-// A flag-word bit test by bit index, taking the word by value (cookbook rule 16). The image tests
-// node flags as a load, a shift by the bit index and a test of the low bit, which this recipe keeps
-// only when the shift count reaches the test through an inlined call; a bit-field or mask test of
-// the member folds to a test of memory or a bt.
+// Tests the flag at the given bit index.
 inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
 {
 	return ((a_flags >> a_bit) & 1) != 0;

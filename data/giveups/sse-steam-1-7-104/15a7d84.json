@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15a7d84",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "A notification helper with two paths for waking waiting threads."
+      ],
+      "still_differs": "The indirect notification call differs.",
+      "suspected_cause": "Possibly compiler-provided dispatch. The precise cause remains unknown.",
+      "best_similarity": 40.0,
+      "similarity_basis": "32 of 80 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

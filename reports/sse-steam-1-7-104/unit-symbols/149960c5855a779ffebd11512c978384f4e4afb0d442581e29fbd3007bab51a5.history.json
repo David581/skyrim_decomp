@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/149960c5855a779ffebd11512c978384f4e4afb0d442581e29fbd3007bab51a5.json",
+  "versions": [
+    {
+      "sha256": "149960c5855a779ffebd11512c978384f4e4afb0d442581e29fbd3007bab51a5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0MovementManager@@QEAA@XZ",
+        "?instance@?$BSTSingletonExplicit@VMovementManager@@@@2PEAVMovementManager@@EA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MovementArbitrationVectorAdd@@QEAA@XZ",
+        "??_7MovementArbitrationAverageFloat@@6B@",
+        "??_7MovementArbitrationMaxWeightPoint@@6B@",
+        "??_7MovementArbitrationMaxWeightParameters@@6B@",
+        "??0MovementMessageBlocked@@QEAA@XZ",
+        "??_7NullMovementSelectIdleResult@@6B@",
+        "??0BSPathingSolution@@QEAA@XZ",
+        "??1?$BSTSingletonExplicit@VMovementManager@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@VMovementArbitrationVectorAdd@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VMovementArbitrationAverageFloat@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VMovementArbitrationMaxWeightPoint@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VMovementArbitrationMaxWeightParameters@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VMovementMessageBlocked@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VIMovementPlayIdleResult@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

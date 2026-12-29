@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fef96e992689d2ce6579924e785d60a4e02b809492db3b74bfbb3159358b5eab.json",
+  "versions": [
+    {
+      "sha256": "fef96e992689d2ce6579924e785d60a4e02b809492db3b74bfbb3159358b5eab",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AddArgument@InstructionStream@UnlinkedTypes@BSScript@@QEAAXAEBVArgument@ByteCode@3@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Allocate@ScrapHeap_14d8e40@@QEAAPEAX_K0@Z",
+        "??0Argument@ByteCode@BSScript@@QEAA@AEBV012@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

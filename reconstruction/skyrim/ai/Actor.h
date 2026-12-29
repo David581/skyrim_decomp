@@ -5,10 +5,6 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14074c1f0.cpp:26 resembles BSIntrusiveRefCounted::DecRef (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1408b0000_6_f4.cpp:185 resembles BSTSmartPointer::BSTSmartPointer (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140e50000_8_f4.cpp:241 resembles BSTSmartPointer::~BSTSmartPointer (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140390000_2_f4.cpp:434 resembles BSReadLockGuard::BSReadLockGuard (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140390000_2_f4.cpp:435 resembles BSReadLockGuard::~BSReadLockGuard (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140390000_2_f4.cpp:423 resembles BSWriteLockGuard::BSWriteLockGuard (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400e0000_4_f4.cpp:452 resembles BSWriteLockGuard::~BSWriteLockGuard (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140c90990.cpp:130 resembles BSSpinLock::TryLock (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140400000_6_f4.cpp:246 resembles ScopedMemoryContext::~ScopedMemoryContext (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/tile_ob1_variant.cpp:1386 resembles NiPoint3::operator- (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
@@ -37,18 +33,13 @@
 // NiAVObject::AsFadeNode: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declared there in src/f4global/f4g_1401c1e60.cpp:120
 // NiAVObject::IsUnk20, NiAVObject::kUnk20: GUESS(low)
 // BSFadeNode: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSReadWriteLock, BSReadWriteLock::LockForRead, BSReadWriteLock::LockForWrite, BSReadWriteLock::UnlockForRead, BSReadWriteLock::UnlockForWrite: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSReadWriteLock::writerThread, BSReadWriteLock::lockCount: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declared there in src/f4global/f4g_1405eb1f0.cpp:133 and src/f4global/f4g_1403fc750.cpp:26
-// BSReadLockGuard: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSReadLockGuard::lock: GUESS(low)
-// BSWriteLockGuard: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BSWriteLockGuard::lock: GUESS(low)
 // ActorHandleArray, ActorHandleScrapArray, g_tlsMemoryContext, g_tes32303b8: GUESS(low)
 // GetCurrentThreadId: OBSERVED; an import of the image
 // BSSpinLock, BSSpinLock::Lock, BSSpinLock::Unlock: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only what the compared code uses is declared
 // BSSpinLock::TryLock, BSSpinLock::owningThread, BSSpinLock::lockCount: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BSSpinLockGuard, BSSpinLockGuard::operator=: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSSpinLockGuard::lock: GUESS(low)
+// BSReadWriteLock, BSReadLockGuard, BSWriteLockGuard: from bscore/BSReadWriteLock.h, labelled there
 // Setting, Setting::Data, Setting::Data::b, Setting::Data::i, Setting::Data::u, Setting::Data::f, Setting::Data::s, Setting::GetFloat, Setting::GetString, Setting::data, Setting::name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only what the compared code uses is declared
 // ScopedMemoryContext: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // ScopedMemoryContext::savedContext: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declared there in src/f4staging/f4blk_140d80000_9_f4.cpp:417
@@ -60,13 +51,18 @@
 // TESForm::IsUnk21, TESForm::kUnk21: GUESS(low)
 // TESForm::Unk001 to TESForm::Unk03A: GUESS(low); purpose unknown
 // PACKAGE_PROCEDURE_TYPE, PACKAGE_PROCEDURE_TYPE::kEscort, PACKAGE_PROCEDURE_TYPE::kAlarm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ProcessType, ProcessType::kHigh, ProcessType::kMiddleHigh, ProcessType::kLow: GUESS(low); the values are those of PROCESS_TYPE in CommonLibSSE-NG
+// ProcessType, ProcessType::kHigh, ProcessType::kMiddleHigh, ProcessType::kMiddleLow, ProcessType::kLow: GUESS(low); the values are those of PROCESS_TYPE in CommonLibSSE-NG
 // ProcessType::kCount: GUESS(low)
 // TESPackage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only what the compared code uses is declared
 // TESPackage::GetPackageRadiusActorToRefTarget: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // TESPackage::Function496f30: GUESS(low); named by address or slot, purpose unknown
 // TESPackage::IsFlag16Set, TESPackage::kFlag16: GUESS(low)
 // TESPackage::packFlags, TESPackage::packType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; there they are members of its packData
+// PackageTarget, TESPackage::packTarg, ExtraDataList::GetByType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN
+// TESPackage::GetIsCreated, TESPackage::SetPackageTarget, TESPackage::GetLocationReference, TESPackage::SetPackageLocation, PackageTarget::GetTargReference: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// AIProcess::ClearMovementStopped: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); without the address its name ends with
+// BSExtraData: EXE_RTTI
+// PackageLocation, AIProcess::RemoveReference, AIProcess::Function6ff500, Actor::Function67f510, Actor::Function67f680, TESPackage::unk28: GUESS(low)
 // TESActorBaseData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only what the compared code uses is declared
 // TESActorBaseData::GetFactionRank, TESActorBaseData::IsInFaction: SYMBOLS(tesv-2013-map)
 // TESActorBaseData::unk00: GUESS(low); purpose unknown
@@ -110,12 +106,17 @@
 // AIProcess::Function7246a0: GUESS(low); named by address, purpose unknown; the merged header with StopMountCameraHandler_7ce260 declares the last parameter signed
 // AIProcess::Function725b00, AIProcess::Function725b40, AIProcess::Function6e9350, AIProcess::Function6fee40, AIProcess::Function727c70: GUESS(low); named by address or slot, purpose unknown
 // AIProcess::SetDoorActivated: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the merged header with Actor_6a81d0 passes the handle by reference; here the caller makes a copy for it
-// AIProcess::GetPackageThatIsRunning, AIProcess::GetTarget, AIProcess::ClearCurrentPackage, AIProcess::CheckCombatDelayTimer, AIProcess::GetCrimeReaction, AIProcess::SetCrimeReaction, AIProcess::SetSkippedLastUpdate: SYMBOLS(tesv-2013-map)
+// AIProcess::GetPackageThatIsRunning, AIProcess::GetTarget, AIProcess::ClearCurrentPackage, AIProcess::CheckCombatDelayTimer, AIProcess::GetCrimeReaction, AIProcess::SetCrimeReaction, AIProcess::SetSkippedLastUpdate, AIProcess::GetRunOncePackage: SYMBOLS(tesv-2013-map)
 // AIProcess::CheckforNewPackage, AIProcess::ClearObjectFromAcquireList: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // AIProcess::ClearRunOncePackage, AIProcess::GetCurrentPackage: CRASHLOGGER_PDB(59818@2026.10.24); there a member of ActorProcess
 // AIProcess::ClearTarget, AIProcess::hourLastProcessed: CRASHLOGGER_PDB(59818@2026.10.24)
 // AIProcess::LockPackage, AIProcess::EndAlarm, AIProcess::IsDueForUpdate: GUESS(low)
 // AIProcess::unk4C: GUESS(low); purpose unknown
+// AIProcess::IsGreetingPlayer: CRASHLOGGER_PDB(59818@2026.10.24); there a member of ActorProcess
+// AIProcess::SetGreetingPlayer: GUESS(low); the name of the merged skyrim/ai/ActorProcess_6f5120.h
+// AIProcess::ProcessGreet, DIALOGUE_SUBTYPE: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the merged skyrim/ai/AIProcess_6f4820.h takes the part as DIALOGUE_DATA::Subtype
+// DIALOGUE_TYPE, BGSDialogueBranch, Actor::StopMoving: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_subtype, a_branch, a_forceSubtitle, a_stop, a_queue, a_sayCallback, a_delta: GUESS(low)
 // BSTObjectSet, BSTObjectSet::Entry::value, BSTObjectSet::Iterator, BSTObjectSet::Iterator::SkipEmpty, BSTObjectSet::Iterator::operator*, BSTObjectSet::Iterator::operator++, BSTObjectSet::Iterator::operator!=, BSTObjectSet::Iterator::entry, BSTObjectSet::Iterator::end, BSTObjectSet::Begin, BSTObjectSet::End, BSTObjectSet::ForEach, BSTObjectSet::capacity, BSTObjectSet::entries: GUESS(low)
 // BSTObjectSet::Entry, BSTObjectSet::Entry::next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTObjectSet::unk00, BSTObjectSet::unk08, BSTObjectSet::unk28: GUESS(low); purpose unknown
@@ -135,7 +136,7 @@
 // Actor::unk0D0, Actor::unk0EC, Actor::unk108, Actor::unk168, Actor::Unk0A2 to Actor::Unk0F8: GUESS(low); purpose unknown
 // Actor::Function687400, Actor::Function687590, Actor::Function7dd0f0, Actor::Function67eba0, Actor::Function691aa0, Actor::Function694720, Actor::Function6a51b0, Actor::Function69fea0, Actor::Function6790a0, Actor::Function687080, Actor::Function86b3d0, Actor::Function6c8d50, Actor::Function6746d0, Actor::Function6990f0, Actor::Function6af630, Actor::Function6a0ee0, Actor::Function690df0, Actor::Function6af250, Actor::Function6a15c0: GUESS(low); named by address or slot, purpose unknown
 // Actor::CreateRefHandleId: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger names a free function
-// Actor::GetActorMover, Actor::GetCurrentPackageTarget, Actor::GetCurrentTarget, Actor::StopMovement, Actor::GetMountInteraction, Actor::UpdateProcessLevel: CRASHLOGGER_PDB(59818@2026.10.24)
+// Actor::GetActorMover, Actor::GetCurrentPackageTarget, Actor::GetCurrentTarget, Actor::StopMovement, Actor::GetMountInteraction, Actor::UpdateProcessLevel, Actor::IsInDialogue, ExtraDataList::GetExtraDataUnsafe: CRASHLOGGER_PDB(59818@2026.10.24)
 // Actor::GetDetectionCalculatedValue: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger puts it on Character
 // Actor::CanSkipActorUpdate, Actor::Process: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // Actor::RestoreHealth, Actor::GetCurrentProcessType, Actor::SetInTempChangeList, Actor::IsUnconscious, Actor::GetCurrentCombatTarget: SYMBOLS(tesv-2013-map)
@@ -160,6 +161,7 @@
 // a_rhs, a_context, a_other, a_actor, a_secondTarget, a_set, a_isPlayer, a_package, a_arg2, a_handle, a_arg4, a_arg5, a_arg6, a_interaction, a_list, a_arg, a_ignoreDisabled, a_ignoreWorldspace, a_arg3, a_target, a_point, a_state, a_furniture, a_door, a_activated, a_flag, a_form, a_force, a_crime, a_skipped, a_hour, a_function, a_ref, a_radius, a_priority, a_distance, a_out, a_changed, a_pursuer, a_reason, a_cell: GUESS(low)
 #pragma once
 
+#include "../../bscore/BSReadWriteLock.h"
 #include "BSPointerHandleManagerInterface.h"
 #include <cmath>
 
@@ -168,6 +170,12 @@ class RefrInteraction;
 class NiAVObject;
 class TESFaction;
 class TESObjectCELL;
+class BGSDialogueBranch;
+
+// Kinds of dialogue and their parts; a unit that names their values lists them.
+enum class DIALOGUE_TYPE : std::uint32_t;
+enum class DIALOGUE_SUBTYPE : std::uint32_t;
+
 enum class ForEachResult : std::uint32_t
 {
     kStop = 0,
@@ -266,49 +274,6 @@ static_assert(offsetof(NiAVObject, flags) == 0xF4, "NiAVObject::flags offset");
 
 class BSFadeNode : public NiAVObject
 {
-};
-
-// A lock that any number of readers or one writer may hold.
-class BSReadWriteLock
-{
-public:
-    void LockForRead();     // callee at 0xce3250
-    void LockForWrite();    // callee at 0xce32d0
-    void UnlockForRead();   // callee at 0xce3510
-    void UnlockForWrite();  // callee at 0xce3520
-
-    std::uint32_t writerThread;  // 0
-    std::uint32_t lockCount;     // 4
-};
-
-// Holds the lock for reading while it lives.
-class BSReadLockGuard
-{
-public:
-    explicit BSReadLockGuard(BSReadWriteLock& a_lock) : lock(&a_lock) { lock->LockForRead(); }
-    ~BSReadLockGuard()
-    {
-        if (lock) {
-            lock->UnlockForRead();
-        }
-    }
-
-    BSReadWriteLock* lock;  // 0
-};
-
-// Holds the lock for writing while it lives.
-class BSWriteLockGuard
-{
-public:
-    explicit BSWriteLockGuard(BSReadWriteLock& a_lock) : lock(&a_lock) { lock->LockForWrite(); }
-    ~BSWriteLockGuard()
-    {
-        if (lock) {
-            lock->UnlockForWrite();
-        }
-    }
-
-    BSReadWriteLock* lock;  // 0
 };
 
 class PlayerCharacter;
@@ -553,13 +518,27 @@ struct ProcessType
 {
     static constexpr std::int32_t  kHigh = 0;
     static constexpr std::int32_t  kMiddleHigh = 1;
+    static constexpr std::int32_t  kMiddleLow = 2;
     static constexpr std::int32_t  kLow = 3;
     static constexpr std::uint32_t kCount = 4;
+};
+
+class PackageLocation;
+
+// What a package is aimed at.
+class PackageTarget
+{
+public:
+    ObjectRefHandle GetTargReference() const;  // callee at 0x4a6610
 };
 
 class TESPackage : public TESForm
 {
 public:
+    bool           GetIsCreated() const;  // callee at 0x497360
+    void           SetPackageTarget(const PackageTarget* a_target);  // callee at 0x4982d0
+    TESObjectREFR* GetLocationReference(Actor* a_actor);  // callee at 0x49a590
+    void           SetPackageLocation(const PackageLocation* a_location);  // callee at 0x497dd0
     float GetPackageRadiusActorToRefTarget(Actor* a_actor, bool a_secondTarget);  // callee at 0x49e410
 
     void Function496f30(bool a_set);  // callee at 0x496f30, sets or clears package flag 16
@@ -569,13 +548,15 @@ public:
 
     std::uint32_t          packFlags;  // 20
     PACKAGE_PROCEDURE_TYPE packType;   // 24
+    void*                  unk28[3];   // 28
+    PackageTarget*         packTarg;   // 40
 };
 
 class TESActorBaseData
 {
 public:
     std::int8_t GetFactionRank(TESFaction* a_faction, bool a_isPlayer);  // callee at 0x1dd650
-    bool        IsInFaction(const TESFaction* a_faction) const;          // callee at 0x1ddf00
+    bool        IsInFaction(const TESFaction* a_faction) const;  // callee at 0x1ddf00
 
     void*         unk00;  // 00
     std::uint32_t flags;  // 08
@@ -588,12 +569,14 @@ public:
     TESActorBaseData actorData;  // 30
 };
 
+class BSExtraData;
+
 // The extra data of a placed object.
 class ExtraDataList
 {
 public:
-    TESPackage* GetPackage() const;     // callee at 0x164cc0
-    void        Function162d80(const ActorHandle& a_actor);  // callee at 0x162d80
+    TESPackage* GetPackage() const;  // callee at 0x164cc0
+    void        Function162d80(ActorHandle a_actor);  // callee at 0x162d80
     BSSimpleList<Crime*>* GetPlayerCrimeList() const;  // callee at 0x164df0
     ExtraFollower* GetFollowerExtra();  // callee at 0x162d00
     void        RemoveFollowerExtra();  // callee at 0x162d10
@@ -602,6 +585,8 @@ public:
 
     void        SetInteractionData(const BSTSmartPointer<RefrInteraction>& a_interaction);  // callee at 0x1739a0
     bool        HasExtraData_Unsafe(std::uint32_t a_type) const;  // callee at 0x1573e0
+    BSExtraData* GetByType(std::uint32_t a_type) const;  // callee at 0x17e840
+    BSExtraData* GetExtraDataUnsafe(std::uint32_t a_type) const;  // callee at 0x1571c0
 
     // Whether there is data of the kind.
     bool HasType(std::uint32_t a_type) const
@@ -753,7 +738,7 @@ public:
 
     void            Function2e4920(bool a_arg);  // callee at 0x2e4920
     ObjectRefHandle CreateRefHandle();  // callee at 0x2f60c0
-    void  Function1e5ee0(bool a_arg);   // callee at 0x1e5ee0
+    void  Function1e5ee0(bool a_arg);  // callee at 0x1e5ee0
     float GetDistanceBetweenSquared(const TESObjectREFR* a_other, bool a_ignoreDisabled, bool a_ignoreWorldspace) const;  // callee at 0x2f41e0
     bool  IsAnOwner(const TESObjectREFR* a_other, bool a_arg2, bool a_arg3) const;  // callee at 0x300cf0
     void  WarpActorAndFollowers(TESObjectREFR* a_target, bool a_arg2, bool a_arg3, bool a_arg4);  // callee at 0x6846b0
@@ -861,20 +846,25 @@ static_assert(sizeof(ActorPackage) == 0x30, "ActorPackage size");
 class AIProcess
 {
 public:
-    void            Function7246a0(Actor* a_actor, SIT_SLEEP_STATE a_state, const ObjectRefHandle& a_furniture, std::uint32_t a_arg4);  // callee at 0x7246a0
-    void            Function725b00(bool a_value);              // callee at 0x725b00
-    void            Function725b40(bool a_value);              // callee at 0x725b40
-    void            SetDoorActivated(ObjectRefHandle a_door, bool a_activated);  // callee at 0x6f6e10
-    TESPackage*     GetPackageThatIsRunning();                 // callee at 0x6e9a80
-    bool            CheckforNewPackage(Actor* a_actor, bool a_flag);  // callee at 0x6e8240
-    void            Function6e9350(Actor* a_actor, TESPackage* a_package);  // callee at 0x6e9350
-    ObjectRefHandle GetTarget();                               // callee at 0x6e9700
-    void            ClearCurrentPackage(Actor* a_actor);            // callee at 0x6e99e0
-    void            ClearObjectFromAcquireList(std::uint32_t a_formID);    // callee at 0x6ea1f0
-    void            Function6fee40(TESForm* a_form);           // callee at 0x6fee40
-    void            ClearRunOncePackage(Actor* a_actor);       // callee at 0x722000
-    void            ClearTarget(void* a_target);               // callee at 0x6fd9e0
-    ActorPackage*   GetCurrentPackage();                          // callee at 0x7220d0
+    void Function7246a0(Actor* a_actor, SIT_SLEEP_STATE a_state, const ObjectRefHandle& a_furniture, std::uint32_t a_arg4);  // callee at 0x7246a0
+    void Function725b00(bool a_value);  // callee at 0x725b00
+    void Function725b40(bool a_value);  // callee at 0x725b40
+    void SetDoorActivated(ObjectRefHandle a_door, bool a_activated);  // callee at 0x6f6e10
+    TESPackage* GetPackageThatIsRunning();  // callee at 0x6e9a80
+    bool CheckforNewPackage(Actor* a_actor, bool a_flag);  // callee at 0x6e8240
+    void Function6e9350(Actor* a_actor, TESPackage* a_package);  // callee at 0x6e9350
+    ObjectRefHandle GetTarget();  // callee at 0x6e9700
+    void ClearCurrentPackage(Actor* a_actor);  // callee at 0x6e99e0
+    void ClearObjectFromAcquireList(std::uint32_t a_formID);  // callee at 0x6ea1f0
+    void Function6fee40(TESForm* a_form);  // callee at 0x6fee40
+    void ClearRunOncePackage(Actor* a_actor);  // callee at 0x722000
+    TESPackage* GetRunOncePackage() const;  // callee at 0x721f50
+    void ClearMovementStopped();  // callee at 0x6f6dc0
+    void ClearTarget();  // callee at 0x6e97b0
+    void RemoveReference(TESObjectREFR* a_ref);  // callee at 0x6ea540
+    void Function6ff500(ObjectRefHandle a_ref);  // callee at 0x6ff500
+    void ClearTarget(void* a_target);  // callee at 0x6fd9e0
+    ActorPackage* GetCurrentPackage();  // callee at 0x7220d0
 
     // Locks the running package; returns the lock to give up, or null without a package.
     BSSpinLock* LockPackage()
@@ -887,13 +877,20 @@ public:
         return nullptr;
     }
 
-    void            EndAlarm(bool a_force);                    // callee at 0x6eb4f0
+    void EndAlarm(bool a_force);  // callee at 0x6eb4f0
 
-    bool            CheckCombatDelayTimer() const;             // callee at 0x6e98c0
-    void            Function727c70(ActorHandle a_actor);       // callee at 0x727c70
-    Crime*          GetCrimeReaction();                          // callee at 0x701340
-    void            SetCrimeReaction(Crime* a_crime);            // callee at 0x701320
-    void            SetSkippedLastUpdate(bool a_skipped);      // callee at 0x7025e0
+    bool CheckCombatDelayTimer() const;  // callee at 0x6e98c0
+    void Function727c70(ActorHandle a_actor);  // callee at 0x727c70
+    Crime* GetCrimeReaction();  // callee at 0x701340
+    void SetCrimeReaction(Crime* a_crime);  // callee at 0x701320
+    void SetSkippedLastUpdate(bool a_skipped);  // callee at 0x7025e0
+
+    bool            IsGreetingPlayer() const;                  // callee at 0x6f5250
+    void            SetGreetingPlayer(bool a_set);             // callee at 0x6f5270
+
+    // Lets the actor say a line of the given kind to the target; callee at 0x6f45c0.
+    bool ProcessGreet(Actor* a_actor, DIALOGUE_TYPE a_type, DIALOGUE_SUBTYPE a_subtype, TESObjectREFR* a_target, BGSDialogueBranch* a_branch,
+                      bool a_forceSubtitle, bool a_stop, bool a_queue, bool a_sayCallback);
 
     // Whether three tenths of an hour of real time went by since the last turn; a clock that was set back counts too.
     bool IsDueForUpdate(float a_hour) const;
@@ -1157,7 +1154,7 @@ public:
     virtual void Unk0F8();  // 0F8
     virtual bool IsInFaction(const TESFaction* a_faction) const;  // 0F9
 
-    ActorHandle                   Function687400();                                       // callee at 0x687400
+    ActorHandle Function687400();  // callee at 0x687400
     // Makes a handle for this actor, or the null handle while nothing holds it.
     ActorHandle GetHandle()
     {
@@ -1174,7 +1171,7 @@ public:
         }
         return CreateRefHandleId(a_actor);
     }
-    static ActorHandle            CreateRefHandleId(Actor* a_actor);                     // callee at 0x17e4b0
+    static ActorHandle CreateRefHandleId(Actor* a_actor);  // callee at 0x17e4b0
 
     bool                          IsInRagdollState();                                     // callee at 0x687c20
     void                          Function687590();                                       // callee at 0x687590
@@ -1186,8 +1183,12 @@ public:
     const BSTSmartPointer<MovementControllerNPC>& Function6a51b0() const;                                // callee at 0x6a51b0
     ObjectRefHandle               GetCurrentPackageTarget();                              // callee at 0x67f580
     ObjectRefHandle               GetCurrentTarget();                                     // callee at 0x67f470
+    void Function67f510(TESObjectREFR* a_target);  // callee at 0x67f510
+    TESPackage* Function67f680();  // callee at 0x67f680
+    bool IsInDialogue();  // callee at 0x6a15e0
     void                          Function69fea0(Actor* a_target, float a_radius);        // callee at 0x69fea0
     void                          StopMovement();                                       // callee at 0x6a61f0
+    void                          StopMoving(float a_delta);                            // callee at 0x6a6050
     std::int32_t                  Function6790a0();                                       // callee at 0x6790a0
     void                          Function687080(bool a_arg);                             // callee at 0x687080
     std::int32_t                  GetDetectionCalculatedValue(Actor* a_target, std::int32_t a_priority);  // callee at 0x6a2520
@@ -1214,17 +1215,17 @@ public:
         return CalculateCachedOwnerIsInCombatantFaction();
     }
 
-    bool                          Function6746d0() const;                                 // callee at 0x6746d0
-    void                          Function6990f0(TESObjectREFR* a_door, bool a_flag);     // callee at 0x6990f0
-    bool                          Function6af630();                                       // callee at 0x6af630
-    bool                          GetMountInteraction(BSTSmartPointer<RefrInteraction>& a_out);  // callee at 0x2e6710
-    void                          Function6a0ee0();                                       // callee at 0x6a0ee0
-    bool                          UpdateProcessLevel(bool* a_changed, bool a_arg2, bool a_arg3);  // callee at 0x688740
-    void                          Function690df0();                                       // callee at 0x690df0
-    std::int32_t                  Function6af250();                                       // callee at 0x6af250
-    std::int32_t                  GetCurrentProcessType() const;                          // callee at 0x675520
-    TESPackage*                   Function6a15c0();                                       // callee at 0x6a15c0
-    bool                          IsAlarmed() const;                                      // callee at 0x681d60
+    bool Function6746d0() const;  // callee at 0x6746d0
+    void Function6990f0(TESObjectREFR* a_door, bool a_flag);  // callee at 0x6990f0
+    bool Function6af630();  // callee at 0x6af630
+    bool GetMountInteraction(BSTSmartPointer<RefrInteraction>& a_out);  // callee at 0x2e6710
+    void Function6a0ee0();  // callee at 0x6a0ee0
+    bool UpdateProcessLevel(bool* a_changed, bool a_arg2, bool a_arg3);  // callee at 0x688740
+    void Function690df0();  // callee at 0x690df0
+    std::int32_t Function6af250();  // callee at 0x6af250
+    std::int32_t GetCurrentProcessType() const;  // callee at 0x675520
+    TESPackage* Function6a15c0();  // callee at 0x6a15c0
+    bool IsAlarmed() const;  // callee at 0x681d60
 
     void SetInTempChangeList(bool a_set)
     {
@@ -1282,9 +1283,9 @@ class PlayerCharacter : public Actor
 {
 public:
     void SetPursuer(void* a_pursuer, void* a_reason);  // callee at 0x75a890
-    bool IsActorFollowingPlayer(Actor* a_actor);               // callee at 0x749de0
-    bool IsSleepingorResting() const;                  // callee at 0x741350
-    bool IsPlayerFollower(Actor* a_actor);             // compared: 0x755560
+    bool IsActorFollowingPlayer(Actor* a_actor);  // callee at 0x749de0
+    bool IsSleepingorResting() const;  // callee at 0x741350
+    bool IsPlayerFollower(Actor* a_actor);  // compared: 0x755560
     void SetNewCombatGroup();
     // The group the player fights in; it is made when there is none.
     CombatGroup* GetOrCreateCombatGroup()

@@ -1,9 +1,10 @@
-// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names and layouts through merged headers; community declarations; the pinned image listing).
+// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names and layouts through merged headers; community declarations; the pinned image listing; sibling source).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: operator new, from the merged reconstruction/skyrim_shared/world/TESRegionDataGrass_2502f0.h
 // TESRegionDataGrass_24ff60: EXE_RTTI; the class whose table this constructor stores, with this unit's address as suffix
 // objects, a_size: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400872f0.cpp:10 holds the same helper as operatornew (found by the origin check; CC0-1.0)
 #pragma once
 
 #include "TESRegionData_24fe70.h"

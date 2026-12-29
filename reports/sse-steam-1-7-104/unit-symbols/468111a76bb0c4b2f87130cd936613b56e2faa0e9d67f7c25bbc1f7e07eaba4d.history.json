@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/468111a76bb0c4b2f87130cd936613b56e2faa0e9d67f7c25bbc1f7e07eaba4d.json",
+  "versions": [
+    {
+      "sha256": "468111a76bb0c4b2f87130cd936613b56e2faa0e9d67f7c25bbc1f7e07eaba4d",
+      "base": null,
+      "added": [
+        "?DefaultFileAccessFunc@Globals@@SA_NPEBDW4OpenMode@NiFile@@@Z",
+        "??0NiFile@@QEAA@PEBDW4OpenMode@0@I@Z",
+        "??1NiFile@@UEAA@XZ"
+      ]
+    }
+  ]
+}

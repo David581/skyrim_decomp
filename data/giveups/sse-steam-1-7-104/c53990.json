@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc53990",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed 48-bit quaternion unpacking under the Update 1 Havok compiler recipe",
+        "Inlined dot-product normalization and direct packed array indexing to match exact 390-byte size",
+        "Reached 97.69 percent aligned shape similarity and 92.56 percent exact byte match"
+      ],
+      "still_differs": "Vector register coloring and zero-clear scheduling in the reconstructed fourth-component dot-product tail",
+      "suspected_cause": "Vector temporary lifetime ordering in the dot-product and square-root tail triggers a different register coloring",
+      "best_similarity": 92.56,
+      "similarity_basis": "exact byte match (97.69 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c53990.cpp"
+      }
+    }
+  ]
+}

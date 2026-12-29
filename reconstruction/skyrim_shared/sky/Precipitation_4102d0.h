@@ -1,92 +1,89 @@
-// Source exposure: mixed (binary-analysis of the pinned image, community-headers, sibling sources).
-// Code origin: original reconstruction from the pinned image listing; community names and offsets as labelled below
+// Source exposure: mixed (binary-analysis of the pinned image, CrashLogger PDB names, community-headers, sibling sources).
+// Code origin: original reconstruction from the pinned image listing; names and offsets as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Precipitation: CRASHLOGGER_PDB(59818@2026.10.24); name only
-// NiAVObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a reference-counted scene object
-// OcclusionMapData, Precipitation::unk08, Precipitation::occlusion, Precipitation::unk80: STANDIN GUESS(low); offsets from the listing, the member at 10 is destroyed by the callee at 0x4101d0
-// Precipitation::currentPrecip, Precipitation::lastPrecip: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; offsets 70 and 78
-// NiRefObject, NiRefObject::DeleteThis, NiRefObject::IncRefCount, NiRefObject::DecRefCount, NiPointer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only what the function touches
+// Precipitation, Precipitation::occlusionData, Precipitation::currentPrecip, Precipitation::lastPrecip, Precipitation::lastCubeSize, Precipitation::currentParticleDensity, Precipitation::lastParticleDensity, OcclusionMapData: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSGeometry, NiRefObject, NiRefObject::DeleteThis, NiRefObject::IncRefCount, NiRefObject::DecRefCount: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only what the function touches
 // NiRefObject::m_uiRefCount: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); the name only
-// Adapted bodies: none. The origin check reports NiPointer::~NiPointer, NiRefObject::IncRefCount as similar to bodies cited below (sibling files, CC0-1.0); ours are short forms written from the pinned image listing.
+// NiRefObject::unk0C, OcclusionMapData::unk00, OcclusionMapData::unk08, OcclusionMapData::unk10, OcclusionMapData::unk18, OcclusionMapData::unk20, OcclusionMapData::unk28, OcclusionMapData::unk30, OcclusionMapData::unk38, OcclusionMapData::unk40, OcclusionMapData::unk48, OcclusionMapData::unk50, OcclusionMapData::unk58: STANDIN GUESS(low)
+// NiPointer: from unmapped/support/NiPointer.h, labelled there
+// Adapted bodies: none. The origin check reports NiRefObject::IncRefCount and NiRefObject::DecRefCount as similar to bodies cited below (sibling files, CC0-1.0); ours is a short form written from the pinned image listing.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderpplightingproperty.cpp:2424
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bssystem/archive.cpp:2513
-// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/debugtext_ob1_variant.cpp:1535
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesobjectcell_ob1_variant.cpp:133
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141c1b240.cpp:29 resembles NiRefObject::IncRefCount (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140090000_0_f4.cpp:626 resembles NiRefObject::DecRefCount (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
-#include <cstdint>
 #include <cstddef>
+#include <cstdint>
 #include <intrin.h>
+
+#include "unmapped/support/NiPointer.h"
 
 class NiRefObject
 {
 public:
-    virtual ~NiRefObject();
+    virtual ~NiRefObject();     // 00
     virtual void DeleteThis();  // 01
 
-    // hot path: the engine counts references atomically, as NiRefObject::IncRefCount does
-    void IncRefCount() { _InterlockedIncrement(&m_uiRefCount); }
+    void IncRefCount()
+    {
+        // Reference counts are shared between engine threads.
+        _InterlockedIncrement(&m_uiRefCount);
+    }
+
     void DecRefCount()
     {
-        // hot path: the engine releases references atomically, as NiRefObject::DecRefCount does
+        // Reference counts are shared between engine threads.
         const long count = _InterlockedDecrement(&m_uiRefCount);
         if (count == 0) {
             DeleteThis();
         }
     }
 
-    // volatile: the count is changed atomically with interlocked operations
-    volatile long m_uiRefCount;  // 08
-    std::uint32_t unk0C;
+    long          m_uiRefCount;  // 08
+    std::uint32_t unk0C;         // 0C
 };
+static_assert(sizeof(NiRefObject) == 0x10, "NiRefObject size");
 
-template <class T>
-class NiPointer
-{
-public:
-    ~NiPointer()
-    {
-        if (_ptr) {
-            _ptr->DecRefCount();
-        }
-    }
-    NiPointer& operator=(T* a_object)
-    {
-        if (_ptr != a_object) {
-            if (a_object) {
-                a_object->IncRefCount();
-            }
-            T* old = _ptr;
-            _ptr = a_object;
-            if (old) {
-                old->DecRefCount();
-            }
-        }
-        return *this;
-    }
+// The mesh the rain or snow is drawn with; only its reference count is used here.
+class BSGeometry : public NiRefObject {};
 
-    T* _ptr;
-};
-
-class NiAVObject : public NiRefObject {};
-
+// The view from above that decides where rain and snow cannot fall.
 class OcclusionMapData
 {
 public:
-    ~OcclusionMapData();  // callee at 0x4101d0, not compared here
-    std::uint8_t unk00[0x60];
-};
+    ~OcclusionMapData();  // callee at 0x4101d0
 
+    std::uint64_t unk00;  // 00
+    std::uint64_t unk08;  // 08
+    std::uint64_t unk10;  // 10
+    std::uint64_t unk18;  // 18
+    std::uint64_t unk20;  // 20
+    std::uint64_t unk28;  // 28
+    std::uint64_t unk30;  // 30
+    std::uint64_t unk38;  // 38
+    std::uint64_t unk40;  // 40
+    std::uint64_t unk48;  // 48
+    std::uint64_t unk50;  // 50
+    std::uint64_t unk58;  // 58
+};
+static_assert(sizeof(OcclusionMapData) == 0x60, "OcclusionMapData size");
+
+// The falling rain or snow of the current weather and of the one it fades from.
 class Precipitation
 {
 public:
-    Precipitation();  // the constructor makes the compiler emit the vftable and the deleting destructor at 0x4102d0
-    virtual ~Precipitation();
+    Precipitation();
+    virtual ~Precipitation();  // 00, compared: 0x4102d0 (scalar deleting destructor)
 
-    std::uint8_t unk08[8];
-    OcclusionMapData occlusion;              // 10
-    NiPointer<NiAVObject> currentPrecip;     // 70
-    NiPointer<NiAVObject> lastPrecip;        // 78
-    std::uint8_t unk80[0x10];                // 80
+    alignas(0x10) OcclusionMapData occlusionData;  // 10
+    NiPointer<BSGeometry> currentPrecip;           // 70
+    NiPointer<BSGeometry> lastPrecip;              // 78
+    float                 lastCubeSize;            // 80
+    float                 currentParticleDensity;  // 84
+    float                 lastParticleDensity;     // 88
 };
+static_assert(offsetof(Precipitation, occlusionData) == 0x10, "occlusionData offset");
+static_assert(offsetof(Precipitation, currentPrecip) == 0x70, "currentPrecip offset");
+static_assert(offsetof(Precipitation, lastParticleDensity) == 0x88, "lastParticleDensity offset");
 static_assert(sizeof(Precipitation) == 0x90, "Precipitation size");

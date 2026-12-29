@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7f5ba7517285a4d05ea35fbc3b927e1fba2a1c3de81401a9bf1f9cf88403ac31.json",
+  "versions": [
+    {
+      "sha256": "7f5ba7517285a4d05ea35fbc3b927e1fba2a1c3de81401a9bf1f9cf88403ac31",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetRenderDepthPass@BSLightingShaderProperty@@QEAAPEAUBSRenderPass@@PEAVBSGeometry@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_utilityShader@@3PEAVBSShader@@EA",
+        "?MakeRenderPass@BSShader@@QEAAPEAUBSRenderPass@@PEAVBSShaderProperty@@PEAVBSGeometry@@IEPEAPEAVBSLight@@@Z",
+        "?Set@BSRenderPass@@QEAAXPEAVBSShader@@PEAVBSShaderProperty@@PEAVBSGeometry@@IEPEAPEAVBSLight@@@Z",
+        "??1ScopedMemoryContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

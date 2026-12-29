@@ -4,16 +4,17 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406d0000_4_o2.cpp:444
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406d0000_4_o2.cpp:625 (an unnamed function there)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1406d0000_3_o2.cpp:1386 (the same step, unnamed there; read after the draft matched)
-// Adapted bodies: BGSProcessContext::GetDataList from f4blk_1406d0000_4_o2.cpp:444 (CC0-1.0)
+// Adapted bodies: BGSProcessContext::GetDataList from f4blk_1406d0000_4_o2.cpp:444 (CC0-1.0); ExecStateFactories::Create from BGSProcedureTreeExecStateFactory::Create of the merged skyrim/ai/BGSProcessContext.h
 // BGSProcedureBase, BGSProcedureFlee, BGSProcedureFleeExecState, BGSProcedureTravelExecState, IProcedureTreeExecState, IAIWorldLocation, IPackageData, BGSNamedPackageData, BGSTypedItem, BGSPackageDataBool: EXE_RTTI
 // BGSProcessContext: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSPackageDataList: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSNamedPackageData::data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSProcedureFlee::ProcessHigh, BGSProcedureFlee::UpdateExecState, BGSProcessContext::GetDataList, pData, pActor, pPackage, pDataList, pExecState, pFleeLocation, pTravelExecState, Params, pTypes, ParameterArray, ProcessContextData, IAIWorldLocation::IsAt, IAIWorldLocation::IsValid: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// BGSProcedureTravelExecState::Init: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// IsInSameSpaceAs: from skyrim/ai/BGSProcessContext.h, labelled there
+// BGSProcedureTravelExecState::Init, BGSProcedureFleeExecState::ProcessHigh: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSProcedureTravelExecState::Process: CRASHLOGGER_PDB(59818@2026.10.24)
 // BGSProcedureBase::Process, BGSProcedureFlee::Process: CRASHLOGGER_PDB(59818@2026.10.24); the name it gives the functions in slot 0C of other procedures (merged skyrim/ai/BGSProcedureAcquire.h); its name for this address does not fit
-// ExecStateFactory, Create, ExecStateFactories, Get45adc0, Find45d070, a_kind: GUESS(low); as in the merged skyrim/ai/BGSProcedureSitSleepExecState_486bb0.h
+// ExecStateFactory, Create, factory, state, ExecStateFactories, Get45adc0, Find45d070, a_kind: GUESS(low); as in the merged skyrim/ai/BGSProcedureSitSleepExecState_486bb0.h
 // g_unk31ec978: GUESS(low); as in the merged unmapped/support/Obj178ba50.h
 // Slot01 to Slot11: GUESS(low); named by slot
 // Function469c20, Function45c380, Function4965e0, GetBool, GetData, a_actor, a_destination, a_context, a_rideHorse, a_index, a_list, a_default, unk18: GUESS(low)
@@ -35,7 +36,7 @@ public:
     virtual ~IAIWorldLocation();                 // 00
     virtual void Slot01();                       // 01
     virtual void Slot02();                       // 02
-    virtual void Slot03();                       // 03
+    virtual bool IsInSameSpaceAs(Actor* a_actor);  // 03; asks whether the actor is in the same space as this place
     virtual void Slot04();                       // 04
     virtual bool IsAt(Actor* a_actor) const;     // 05
     virtual void Slot06();                       // 06
@@ -75,6 +76,8 @@ public:
 class BGSProcedureFleeExecState : public BGSTypedItem<BGSProcedureFleeExecState, IProcedureTreeExecState>
 {
 public:
+    void ProcessHigh(BGSProcessContext& a_context, bool a_rideHorse);  // callee at 0x46a120
+
     IAIWorldLocation*            pFleeLocation;     // 08
     BGSProcedureTravelExecState* pTravelExecState;  // 10
     std::uint64_t                unk18;             // 18
@@ -95,6 +98,17 @@ class ExecStateFactories
 public:
     static ExecStateFactories* Get45adc0();                         // callee at 0x45adc0
     ExecStateFactory*          Find45d070(const BSFixedString& a_kind);  // callee at 0x45d070
+
+    // A new state of one kind, or null when nothing makes that kind.
+    static IProcedureTreeExecState* Create(const BSFixedString& a_kind)
+    {
+        IProcedureTreeExecState* state = nullptr;
+        ExecStateFactory* const  factory = Get45adc0()->Find45d070(a_kind);
+        if (factory) {
+            state = factory->Create();
+        }
+        return state;
+    }
 };
 
 extern const BSFixedString g_unk31ec978;
@@ -182,7 +196,7 @@ public:
     void Process(BGSProcessContext& a_context) const override;  // 0C; compared: 0x4696e0
 
     void UpdateExecState(BGSProcessContext& a_context) const;  // callee at 0x469970
-    void Function469c20(BGSProcessContext& a_context) const;   // callee at 0x469c20
+    void Function469c20(BGSProcessContext& a_context) const;   // compared: 0x469c20
     void ProcessHigh(BGSProcessContext& a_context) const;
 
     // The yes or no at a place of the parameters, or a default when the package has none there.

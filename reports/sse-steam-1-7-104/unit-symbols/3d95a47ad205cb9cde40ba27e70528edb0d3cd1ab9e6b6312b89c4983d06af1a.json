@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?LoadEntry@?$EntryDBBase@UTraits11758a0@@@BSResource@@QEAA?AW4ErrorCode@2@PEAV?$Entry@UTraits11758a0@@@2@PEBDAEBU?$LoadArgs@UTraits11758a0@@@2@J@Z": {
+      "rva": 18312496,
+      "size": 377
+    },
+    "?OpenStream@?$EntryDBBase@UTraits11758a0@@@BSResource@@QEAA?AW4ErrorCode@2@PEAV?$Entry@UTraits11758a0@@@2@PEBDPEAVLocation@2@AEAV?$BSTSmartPointer@VStream@BSResource@@@@@Z": {
+      "rva": 18311392,
+      "size": null
+    },
+    "?ExchangeStream@?$Entry@UTraits11758a0@@@BSResource@@QEAA_NAEBV?$BSTSmartPointer@VStream@BSResource@@@@AEAV3@@Z": {
+      "rva": 18315552,
+      "size": null
+    },
+    "?CreateResource@Traits11758a0@@SAXPEAU?$EntryDBBase@UTraits11758a0@@@BSResource@@AEAV?$BSTSmartPointer@VStream@BSResource@@@@PEBDAEBU?$LoadArgs@UTraits11758a0@@@3@AEAV?$Entry@UTraits11758a0@@@3@ULoadsApart@3@@Z": {
+      "rva": 18308160,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VStream@BSResource@@@@QEAA@XZ": {
+      "rva": 1208496,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadEntry@?$EntryDBBase@UTraits11758a0@@@BSResource@@QEAA?AW4ErrorCode@2@PEAV?$Entry@UTraits11758a0@@@2@PEBDAEBU?$LoadArgs@UTraits11758a0@@@2@J@Z",
+        "rva": "0x1176d30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?OpenStream@?$EntryDBBase@UTraits11758a0@@@BSResource@@QEAA?AW4ErrorCode@2@PEAV?$Entry@UTraits11758a0@@@2@PEBDPEAVLocation@2@AEAV?$BSTSmartPointer@VStream@BSResource@@@@@Z",
+        "rva": "0x11768e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ExchangeStream@?$Entry@UTraits11758a0@@@BSResource@@QEAA_NAEBV?$BSTSmartPointer@VStream@BSResource@@@@AEAV3@@Z",
+        "rva": "0x1177920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateResource@Traits11758a0@@SAXPEAU?$EntryDBBase@UTraits11758a0@@@BSResource@@AEAV?$BSTSmartPointer@VStream@BSResource@@@@PEBDAEBU?$LoadArgs@UTraits11758a0@@@3@AEAV?$Entry@UTraits11758a0@@@3@ULoadsApart@3@@Z",
+        "rva": "0x1175c40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VStream@BSResource@@@@QEAA@XZ",
+        "rva": "0x1270b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

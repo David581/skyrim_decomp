@@ -45,6 +45,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "the forms tried for 0x1220410"
+      ],
+      "still_differs": "the exception data",
+      "suspected_cause": "guess: the callback has a default that the compiler removes after it made the frame",
+      "best_similarity": 1.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

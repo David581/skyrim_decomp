@@ -1,16 +1,13 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the image's run-time type information; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// 0xed0750 Objed0750::Functioned0750
-// CI hash: 0xed0750 ?Functioned0750@Objed0750@@QEAAXXZ
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh.json
+// 0xed0750 Objed0750::~Objed0750
+// CI hash: 0xed0750 ??1Objed0750@@UEAA@XZ
 // Adapted bodies: none.
 #include "Objed0750.h"
 
-void Objed0750::Functioned0750()
+// Destroys the three event sources; the base then forgets the object.
+Objed0750::~Objed0750()
 {
-    unk00 = &g_unked0750_0;
-    Calleeed04f0(&unkC0);
-    Calleeed0430(&unk68);
-    Calleeed05b0(&unk10);
-    g_unked0750_1 = 0;
 }

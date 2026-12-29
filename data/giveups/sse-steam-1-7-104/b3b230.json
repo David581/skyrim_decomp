@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb3b230",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed fixed-buffer contact point collector insertion and furthest-point replacement",
+        "Reached 89.80 percent aligned shape at 433 versus 441 bytes with two general register renames"
+      ],
+      "still_differs": "Candidate is 8 bytes shorter than the 441-byte target with unwind mismatch and different replacement-scan loop setup",
+      "suspected_cause": "Capacity-full linear scan and contact-point copy assignment order differ from the original collector method",
+      "best_similarity": 68.25,
+      "similarity_basis": "exact byte match (89.80 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b3b230.cpp"
+      }
+    }
+  ]
+}

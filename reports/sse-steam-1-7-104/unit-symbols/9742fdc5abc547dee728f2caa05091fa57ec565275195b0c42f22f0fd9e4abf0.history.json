@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9742fdc5abc547dee728f2caa05091fa57ec565275195b0c42f22f0fd9e4abf0.json",
+  "versions": [
+    {
+      "sha256": "9742fdc5abc547dee728f2caa05091fa57ec565275195b0c42f22f0fd9e4abf0",
+      "base": null,
+      "added": [
+        "?GetStolenItemValueNoCrime@PlayerCharacter_7595e0@@QEBAHPEBVTESFaction@@@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAIPEBX@Z"
+      ]
+    }
+  ]
+}

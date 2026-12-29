@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/41feb645302c4c63618805f3080039eeda2481cd63c8f92db0a880eef4967396.json",
+  "versions": [
+    {
+      "sha256": "41feb645302c4c63618805f3080039eeda2481cd63c8f92db0a880eef4967396",
+      "base": null,
+      "added": [
+        "?RequestContent@RequestManager@@QEAA_KIPEBX00I@Z",
+        "?GetSessionState_1598ef0@@YAPEAUSessionState_5f55d0@@XZ",
+        "?ReportFailure@RequestManager@@QEAAXIPEBDI@Z",
+        "??_7?$_Func_impl_no_alloc@P6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@ZXW412@_KAEBV3@@std@@6B@",
+        "?g_bnetService31e0138@@3PEAVBNetService_5f55d0@@EA",
+        "?OnContentReceived_5fa6f0@@YAXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@Z",
+        "?RequestContent@BNetService_5f55d0@@QEAA_KPEBX00V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@Z@std@@@Z",
+        "?AddCounted@PendingRequests_5f55d0@@QEAAXIPEBX_KI@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e4f13c9aca5bb93c0bb260fc91829766ae14336234a9ed02cc7f3d21add758ad.json",
+  "versions": [
+    {
+      "sha256": "e4f13c9aca5bb93c0bb260fc91829766ae14336234a9ed02cc7f3d21add758ad",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@3f800000",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__CxxFrameHandler3",
+        "?Init3D@Explosion@@QEAAXXZ",
+        "?SetFadeRange@BSFadeNode@@QEAAXMM@Z",
+        "?GetSingleton@FixedStrings@@SAPEAV1@XZ",
+        "?GetBoneFromName@NiAVObject@@SAPEAV1@PEAV1@AEBVBSFixedString@@_N@Z",
+        "?BuildFromAnglesZYX@NiMatrix3@@QEAAXMMM@Z",
+        "?GetbhkWorld@TESObjectCELL@@QEBAPEAVbhkWorld@@XZ",
+        "?Function104cc30@NiAVObject@@QEAA_N_N0@Z",
+        "?UpdateObjectUpwards@NiAVObject@@QEAAXAEAUNiUpdateData@@@Z",
+        "?HasAddonMarkerFlag@BSFadeNode@@SA_NPEAVNiNode@@@Z",
+        "?AddMasterParticleAddonNodes@TESObjectREFR@@SAXPEAVNiNode@@@Z",
+        "?NiRTTI_NiControllerManager@@3UNiRTTI@@B",
+        "?StartAnimations@NiTimeController@@SAXPEAVNiObjectNET@@@Z",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Activate@NiControllerSequence@@QEAA_NE_NMMPEAV1@0@Z",
+        "??1BSFixedStringCS@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "947508da23142410244431758d4684ad976693e247db09ba116f00c742871a57",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim_shared/refs/ConeProjectile_7e16e0.cpp",
+          "reconstruction/skyrim_shared/refs/ConeProjectile_7e16e0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "1ee18be5ed712551ebce257bba0e884319e7e57c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "c26fff22c0350d9a47c2f75229dcb2a3d4e81358",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "0f0313a1c48f974ca1ccf2aa90e4921d7a1afe106a9af6fad617cc6d9a749314",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "1ca36153dce29f7603e0c533d28556005f8fb67294423187437d93e2e723aa7b",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52377546742,
+    "rva": "0x7e16e0",
+    "schema": 2,
+    "source_sha256": "7a41df00be4325125fd6906d4a07d1500df0568d11e89d3790a4d15bc5ce29c6",
+    "status": "pass",
+    "symbols": [
+      "??0ConeProjectile@@QEAA@AEBULaunchData@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "0f0313a1c48f974ca1ccf2aa90e4921d7a1afe106a9af6fad617cc6d9a749314",
+      "normalized_sha256": "1ca36153dce29f7603e0c533d28556005f8fb67294423187437d93e2e723aa7b",
+      "rva": 8263392,
+      "size": 201
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/refs/ConeProjectile_7e16e0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0x7e16e0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "b557ff3be274d4a6bbe7ef42756edb38760e3c3a4125cc7f1fe688ea6bb22b0a",
+          "code_sections": 4,
+          "object_sha256": "947508da23142410244431758d4684ad976693e247db09ba116f00c742871a57"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 28,
+          "code_bytes_exact": 173,
+          "code_bytes_total": 201,
+          "eh": {
+            "bytes": 112,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 31,
+          "funclet_bytes_total": 43,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23743275,
+              12
+            ],
+            [
+              23743287,
+              19
+            ],
+            [
+              23743306,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 10
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 8263392,
+          "size": 201,
+          "symbol": "??0ConeProjectile@@QEAA@AEBULaunchData@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/refs/ConeProjectile_7e16e0.cpp",
+          "source_revision": "7a41df00be4325125fd6906d4a07d1500df0568d11e89d3790a4d15bc5ce29c6"
+        },
+        "symbol_map_sha256": "e31c9f0ba07f104c6a5f250a22ae6dc2e17fedff8ae01c27bbf1bb2eeeb00ee6",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x7e16e0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/refs/ConeProjectile_7e16e0.cpp",
+    "digest": "7a41df00be4325125fd6906d4a07d1500df0568d11e89d3790a4d15bc5ce29c6",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim_shared/refs/ConeProjectile_7e16e0.cpp",
+      "reconstruction/skyrim_shared/refs/ConeProjectile_7e16e0.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/e31c9f0ba07f104c6a5f250a22ae6dc2e17fedff8ae01c27bbf1bb2eeeb00ee6.json",
+    "sha256": "e31c9f0ba07f104c6a5f250a22ae6dc2e17fedff8ae01c27bbf1bb2eeeb00ee6"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

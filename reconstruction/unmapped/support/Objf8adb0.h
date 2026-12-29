@@ -1,20 +1,24 @@
 // Source exposure: mixed (pinned image listing; community source).
-// Code origin: written from the pinned image listing; see Adapted bodies. Stamped as a twin of matched 0x199b40 (unmapped/support/Obj199b40): source copied, names replaced by placeholders.
+// Code origin: written from the pinned image listing; the form is the one of the matched function at 0x199b40 (unmapped/support/Obj199b40). See Adapted bodies.
+// Adapted bodies: NiBinaryStream_f8adb0::WriteDwords, treated as adapted: shaped like NiBinaryStream::binary_write (CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiBinaryStream.cpp:32, MIT).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Objf8adb0, WriteDwords: GUESS(low)
+// NiBinaryStream_f8adb0: GUESS(low) STANDIN; a view of the merged NiBinaryStream, taken from the position at 08 and the write callback at 18
+// Objf8adb0: GUESS(low) STANDIN; marker type of this file
+// WriteDwords, a_data, a_count: GUESS(low)
 #pragma once
-#include <cstdint>
+
 #include <cstddef>
+#include <cstdint>
 
-struct Objf8adb0
+#include "../../gamebryo/nianimation/NiBlendInterpolator.h"
+
+struct Objf8adb0 {};
+
+// The merged NiBinaryStream declares no member that writes an array of 4-byte elements.
+class NiBinaryStream_f8adb0 : public NiBinaryStream
 {
-    using WriteFn = std::uint32_t (*)(Objf8adb0*, const void*, std::uint32_t, const std::uint32_t*, std::uint32_t);
-
+public:
     void WriteDwords(const void* a_data, std::uint32_t a_count);  // compared: 0xf8adb0
-
-    std::uint64_t unk00;  // 00
-    std::uint32_t pos;    // 08
-    std::uint32_t unk0C;  // 0C
-    std::uint64_t unk10;  // 10
-    WriteFn writeFn;      // 18
 };
+static_assert(offsetof(NiBinaryStream_f8adb0, _absoluteCurrentPos) == 0x08, "_absoluteCurrentPos offset");
+static_assert(offsetof(NiBinaryStream_f8adb0, _writeFn) == 0x18, "_writeFn offset");

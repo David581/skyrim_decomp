@@ -1,31 +1,13 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
-// Actor_681420, AIProcess_681420, PackageData_681420, TESPackage_681420, MemoryContextScope_681420, g_memoryContext_681420, CreatePackage_681420, GetFlag_681420, SetFlag_681420, Function681420, VFunc6F8, Function6a6050, Function6fe6b0, InitProcedure, CopySubdata, GetPackageData, Function49f570, Function49f640, saved, currentPackage, currentProcess, flags, ownerQuest, subdata, unk00, unk08, unk24, unk78, unkD8, Slot00 to SlotDE: GUESS(low) STANDIN
+// Actor_681420, AIProcess_681420, PackageData_681420, TESPackage_681420, CreatePackage_681420, GetFlag_681420, SetFlag_681420, Function681420, VFunc6F8, Function6a6050, Function6fe6b0, InitProcedure, CopySubdata, GetPackageData, Function49f570, Function49f640, currentPackage, currentProcess, flags, ownerQuest, subdata, unk00, unk08, unk24, unk78, unkD8, Slot00 to SlotDE: GUESS(low) STANDIN
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-extern __declspec(thread) std::uint32_t g_memoryContext_681420;
-
-class MemoryContextScope_681420
-{
-public:
-    // Saves the current thread memory context and switches it to a_value.
-    explicit MemoryContextScope_681420(std::uint32_t a_value) : saved(g_memoryContext_681420)
-    {
-        g_memoryContext_681420 = a_value;
-    }
-
-    // Restores the previously active thread memory context.
-    ~MemoryContextScope_681420()
-    {
-        g_memoryContext_681420 = saved;
-    }
-
-    std::uint32_t saved;  // 00
-};
+#include "../../bscore/AutoMemContext.h"
 
 class PackageData_681420
 {

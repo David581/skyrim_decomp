@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4626bed2e501688b035673b4bb2867933b2016e8f73625ff960d64ff46031c88.json",
+  "versions": [
+    {
+      "sha256": "4626bed2e501688b035673b4bb2867933b2016e8f73625ff960d64ff46031c88",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?PlaySyncedAnimationSS@ObjectReference@papyrus@@SA_NPEAVIVirtualMachine@BSScript@@IPEAVTESObjectREFR@@AEBVBSFixedStringCI@@12@Z",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?kText_19ab740@@3QBDB",
+        "?WritePapyrusLog@@YAXPEAVTESForm@@PEBDPEAVIVirtualMachine@BSScript@@IW4Severity@3@@Z",
+        "?kText_19ab780@@3QBDB",
+        "?kText_19ab7c8@@3QBDB",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1BSFixedStringCI@@QEAA@XZ"
+      ]
+    }
+  ]
+}

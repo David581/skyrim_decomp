@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/55040b0da7057aa39672bcb842f5cead772db8d988d528c143e5531595f180d7.json",
+  "versions": [
+    {
+      "sha256": "55040b0da7057aa39672bcb842f5cead772db8d988d528c143e5531595f180d7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0Composite_1382430@@QEAA@$$QEAV?$MovableFixedVector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@$09@@@Z",
+        "??_7Composite_1382430@@6BSocketOperation1479180@@@",
+        "??_7Composite_1382430@@6BSecondaryBase130a390@@@",
+        "?destroyLocal@?$FixedVector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@$09$00$00V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@impl@bnet@@QEAAXXZ",
+        "?clear@?$vector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@std@@QEAAXXZ",
+        "?_Tidy@?$vector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@std@@AEAAXXZ"
+      ]
+    }
+  ]
+}

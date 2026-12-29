@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/896b3d4fba3d859148ad4a660668bb35f2a4b1d7021a71d60f3adc0af3562076.json",
+  "versions": [
+    {
+      "sha256": "896b3d4fba3d859148ad4a660668bb35f2a4b1d7021a71d60f3adc0af3562076",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function108b330@bhkNiTriStripsShape@@QEAA_NPEAVNiAVObject@@I@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?Function108b900@bhkNiTriStripsShape@@SAIPEAVNiAVObject@@AEAUGeometryVisitor108b330@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1GeometryVisitor108b330@@QEAA@XZ"
+      ]
+    }
+  ]
+}

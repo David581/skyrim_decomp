@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/47680e23c6e7ec2b447e9b364214b9f099f42e1d19a7211cf45352ec7ae41ade.json",
+  "versions": [
+    {
+      "sha256": "47680e23c6e7ec2b447e9b364214b9f099f42e1d19a7211cf45352ec7ae41ade",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VPathingRequestFlyHover@@VBSPathingRequest@@@@UEBAPEAVBSPathingRequest@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0PathingRequestFly@@QEAA@XZ",
+        "??_7PathingRequestFlyHover@@6B@",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1PathingRequestFly@@UEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

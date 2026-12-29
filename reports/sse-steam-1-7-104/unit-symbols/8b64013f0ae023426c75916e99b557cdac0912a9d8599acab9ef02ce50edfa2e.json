@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?ModifyInitialAnimationState@ActorMagicCaster@@UEAAXXZ": {
+      "rva": 6036256,
+      "size": 178
+    },
+    "??0BGSLoadGameBuffer@@QEAA@XZ": {
+      "rva": 6518816,
+      "size": null
+    },
+    "??0BGSLoadFormData@@QEAA@XZ": {
+      "rva": 6517616,
+      "size": null
+    },
+    "??_7BGSLoadFormBuffer@@6B@": {
+      "rva": 25125824,
+      "size": null
+    },
+    "?FillLoadFormBuffer@BGSLoadGameSubBuffer@@QEAAXAEAVBGSLoadFormBuffer@@PEAVTESForm@@@Z": {
+      "rva": 6522496,
+      "size": null
+    },
+    "??_7AnimationStreamLoadGame@@6B@": {
+      "rva": 25336080,
+      "size": null
+    },
+    "?LoadAnimationGraphManager@IAnimationGraphManagerHolder@@QEAA_NAEAVIAnimationStreamRead@@@Z": {
+      "rva": 5583200,
+      "size": null
+    },
+    "?DeleteBuffer@BGSLoadGameSubBuffer@@QEAAXXZ": {
+      "rva": 6040464,
+      "size": null
+    },
+    "??1IAnimationStreamRead@@UEAA@XZ": {
+      "rva": 8229568,
+      "size": null
+    },
+    "??1BGSLoadGameBuffer@@UEAA@XZ": {
+      "rva": 6518864,
+      "size": null
+    },
+    "??1BGSLoadFormBuffer@@UEAA@XZ": {
+      "rva": 1862032,
+      "size": null
+    },
+    "??1AnimationStreamLoadGame@@UEAA@XZ": {
+      "rva": 8229568,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "??1IAnimationStreamRead@@UEAA@XZ",
+      "??1AnimationStreamLoadGame@@UEAA@XZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ModifyInitialAnimationState@ActorMagicCaster@@UEAAXXZ",
+        "rva": "0x5c1b20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BGSLoadGameBuffer@@QEAA@XZ",
+        "rva": "0x637820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BGSLoadFormData@@QEAA@XZ",
+        "rva": "0x637370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BGSLoadFormBuffer@@6B@",
+        "rva": "0x17f63c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FillLoadFormBuffer@BGSLoadGameSubBuffer@@QEAAXAEAVBGSLoadFormBuffer@@PEAVTESForm@@@Z",
+        "rva": "0x638680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7AnimationStreamLoadGame@@6B@",
+        "rva": "0x1829910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadAnimationGraphManager@IAnimationGraphManagerHolder@@QEAA_NAEAVIAnimationStreamRead@@@Z",
+        "rva": "0x553160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DeleteBuffer@BGSLoadGameSubBuffer@@QEAAXXZ",
+        "rva": "0x5c2b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IAnimationStreamRead@@UEAA@XZ",
+        "rva": "0x7d92c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BGSLoadGameBuffer@@UEAA@XZ",
+        "rva": "0x637850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BGSLoadFormBuffer@@UEAA@XZ",
+        "rva": "0x1c6990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AnimationStreamLoadGame@@UEAA@XZ",
+        "rva": "0x7d92c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

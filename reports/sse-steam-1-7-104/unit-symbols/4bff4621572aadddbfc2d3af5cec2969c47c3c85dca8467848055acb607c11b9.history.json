@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4bff4621572aadddbfc2d3af5cec2969c47c3c85dca8467848055acb607c11b9.json",
+  "versions": [
+    {
+      "sha256": "4bff4621572aadddbfc2d3af5cec2969c47c3c85dca8467848055acb607c11b9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@CombatPathRequestHover@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadGame@?$CombatPathRequest@VCombatPathingRequestAdapter@@@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "??0PathingStreamLoadGame@@QEAA@PEAVBGSLoadGameBuffer@@@Z",
+        "?LoadVariableSizedValue@BGSLoadGameBuffer@@QEAAIXZ",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "?ConstructItems@?$BSTArray@UBSPathingGoal@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "?Read@BSPathingGoal@@QEAAXAEAVPathingStreamLoadGame@@@Z",
+        "??1PathingStreamLoadGame@@QEAA@XZ",
+        "?DestructItems@?$BSTArray@UBSPathingGoal@@VBSTArrayHeapAllocator@@@@QEAAXII@Z"
+      ]
+    }
+  ]
+}

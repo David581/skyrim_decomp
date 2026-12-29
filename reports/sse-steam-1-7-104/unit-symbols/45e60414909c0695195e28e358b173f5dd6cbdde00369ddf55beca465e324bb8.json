@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functione1f0f0@@YAXPEAV?$GHash@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@U?$GlobalHashAllocator@$01@@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@V?$GHashsetCachedEntry@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@@@@@AEBIAEBUResourceHandle_e1f0f0@@@Z": {
+      "rva": 14807280,
+      "size": 312
+    },
+    "?AddRef@Resource_e1f0f0@@QEAAXXZ": {
+      "rva": 13662160,
+      "size": null
+    },
+    "?Release@Resource_e1f0f0@@QEAAXXZ": {
+      "rva": 13664176,
+      "size": null
+    },
+    "??$Add@UNodeRef@?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@@?$GHashSetBase@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@U?$GlobalHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@@@@@QEAAXPEAXAEBUNodeRef@?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@_K@Z": {
+      "rva": 14776976,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functione1f0f0@@YAXPEAV?$GHash@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@U?$GlobalHashAllocator@$01@@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@V?$GHashsetCachedEntry@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@@@@@AEBIAEBUResourceHandle_e1f0f0@@@Z",
+        "rva": "0xe1f0f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddRef@Resource_e1f0f0@@QEAAXXZ",
+        "rva": "0xd077d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@Resource_e1f0f0@@QEAAXXZ",
+        "rva": "0xd07fb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Add@UNodeRef@?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@@?$GHashSetBase@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@U?$GlobalHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@@@@@QEAAXPEAXAEBUNodeRef@?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@_K@Z",
+        "rva": "0xe17a90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

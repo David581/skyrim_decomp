@@ -1,37 +1,17 @@
-// Source exposure: mixed (pinned image listing and labelled declarations).
+// Source exposure: mixed (pinned image listing; community headers; CrashLogger PDB names; Fallout 4 sibling, named by the origin check only).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x9db090 SkyrimVM::Handle
 // CI hash: 0x9db090 ?Handle@SkyrimVM@@UEAAIPEBUTESActivateEvent@@@Z
-// Adapted bodies: none
+// Adapted bodies: none in this file; the header names the one its inline member resembles.
 #include "SkyrimVM_9db090.h"
 
-namespace
-{
-    constexpr std::uint32_t scriptMemoryContext = 20;
-
-    class ScriptMemoryScope
-    {
-    public:
-        ScriptMemoryScope() : previous(allocationContext_tls_0x768)
-        {
-            allocationContext_tls_0x768 = scriptMemoryContext;
-        }
-
-        ~ScriptMemoryScope()
-        {
-            allocationContext_tls_0x768 = previous;
-        }
-
-    private:
-        std::uint32_t previous;
-    };
-}
-
+// Tells the scripts of an object that something activated it.
 std::uint32_t SkyrimVM::Handle(const TESActivateEvent* event)
 {
     static ScriptEventName eventName("OnActivate");
-    ScriptMemoryScope memoryScope;
+    AutoMemContext memoryScope(kScriptMemoryContext);
     auto* policy = impl->GetObjectHandlePolicy1();
     auto* reference = event->objectActivated;
     const std::uint32_t type = reference->formType;

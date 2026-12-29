@@ -1,18 +1,23 @@
-// Source exposure: mixed (community headers; compared functions from the pinned image).
-// Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below Stamped as a twin of matched 0x1869c0 (skyrim_shared/extradata/ExtraGuardedRefData_1869c0): source copied, names replaced by placeholders.
+// Source exposure: mixed (CrashLogger PDB names and layout; the merged unit ExtraGuardedRefData_1869c0 and its header; the pinned image listing).
+// Code origin: adapted from the merged twin 0x1869c0 (ExtraGuardedRefData::Load); class, member names and types from the PDB layout and the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BGSLoadGameBuffer: GUESS(low); stand-in class
-// Function817dc0, Owner817dc0: GUESS(low) STANDIN
+// Owner817dc0: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); the class is CombatMember, the name here follows the file
+// memberHandle, groupStrengthUpdateTimer, threatValue: CRASHLOGGER_PDB(59818@2026.10.24); the PDB types memberHandle as a handle of an actor
+// LoadGame, a_buffer: GUESS(low)
 #pragma once
-#include "ExtraGuardedRefData_1869c0.h"
 
-class Owner817dc0
+#include <cstddef>
+#include <cstdint>
+
+#include "skyrim_shared/extradata/ExtraGuardedRefData_1869c0.h"
+
+// One actor of a combat group.
+struct Owner817dc0
 {
-public:
-    void Function817dc0(BGSLoadGameBuffer* buffer);
+    void LoadGame(BGSLoadGameBuffer* a_buffer);  // compared: 0x817dc0
 
-    std::uint32_t refId;  // 0x00
-    std::uint32_t value;  // 0x04
-    std::uint8_t flag;    // 0x08
+    std::uint32_t memberHandle;              // 00
+    float         groupStrengthUpdateTimer;  // 04
+    float         threatValue;               // 08
 };
-
+static_assert(sizeof(Owner817dc0) == 0xC, "CombatMember size");

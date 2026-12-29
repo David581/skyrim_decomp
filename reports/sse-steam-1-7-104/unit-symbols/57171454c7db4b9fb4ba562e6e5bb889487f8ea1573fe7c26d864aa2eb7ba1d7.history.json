@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/57171454c7db4b9fb4ba562e6e5bb889487f8ea1573fe7c26d864aa2eb7ba1d7.json",
+  "versions": [
+    {
+      "sha256": "57171454c7db4b9fb4ba562e6e5bb889487f8ea1573fe7c26d864aa2eb7ba1d7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VBGSOutfit@@$0HM@@@UEAAPEAVTESForm@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESForm@@QEAA@XZ",
+        "??_7BGSOutfit@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?InitializeData@TESForm@@UEAAXXZ",
+        "??3@YAXPEAX_K@Z",
+        "??1TESForm@@UEAA@XZ",
+        "??1?$BSTArray@PEAVTESForm@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

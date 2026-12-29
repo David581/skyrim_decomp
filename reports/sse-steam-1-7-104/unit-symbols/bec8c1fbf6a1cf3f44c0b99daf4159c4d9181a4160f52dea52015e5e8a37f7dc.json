@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetCentreOfMassLocal@@YAXAEBUQuadVector@@AEAUMotionState_c02910@@@Z": {
+      "rva": 12593424,
+      "size": 89
+    },
+    "?RotateVector@@YAXAEAUQuadVector@@AEBUQuadTransform@@AEBU1@@Z": {
+      "rva": 11170176,
+      "size": null
+    },
+    "?g_xyzMask19bb0f0@@3UQuadVector@@B": {
+      "rva": 26980592,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetCentreOfMassLocal@@YAXAEBUQuadVector@@AEAUMotionState_c02910@@@Z",
+        "rva": "0xc02910",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RotateVector@@YAXAEAUQuadVector@@AEBUQuadTransform@@AEBU1@@Z",
+        "rva": "0xaa7180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_xyzMask19bb0f0@@3UQuadVector@@B",
+        "rva": "0x19bb0f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9af94dcc0ba2dba543ead94ef33f6669004b645a09dbc40ad25afce95fe9c05c.json",
+  "versions": [
+    {
+      "sha256": "9af94dcc0ba2dba543ead94ef33f6669004b645a09dbc40ad25afce95fe9c05c",
+      "base": null,
+      "added": [
+        "?CreateEvent@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "??0KeywordStoryEvent@@QEAA@PEAVBGSKeyword@@PEAVBGSLocation@@PEAVTESObjectREFR@@2HH@Z",
+        "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ",
+        "?g_keywordStoryEventIndex20b3a6c@@3IA",
+        "?AddEvent_Impl@BGSStoryEventManager@@QEAAIIPEBX@Z"
+      ]
+    }
+  ]
+}

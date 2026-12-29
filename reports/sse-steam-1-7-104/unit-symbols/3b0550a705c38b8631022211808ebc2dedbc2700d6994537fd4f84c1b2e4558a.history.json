@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3b0550a705c38b8631022211808ebc2dedbc2700d6994537fd4f84c1b2e4558a.json",
+  "versions": [
+    {
+      "sha256": "3b0550a705c38b8631022211808ebc2dedbc2700d6994537fd4f84c1b2e4558a",
+      "base": null,
+      "added": [
+        "?Function762730@@YA_NI@Z",
+        "?Default762730@@YAPEBUBinding762730@@XZ",
+        "?g_manager762730@@3PEAXEA",
+        "?Query762730@@YA_NPEAXPEBUBinding762730@@@Z",
+        "?g_bindings762730@@3PEAUBindings762730@@EA"
+      ]
+    }
+  ]
+}

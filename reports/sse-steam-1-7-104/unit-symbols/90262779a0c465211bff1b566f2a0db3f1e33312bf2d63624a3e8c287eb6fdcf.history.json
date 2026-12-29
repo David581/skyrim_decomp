@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/90262779a0c465211bff1b566f2a0db3f1e33312bf2d63624a3e8c287eb6fdcf.json",
+  "versions": [
+    {
+      "sha256": "90262779a0c465211bff1b566f2a0db3f1e33312bf2d63624a3e8c287eb6fdcf",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "??$IterateOverArc@U?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@@@YA_NAEAU?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@AEBUBSPathSmootherPOV@@AEBUAngleSinCosArc@@AEBUBSFastNavmeshEdgeLocation@@3M@Z",
+        "??R?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@QEAA_NAEBUAngleSinCos@@W4ANGLE_DIRECTION@@AEBUBSPathSmootherPOV@@AEBUBSFastNavmeshEdgeLocation@@@Z",
+        "?GetAngleLength@AngleSinCosArc@@QEBAMXZ",
+        "__libm_sse2_sincosf_",
+        "?SimpleCheckArcAgainstNavMesh@BSPathSmootherRayCast@@YA_NAEBUBSFastNavmeshEdgeLocation@@AEBUSphere@@AEBUAngleSinCosArc@@AEAU2@@Z"
+      ]
+    }
+  ]
+}

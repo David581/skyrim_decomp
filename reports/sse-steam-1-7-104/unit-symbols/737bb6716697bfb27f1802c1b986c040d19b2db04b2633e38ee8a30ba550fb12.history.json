@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/737bb6716697bfb27f1802c1b986c040d19b2db04b2633e38ee8a30ba550fb12.json",
+  "versions": [
+    {
+      "sha256": "737bb6716697bfb27f1802c1b986c040d19b2db04b2633e38ee8a30ba550fb12",
+      "base": null,
+      "added": [
+        "?ResetSettings15c1e60@@YAXXZ",
+        "?g_setting369aca4@@3MA",
+        "?g_setting369acac@@3MA",
+        "?g_setting369aca0@@3_NA",
+        "?g_setting369aca1@@3_NA",
+        "?g_setting20da570@@3_NA",
+        "?g_setting369aca8@@3IA"
+      ]
+    }
+  ]
+}

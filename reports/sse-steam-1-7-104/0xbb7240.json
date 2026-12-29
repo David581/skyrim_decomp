@@ -1,0 +1,218 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "1dcb8e3bd19cb42be197213f40e921ab08a1f81e8502c646478ab9560af19459",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bshavok/BSEventEveryNEventsModifier_bb7240.cpp",
+          "reconstruction/bshavok/BSEventEveryNEventsModifier_bb7240.h",
+          "reconstruction/bshavok/BSEventEveryNEventsModifier_bb72f0.h",
+          "reconstruction/bshavok/BSLimbIKModifier_bb8880.h",
+          "reconstruction/bshavok/hkArray.h",
+          "reconstruction/bshavok/hkRefPtr.h",
+          "reconstruction/bshavok/hkbEventQueue.h",
+          "reconstruction/bshavok/hkbEventQueue_bd0690.h",
+          "reconstruction/bshavok/hkbSymbolIdMap.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a6dda9cec47a13b3ad83b4a18debbc62c08a8067",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "42bb4b6581732576ed0bf5bf1ebf302f29ea47f0",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "81f946e0054c1217a5a8804874eeff9a8f34695bc824d85d56938d3b155a4a90",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "fcb45903d606d4cf2cb875ad6ce7d6324e6bb144101997b16c44f18e300393da",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52429335229,
+    "rva": "0xbb7240",
+    "schema": 2,
+    "source_sha256": "864eeb0ac125c7daadfadd10161a2f4de7486d139d36874e7e98fed1f48615c7",
+    "status": "pass",
+    "symbols": [
+      "?Unk_0A@BSEventEveryNEventsModifier@@UEAA_NAEAVhkStringPtr@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "81f946e0054c1217a5a8804874eeff9a8f34695bc824d85d56938d3b155a4a90",
+      "normalized_sha256": "fcb45903d606d4cf2cb875ad6ce7d6324e6bb144101997b16c44f18e300393da",
+      "rva": 12284480,
+      "size": 156
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/BSEventEveryNEventsModifier_bb7240.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xbb7240",
+  "match_record_schema": 2,
+  "matchers": [
+    {
+      "handle": "bencorbin91"
+    },
+    {
+      "handle": "computergiraffics"
+    }
+  ],
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "9ca7636bacadf8f94d1420b45b94642cc511b21afb2a9696fd293f5bb79be30e",
+          "code_sections": 1,
+          "object_sha256": "1dcb8e3bd19cb42be197213f40e921ab08a1f81e8502c646478ab9560af19459"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 40,
+          "code_bytes_exact": 116,
+          "code_bytes_total": 156,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 10
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 12284480,
+          "size": 156,
+          "symbol": "?Unk_0A@BSEventEveryNEventsModifier@@UEAA_NAEAVhkStringPtr@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/BSEventEveryNEventsModifier_bb7240.cpp",
+          "source_revision": "864eeb0ac125c7daadfadd10161a2f4de7486d139d36874e7e98fed1f48615c7"
+        },
+        "symbol_map_sha256": "0296d1ed0d1e41d2d3ff161a63f399624e0f0d12243e24d4bff1241aba5b5af3",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xbb7240"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/BSEventEveryNEventsModifier_bb7240.cpp",
+    "digest": "864eeb0ac125c7daadfadd10161a2f4de7486d139d36874e7e98fed1f48615c7",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bshavok/BSEventEveryNEventsModifier_bb7240.cpp",
+      "reconstruction/bshavok/BSEventEveryNEventsModifier_bb7240.h",
+      "reconstruction/bshavok/BSEventEveryNEventsModifier_bb72f0.h",
+      "reconstruction/bshavok/BSLimbIKModifier_bb8880.h",
+      "reconstruction/bshavok/hkArray.h",
+      "reconstruction/bshavok/hkRefPtr.h",
+      "reconstruction/bshavok/hkbEventQueue.h",
+      "reconstruction/bshavok/hkbEventQueue_bd0690.h",
+      "reconstruction/bshavok/hkbSymbolIdMap.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/0296d1ed0d1e41d2d3ff161a63f399624e0f0d12243e24d4bff1241aba5b5af3.json",
+    "sha256": "0296d1ed0d1e41d2d3ff161a63f399624e0f0d12243e24d4bff1241aba5b5af3"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

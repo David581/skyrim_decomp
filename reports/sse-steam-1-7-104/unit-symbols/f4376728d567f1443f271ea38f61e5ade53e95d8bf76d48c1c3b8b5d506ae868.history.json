@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f4376728d567f1443f271ea38f61e5ade53e95d8bf76d48c1c3b8b5d506ae868.json",
+  "versions": [
+    {
+      "sha256": "f4376728d567f1443f271ea38f61e5ade53e95d8bf76d48c1c3b8b5d506ae868",
+      "base": null,
+      "added": [
+        "?AddChunk@NiFixedAllocator_eb04b0@@QEAAXAEBUChunk@1@@Z",
+        "?Reallocate_eacb50@@YAPEAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

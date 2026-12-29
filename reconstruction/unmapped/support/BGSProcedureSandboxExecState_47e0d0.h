@@ -1,100 +1,52 @@
-// Source exposure: mixed (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing
-// SPDX-License-Identifier: CC0-1.0
-// BGSProcedureSandboxExecState, BGSProcedureSandboxExecState::Func3, Item40Vtbl_47e0d0, Item40_47e0d0, Item28Vtbl_47e0d0, Item28_47e0d0, HandlerVtbl_47e0d0, Handler_47e0d0, Manager45_47e0d0, Manager44_47e0d0, Function482320, Functionce0ed0, Function45adc0, Function449860: GUESS(low)
+// Source exposure: mixed (the image's run-time type information; the pinned image listing; adapted from the Fallout 4 sibling decompilation; community declarations through BSTArray.h and BSTSmartPointer.h).
+// Code origin: original reconstruction from the pinned image listing; the two names of the recycled members follow the Fallout 4 decompilation of a neighbouring class.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// BGSProcedureSandboxExecState: EXE_RTTI; the function is in slot 2 of its table
+// BGSProcedureSandboxExecState::RecycleChildren: GUESS(low); the name the Fallout 4 decompilation gives the same slot of BGSProcedureDialogueActivateExecState
+// BGSProcedureSandboxExecState::Slot01, BGSProcedureSandboxExecState::Recycle, BGSProcedureSandboxExecState::Function482320: GUESS(low)
+// BGSProcedureSandboxExecState::unk08, BGSProcedureSandboxExecState::array10, BGSProcedureSandboxExecState::location28, BGSProcedureSandboxExecState::unk30, BGSProcedureSandboxExecState::unk38, BGSProcedureSandboxExecState::execState40, BGSProcedureSandboxExecState::unk48, BGSProcedureSandboxExecState::unk50: GUESS(low); offsets from the image, purposes unknown
+// IProcedureTreeExecState, PooledStateRecycling, PooledState, PooledState45d070, Part454360, BSTArray, BSTSmartPointer, CountedObject: from the included headers, labelled there
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-struct Handler_47e0d0;
+#include "bscore/BSTArray.h"
+#include "bscore/BSTSmartPointer.h"
+#include "skyrim/ai/PooledStateRecycling.h"
 
-struct HandlerVtbl_47e0d0
-{
-    std::uint8_t unk00[0x10];                                 // 00
-    void (*slot02)(Handler_47e0d0* a_self, void* a_item);     // 10
-};
-static_assert(offsetof(HandlerVtbl_47e0d0, slot02) == 0x10, "HandlerVtbl_47e0d0::slot02 offset");
-
-struct Handler_47e0d0
-{
-    HandlerVtbl_47e0d0* vtbl;  // 00
-};
-
-struct Item40_47e0d0;
-
-struct Item40Vtbl_47e0d0
-{
-    std::uint8_t unk00[0x28];                    // 00
-    void* (*slot05)(Item40_47e0d0* a_self);      // 28
-};
-static_assert(offsetof(Item40Vtbl_47e0d0, slot05) == 0x28, "Item40Vtbl_47e0d0::slot05 offset");
-
-struct Item40_47e0d0
-{
-    Item40Vtbl_47e0d0* vtbl;  // 00
-};
-
-struct Item28_47e0d0;
-
-struct Item28Vtbl_47e0d0
-{
-    std::uint8_t unk00[0x98];                    // 00
-    void* (*slot13)(Item28_47e0d0* a_self);      // 98
-};
-static_assert(offsetof(Item28Vtbl_47e0d0, slot13) == 0x98, "Item28Vtbl_47e0d0::slot13 offset");
-
-struct Item28_47e0d0
-{
-    Item28Vtbl_47e0d0* vtbl;  // 00
-};
-
-struct Manager45_47e0d0
-{
-    Handler_47e0d0* Function45d070(void* a_key);
-};
-
-struct Manager44_47e0d0
-{
-    Handler_47e0d0* Function461a70(void* a_key);
-};
-
-class BGSProcedureSandboxExecState;
-
-void Function482320(BGSProcedureSandboxExecState* a_self);
-void Functionce0ed0(void* a_array);
-Manager45_47e0d0* Function45adc0();
-Manager44_47e0d0* Function449860();
-
-struct Array_47e0d0
-{
-    void Clear()
-    {
-        if (data != nullptr)
-        {
-            Functionce0ed0(this);
-            count = 0U;
-        }
-    }
-
-    void* data;           // 00
-    std::uint64_t unk08;  // 08
-    std::uint32_t count;  // 10
-    std::uint32_t unk14;  // 14
-};
-static_assert(offsetof(Array_47e0d0, count) == 0x10, "Array_47e0d0::count offset");
-
-class BGSProcedureSandboxExecState
+// What a running sandbox procedure keeps between updates.
+class BGSProcedureSandboxExecState : public IProcedureTreeExecState
 {
 public:
-    void Func3();  // compared: 0x47e0d0
+    BGSProcedureSandboxExecState();
+    virtual ~BGSProcedureSandboxExecState();  // 00
+    virtual void Slot01();                    // 01
+    virtual void RecycleChildren();           // 02, compared: 0x47e0d0
 
-    std::uint8_t unk00[0x10];   // 00
-    Array_47e0d0 array10;       // 10
-    Item28_47e0d0* item28;      // 28
-    std::uint8_t unk30[0x10];   // 30
-    Item40_47e0d0* item40;      // 40
+    void Function482320();  // callee at 0x482320
+
+    // Empties the list and hands the two held objects back; the destructor does the same.
+    void Recycle()
+    {
+        Function482320();
+        array10.Clear();
+        PooledStateRecycling::RecycleExecState(execState40);
+        execState40 = nullptr;
+        PooledStateRecycling::RecycleWorldLocation(location28);
+        location28 = nullptr;
+    }
+
+    std::uint64_t                  unk08;        // 08
+    BSTArray<void*>                array10;      // 10
+    PooledState*                   location28;   // 28
+    BSTSmartPointer<CountedObject> unk30;        // 30
+    std::uint64_t                  unk38;        // 38
+    PooledState45d070*             execState40;  // 40
+    Part454360                     unk48;        // 48
+    std::uint8_t                   unk50[0x68];  // 50
 };
-static_assert(offsetof(BGSProcedureSandboxExecState, array10) == 0x10, "array10 offset");
-static_assert(offsetof(BGSProcedureSandboxExecState, item28) == 0x28, "item28 offset");
-static_assert(offsetof(BGSProcedureSandboxExecState, item40) == 0x40, "item40 offset");
+static_assert(offsetof(BGSProcedureSandboxExecState, array10) == 0x10, "BGSProcedureSandboxExecState::array10 offset");
+static_assert(offsetof(BGSProcedureSandboxExecState, location28) == 0x28, "BGSProcedureSandboxExecState::location28 offset");
+static_assert(offsetof(BGSProcedureSandboxExecState, execState40) == 0x40, "BGSProcedureSandboxExecState::execState40 offset");
+static_assert(sizeof(BGSProcedureSandboxExecState) == 0xB8, "the size the deleting destructor frees");

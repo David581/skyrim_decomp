@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "2aaa7815a92114b50ba6d40ee5c881827b72aa37344d0fa858a25993efd0e21a",
+        "object_sha256": "e76c302e5a569c7754004516c5c02a91136426955e208e9e74767d38efd901a0",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/declarations/BSTEventSink.h",
@@ -41,7 +41,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "519b06de97a86da6b00f3fc40adc9e091ad5a8c9",
+    "base_sha": "c5d3ae7e4a8384d58529b20d2dd184f735e77155",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -52,7 +52,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "2a3c55fcbd807595e1d3cda615cf6a3c33126396",
+    "head_sha": "7838d362910d2d223f725f36e2ae3362a99e7003",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -65,10 +65,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52215542220,
+    "run_id": 52441085405,
     "rva": "0x98f600",
     "schema": 2,
-    "source_sha256": "089cfb351700b862b470fa753ddc3a6a6bd3723df7737ad37b0045b38e61a9ad",
+    "source_sha256": "5c9f74bf08129d8f1f616d798b7fb0845075a152050473d908d6352d464f4537",
     "status": "pass",
     "symbols": [
       "?Function98f600@UISaveLoadManager@@QEAAXAEAV?$GPtr@VGFxMovieView@@@@@Z"
@@ -104,7 +104,7 @@
         "candidate": {
           "code_section_sha256": "0deb1e89fd0691f45381329e65784b2891af69f3f37f2f02d3e314450e9811ec",
           "code_sections": 8,
-          "object_sha256": "2aaa7815a92114b50ba6d40ee5c881827b72aa37344d0fa858a25993efd0e21a"
+          "object_sha256": "e76c302e5a569c7754004516c5c02a91136426955e208e9e74767d38efd901a0"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -216,7 +216,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/interface/UISaveLoadManager_98f600.cpp",
-          "source_revision": "089cfb351700b862b470fa753ddc3a6a6bd3723df7737ad37b0045b38e61a9ad"
+          "source_revision": "5c9f74bf08129d8f1f616d798b7fb0845075a152050473d908d6352d464f4537"
         },
         "symbol_map_sha256": "ca14dd8973e3b26b9f69725a80f203f1855fdaf1ebb09b2901a55fbfe7d7947f",
         "target": {
@@ -229,7 +229,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/interface/UISaveLoadManager_98f600.cpp",
-    "digest": "089cfb351700b862b470fa753ddc3a6a6bd3723df7737ad37b0045b38e61a9ad",
+    "digest": "5c9f74bf08129d8f1f616d798b7fb0845075a152050473d908d6352d464f4537",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/declarations/BSTEventSink.h",

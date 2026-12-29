@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?getInternalState@hkbClipGenerator@@QEBAXAEAVhkReferencedObject@@@Z": {
+      "rva": 11654368,
+      "size": 299
+    },
+    "?setInternalState@hkbClipGenerator@@QEAAXAEBVhkReferencedObject@@@Z": {
+      "rva": 11654688,
+      "size": 299
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?getInternalState@hkbClipGenerator@@QEBAXAEAVhkReferencedObject@@@Z",
+        "rva": "0xb1d4e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setInternalState@hkbClipGenerator@@QEAAXAEBVhkReferencedObject@@@Z",
+        "rva": "0xb1d620",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

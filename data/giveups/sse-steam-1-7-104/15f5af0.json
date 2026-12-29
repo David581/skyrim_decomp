@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15f5af0",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "copy-constructed quad",
+        "field-by-field quad",
+        "union colour",
+        "local copies of the areas",
+        "local tint"
+      ],
+      "still_differs": "the target frame has room for one more small local, which shifts the others",
+      "suspected_cause": "one local or temporary is missing from the source; the rest lines up",
+      "best_similarity": 48.5,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

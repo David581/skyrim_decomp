@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ead45b511b19977aadccf5d060c7dad0798bbff16ea2a1e05c75d06eec191ad9.json",
+  "versions": [
+    {
+      "sha256": "ead45b511b19977aadccf5d060c7dad0798bbff16ea2a1e05c75d06eec191ad9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function921de0@EnchantConstructMenu@CraftingSubMenus@@QEAAXXZ",
+        "?GetEnchantment@InventoryEntryData@@QEBAPEAVEnchantmentItem@@XZ",
+        "?CalculateCost@EnchantmentItem@@QEBAMPEAX@Z",
+        "?Function1e6150@EnchantmentItem@@QEAAX_N@Z",
+        "?g_learnExperience20a9380@@3MB",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?UpdateCraftingInfo@CraftingSubMenu@CraftingSubMenus@@QEAAXW4ActorValue@@@Z",
+        "?Function9212b0@EnchantConstructMenu@CraftingSubMenus@@QEAAX_N@Z",
+        "?Function9262d0@EnchantConstructMenu@CraftingSubMenus@@QEAAX_N@Z",
+        "?kUpdateItemDisplay1973cb8@@3QBDB",
+        "?Invoke@ObjectInterface@GFxValue@@QEAA_NPEAXPEAV2@PEBDPEBV2@_K_N@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MessageBoxData@@QEAA@XZ",
+        "?g_learnedText20affe0@@3PEBDEB",
+        "?GetFullName@EnchantmentItem@@QEBAPEBDXZ",
+        "?Format127190@Text127190@@QEAAHPEBDZZ",
+        "?g_okText20abc78@@3PEBDEB",
+        "?Add1447d0@Buttons1447d0@@QEAAXPEBD@Z",
+        "?Function962a90@@YAXPEAVMessageBoxData@@@Z",
+        "?kDestroySound1973ef0@@3QBDB",
+        "?PlaySound@@YAXPEBD@Z",
+        "?kLearnSound1973f08@@3QBDB",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

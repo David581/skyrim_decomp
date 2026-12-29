@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d6e6e1801c3062cb551818e71acc52107e015f73436473773e2d54a95e36d1cb.json",
+  "versions": [
+    {
+      "sha256": "d6e6e1801c3062cb551818e71acc52107e015f73436473773e2d54a95e36d1cb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?QDestructibleObjects@@YAAEAV?$NiTMap@V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@I@@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??QDestructibleObjects@@YAAEAV?$NiTMap@V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@I@@XZ@4HA",
+        "?DestructibleObjects@?1??QDestructibleObjects@@YAAEAV?$NiTMap@V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@I@@XZ@4V2@A",
+        "_Init_thread_header",
+        "??_7?$NiTMapBase@V?$DFALL@V?$NiTMapItem@V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@I@@@@V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@I@@6B@",
+        "?NiMalloc@@YAPEAX_K@Z",
+        "memset",
+        "??_7?$NiTMap@V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@I@@6B@",
+        "??__FDestructibleObjects@?1??QDestructibleObjects@@YAAEAV?$NiTMap@V?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$05@@@@I@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1AutoMemContext@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

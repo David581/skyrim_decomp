@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f5d79c5ccb49991bf79b3f1abb2aaeace70383995417409357f4f3bc1300004a.json",
+  "versions": [
+    {
+      "sha256": "f5d79c5ccb49991bf79b3f1abb2aaeace70383995417409357f4f3bc1300004a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$_Sort_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YAXPEAUSortRecord12f3b70@@0_JUSortRecordOrder12f3b70@@@Z",
+        "??$_Partition_by_median_guess_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YA?AU?$pair@PEAUSortRecord12f3b70@@PEAU1@@0@PEAUSortRecord12f3b70@@0USortRecordOrder12f3b70@@@Z",
+        "??$_Insertion_sort_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YAPEAUSortRecord12f3b70@@PEAU1@QEAU1@USortRecordOrder12f3b70@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??$_Pop_heap_hole_by_index@PEAUSortRecord12f3b70@@U1@USortRecordOrder12f3b70@@@std@@YAXPEAUSortRecord12f3b70@@_J1$$QEAU1@USortRecordOrder12f3b70@@@Z",
+        "??1BSString@@QEAA@XZ",
+        "??0SortRecord12f3b70@@QEAA@$$QEAU0@@Z",
+        "??4SortRecord12f3b70@@QEAAAEAU0@$$QEAU0@@Z",
+        "??1SortRecord12f3b70@@QEAA@XZ"
+      ]
+    }
+  ]
+}

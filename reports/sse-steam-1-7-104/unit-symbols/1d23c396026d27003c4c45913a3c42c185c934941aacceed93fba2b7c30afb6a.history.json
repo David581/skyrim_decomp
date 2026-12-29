@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1d23c396026d27003c4c45913a3c42c185c934941aacceed93fba2b7c30afb6a.json",
+  "versions": [
+    {
+      "sha256": "1d23c396026d27003c4c45913a3c42c185c934941aacceed93fba2b7c30afb6a",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?HandleStrCat@CodeTasklet@Internal@BSScript@@QEAAXAEAVBSBitReader@@@Z",
+        "?ReadBitStream@Argument@ByteCode@BSScript@@QEAA_NAEAVBSBitReader@@EE@Z",
+        "?ConvertArgument@CodeTasklet@Internal@BSScript@@AEBA_NAEBVArgument@ByteCode@3@AEAVVariable@3@@Z",
+        "?GetString@Variable@BSScript@@QEBAAEBVBSFixedString@@XZ",
+        "?length@BSFixedString@@QEBAIXZ",
+        "?g_concatOverflowError1b2c1b8@@3QBDB",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?SetString@Variable@BSScript@@QEAAXAEBVBSFixedString@@@Z",
+        "?SetVariable@CodeTasklet@Internal@BSScript@@AEAA_NAEBVArgument@ByteCode@3@AEBVVariable@3@I_NI@Z",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?g_concatTypeError1b2c198@@3QBDB",
+        "?FormatError@BSScript@@YAXPEBVStack@1@PEBDW4Severity@ErrorLogger@1@PEADI@Z",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "??1Argument@ByteCode@BSScript@@QEAA@XZ",
+        "??1Variable@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

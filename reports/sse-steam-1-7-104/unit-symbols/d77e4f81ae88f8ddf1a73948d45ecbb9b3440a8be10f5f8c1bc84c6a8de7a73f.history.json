@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d77e4f81ae88f8ddf1a73948d45ecbb9b3440a8be10f5f8c1bc84c6a8de7a73f.json",
+  "versions": [
+    {
+      "sha256": "d77e4f81ae88f8ddf1a73948d45ecbb9b3440a8be10f5f8c1bc84c6a8de7a73f",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@3eaaaa9f",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FindClosestNavmeshAndTriangleForPoint@NavMeshArray@@QEAA_NAEBUNiPoint3@@AEAV?$BSTSmartPointer@VNavMesh@@UBSTSmartPointerIntrusiveRefCount@@@@AEAG@Z",
+        "?g_lock31ecc68@@3VBSReadWriteLock@@A",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?Function11e31d0@BSNavmesh@@QEAA_NAEBUNiPoint3@@AEAGAEA_N@Z",
+        "?ComputeTriangleZForLocation@BSNavmesh@@QEBA_NGAEBUNiPoint3@@AEAM@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "??1BSReadLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

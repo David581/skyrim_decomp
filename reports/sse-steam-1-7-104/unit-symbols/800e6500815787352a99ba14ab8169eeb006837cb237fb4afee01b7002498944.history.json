@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/800e6500815787352a99ba14ab8169eeb006837cb237fb4afee01b7002498944.json",
+  "versions": [
+    {
+      "sha256": "800e6500815787352a99ba14ab8169eeb006837cb237fb4afee01b7002498944",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__imp_strcat_s",
+        "?SetPath@BSSystemDir@@QEAA?AW4ErrorCode@BSResource@@PEBD@Z",
+        "?kAllFilesSuffix_1a42cfc@@3QBDB"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x28c330",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "branchy and select-style actor tests",
+        "per-field and whole-point copies",
+        "process local first"
+      ],
+      "still_differs": "register roles and which saved registers use home slots differ, and the draft duplicates an epilogue",
+      "suspected_cause": "register allocation and prologue save order",
+      "best_similarity": 56.6,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

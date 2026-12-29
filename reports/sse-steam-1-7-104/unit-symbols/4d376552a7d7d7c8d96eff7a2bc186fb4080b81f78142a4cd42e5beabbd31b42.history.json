@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4d376552a7d7d7c8d96eff7a2bc186fb4080b81f78142a4cd42e5beabbd31b42.json",
+  "versions": [
+    {
+      "sha256": "4d376552a7d7d7c8d96eff7a2bc186fb4080b81f78142a4cd42e5beabbd31b42",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0MovedCallback14252e0@@QEAA@$$QEAV0@@Z",
+        "??_7?$MovableCallbackImpl@UEmptyReply14252e0@@VCallbackText14252e0@@@bnet@@6B@",
+        "??4?$UniquePtr@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UEmptyReply14252e0@@VCallbackText14252e0@@@bnet@@@Z@detail@bnet_std@@@bnet@@QEAAAEAV01@$$QEAV01@@Z",
+        "??0CallbackText14252e0@@QEAA@$$QEAV0@@Z",
+        "??_7MovedCallback14252e0@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; ConcreteFormFactory.h and TESForm_2636c0.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_2636c0.h and ConcreteFormFactory.h, labelled there
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// FormType, Land, TESForm: from skyrim_shared/forms/TESForm_2636c0.h, labelled there
 // TESObjectLAND: EXE_RTTI; the product named by the factory's type descriptor
 // TESObjectLAND::TESObjectLAND: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger calls the separate copy at 0x2a8ff0 TESObjectLAND::ctor
 // OBJ_LAND, flags: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -15,6 +16,7 @@
 // g_landCount31dee7c: GUESS(low); the counter at 0x31dee7c that grows with every land form
 #pragma once
 
+#include <cstddef>
 #include <cstring>
 
 #include "ConcreteFormFactory.h"

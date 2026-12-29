@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1cea9edc54d636a3696e15963a146ddbe963edf724ea177a323f91fd03338dca.json",
+  "versions": [
+    {
+      "sha256": "1cea9edc54d636a3696e15963a146ddbe963edf724ea177a323f91fd03338dca",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__imp_strcat_s",
+        "?GetEffectTechniqueName@@YAXIPEADI@Z",
+        "?kEffectTechnique@@3QBDB",
+        "?kVertexColorTag@@3QBDB",
+        "?kIndexedTag@@3QBDB",
+        "?kTextureTag@@3QBDB",
+        "?kSkinnedTag@@3QBDB",
+        "?kNormalsTag@@3QBDB",
+        "?kBinormalTangentTag@@3QBDB",
+        "?kFogTag@@3QBDB",
+        "?kAlphaBlendTag@@3QBDB",
+        "?kMultiplyBlendTag@@3QBDB",
+        "?kParticlesTag@@3QBDB",
+        "?kStripParticlesTag@@3QBDB",
+        "?kBloodTag@@3QBDB",
+        "?kMembraneTag@@3QBDB",
+        "?kLightingTag@@3QBDB",
+        "?kProjectedUvTag@@3QBDB",
+        "?kSoftTag@@3QBDB",
+        "?kGrayscaleColorAlphaTag@@3QBDB",
+        "?kGrayscaleColorTag@@3QBDB",
+        "?kGrayscaleAlphaTag@@3QBDB",
+        "?kIgnoreTextureAlphaTag@@3QBDB",
+        "?kMultiplyBlendDecalTag@@3QBDB",
+        "?kAlphaTestTag@@3QBDB",
+        "?kSkyObjectTag@@3QBDB",
+        "?kOpaqueTag@@3QBDB"
+      ]
+    }
+  ]
+}

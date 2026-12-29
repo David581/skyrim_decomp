@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f09756aaf7b66afa503fa938403fc24a196ba80123796e3d73b522877e409d3.json",
+  "versions": [
+    {
+      "sha256": "3f09756aaf7b66afa503fa938403fc24a196ba80123796e3d73b522877e409d3",
+      "base": null,
+      "added": [
+        "?finishMtStep@hkpWorld_b5b0b0@@QEAA?AW4hkpStepResult@@PEAVhkJobQueue@@PEAVhkJobThreadPool@@@Z",
+        "?updateTree_b5c330@hkpWorld_b5b0b0@@QEAAXPEAVhkJobQueue@@PEAVhkJobThreadPool@@@Z",
+        "?markTreeDirty_b5c310@hkpWorld_b5b0b0@@QEAAXXZ",
+        "?g_hybridBroadPhaseStep_3265218@@3P6AXPEAVhkpBroadPhase@@M@ZEA"
+      ]
+    }
+  ]
+}

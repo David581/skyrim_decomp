@@ -1,0 +1,233 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "d31c5ba4c37ea3eaaaaedeb360a43266dd8269fb42f2449ba197ee11f4b9270e",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSTArray_301750.h",
+          "reconstruction/bssystem/BSQueuedResourceCollection_193770.h",
+          "reconstruction/bssystem/BSQueuedResourceCollection_42bf50.cpp",
+          "reconstruction/bssystem/BSQueuedResourceCollection_42bf50.h",
+          "reconstruction/bssystem/ModelEntry_193770.h",
+          "reconstruction/unmapped/support/Global31e1180.h",
+          "reconstruction/unmapped/support/Global32045f0.h",
+          "reconstruction/unmapped/support/Handlebeb180.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a5e33552384c90b61b93707e0b7ae8c29d87def1",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "958d2a3320161e1cd6119590e2eacee9aa75b556",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "8c969e0a8e27174681fc8fceb385b6f44ad7ad22a87983d70a41c264bb316f31",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "289f42cb7b002c5badc39d84b4311eb2297a1889f91e327771b6d1aedc87c785",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52412666231,
+    "rva": "0x42bf50",
+    "schema": 2,
+    "source_sha256": "a9dc7912c65281f6cf51ce9d4a03939c9c46b521cb9148c8b57d14c13c6a9f5f",
+    "status": "pass",
+    "symbols": [
+      "?Add@?$BSQueuedResourceCollection@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@$01@@QEAAX$$QEAV?$EntryHandle42bf50@UDatabase42bf50@@@@_NAEBVBSFixedString@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "8c969e0a8e27174681fc8fceb385b6f44ad7ad22a87983d70a41c264bb316f31",
+      "normalized_sha256": "289f42cb7b002c5badc39d84b4311eb2297a1889f91e327771b6d1aedc87c785",
+      "rva": 4374352,
+      "size": 334
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bssystem/BSQueuedResourceCollection_42bf50.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x42bf50",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "dd192d0d20bbd61940b3aba233a36fbb77375d3f02b28f76d1646af1f14bfdbc",
+          "code_sections": 5,
+          "object_sha256": "d31c5ba4c37ea3eaaaaedeb360a43266dd8269fb42f2449ba197ee11f4b9270e"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 32,
+          "code_bytes_exact": 302,
+          "code_bytes_total": 334,
+          "eh": {
+            "bytes": 120,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 13,
+            "ref_fields": 13,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 4
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 16,
+          "funclet_bytes_exact": 32,
+          "funclet_bytes_total": 48,
+          "funclet_end_evidence": {
+            "int3-padding": 4
+          },
+          "funclet_ranges": [
+            [
+              23496832,
+              12
+            ],
+            [
+              23496816,
+              12
+            ],
+            [
+              23496848,
+              12
+            ],
+            [
+              23496864,
+              12
+            ]
+          ],
+          "funclet_sections": 4,
+          "relocations_by_type": {
+            "REL32": 12
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4374352,
+          "size": 334,
+          "symbol": "?Add@?$BSQueuedResourceCollection@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@$01@@QEAAX$$QEAV?$EntryHandle42bf50@UDatabase42bf50@@@@_NAEBVBSFixedString@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bssystem/BSQueuedResourceCollection_42bf50.cpp",
+          "source_revision": "a9dc7912c65281f6cf51ce9d4a03939c9c46b521cb9148c8b57d14c13c6a9f5f"
+        },
+        "symbol_map_sha256": "2fa3713e12ca9494291c8e0764eab44165f80a3ee0633c120bced5096aefc1f0",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x42bf50"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bssystem/BSQueuedResourceCollection_42bf50.cpp",
+    "digest": "a9dc7912c65281f6cf51ce9d4a03939c9c46b521cb9148c8b57d14c13c6a9f5f",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSTArray_301750.h",
+      "reconstruction/bssystem/BSQueuedResourceCollection_193770.h",
+      "reconstruction/bssystem/BSQueuedResourceCollection_42bf50.cpp",
+      "reconstruction/bssystem/BSQueuedResourceCollection_42bf50.h",
+      "reconstruction/bssystem/ModelEntry_193770.h",
+      "reconstruction/unmapped/support/Global31e1180.h",
+      "reconstruction/unmapped/support/Global32045f0.h",
+      "reconstruction/unmapped/support/Handlebeb180.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/2fa3713e12ca9494291c8e0764eab44165f80a3ee0633c120bced5096aefc1f0.json",
+    "sha256": "2fa3713e12ca9494291c8e0764eab44165f80a3ee0633c120bced5096aefc1f0"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

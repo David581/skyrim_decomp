@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x47b5c0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "early returns and result placement",
+        "fast-float recipe",
+        "inner scope for the second smart pointer",
+        "spellings of the bool parameter and the maximum",
+        "explicit lookups into plain smart pointers"
+      ],
+      "still_differs": "the number of unwind states, the register of the wait time and the order of two set-ups; size equal",
+      "suspected_cause": "the class hierarchy of the smart pointer differs; it is AtRefLow of the merged BGSProcedurePatrol_47ac50.h, whose wait time should be a float",
+      "best_similarity": 84.65,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

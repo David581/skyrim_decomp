@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/81a299e764fdee71312d513cd9a4905f0f70637db401768c5da56cc4c49be077.json",
+  "versions": [
+    {
+      "sha256": "81a299e764fdee71312d513cd9a4905f0f70637db401768c5da56cc4c49be077",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ListCategories_12cc8c0@@YA_NPEAUState_12ccf90@@@Z",
+        "?GetLanguage@@YAPEBDXZ",
+        "??_7?$CopyableCallable@UCategoriesHandler_1ae0db8@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VListCategoriesResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@6B@",
+        "?Destroy_12ceb90@@YAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VListCategoriesResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@@Z",
+        "??_7?$Callback@V?$UniquePtr@VListCategoriesResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@6B@",
+        "?Function12e37a0@@YA?AVAsyncOperationProxy@bnet@@AEBUCategoriesParams12cc8c0@@AEBV?$Callback@V?$UniquePtr@VListCategoriesResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@2@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSAsyncRequestBase@BSPlatform@@QEAA@AEBVAsyncOperationProxy@bnet@@@Z",
+        "??_7BSAsyncRequest_1ad47d8@BSPlatform@@6B@",
+        "?RegisterRequest@BSPlatform@@YAX_KPEAVBSAsyncRequestBase@1@@Z",
+        "?gRequestName_1ae0d30@@3QBDB",
+        "?NameRequest@BSPlatform@@YAX_KPEBD@Z",
+        "?Clear@AsyncOperationHandle@bnet@@QEAAXXZ",
+        "??1CategoriesParams12cc8c0@@QEAA@XZ",
+        "??1?$Callback@V?$UniquePtr@VListCategoriesResponse@Mods@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@UEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$function@$$A6AXW4BNetResult@BSPlatform@@_K@Z@std@@QEAA@XZ",
+        "??1BSAsyncRequestBase@BSPlatform@@UEAA@XZ",
+        "??1?$_Func_class@XW4BNetResult@BSPlatform@@_K@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

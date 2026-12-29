@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6941411749d72f48e57b507e831c707f31a8d0fe9120fc73d24c515167407584.json",
+  "versions": [
+    {
+      "sha256": "6941411749d72f48e57b507e831c707f31a8d0fe9120fc73d24c515167407584",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__CxxFrameHandler3",
+        "?Function58cfe0@@YAXAEAUReaderVec_58ce10@@@Z",
+        "?g_sources_58ce10@@3V?$map@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUSource_58ce10@@U?$less@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@2@V?$allocator@U?$pair@$$CBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@PEAUSource_58ce10@@@std@@@2@@std@@A",
+        "??_C@_00CNPNBAHC@@",
+        "?Set_10d710@Text_58ce10@@QEAAXPEBDI@Z",
+        "??0Reader_58ce10@@QEAA@UText_58ce10@@@Z",
+        "?Ready_15bd060@Reader_58ce10@@QEAA_NXZ",
+        "??0Reader_58ce10@@QEAA@AEBU0@@Z",
+        "?EmplaceReallocate_11de30@ReaderVec_58ce10@@QEAAXPEAUReader_58ce10@@AEBU2@@Z",
+        "??1Reader_58ce10@@QEAA@XZ",
+        "??1Buffer_58ce10@@QEAA@XZ"
+      ]
+    }
+  ]
+}

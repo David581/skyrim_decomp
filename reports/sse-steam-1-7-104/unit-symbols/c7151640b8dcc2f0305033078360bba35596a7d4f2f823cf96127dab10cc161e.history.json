@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c7151640b8dcc2f0305033078360bba35596a7d4f2f823cf96127dab10cc161e.json",
+  "versions": [
+    {
+      "sha256": "c7151640b8dcc2f0305033078360bba35596a7d4f2f823cf96127dab10cc161e",
+      "base": null,
+      "added": [
+        "__real@3727c5ac",
+        "?GetLoadScreenModelSize@MistMenu@@QEBAXAEAUNiPoint2@@@Z",
+        "?g_neutralInput331c658@@3UNiPoint2@@B",
+        "?g_point331c458@@3UNiPoint3@@B",
+        "?g_uiSceneManager3230a00@@3PEAVUI3DSceneManager@@EA",
+        "?Functionef0970@NiCamera@@QEAA_NAEBUNiBound@@AEAUNiPoint3@@1M@Z"
+      ]
+    }
+  ]
+}

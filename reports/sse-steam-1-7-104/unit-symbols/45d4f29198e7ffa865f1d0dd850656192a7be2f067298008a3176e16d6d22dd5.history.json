@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/45d4f29198e7ffa865f1d0dd850656192a7be2f067298008a3176e16d6d22dd5.json",
+  "versions": [
+    {
+      "sha256": "45d4f29198e7ffa865f1d0dd850656192a7be2f067298008a3176e16d6d22dd5",
+      "base": null,
+      "added": [
+        "__real@3c6a161e",
+        "__imp_TlsGetValue",
+        "__CxxFrameHandler3",
+        "??0bhkCapsuleShape_1088a70@@QEAA@AEBUNiPoint3@@0M@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0bhkRefObject_1082510@@QEAA@XZ",
+        "??_7bhkShape_1088a70@@6B@",
+        "?Counter_3337858@EhContextCounters@@2IA",
+        "??_7bhkSphereRepShape_1088a70@@6B@",
+        "?Counter_33378c8@EhContextCounters@@2IA",
+        "??_7bhkConvexShape_1088a70@@6B@",
+        "?Counter_33378e0@EhContextCounters@@2IA",
+        "??_7bhkCapsuleShape_1088a70@@6B@",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpCapsuleShape_1088a70@@QEAA@AEBUhkVector4@@0M@Z",
+        "?removeReference@hkpCapsuleShape_1088a70@@QEAAXXZ",
+        "??1bhkConvexShape_1088a70@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3hkpCapsuleShape_1088a70@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1ed9f11b2db2e5454e34d10e7ef3e6e9cea9ccd8b6664cc9e3a005311f052373.json",
+  "versions": [
+    {
+      "sha256": "1ed9f11b2db2e5454e34d10e7ef3e6e9cea9ccd8b6664cc9e3a005311f052373",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VPathingLockData@@VBSPathingLockData@@@@UEBAPEAVBSPathingLockData@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7PathingLockData@@6B@",
+        "??0ActorLockData@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1BSPathingLockData@@UEAA@XZ"
+      ]
+    }
+  ]
+}

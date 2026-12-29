@@ -1,0 +1,203 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "d09c14ac375e23c7d318a2dba86f2fe1ec29b60950ef6c9068292306da173086",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/gamebryo/nianimation/NiTimeController_ef7cf0.h",
+          "reconstruction/gamebryo/nianimation/NiTimeController_ef86d0.cpp",
+          "reconstruction/gamebryo/nianimation/NiTimeController_ef86d0.h",
+          "reconstruction/gamebryo/nimain/NiObject.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "1ee18be5ed712551ebce257bba0e884319e7e57c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "c26fff22c0350d9a47c2f75229dcb2a3d4e81358",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "af1ed0d78ec08298c0e18674404e6b5d85d4963db6022271972636f14b772da9",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "627a303527d8321e8d117270ac7b0625142d3fb314f93b8b2f284715e3d09ed9",
+    "os": "windows",
+    "recipe_sha256": "d3b77ebfa44411a6c999e79068c1f0b70b8c41803da5a354f306ee41714b3217",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52377546742,
+    "rva": "0xef86d0",
+    "schema": 2,
+    "source_sha256": "9b8e3fae085680a375d80fb8fbce6b96bb80b746deca10c6c7a2c4096359cd7d",
+    "status": "pass",
+    "symbols": [
+      "?ComputeScaledTime@NiTimeController_ef86d0@@QEAAMM@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "af1ed0d78ec08298c0e18674404e6b5d85d4963db6022271972636f14b772da9",
+      "normalized_sha256": "627a303527d8321e8d117270ac7b0625142d3fb314f93b8b2f284715e3d09ed9",
+      "rva": 15697616,
+      "size": 523
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nianimation/NiTimeController_ef86d0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0xef86d0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-reconstruction.json",
+    "sha256": "d3b77ebfa44411a6c999e79068c1f0b70b8c41803da5a354f306ee41714b3217"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "fea7b4204609bad740eef7e81c294b969530998fc503fa2e0c95e8a6176adcab",
+          "code_sections": 1,
+          "object_sha256": "d09c14ac375e23c7d318a2dba86f2fe1ec29b60950ef6c9068292306da173086"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 44,
+          "code_bytes_exact": 479,
+          "code_bytes_total": 523,
+          "eh": {
+            "bytes": 128,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 18,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 5,
+            "SECREL": 6
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 56,
+          "unwind_chained_entries": 6,
+          "unwind_entries": 7
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 15697616,
+          "size": 523,
+          "symbol": "?ComputeScaledTime@NiTimeController_ef86d0@@QEAAMM@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "d3b77ebfa44411a6c999e79068c1f0b70b8c41803da5a354f306ee41714b3217"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nianimation/NiTimeController_ef86d0.cpp",
+          "source_revision": "9b8e3fae085680a375d80fb8fbce6b96bb80b746deca10c6c7a2c4096359cd7d"
+        },
+        "symbol_map_sha256": "de1c2c0b3bfaa5a7d702ebebf16520ee7279454b07452fb083276ae3694887a4",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xef86d0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nianimation/NiTimeController_ef86d0.cpp",
+    "digest": "9b8e3fae085680a375d80fb8fbce6b96bb80b746deca10c6c7a2c4096359cd7d",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/gamebryo/nianimation/NiTimeController_ef7cf0.h",
+      "reconstruction/gamebryo/nianimation/NiTimeController_ef86d0.cpp",
+      "reconstruction/gamebryo/nianimation/NiTimeController_ef86d0.h",
+      "reconstruction/gamebryo/nimain/NiObject.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/de1c2c0b3bfaa5a7d702ebebf16520ee7279454b07452fb083276ae3694887a4.json",
+    "sha256": "de1c2c0b3bfaa5a7d702ebebf16520ee7279454b07452fb083276ae3694887a4"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

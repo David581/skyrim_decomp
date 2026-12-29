@@ -1,10 +1,11 @@
-// Source exposure: mixed (the pinned image listing; file names in assertion texts of the pinned image; declarations from the included FixedVector1281c90.h).
+// Source exposure: mixed (the pinned image listing; file names in assertion texts of the pinned image; declarations from the included FixedVector1281c90.h; sibling source).
 // Code origin: written from the pinned image listing; the allocator comes from the included FixedVector1281c90.h, and the text class follows InlineText in the merged unmapped/support/ServiceRequest.h.
 // Adapted bodies: DigestText::DigestText, from InlineText::InlineText in unmapped/support/ServiceRequest.h (CC0-1.0).
 // SPDX-License-Identifier: CC0-1.0
 // Md5TextDigest, Md5State, Sha1State, Sha256State, HashState, DigestText, InitMd5_13da8f0: GUESS(low) STANDIN; the original names are unknown, the image names only the hash library's source files
-// state, text, HeapText, heap, length, inlineText, words, used, md5, sha1, sha256, unk000, unk028: GUESS(low)
+// state, text, Clear, HeapText, heap, length, inlineText, words, used, md5, sha1, sha256, unk000, unk028: GUESS(low)
 // HookAllocator1281c90: declared and labelled in FixedVector1281c90.h
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142610000_7_gs.cpp:529 holds the same helper as DigestText::DigestText (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>
@@ -55,9 +56,12 @@ public:
     using HeapText = std::vector<char, HookAllocator1281c90<char>>;
 
     // Starts empty.
-    DigestText() :
-        length(0)
+    DigestText() { Clear(); }
+
+    // Drops the text.
+    void Clear()
     {
+        length = 0;
         inlineText[0] = 0;
         heap.clear();
     }

@@ -1,0 +1,296 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "c198896b261434a7f9b1cba8a14d1f2b9e03c7c5cc614c11ac364b6d1639a3c3",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsshader/BSImagespaceShaderLensFlare_152e670.cpp",
+          "reconstruction/bsshader/BSImagespaceShaderLensFlare_152e670.h",
+          "reconstruction/bsshader/BSImagespaceShader_14f43e0.h",
+          "reconstruction/unmapped/support/ImageSpaceShaderParam_152ae10.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "b76550d62b5ebe385c53bbcc2111842c555079d9",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "fb112b0e556ef1741cb2c5ffd1d7b42dea72f9c3",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "7f4f6504f5f5484072bea33ba61f3771a531aa4f6aac407b94a0b3b39929c76a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "1158bf5f212a19a08238a027aab03f9441c15541440606eb6197978c44837537",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52474241232,
+    "rva": "0x1530170",
+    "schema": 2,
+    "source_sha256": "597f362e9998ffc424fb740fdf8ec834a42fded9299043306c32c40d3a8917c5",
+    "status": "pass",
+    "symbols": [
+      "??0BSImagespaceShaderLensFlareVisibility@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "7f4f6504f5f5484072bea33ba61f3771a531aa4f6aac407b94a0b3b39929c76a",
+      "normalized_sha256": "1158bf5f212a19a08238a027aab03f9441c15541440606eb6197978c44837537",
+      "rva": 22217072,
+      "size": 1272
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bsshader/BSImagespaceShaderLensFlare_152e670.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x1530170",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "f1ba4131a5c27f4c66a10df1983fcf467125f076feb31c1988c073cdc59dc903",
+          "code_sections": 22,
+          "object_sha256": "c198896b261434a7f9b1cba8a14d1f2b9e03c7c5cc614c11ac364b6d1639a3c3"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 192,
+          "code_bytes_exact": 1080,
+          "code_bytes_total": 1272,
+          "eh": {
+            "bytes": 416,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 49,
+            "ref_fields": 49,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 22,
+              "unwind_map_entry": 21
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 84,
+          "funclet_bytes_exact": 182,
+          "funclet_bytes_total": 266,
+          "funclet_end_evidence": {
+            "compared-code": 20,
+            "int3-padding": 1
+          },
+          "funclet_ranges": [
+            [
+              24318941,
+              12
+            ],
+            [
+              24318953,
+              19
+            ],
+            [
+              24318972,
+              19
+            ],
+            [
+              24318991,
+              12
+            ],
+            [
+              24319003,
+              12
+            ],
+            [
+              24319015,
+              12
+            ],
+            [
+              24319027,
+              12
+            ],
+            [
+              24319039,
+              12
+            ],
+            [
+              24319051,
+              12
+            ],
+            [
+              24319063,
+              12
+            ],
+            [
+              24319075,
+              12
+            ],
+            [
+              24319087,
+              12
+            ],
+            [
+              24319099,
+              12
+            ],
+            [
+              24319111,
+              12
+            ],
+            [
+              24319123,
+              12
+            ],
+            [
+              24319135,
+              12
+            ],
+            [
+              24319147,
+              12
+            ],
+            [
+              24319159,
+              12
+            ],
+            [
+              24319171,
+              12
+            ],
+            [
+              24319183,
+              12
+            ],
+            [
+              24319195,
+              12
+            ]
+          ],
+          "funclet_sections": 21,
+          "relocations_by_type": {
+            "REL32": 69
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 22217072,
+          "size": 1272,
+          "symbol": "??0BSImagespaceShaderLensFlareVisibility@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bsshader/BSImagespaceShaderLensFlare_152e670.cpp",
+          "source_revision": "597f362e9998ffc424fb740fdf8ec834a42fded9299043306c32c40d3a8917c5"
+        },
+        "symbol_map_sha256": "fe4f01abfdd95580205d79c57aafeb17b6bdf88965beb088909f8e893b53391c",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x1530170"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bsshader/BSImagespaceShaderLensFlare_152e670.cpp",
+    "digest": "597f362e9998ffc424fb740fdf8ec834a42fded9299043306c32c40d3a8917c5",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsshader/BSImagespaceShaderLensFlare_152e670.cpp",
+      "reconstruction/bsshader/BSImagespaceShaderLensFlare_152e670.h",
+      "reconstruction/bsshader/BSImagespaceShader_14f43e0.h",
+      "reconstruction/unmapped/support/ImageSpaceShaderParam_152ae10.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/fe4f01abfdd95580205d79c57aafeb17b6bdf88965beb088909f8e893b53391c.json",
+    "sha256": "fe4f01abfdd95580205d79c57aafeb17b6bdf88965beb088909f8e893b53391c"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/53b0b943d2b7ff8d486d3b6f432e0ddd85c96d3118f4af289ddc75857de7c42d.json",
+  "versions": [
+    {
+      "sha256": "53b0b943d2b7ff8d486d3b6f432e0ddd85c96d3118f4af289ddc75857de7c42d",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??_GShapeBridge@IConvexOverlapImpl@@UEAAPEAXI@Z",
+        "??_7ShapeBridge@IConvexOverlapImpl@@6B@",
+        "?g_memoryRouterTlsSlot@@3IA",
+        "?__global_delete@@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

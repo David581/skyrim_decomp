@@ -4,7 +4,8 @@
 // hkpSolverInfo, one, tau, damping, frictionTau, globalAccelerationPerSubStep, globalAccelerationPerStep, integrateVelocityFactor, invIntegrateVelocityFactor: CRASHLOGGER_PDB(59818@2026.10.24)
 // dampDivTau, tauDivDamp, dampDivFrictionTau, frictionTauDivDamp, contactRestingVelocity, deactivationInfo, deltaTime, invDeltaTime, numSteps, numMicroSteps, invNumMicroSteps, invNumSteps: CRASHLOGGER_PDB(59818@2026.10.24)
 // forceCoherentConstraintOrderingInSolver, deactivationNumInactiveFramesSelectFlag, deactivationIntegrateCounter, maxConstraintViolationSqrd: CRASHLOGGER_PDB(59818@2026.10.24)
-// DeactivationRecord, unk00, unk04, unk08, unk0C, unk10, unk14, unk18, a_rhs: GUESS(low) STANDIN; the six records are copied as units and their contents are unknown
+// DeactivationRecord, unk10, unk14, unk18, a_rhs: GUESS(low) STANDIN; the six records are copied as units and the end of each is unknown
+// linearSpeedWeight, angularSpeedWeight, slowFactor, restLimit: GUESS(low); named after their use in FreeFunction_c1a790.cpp
 #pragma once
 
 #include <cstdint>
@@ -14,10 +15,10 @@ struct hkpSolverInfo
 {
     struct DeactivationRecord
     {
-        std::uint32_t unk00;
-        std::uint32_t unk04;
-        std::uint32_t unk08;
-        std::uint32_t unk0C;
+        float linearSpeedWeight;   // 00
+        float angularSpeedWeight;  // 04
+        float slowFactor;          // 08
+        float restLimit;           // 0C
         std::uint32_t unk10;
         std::uint32_t unk14;
         std::uint32_t unk18;

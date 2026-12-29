@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e883e4ceb589c0983010ccc1229bd86ccc4f463a2b9377858654a6ffaa399e9a.json",
+  "versions": [
+    {
+      "sha256": "e883e4ceb589c0983010ccc1229bd86ccc4f463a2b9377858654a6ffaa399e9a",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Function9c2120@PathingCallbackMgr@SkyrimScript@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?Discard@PathingCallbackMap_9c1c40@@SAXPEAIPEAULatentPathingCallback@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

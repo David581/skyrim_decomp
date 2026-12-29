@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/50d406093562416e2dc37d5c0e5d27a6b2b6d8765368f86aab1480dccaf1e00e.json",
+  "versions": [
+    {
+      "sha256": "50d406093562416e2dc37d5c0e5d27a6b2b6d8765368f86aab1480dccaf1e00e",
+      "base": null,
+      "added": [
+        "__real@3c8efa35",
+        "?StartRotateTowardsPathState@MovementAgentPathFollowerStandard@@QEAAXAEBUPathFollowerStateUpdateData@@@Z",
+        "?g_zeroPoint331c458@@3VNiPoint3@@A",
+        "?ComputePathDirection1246500@@YAXAEBUPathFollowerStateUpdateData@@AEAVNiPoint3@@@Z",
+        "?g_turnToleranceDegrees20d3e60@@3MA",
+        "?GetZAngleFromVector@NiPoint3@@QEBAMXZ",
+        "?g_unsetPoint20ced88@@3VNiPoint3@@A",
+        "?Init@PathFollowerStateTurnToAngle@@QEAAXAEBUBSPathingFaceTarget@@@Z"
+      ]
+    }
+  ]
+}

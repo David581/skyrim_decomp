@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Register@?$GeometryClassSetup@VGASTransformCtorFunction@@VGASTransformProto@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z": {
+      "rva": 14332336,
+      "size": 498
+    },
+    "?Functiondab070@@YAXXZ": {
+      "rva": 14332016,
+      "size": null
+    },
+    "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z": {
+      "rva": 13721728,
+      "size": null
+    },
+    "??_7GASTransformCtorFunction@@6BCollectedBase@@@": {
+      "rva": 27467920,
+      "size": null
+    },
+    "??_7GASTransformCtorFunction@@6BGASObjectInterface@@@": {
+      "rva": 27468056,
+      "size": null
+    },
+    "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z": {
+      "rva": 13794784,
+      "size": null
+    },
+    "??0GASTransformProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z": {
+      "rva": 14328720,
+      "size": null
+    },
+    "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z": {
+      "rva": 13745184,
+      "size": null
+    },
+    "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ": {
+      "rva": 13593728,
+      "size": null
+    },
+    "??0GASValue@@QEAA@AEBUFunctionRef@@@Z": {
+      "rva": 13679264,
+      "size": null
+    },
+    "??1GASValue@@QEAA@XZ": {
+      "rva": 13680176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Register@?$GeometryClassSetup@VGASTransformCtorFunction@@VGASTransformProto@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "rva": "0xdab1b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiondab070@@YAXXZ",
+        "rva": "0xdab070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "rva": "0xd16080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASTransformCtorFunction@@6BCollectedBase@@@",
+        "rva": "0x1a32090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7GASTransformCtorFunction@@6BGASObjectInterface@@@",
+        "rva": "0x1a32118",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "rva": "0xd27de0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASTransformProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "rva": "0xdaa390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "rva": "0xd1bc20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "rva": "0xcf6c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GASValue@@QEAA@AEBUFunctionRef@@@Z",
+        "rva": "0xd0baa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GASValue@@QEAA@XZ",
+        "rva": "0xd0be30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d7d52244e05f2d42ce964a63c1550be57f5e4bef10deb4bf873b41a1c52cf1f3.json",
+  "versions": [
+    {
+      "sha256": "d7d52244e05f2d42ce964a63c1550be57f5e4bef10deb4bf873b41a1c52cf1f3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0MovementAgentPathFollowerStandard@@QEAA@XZ",
+        "??0MovementAgent@@QEAA@XZ",
+        "??_7MovementAgentPathFollowerStandard@@6BMovementAgent@@@",
+        "??_7MovementAgentPathFollowerStandard@@6BIMovementPlannerAgent@@@",
+        "??_7MovementAgentPathFollowerStandard@@6BIMovementPathManagerAgent@@@",
+        "??_7MovementAgentPathFollowerStandard@@6BIMovementQueryPathFollowing@@@",
+        "??_7MovementAgentPathFollowerStandard@@6BIMovementSetPathFollowing@@@",
+        "??_7MovementAgentPathFollowerStandard@@6BIMovementPlayIdleResult@@@",
+        "??_7MovementAgentPathFollowerStandard@@6BIMovementHandlerAgent@@@",
+        "??0PathFollowerStatePlayIdle@@QEAA@XZ",
+        "??0PathFollowerStateTurnToAngle@@QEAA@XZ",
+        "??0PathFollowerStateFollowPathToParameter@@QEAA@XZ",
+        "??0PathFollowerStateKeepLastDirection@@QEAA@XZ",
+        "??0CheckFunctorBase@@QEAA@XZ",
+        "??_7CheckParameterReachedFunctor@@6B@",
+        "??_7CheckGoalReachedFunctor@@6B@",
+        "??_7CheckStoppedMovingFunctor@@6B@",
+        "?g_pointZero@@3UNiPoint3@@B",
+        "?g_point20ced88@@3UNiPoint3@@B",
+        "??0BSReadWriteLock@@QEAA@XZ",
+        "??1MovementAgent@@UEAA@XZ",
+        "??1IMovementPlannerAgent@@UEAA@XZ",
+        "??1IMovementPathManagerAgent@@UEAA@XZ",
+        "??1IMovementQueryPathFollowing@@UEAA@XZ",
+        "??1IMovementSetPathFollowing@@UEAA@XZ",
+        "??1IMovementPlayIdleResult@@UEAA@XZ",
+        "??1IMovementHandlerAgent@@UEAA@XZ",
+        "??1PathFollowerStatePlayIdle@@UEAA@XZ",
+        "??1PathFollowerStateTurnToAngle@@UEAA@XZ",
+        "??1PathFollowerStateFollowPathToParameter@@UEAA@XZ",
+        "??1PathFollowerStateKeepLastDirection@@UEAA@XZ",
+        "??1CheckParameterReachedFunctor@@UEAA@XZ",
+        "??1CheckGoalReachedFunctor@@UEAA@XZ",
+        "??1CheckStoppedMovingFunctor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

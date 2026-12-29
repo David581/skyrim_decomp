@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/833514c402cd3bb79d08afe6550bfd88a7f375ad8f7f97a41408fe200192deac.json",
+  "versions": [
+    {
+      "sha256": "833514c402cd3bb79d08afe6550bfd88a7f375ad8f7f97a41408fe200192deac",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function987240@TutorialMenu@@SAXH@Z",
+        "_Init_thread_epoch",
+        "?g_shownTutorials3258a98@@3VShownTutorials@@A",
+        "?g_tutorialsOn20bba48@@3_NA",
+        "?singleton@?1??GetSingleton@BGSDefaultObjectManager@@SAPEAV2@XZ@4V2@A",
+        "?$TSS0@?1??GetSingleton@BGSDefaultObjectManager@@SAPEAV2@XZ@4HA",
+        "?g_tutorial20bba28@@3HA",
+        "?g_interfaceStrings21a05c8@@3PEBVInterfaceStrings@@EB",
+        "?SendForm@SendUIMessage@@SAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVTESForm@@@Z",
+        "?Insert@ShownTutorials@@QEAAXAEBH@Z",
+        "_Init_thread_header",
+        "??0BGSDefaultObjectManager@@QEAA@XZ",
+        "??__Fsingleton@?1??GetSingleton@BGSDefaultObjectManager@@SAPEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

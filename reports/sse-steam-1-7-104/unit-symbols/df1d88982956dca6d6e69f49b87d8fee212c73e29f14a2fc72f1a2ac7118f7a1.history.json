@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/df1d88982956dca6d6e69f49b87d8fee212c73e29f14a2fc72f1a2ac7118f7a1.json",
+  "versions": [
+    {
+      "sha256": "df1d88982956dca6d6e69f49b87d8fee212c73e29f14a2fc72f1a2ac7118f7a1",
+      "base": null,
+      "added": [
+        "__imp_DeleteCriticalSection",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1BSBethesdaPlatform_1252110@BSPlatform@@UEAA@XZ",
+        "??_7BSBethesdaPlatform_1252110@BSPlatform@@6B@",
+        "?Shutdown@BSBethesdaPlatform_1252110@BSPlatform@@QEAAXXZ",
+        "??1OnlineState_1259b90@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1ContentState_1259b90@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ",
+        "?instance@?$Singleton_1259b90@VBSBethesdaPlatform_1252110@BSPlatform@@@@2PEAVBSBethesdaPlatform_1252110@BSPlatform@@EA"
+      ]
+    }
+  ]
+}

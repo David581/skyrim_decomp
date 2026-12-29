@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fd378b350b00e2d4d66aea3a436fb19d92a69fe3222912a71a8bb7e3f42ceec8.json",
+  "versions": [
+    {
+      "sha256": "fd378b350b00e2d4d66aea3a436fb19d92a69fe3222912a71a8bb7e3f42ceec8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GCreditsMenu@@UEAAPEAXI@Z",
+        "??_7CreditsMenu@@6BIMenu@@@",
+        "??_7CreditsMenu@@6BGFxFunctionHandler@@@",
+        "?kReleaseCodeObject18ef440@@3QBDB",
+        "?g_interfaceStrings@@3PEAUInterfaceStrings@@EA",
+        "?PostMenuNotice116ec00@@YAXAEBUBSFixedString@@II@Z",
+        "?g_menuCursor3210e38@@3PEAVMenuCursor@@EA",
+        "?g_keyMessageSource3210e30@@3PEAVKeyMessageSource961f70@@EA",
+        "?AddEntry@Owner1172c40@@QEAAPEAUItem1172c40@@IIMMMI@Z",
+        "?PostMenuEvent116eca0@@YAXAEBUBSFixedString@@PEAUItem1172c40@@@Z",
+        "??_7GFxFunctionHandler@@6B@",
+        "??1GRefCountImplCore@@UEAA@XZ",
+        "??1IMenu@@UEAA@XZ",
+        "?gGlobalHeap@@3PEAVGMemoryHeap@@EA",
+        "?__global_delete@@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

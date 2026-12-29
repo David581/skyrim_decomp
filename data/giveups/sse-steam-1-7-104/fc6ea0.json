@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfc6ea0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "abstract-base iterator",
+        "smart-pointer release two ways",
+        "empty inline destructors"
+      ],
+      "still_differs": "the target calls the iterator through its table where the draft calls it directly, and keeps the task pointer in a register; unwind info differs",
+      "suspected_cause": "an unrecovered way to keep a virtual call on a local object, plus a cached task pointer",
+      "best_similarity": 33.09,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

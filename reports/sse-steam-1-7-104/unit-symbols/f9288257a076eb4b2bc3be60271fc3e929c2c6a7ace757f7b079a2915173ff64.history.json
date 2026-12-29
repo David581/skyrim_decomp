@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f9288257a076eb4b2bc3be60271fc3e929c2c6a7ace757f7b079a2915173ff64.json",
+  "versions": [
+    {
+      "sha256": "f9288257a076eb4b2bc3be60271fc3e929c2c6a7ace757f7b079a2915173ff64",
+      "base": null,
+      "added": [
+        "?sub_140DBF440@bhkCharacterController@@QEAAXI_K@Z",
+        "?HasProperty@hkpWorldObject@@QEBA_NI@Z",
+        "?sub_140DA3BC0@hkpWorldObject@@QEAAXIAEBUPropertyValue@@@Z"
+      ]
+    }
+  ]
+}

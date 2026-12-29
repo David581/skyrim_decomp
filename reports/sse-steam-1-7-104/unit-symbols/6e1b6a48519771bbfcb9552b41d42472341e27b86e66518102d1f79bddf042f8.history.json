@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6e1b6a48519771bbfcb9552b41d42472341e27b86e66518102d1f79bddf042f8.json",
+  "versions": [
+    {
+      "sha256": "6e1b6a48519771bbfcb9552b41d42472341e27b86e66518102d1f79bddf042f8",
+      "base": null,
+      "added": [
+        "?LoadGame@AlarmPackage@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?LoadGame@TESPackage@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?LoadVariableSizedValue@BGSLoadFormBuffer@@QEAAIXZ",
+        "?LoadDataEndian@BGSLoadFormBuffer@@QEAAXPEAXII@Z",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?GetCrimeByIndex@ProcessLists@@QEBAPEAUCrime@@HG@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z"
+      ]
+    }
+  ]
+}

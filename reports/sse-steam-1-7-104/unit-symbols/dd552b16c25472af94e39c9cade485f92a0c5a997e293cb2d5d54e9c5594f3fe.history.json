@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dd552b16c25472af94e39c9cade485f92a0c5a997e293cb2d5d54e9c5594f3fe.json",
+  "versions": [
+    {
+      "sha256": "dd552b16c25472af94e39c9cade485f92a0c5a997e293cb2d5d54e9c5594f3fe",
+      "base": null,
+      "added": [
+        "?sub_1409EAFC0@hkbRagdollDriver_ac6f60@@QEAAXXZ",
+        "?sub_1409EABC0@hkbRagdollDriver_ac6f60@@QEBA_NXZ",
+        "?sub_1409EE060@hkbRagdollDriver_ac6f60@@QEAAXXZ"
+      ]
+    }
+  ]
+}

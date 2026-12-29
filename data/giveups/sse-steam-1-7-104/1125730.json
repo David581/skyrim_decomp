@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1125730",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed pair linear cast command batch loop with fixed stack collectors under the fast floating-point recipe",
+        "Matched exact 678-byte size and zero general register renames across the command dispatch loop"
+      ],
+      "still_differs": "Exact 678-byte size matches, but unwind metadata differs and collector initialization plus per-command branch structure diverge inside the loop",
+      "suspected_cause": "Stack collector setup, chained exception-table shrink-wrapping, and inner command filtering order differ from target",
+      "best_similarity": 48.38,
+      "similarity_basis": "exact byte match (56.78 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1125730.cpp"
+      }
+    }
+  ]
+}

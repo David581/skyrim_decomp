@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; ConcreteFormFactory.h and TESForm_2636c0.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_2636c0.h and ConcreteFormFactory.h, labelled there
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// BaseFormComponent, FormType, IdleMarker, TESBoundObject, TESForm, TESModel: from skyrim_shared/forms/TESForm_2636c0.h, labelled there
 // BGSIdleMarker: EXE_RTTI; the product named by the factory's type descriptor
 // BGSIdleMarker::BGSIdleMarker: EXE_RTTI; the inlined constructor takes its class name, and no separate copy is known
 // BGSIdleCollection: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -9,7 +10,10 @@
 // idleFlags, idleCount, idles, timerCheckForIdle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESIdleForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named as a pointer type
 // BGSIdleCollection::unk0A, BGSIdleCollection::unk0C, BGSIdleCollection::unk1C: GUESS(low); the community header treats them as padding
+// CopyComponent, a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
+
+#include <cstddef>
 
 #include "ConcreteFormFactory.h"
 #include "TESForm_2636c0.h"

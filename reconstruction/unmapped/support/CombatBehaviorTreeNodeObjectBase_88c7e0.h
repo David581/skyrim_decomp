@@ -21,7 +21,7 @@ inline CombatPathing8d8da0* PathOf(const NiPointer<CombatObject>& a_object)
 inline void CombatBehaviorCircleDistant::Update()
 {
     PathOf(data)->Function8d8da0();
-    if (PathOf(data)->unk14 == 5) {
+    if (PathOf(data)->HasFailed()) {
         CombatBehaviorThread* const thread = g_currentThread_tls_0x6a0;
         thread->SetFailed(true);
         thread->Ascend();

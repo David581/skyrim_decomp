@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a4fa1b88b57d894eff8376dd7997faf2917033453bf6e0dc601c53530d893c7e.json",
+  "versions": [
+    {
+      "sha256": "a4fa1b88b57d894eff8376dd7997faf2917033453bf6e0dc601c53530d893c7e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ConnectEndsToNavmesh@CombatPathBuilderStandard@@QEAAXXZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?HasNavMeshData@BSPathingLocation@@QEBA_NXZ",
+        "?g_combatPathingStartRayCastPathDistance@@3VSetting@@A",
+        "?Function8def00@CombatPathBuilder@@QEAA_NAEAVBSPathingLocation@@MAEAV?$BSScrapArray@UBSNavmeshEdgeLocation@@@@@Z",
+        "?BuildPath@CombatRayCastPath@@QEAA_NAEBVBSPathingLocation@@AEBV?$BSScrapArray@UBSNavmeshEdgeLocation@@@@@Z",
+        "?g_combatPathingGoalRayCastPathDistance@@3VSetting@@A",
+        "?Function86a3f0@@YA_NAEBUNiPoint3@@0MM@Z",
+        "?BuildPath@CombatRayCastPath@@QEAA_NAEBV?$BSScrapArray@UBSNavmeshEdgeLocation@@@@AEBVBSPathingLocation@@@Z",
+        "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@PEAVBSNavmeshInfo@@G@Z",
+        "??4BSPathingLocation@@QEAAAEAV0@AEBV0@@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "?GetResult@CombatRayCastPath@@QEAA_NAEAVBSPathingLocation@@@Z",
+        "??1?$BSScrapArray@UBSNavmeshEdgeLocation@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

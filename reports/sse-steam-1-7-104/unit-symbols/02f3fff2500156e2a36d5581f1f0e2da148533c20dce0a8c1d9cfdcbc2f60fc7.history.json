@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/02f3fff2500156e2a36d5581f1f0e2da148533c20dce0a8c1d9cfdcbc2f60fc7.json",
+  "versions": [
+    {
+      "sha256": "02f3fff2500156e2a36d5581f1f0e2da148533c20dce0a8c1d9cfdcbc2f60fc7",
+      "base": null,
+      "added": [
+        "?Function94f000@LockpickingMenu_94f000@@QEAAXXZ",
+        "?GetDefaultObject@@YAPEAVTESBoundObject@@H@Z",
+        "?g_lockpick31df2b0@@3PEAVTESBoundObject@@EA",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetItemCount@PlayerCharacter@@QEAAHPEAVTESBoundObject@@@Z",
+        "?g_outOfLockpicks20ac1a0@@3PEBDEB",
+        "?ShowNotification991a30@@YAXPEBD0_N@Z",
+        "?g_interfaceStrings@@3PEAUInterfaceStrings@@EA",
+        "?g_uiMessageQueue@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBUBSFixedString@@IPEAX@Z",
+        "?sub_140898020@LockpickingMenu_94f000@@QEAAXPEAVNiControllerManager@@PEAVNiControllerSequence@@@Z",
+        "?kPickEntersSound1979af8@@3QBDB",
+        "?PlaySound@@YAXPEBD@Z"
+      ]
+    }
+  ]
+}

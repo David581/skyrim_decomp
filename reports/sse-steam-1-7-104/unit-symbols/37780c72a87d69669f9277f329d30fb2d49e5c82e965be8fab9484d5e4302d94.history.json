@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/37780c72a87d69669f9277f329d30fb2d49e5c82e965be8fab9484d5e4302d94.json",
+  "versions": [
+    {
+      "sha256": "37780c72a87d69669f9277f329d30fb2d49e5c82e965be8fab9484d5e4302d94",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?CycleLog@BSLog@@QEAAXXZ",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?g_logCycledClosed_1a71618@@3QBDB",
+        "?WriteEntry@BSLog@@QEAA_NPEBD_N@Z",
+        "??0BSSystemFile@@QEAA@XZ",
+        "??4BSSystemFile@@QEAAAEAV0@$$QEAV0@@Z",
+        "??1BSSystemFile@@QEAA@XZ",
+        "?CreateFolders_ffaa40@@YAXPEBD@Z",
+        "?g_oldLogPathFormat_1a71630@@3QBDB",
+        "?FormatString@@YAHPEAD_KPEBDZZ",
+        "?DeleteFile_ec0250@BSSystemFile@@SAIPEBD@Z",
+        "?RenameFile_ec02b0@BSSystemFile@@SAIPEBD0_N@Z",
+        "?g_logPathFormat_1a71640@@3QBDB",
+        "??0BSSystemFile@@QEAA@PEBDII_N_K@Z",
+        "?g_logPlatform_1a7164c@@3QBDB",
+        "?g_logCycledOpenFormat_1a71650@@3QBDB",
+        "?g_logOpenedFormat_1a71668@@3QBDB",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

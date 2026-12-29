@@ -8,8 +8,10 @@
 // CI hash: 0x3210b0 ??1BGSMaterialObject@@UEAA@XZ
 #include "BGSMaterialObject_3210b0.h"
 
-// Calls ClearData before the bases and members are destroyed.
+// Frees the raw blocks and lets go of the property list in the memory context of the form type; members and bases follow by themselves.
 BGSMaterialObject::~BGSMaterialObject()  // compared: 0x3210b0
 {
-    BGSMaterialObject::ClearData();
+    AutoMemContext context(0x65);
+    fileData.Clear(true);
+    properties.Clear();
 }

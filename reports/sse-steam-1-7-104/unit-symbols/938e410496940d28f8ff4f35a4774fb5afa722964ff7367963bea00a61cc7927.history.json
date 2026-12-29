@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/938e410496940d28f8ff4f35a4774fb5afa722964ff7367963bea00a61cc7927.json",
+  "versions": [
+    {
+      "sha256": "938e410496940d28f8ff4f35a4774fb5afa722964ff7367963bea00a61cc7927",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function732a80@AIProcess_732a80@@QEAA_NPEAVActor_732a80@@PEAVTESObjectREFR@@@Z",
+        "?IsFurniture@TESObjectREFR@@QEBA_NXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_nullHandle219e55c@@3IB",
+        "?CreateRefHandle_17e640@@YA?AV?$BSPointerHandle@VTESObjectREFR@@@@PEAVTESObjectREFR@@@Z",
+        "?Function26e680@@YA_NPEBVTESForm@@@Z",
+        "?SetTarget_6e9750@AIProcess_732a80@@QEAAXPEAVActor@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "?Function72f420@AIProcess_732a80@@QEAAXPEAVActor@@_N@Z",
+        "?SetCurrentActionComplete_6e96b0@AIProcess_732a80@@QEAAX_N@Z",
+        "?DidPathingFail_6a69e0@Actor_732a80@@QEBA_NXZ",
+        "?ClearFurniture_71fec0@AIProcess_732a80@@QEAAXPEAVActor@@@Z",
+        "?AddToProcedureIndexRunning_6e9b70@AIProcess_732a80@@QEAAXPEAVActor@@H@Z",
+        "?Function424410@BSFaceGenAnimationData@@QEAAX_N0@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/212a4b560579fbf081c89834e010fda15500dc06ae383e77e16469dd355d6a41.json",
+  "versions": [
+    {
+      "sha256": "212a4b560579fbf081c89834e010fda15500dc06ae383e77e16469dd355d6a41",
+      "base": null,
+      "added": [
+        "?PushActorAway@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?Function6af250@Actor@@QEAAHXZ",
+        "?KnockExplosion@AIProcess@@QEAAXPEAVActor@@AEBVNiPoint3@@M@Z"
+      ]
+    }
+  ]
+}

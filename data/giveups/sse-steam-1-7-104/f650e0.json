@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf650e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling body",
+        "an inline key search that holds the constant speed branch (much better)",
+        "getters for the key data",
+        "declaration orders",
+        "pointer conversion operators"
+      ],
+      "still_differs": "the target loads the percent data after the null tests, and two result locals swap their stack slots",
+      "suspected_cause": "load order and stack layout; it is the transform update of NiPathInterpolator in slot 25",
+      "best_similarity": 79.28,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

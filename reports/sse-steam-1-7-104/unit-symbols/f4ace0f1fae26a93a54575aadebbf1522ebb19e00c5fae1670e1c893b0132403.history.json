@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f4ace0f1fae26a93a54575aadebbf1522ebb19e00c5fae1670e1c893b0132403.json",
+  "versions": [
+    {
+      "sha256": "f4ace0f1fae26a93a54575aadebbf1522ebb19e00c5fae1670e1c893b0132403",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?DoClone@LooseFileAsyncChild_ed5190@BSResource@@UEAAXAEAV?$BSTSmartPointer@VAsyncStream_ed5a00@BSResource@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7BSSystemFileAsyncFunctor_ed5a00@BSResource@@6B@",
+        "??_7FunctorType_ed5a00@BSResource@@6B@",
+        "??_7StreamBase_ed5a00@BSResource@@6B@",
+        "??_7AsyncStream_ed5a00@BSResource@@6B@",
+        "??_7LooseFileAsyncChild_ed5190@BSResource@@6B@",
+        "?SetStream_eca3f0@BSResource@@YAAEAV?$BSTSmartPointer@VAsyncStream_ed5a00@BSResource@@@@AEAV2@PEAVAsyncStream_ed5a00@1@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

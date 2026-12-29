@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2003a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "fast removal with an explicit element destructor",
+        "removal written out by hand (best, not plausible source)"
+      ],
+      "still_differs": "register choice, and the removal helper destroys its element first",
+      "suspected_cause": "the original removal destroys the element inside the helper, which the shared array header does not",
+      "best_similarity": 65.14,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

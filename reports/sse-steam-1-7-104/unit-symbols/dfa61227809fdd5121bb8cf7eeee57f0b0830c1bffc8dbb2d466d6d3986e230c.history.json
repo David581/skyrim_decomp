@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dfa61227809fdd5121bb8cf7eeee57f0b0830c1bffc8dbb2d466d6d3986e230c.json",
+  "versions": [
+    {
+      "sha256": "dfa61227809fdd5121bb8cf7eeee57f0b0830c1bffc8dbb2d466d6d3986e230c",
+      "base": null,
+      "added": [
+        "?Function98da10@@YAPEAURecord_98da10@@IEPEBDI@Z",
+        "g_pool_98da10",
+        "g_source_98da10",
+        "Allocate_98da10",
+        "Assign_98da10"
+      ]
+    }
+  ]
+}

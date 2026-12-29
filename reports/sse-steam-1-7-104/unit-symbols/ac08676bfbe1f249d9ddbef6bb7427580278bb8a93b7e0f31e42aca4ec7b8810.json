@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SayCrimeDialogue@Actor@@QEAAXW4CRIME_TYPE@@PEAV1@PEAVTESObjectREFR@@I@Z": {
+      "rva": 6807744,
+      "size": 389
+    },
+    "?g_dialogueSpeaker_tls_0x658@@3PEAVTESForm@@EA": {
+      "kind": "thread-local",
+      "tls_offset": 1624,
+      "size": null
+    },
+    "?GetCrimeFaction67ea40@Actor@@QEBAPEAVTESFaction@@XZ": {
+      "rva": 6810176,
+      "size": null
+    },
+    "?g_invalidHandle219e55c@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?CreateRefHandle17e4b0@@YAXPEAIPEAVTESObjectREFR@@@Z": {
+      "rva": 1565872,
+      "size": null
+    },
+    "?GetOwner@TESObjectREFR@@QEBAPEAVTESForm@@XZ": {
+      "rva": 3146816,
+      "size": null
+    },
+    "?ProcessGreet@AIProcess@@QEAA_NPEAVActor@@IIPEAVTESObjectREFR@@PEAVBGSDialogueBranch@@_N333@Z": {
+      "rva": 7292352,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SayCrimeDialogue@Actor@@QEAAXW4CRIME_TYPE@@PEAV1@PEAVTESObjectREFR@@I@Z",
+        "rva": "0x67e0c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_dialogueSpeaker_tls_0x658@@3PEAVTESForm@@EA",
+        "tls_offset": "0x658",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCrimeFaction67ea40@Actor@@QEBAPEAVTESFaction@@XZ",
+        "rva": "0x67ea40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_invalidHandle219e55c@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandle17e4b0@@YAXPEAIPEAVTESObjectREFR@@@Z",
+        "rva": "0x17e4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetOwner@TESObjectREFR@@QEBAPEAVTESForm@@XZ",
+        "rva": "0x300440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessGreet@AIProcess@@QEAA_NPEAVActor@@IIPEAVTESObjectREFR@@PEAVBGSDialogueBranch@@_N333@Z",
+        "rva": "0x6f45c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

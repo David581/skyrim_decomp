@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/721b3d5c6c9bdbd3e3984650fce45dffe45291ee9e2e4e69259678759674289f.json",
+  "versions": [
+    {
+      "sha256": "721b3d5c6c9bdbd3e3984650fce45dffe45291ee9e2e4e69259678759674289f",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??0TimedEventbaf1f0@@QEAA@MHPEBD@Z",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??_7hkbStringEventPayload_baf1f0@@6B@",
+        "??0StringPtrbaf1f0@@QEAA@XZ",
+        "??4StringPtrbaf1f0@@QEAAAEAV0@PEBD@Z",
+        "?AddReference@hkbEventPayload_baf1f0@@QEAAXXZ",
+        "?RemoveReference@hkbEventPayload_baf1f0@@QEAAXXZ"
+      ]
+    }
+  ]
+}

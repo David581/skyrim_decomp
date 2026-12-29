@@ -1,0 +1,215 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "c3995c64a9c743a9611330b6aa2d21bb6a2a52893f0e896a8dc9e2ce069766ea",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bssystem/BSTDerivedCreator.h",
+          "reconstruction/gamebryo/nimain/NiObject.h",
+          "reconstruction/skyrim/ai/combat/CombatPathT_8e8d90.h",
+          "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.cpp",
+          "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "cc7acdb7f85f1ebc29dd3fb75dcc5f56b896b8dc",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "1f92359a0979c6f0f93ef2dc98316511b07302f0",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "9109533fdf29e0b8b1dd963f1f97ca60bb4b3e67dcf623d7055a276054f0ce74",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "4644022d7f130841a2ee53bb50766fce9a57384ccf724c65afac35feca1b158c",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52472076174,
+    "rva": "0x88f6c0",
+    "schema": 2,
+    "source_sha256": "515b9e8bbf2a8e4f14a25a60cedcd488ee6dca4b4db442f9791b81355d285d1e",
+    "status": "pass",
+    "symbols": [
+      "?Create@?$BSTDerivedCreator@V?$CombatPathT@V?$CombatPathRequestGeneric@VCombatPathingGoalPolicyFindAttackLocation@@VCombatPathingSearchPolicyStandard@@@@VCombatPathDestinationNone@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "9109533fdf29e0b8b1dd963f1f97ca60bb4b3e67dcf623d7055a276054f0ce74",
+      "normalized_sha256": "4644022d7f130841a2ee53bb50766fce9a57384ccf724c65afac35feca1b158c",
+      "rva": 8976064,
+      "size": 186
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x88f6c0",
+  "match_record_schema": 2,
+  "matchers": [
+    {
+      "handle": "schmuck176"
+    },
+    {
+      "handle": "computergiraffics"
+    }
+  ],
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "7f68e123f8cdcf721787905f387f1dd1f0338d53c641a8f9c334020a1161ceb0",
+          "code_sections": 1,
+          "object_sha256": "c3995c64a9c743a9611330b6aa2d21bb6a2a52893f0e896a8dc9e2ce069766ea"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 40,
+          "code_bytes_exact": 146,
+          "code_bytes_total": 186,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 9,
+            "REL32_1": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 8976064,
+          "size": 186,
+          "symbol": "?Create@?$BSTDerivedCreator@V?$CombatPathT@V?$CombatPathRequestGeneric@VCombatPathingGoalPolicyFindAttackLocation@@VCombatPathingSearchPolicyStandard@@@@VCombatPathDestinationNone@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.cpp",
+          "source_revision": "515b9e8bbf2a8e4f14a25a60cedcd488ee6dca4b4db442f9791b81355d285d1e"
+        },
+        "symbol_map_sha256": "7abb615ad659544e7f520e3d7bd81e3293f7bb29c95a72721734b3d3c7ff842f",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x88f6c0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.cpp",
+    "digest": "515b9e8bbf2a8e4f14a25a60cedcd488ee6dca4b4db442f9791b81355d285d1e",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bssystem/BSTDerivedCreator.h",
+      "reconstruction/gamebryo/nimain/NiObject.h",
+      "reconstruction/skyrim/ai/combat/CombatPathT_8e8d90.h",
+      "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.cpp",
+      "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/7abb615ad659544e7f520e3d7bd81e3293f7bb29c95a72721734b3d3c7ff842f.json",
+    "sha256": "7abb615ad659544e7f520e3d7bd81e3293f7bb29c95a72721734b3d3c7ff842f"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

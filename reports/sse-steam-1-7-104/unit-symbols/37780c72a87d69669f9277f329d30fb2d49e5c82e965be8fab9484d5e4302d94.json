@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strcpy_s": {
+      "rva": 24941040,
+      "size": null
+    },
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?CycleLog@BSLog@@QEAAXXZ": {
+      "rva": 16752464,
+      "size": 585
+    },
+    "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z": {
+      "rva": 1679264,
+      "size": null
+    },
+    "?g_logCycledClosed_1a71618@@3QBDB": {
+      "rva": 27727384,
+      "size": null
+    },
+    "?WriteEntry@BSLog@@QEAA_NPEBD_N@Z": {
+      "rva": 16753056,
+      "size": null
+    },
+    "??0BSSystemFile@@QEAA@XZ": {
+      "rva": 15466896,
+      "size": null
+    },
+    "??4BSSystemFile@@QEAAAEAV0@$$QEAV0@@Z": {
+      "rva": 15466976,
+      "size": null
+    },
+    "??1BSSystemFile@@QEAA@XZ": {
+      "rva": 15465920,
+      "size": null
+    },
+    "?CreateFolders_ffaa40@@YAXPEBD@Z": {
+      "rva": 16755264,
+      "size": null
+    },
+    "?g_oldLogPathFormat_1a71630@@3QBDB": {
+      "rva": 27727408,
+      "size": null
+    },
+    "?FormatString@@YAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?DeleteFile_ec0250@BSSystemFile@@SAIPEBD@Z": {
+      "rva": 15467088,
+      "size": null
+    },
+    "?RenameFile_ec02b0@BSSystemFile@@SAIPEBD0_N@Z": {
+      "rva": 15467184,
+      "size": null
+    },
+    "?g_logPathFormat_1a71640@@3QBDB": {
+      "rva": 27727424,
+      "size": null
+    },
+    "??0BSSystemFile@@QEAA@PEBDII_N_K@Z": {
+      "rva": 15465840,
+      "size": null
+    },
+    "?g_logPlatform_1a7164c@@3QBDB": {
+      "rva": 27727436,
+      "size": null
+    },
+    "?g_logCycledOpenFormat_1a71650@@3QBDB": {
+      "rva": 27727440,
+      "size": null
+    },
+    "?g_logOpenedFormat_1a71668@@3QBDB": {
+      "rva": 27727464,
+      "size": null
+    },
+    "??1BSSpinLockGuard@@QEAA@XZ": {
+      "rva": 1553872,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strcpy_s",
+        "rva": "0x17c91f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CycleLog@BSLog@@QEAAXXZ",
+        "rva": "0xff9f50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "rva": "0x199fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_logCycledClosed_1a71618@@3QBDB",
+        "rva": "0x1a71618",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteEntry@BSLog@@QEAA_NPEBD_N@Z",
+        "rva": "0xffa1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSSystemFile@@QEAA@XZ",
+        "rva": "0xec0190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4BSSystemFile@@QEAAAEAV0@$$QEAV0@@Z",
+        "rva": "0xec01e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSSystemFile@@QEAA@XZ",
+        "rva": "0xebfdc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateFolders_ffaa40@@YAXPEBD@Z",
+        "rva": "0xffaa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_oldLogPathFormat_1a71630@@3QBDB",
+        "rva": "0x1a71630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FormatString@@YAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DeleteFile_ec0250@BSSystemFile@@SAIPEBD@Z",
+        "rva": "0xec0250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RenameFile_ec02b0@BSSystemFile@@SAIPEBD0_N@Z",
+        "rva": "0xec02b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_logPathFormat_1a71640@@3QBDB",
+        "rva": "0x1a71640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSSystemFile@@QEAA@PEBDII_N_K@Z",
+        "rva": "0xebfd70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_logPlatform_1a7164c@@3QBDB",
+        "rva": "0x1a7164c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_logCycledOpenFormat_1a71650@@3QBDB",
+        "rva": "0x1a71650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_logOpenedFormat_1a71668@@3QBDB",
+        "rva": "0x1a71668",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSSpinLockGuard@@QEAA@XZ",
+        "rva": "0x17b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

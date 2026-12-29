@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?RegisterPrefix@BSResource@@YAXPEBD0PEAVLocation@1@@Z": {
+      "rva": 15529936,
+      "size": 238
+    },
+    "??_7LocationTree_ecfa70@@6B@": {
+      "rva": 27544688,
+      "size": null
+    },
+    "?g_rootLocation331b550@@3PEAVLocation@BSResource@@EA": {
+      "rva": 53589328,
+      "size": null
+    },
+    "??_7Traverser_ecf7d0@@6B@": {
+      "rva": 27545160,
+      "size": null
+    },
+    "??0RecordPath_ecf7d0@@QEAA@XZ": {
+      "rva": 15498864,
+      "size": null
+    },
+    "?GetRemapTable@BSResource@@YAPEBDXZ": {
+      "rva": 15544064,
+      "size": null
+    },
+    "??1RecordPath_ecf7d0@@QEAA@XZ": {
+      "rva": 15498976,
+      "size": null
+    },
+    "??_7LocationTraverser_ecf7d0@@6B@": {
+      "rva": 27544568,
+      "size": null
+    },
+    "??_7Location@BSResource@@6B@": {
+      "rva": 25163192,
+      "size": null
+    },
+    "??1LocationTree_ecfa70@@UEAA@XZ": {
+      "rva": 15534000,
+      "size": null
+    },
+    "??1Traverser_ecf7d0@@UEAA@XZ": {
+      "rva": 15534064,
+      "size": null
+    },
+    "??1LocationTraverser_ecf7d0@@UEAA@XZ": {
+      "rva": 15533984,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterPrefix@BSResource@@YAXPEBD0PEAVLocation@1@@Z",
+        "rva": "0xecf7d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7LocationTree_ecfa70@@6B@",
+        "rva": "0x1a44c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_rootLocation331b550@@3PEAVLocation@BSResource@@EA",
+        "rva": "0x331b550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Traverser_ecf7d0@@6B@",
+        "rva": "0x1a44e48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0RecordPath_ecf7d0@@QEAA@XZ",
+        "rva": "0xec7e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRemapTable@BSResource@@YAPEBDXZ",
+        "rva": "0xed2f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1RecordPath_ecf7d0@@QEAA@XZ",
+        "rva": "0xec7ee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7LocationTraverser_ecf7d0@@6B@",
+        "rva": "0x1a44bf8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Location@BSResource@@6B@",
+        "rva": "0x17ff5b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1LocationTree_ecfa70@@UEAA@XZ",
+        "rva": "0xed07b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Traverser_ecf7d0@@UEAA@XZ",
+        "rva": "0xed07f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1LocationTraverser_ecf7d0@@UEAA@XZ",
+        "rva": "0xed07a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

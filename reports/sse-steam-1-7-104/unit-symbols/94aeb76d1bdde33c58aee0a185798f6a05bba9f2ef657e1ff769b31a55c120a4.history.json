@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/94aeb76d1bdde33c58aee0a185798f6a05bba9f2ef657e1ff769b31a55c120a4.json",
+  "versions": [
+    {
+      "sha256": "94aeb76d1bdde33c58aee0a185798f6a05bba9f2ef657e1ff769b31a55c120a4",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?SpawnExplosionsAtBlastNodes@BGSDestructibleObjectForm@@QEAAIPEAVNiAVObject@@PEAVBGSExplosion@@IPEAVTESObjectREFR@@@Z",
+        "?NiRTTI_BSBlastNode@@3VNiRTTI@@B",
+        "?Functionfdd820@BSRangeNode@@QEAA_NE@Z",
+        "?SpawnExplosion@Explosion@@SAPEAV1@AEAUSpawnExplosionData@@@Z"
+      ]
+    }
+  ]
+}

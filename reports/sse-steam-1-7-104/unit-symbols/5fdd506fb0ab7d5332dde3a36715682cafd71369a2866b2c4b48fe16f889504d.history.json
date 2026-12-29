@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5fdd506fb0ab7d5332dde3a36715682cafd71369a2866b2c4b48fe16f889504d.json",
+  "versions": [
+    {
+      "sha256": "5fdd506fb0ab7d5332dde3a36715682cafd71369a2866b2c4b48fe16f889504d",
+      "base": null,
+      "added": [
+        "__real@3d08850a",
+        "__real@c1f00625",
+        "__real@41f00625",
+        "?GetAnimationEndpoint@AnimationSystemUtils@@YA_NPEBVTESObjectREFR@@AEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@AEAVNiPoint3@@2AEAM2222@Z",
+        "?GetAnimationEndTime@AnimationSystemUtils@@YAMAEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@@Z",
+        "?SampleAnimation547cf0@AnimationSystemUtils@@YA_NAEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@MAEAVNiPoint3@@AEAUNiQuaternion@@@Z",
+        "?GetScale@TESObjectREFR@@QEBAMXZ",
+        "?ToRotation@NiQuaternion@@QEBAXAEAVNiMatrix3@@@Z",
+        "?ToEulerAngles@NiMatrix3@@QEBA_NAEAM00@Z",
+        "??DNiMatrix3@@QEBA?AV0@AEBV0@@Z"
+      ]
+    }
+  ]
+}

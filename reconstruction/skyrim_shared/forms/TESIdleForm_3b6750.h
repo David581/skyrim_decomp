@@ -1,6 +1,7 @@
 // Source exposure: mixed (community declarations; the executable's run-time type information; skyrim_shared/forms/TESForm_2636c0.h and bscore/BSFixedString.h, labelled there; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; CommonLibSSE-NG (MIT) declarations for the members of the form.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// TESIdleForm::Load: CRASHLOGGER_PDB(59818@2026.10.24)
 // Adapted bodies: none
 // TESIdleForm: EXE_RTTI
 // IDLE_DATA, IDLE_DATA::loopMin, IDLE_DATA::loopMax, IDLE_DATA::flags, IDLE_DATA::replayDelay, NiFormArray: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -82,6 +83,7 @@ public:
         animEventName = nullptr;
     }
     ~TESIdleForm() override;  // declared only: its body is not part of this unit
+    bool Load(TESFile* a_file) override;  // compared: 0x3b6f40
 
     TESCondition  conditions;     // 20
     IDLE_DATA     data;           // 28

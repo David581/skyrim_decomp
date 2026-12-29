@@ -1,13 +1,23 @@
-// Source exposure: mixed (CrashLogger PDB declarations and the contributor-owned pack).
-// Code origin: original reconstruction written from the pinned image listing; declarations from CrashLogger PDB as labelled.
-// SPDX-License-Identifier: CC0-1.0
-// SandBoxActorPackageData, SandBoxActorPackageData::ctor, ActorPackageData, BSTArray: CRASHLOGGER_PDB(59818@2026.10.24)
-// BSPointerHandle, BSPointerHandle::nativeHandle, kNullHandle, BSTArrayAllocator, BSTArrayAllocator::data, BSTArrayAllocator::capacity, BSTArraySize, BSTArraySize::size, BSTArraySize::unk04, SandBoxActorPackageData::unk08, SandBoxActorPackageData::unk0C, SandBoxActorPackageData::unk10, SandBoxActorPackageData::handle14, SandBoxActorPackageData::unk18, SandBoxActorPackageData::unk20, SandBoxActorPackageData::unk28, SandBoxActorPackageData::unk40, SandBoxActorPackageData::unk44, SandBoxActorPackageData::unk48, SandBoxActorPackageData::handle4C, SandBoxActorPackageData::unk50, SandBoxActorPackageData::handle54, SandBoxActorPackageData::unk58, SandBoxActorPackageData::unk5C, SandBoxActorPackageData::unk60, SandBoxActorPackageData::unk64, SandBoxActorPackageData::unk68, SandBoxActorPackageData::unk6C: GUESS(low)
+// Source exposure: mixed (CrashLogger PDB names and layout; the image's run-time type information; the pinned image listing; sibling bodies of the Fallout 4 decompilation named by the origin check only, not opened).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SandBoxActorPackageData, ActorPackageData: CRASHLOGGER_PDB(59818@2026.10.24) EXE_RTTI
+// BSTArray: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSPointerHandle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// nativeHandle, kNullHandle, BSTArrayAllocator, data, capacity, BSTArraySize, size, unk04, a_handle: GUESS(low)
+// unk08, unk0C, unk10, handle14, unk18, unk20, unk28, unk40, unk44, unk48, handle4C, unk50, handle54, unk58, unk5C, unk60, unk64, unk68, unk6C: GUESS(low)
+// Adapted bodies: none known in the declarations below. The origin check reports them as similar; those files were not opened while drafting and nothing was adapted from them then.
+// BSPointerHandle::operator= resembles CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSPointerHandle.h:146 (MIT; not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1401c0040.cpp:207 resembles BSPointerHandle::operator= (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+// The handle that refers to nothing.
+// The handle that refers to nothing.
+// The handle that refers to nothing.
+// The handle that refers to nothing.
 extern std::uint32_t kNullHandle;
 
 struct BSPointerHandle
@@ -54,7 +64,7 @@ class BSTArray : public BSTArrayAllocator, public BSTArraySize
 };
 static_assert(sizeof(BSTArray<void*>) == 0x18, "BSTArray size");
 
-class __declspec(novtable) ActorPackageData
+class ActorPackageData
 {
 public:
     virtual ~ActorPackageData();  // callee at 0x6e0fe0
@@ -64,7 +74,6 @@ static_assert(sizeof(ActorPackageData) == 0x8, "ActorPackageData size");
 class SandBoxActorPackageData : public ActorPackageData
 {
 public:
-    // Initializes sandbox actor package state, handles, array storage, and default flags.
     SandBoxActorPackageData();  // compared: 0x7bd510
     ~SandBoxActorPackageData() override;
 

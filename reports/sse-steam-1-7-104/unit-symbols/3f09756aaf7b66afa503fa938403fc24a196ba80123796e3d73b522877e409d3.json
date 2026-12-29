@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?finishMtStep@hkpWorld_b5b0b0@@QEAA?AW4hkpStepResult@@PEAVhkJobQueue@@PEAVhkJobThreadPool@@@Z": {
+      "rva": 11907872,
+      "size": 134
+    },
+    "?updateTree_b5c330@hkpWorld_b5b0b0@@QEAAXPEAVhkJobQueue@@PEAVhkJobThreadPool@@@Z": {
+      "rva": 11911984,
+      "size": null
+    },
+    "?markTreeDirty_b5c310@hkpWorld_b5b0b0@@QEAAXXZ": {
+      "rva": 11911952,
+      "size": null
+    },
+    "?g_hybridBroadPhaseStep_3265218@@3P6AXPEAVhkpBroadPhase@@M@ZEA": {
+      "rva": 52843032,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?finishMtStep@hkpWorld_b5b0b0@@QEAA?AW4hkpStepResult@@PEAVhkJobQueue@@PEAVhkJobThreadPool@@@Z",
+        "rva": "0xb5b320",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?updateTree_b5c330@hkpWorld_b5b0b0@@QEAAXPEAVhkJobQueue@@PEAVhkJobThreadPool@@@Z",
+        "rva": "0xb5c330",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?markTreeDirty_b5c310@hkpWorld_b5b0b0@@QEAAXXZ",
+        "rva": "0xb5c310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hybridBroadPhaseStep_3265218@@3P6AXPEAVhkpBroadPhase@@M@ZEA",
+        "rva": "0x3265218",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

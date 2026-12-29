@@ -10,6 +10,7 @@
 // ButtonEvent::IsReleased, a_seconds: GUESS(low); the name in the merged skyrim/controls/RunHandler_7b3930.h
 // unk24, unk1C: GUESS(low)
 // BSFixedString: from bscore/BSFixedString.h; its operator==: from bscore/BSFixedString_95fb80.h; labelled there
+// INPUT_EVENT_TYPE::kThumbstick, INPUT_EVENT_TYPE::kDeviceConnect, INPUT_EVENT_TYPE::kKinect: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -21,7 +22,10 @@ enum class INPUT_EVENT_TYPE : std::uint32_t
 {
     kButton = 0,
     kMouseMove = 1,
-    kChar = 2
+    kChar = 2,
+    kThumbstick = 3,
+    kDeviceConnect = 4,
+    kKinect = 5
 };
 
 // Something the player did with a device.

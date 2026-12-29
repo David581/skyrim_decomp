@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/18447f0cc13894b4c0645830bfd95df1031999de2addb967ac098b3668e5eb36.json",
+  "versions": [
+    {
+      "sha256": "18447f0cc13894b4c0645830bfd95df1031999de2addb967ac098b3668e5eb36",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "?Function5a8c60@@YA_NV?$shared_ptr@UReply5a8c60@@@std@@@Z",
+        "?Function5a8d30@@YA_NV?$shared_ptr@UReply5a8c60@@@std@@@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "??0ContentName5a8c60@@QEAA@PEBD@Z",
+        "?SetFlag@ContentName5a8c60@@QEAAX_N@Z",
+        "??1ContentName5a8c60@@QEAA@XZ",
+        "??1?$shared_ptr@UReply5a8c60@@@std@@QEAA@XZ",
+        "?Function5a9060@@YA_NV?$shared_ptr@UReply5a8c60@@@std@@_N@Z",
+        "?Function588ff0@@YAXAEAVContentName5a8c60@@_N@Z",
+        "?FindContent5869a0@@YAPEAVContent5a9060@@AEBVContentName5a8c60@@@Z",
+        "??$_Emplace_reallocate@PEAVContent5a9060@@@?$vector@PEAVContent5a9060@@V?$allocator@PEAVContent5a9060@@@std@@@std@@QEAAPEAPEAVContent5a9060@@QEAPEAV2@$$QEAPEAV2@@Z",
+        "?Function15bb460@@YAXIAEAV?$vector@PEAVContent5a9060@@V?$allocator@PEAVContent5a9060@@@std@@@std@@H@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1?$vector@PEAVContent5a9060@@V?$allocator@PEAVContent5a9060@@@std@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

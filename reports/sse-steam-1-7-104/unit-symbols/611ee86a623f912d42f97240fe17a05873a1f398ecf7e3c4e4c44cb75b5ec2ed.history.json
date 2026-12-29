@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/611ee86a623f912d42f97240fe17a05873a1f398ecf7e3c4e4c44cb75b5ec2ed.json",
+  "versions": [
+    {
+      "sha256": "611ee86a623f912d42f97240fe17a05873a1f398ecf7e3c4e4c44cb75b5ec2ed",
+      "base": null,
+      "added": [
+        "__imp_strcat_s",
+        "?GetWaterTechniqueName@@YAXIPEADI@Z",
+        "?kWaterTechnique@@3QBDB",
+        "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ",
+        "?kVertexColorTag@@3QBDB",
+        "?kNormalTexcoordTag@@3QBDB",
+        "?kVertexAlphaTag@@3QBDB",
+        "?kInteriorTag@@3QBDB",
+        "?kDisplacementTag@@3QBDB",
+        "?kCubemapTag@@3QBDB",
+        "?kReflectionTag@@3QBDB",
+        "?kRefractionTag@@3QBDB",
+        "?kDepthTag@@3QBDB",
+        "?kSpecularTag@@3QBDB",
+        "?kSimpleTag@@3QBDB",
+        "?kStencilTag@@3QBDB",
+        "?kLodTag@@3QBDB",
+        "?kUnderwaterTag@@3QBDB"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc2f050",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed capsule-to-triangle closest point solver with world-space transform setup",
+        "Reached 387 versus 369 bytes with one general register rename under the fast floating-point recipe"
+      ],
+      "still_differs": "Candidate is 18 bytes larger than the 369-byte target with unwind mismatch and extra transform copies before the closest-feature selection",
+      "suspected_cause": "Capsule endpoint transform helper inlining and triangle feature selection order differ from target",
+      "best_similarity": 56.64,
+      "similarity_basis": "exact byte match (66.40 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c2f050.cpp"
+      }
+    }
+  ]
+}

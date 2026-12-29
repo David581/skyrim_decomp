@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/89f274baaed9b12ad812d62930e1c61d953354fed81dc41d945adc5aa2989d8f.json",
+  "versions": [
+    {
+      "sha256": "89f274baaed9b12ad812d62930e1c61d953354fed81dc41d945adc5aa2989d8f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AddSpell@Actor@@QEAA_NPEAVSpellItem@@@Z",
+        "?IsPermanent@MagicItem@@QEBA_NXZ",
+        "?Function5d1470@MagicTarget@@QEAA_NPEAVMagicItem@@@Z",
+        "?Function5cfde0@CastPermanentMagicFunctor@@QEAAIPEAVMagicItem@@@Z",
+        "??0StoryEvent530810@@QEAA@PEAVActor@@PEAVSpellItem@@@Z",
+        "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ",
+        "?g_storyEvent20b3a8c@@3IA",
+        "?AddEvent_Impl@BGSStoryEventManager@@QEAAIIPEBX@Z",
+        "??_7HasSpellVisitor@@6B@",
+        "?VisitSpells@Actor@@QEAAXAEAVSpellVisitor@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$07@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?Function561c00@CombatController@@QEAAX_N@Z",
+        "??0StoryEvent530880@@QEAA@PEAVActor@@PEAVSpellItem@@@Z",
+        "?g_storyEvent20b3a94@@3IA",
+        "?g_playerActor@@3PEAVActor@@EA",
+        "?GetEventSource@SpellsLearned@@YAPEAV?$BSTEventSource@UEvent@SpellsLearned@@@@XZ",
+        "?SendEvent@?$BSTEventSource@UEvent@SpellsLearned@@@@QEAAXPEBUEvent@SpellsLearned@@@Z",
+        "??1HasSpellVisitor@@UEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$07@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

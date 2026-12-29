@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/446ee3cb97935b2bdbe75fbc3fc0c23a84279f5ea4d96ad34c4da31a4915fdc4.json",
+  "versions": [
+    {
+      "sha256": "446ee3cb97935b2bdbe75fbc3fc0c23a84279f5ea4d96ad34c4da31a4915fdc4",
+      "base": null,
+      "added": [
+        "__real@c2800000",
+        "__real@43340000",
+        "__real@3eaaaa9f",
+        "__real@3dcccccd",
+        "__CxxFrameHandler3",
+        "?CheckClosestEdgeToGoal@BSPathBuilder@@QEAA_NIAEBV?$BSScrapArray@UBSNavmeshEdgeLocation@@@@AEAV?$BSScrapArray@VBSPathingLocation@@@@@Z",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "?GetLoadedNavmesh@BSNavmeshInfo_1208400@@QEBA_NAEAPEAVBSNavmesh_11b9630@@@Z",
+        "?GetEdgeVertices@BSNavmesh_11b9630@@QEBA_NGHAEAUNiPoint3@@0@Z",
+        "?g_unsetPoint20ced88@@3UNiPoint3@@B",
+        "?Function11f8f00@@YAXAEBUNiPoint3@@00AEAU1@@Z",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "??0BSPathingLocation_1208400@@QEAA@AEBUNiPoint3@@PEAVBSNavmeshInfo@@G@Z",
+        "?Add@?$BSScrapArray@VBSPathingLocation@@@@QEAAIAEBVBSPathingLocation@@@Z",
+        "??1BSPathingLocation_1208400@@QEAA@XZ"
+      ]
+    }
+  ]
+}

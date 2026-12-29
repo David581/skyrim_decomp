@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3727c5ac": {
+      "rva": 25334788,
+      "size": null
+    },
+    "?GetLoadScreenModelSize@MistMenu@@QEBAXAEAUNiPoint2@@@Z": {
+      "rva": 9857264,
+      "size": 215
+    },
+    "?g_neutralInput331c658@@3UNiPoint2@@B": {
+      "rva": 53593688,
+      "size": null
+    },
+    "?g_point331c458@@3UNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?g_uiSceneManager3230a00@@3PEAVUI3DSceneManager@@EA": {
+      "rva": 52627968,
+      "size": null
+    },
+    "?Functionef0970@NiCamera@@QEAA_NAEBUNiBound@@AEAUNiPoint3@@1M@Z": {
+      "rva": 15665520,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3727c5ac",
+        "rva": "0x1829404",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLoadScreenModelSize@MistMenu@@QEBAXAEAUNiPoint2@@@Z",
+        "rva": "0x9668f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_neutralInput331c658@@3UNiPoint2@@B",
+        "rva": "0x331c658",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_point331c458@@3UNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_uiSceneManager3230a00@@3PEAVUI3DSceneManager@@EA",
+        "rva": "0x3230a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionef0970@NiCamera@@QEAA_NAEBUNiBound@@AEAUNiPoint3@@1M@Z",
+        "rva": "0xef0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

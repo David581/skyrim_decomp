@@ -21,7 +21,6 @@
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout_shared/tesobjectrefr.cpp:33692
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_006c0000_o2.cpp:16689 resembles TESForm::IsDisabled (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403b0000_a_o2.cpp:61 resembles TESForm::IsDisabled (not opened while drafting; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140400000_d_f4.cpp:292 resembles AIProcess::operator new (operatornew) (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1401f0000_b_f4.cpp:275 resembles TESObjectREFR::AsActor (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1409d40d0.cpp:213 resembles BSExtraData::operator new (operatornew) (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403b0000_6_o2.cpp:374 resembles TESForm::IsPersistent (not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -33,10 +32,10 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d60000_d_f4.cpp:127 resembles ActorState::GetWeaponState (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140020000_8_f4.cpp:295 resembles TESForm::IsDisabled (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // BaseFormComponent, InitializeDataComponent, ClearDataComponent, CopyComponent: from declarations/BaseFormComponent.h; BSTEventSink, BSTEventSource, BSEventNotifyControl: from bscore/BSTEventSink.h; BSSimpleList: from bscore/BSSimpleList_3033e0.h; BSHandleRefObject, BSPointerHandle, the handle managers: from skyrim_shared/refs/BSPointerHandle_7ec1f0.h; NiPoint3: from gamebryo/nimain/NiPoint3_7fe600.h; BSTSmartPointer: from bscore/BSTSmartPointer_73cb60.h; BSReadWriteLock, BSSpinLock, MemoryManager: from their headers in bscore; labelled there
-// FormType, FormType::Light, FormType::Static, FormType::Projectile, FormType::SoulGem, FormType::ActorCharacter, TESForm, TESForm::AddChange, TESForm::GetFormType, TESForm::sourceFiles, TESForm::formFlags, TESForm::formID, TESForm::inGameFormFlags, TESForm::formType, a_changeFlags: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// FormType, FormType::Light, FormType::Static, FormType::NPC, FormType::Projectile, FormType::SoulGem, FormType::ActorCharacter, TESForm, TESForm::AddChange, TESForm::AsReference2, TESForm::GetFormType, TESForm::sourceFiles, TESForm::formFlags, TESForm::formID, TESForm::inGameFormFlags, TESForm::formType, a_changeFlags: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // TESObject, TESObject::Unk_3B, TESObject::IsBoundAnimObject, TESObject::GetWaterType, TESObject::IsAutoCalc, TESObject::SetAutoCalc, TESObject::Clone3D, TESObject::UnClone3D, TESObject::IsMarker, a_autoCalc, a_arg3, TESBoundObject, TESBoundObject::BOUND_DATA, BOUND_DATA::boundMin, BOUND_DATA::boundMax, TESBoundObject::boundData, NiNPShortPoint3, NiNPShortPoint3::x, NiNPShortPoint3::y, NiNPShortPoint3::z, TESBoundAnimObject: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // BSExtraData, BSExtraData::next, ExtraDataType, ExtraDataType::kUsedMarkers, ExtraDataType::kHeadingTarget, ExtraDataType::kReservedMarkers, BaseExtraList, BaseExtraList::PresenceBitfield, BaseExtraList::data, BaseExtraList::presence, ExtraDataList, ExtraDataList::ExtraDataList, ExtraDataList::GetByType, ExtraDataList::Add, ExtraDataList::Remove, ExtraDataList::GetSoulLevel, ExtraDataList::_extraData, ExtraDataList::_lock, SOUL_LEVEL, SOUL_LEVEL::kNone, a_type: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
-// OBJ_REFR, OBJ_REFR::objectReference, OBJ_REFR::angle, OBJ_REFR::location, IAnimationGraphManagerHolder, IAnimationGraphManagerHolder::PostCreateAnimationGraphManager, a_animGraphMgr, BSAnimationGraphManager, BSAnimationGraphEvent, TESObjectREFR, TESObjectREFR::ProcessEvent, TESObjectREFR::HasKeywordHelper, TESObjectREFR::PauseCurrentDialogue, TESObjectREFR::GetMagicCaster, TESObjectREFR::Get3D1, TESObjectREFR::Get3D2, TESObjectREFR::GetBiped1, TESObjectREFR::GetBiped2, TESObjectREFR::GetCurrent3D: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// OBJ_REFR, OBJ_REFR::objectReference, OBJ_REFR::angle, OBJ_REFR::location, IAnimationGraphManagerHolder, IAnimationGraphManagerHolder::PostCreateAnimationGraphManager, a_animGraphMgr, BSAnimationGraphManager, BSAnimationGraphEvent, TESObjectREFR, TESObjectREFR::ProcessEvent, TESObjectREFR::HasKeywordHelper, TESObjectREFR::PauseCurrentDialogue, TESObjectREFR::GetMagicCaster, TESObjectREFR::Set3D, a_object, a_queue3DTasks, TESObjectREFR::Get3D1, TESObjectREFR::Get3D2, TESObjectREFR::GetBiped1, TESObjectREFR::GetBiped2, TESObjectREFR::GetCurrent3D: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // TESObjectREFR::ChangeFlags, TESObjectREFR::ChangeFlags::ChangeFlag, TESObjectREFR::ChangeFlags::kGameOnlyExtra, TESObjectREFR::GetBaseObject, TESObjectREFR::data, TESObjectREFR::parentCell, TESObjectREFR::loadedData, TESObjectREFR::extraList, TESObjectREFR::refScale, TESObjectREFR::modelState, TESObjectREFR::preDestroyed, LOADED_REF_DATA, ObjectRefHandle, ActorHandle, a_event, a_keyword, a_source, a_firstPerson, a_arg1: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // MagicSystem, MagicSystem::CastingSource, CastingSource::kLeftHand, CastingSource::kRightHand, CastingSource::kInstant, ActorValue, ActorValue::kNone, MagicTarget, ActorValueOwner, ActorValueOwner::GetActorValue, a_akValue, IMovementState, IMovementInterface, BSTransformDeltaEvent, bhkCharacterMoveFinishEvent, IPostAnimationChannelUpdateFunctor: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // SIT_SLEEP_STATE, SIT_SLEEP_STATE::kNormal, SIT_SLEEP_STATE::kIsSitting, SIT_SLEEP_STATE::kWantToStand, FLY_STATE, FLY_STATE::kNone, FLY_STATE::kPerching, WEAPON_STATE, WEAPON_STATE::kDrawn, ActorState, ActorState::ActorState1, ActorState::ActorState2, ActorState::actorState1, ActorState::actorState2, ActorState1::sitSleepState, ActorState1::flyState, ActorState2::weaponState, ActorState2::wantBlocking, ActorState::GetSitSleepState, ActorState::GetFlyState, ActorState::GetWeaponState: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
@@ -47,7 +46,8 @@
 // BGSWorldLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declared only
 // TESObjectREFRDef::ILinkedReferenceFunctor: EXE_RTTI; declared only
 // WEAPON_STATE::WEAPON_STATE_COUNT: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); from src/f4staging/f4blk_140ab0000_c_o2.cpp:1296
-// Actor, Actor::DrawWeaponMagicHands, Actor::GetResponseString, Actor::GetActorBase, Actor::GetMountedBy, Actor::IsOnMount, Actor::GetCollisionFilterInfo, Actor::currentProcess, Actor::currentCombatTarget, Actor::movementController, Actor::combatController, Actor::race, a_draw, a_outRider, Character, PlayerCharacter: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// Actor, Actor::InitiateGetUpPackage, Actor::DrawWeaponMagicHands, Actor::GetResponseString, Actor::GetActorBase, Actor::GetMountedBy, Actor::IsOnMount, Actor::GetCollisionFilterInfo, Actor::currentProcess, Actor::currentCombatTarget, Actor::movementController, Actor::combatController, Actor::race, a_draw, a_outRider, Character, PlayerCharacter: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// Actor::IsSittingOrSleeping, a_ignoreMount: GUESS(low); as in the merged skyrim_shared/actors/Actor_679460.h
 // ActorPackage, ActorPackage::packageLock, ActorPackage::package, ActorPackage::data, ActorPackage::target, ActorPackage::currentProcedureIndex, ActorPackage::packageStartTime, ActorPackage::modifiedPackageFlag, ActorPackage::modifiedInterruptFlag, ActorPackage::actorPackageFlags, ActorPackage::preferredSpeed: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // AIProcess, AIProcess::middleLow, AIProcess::middleHigh, AIProcess::high, AIProcess::currentPackage, AIProcess::cachedValues, AIProcess::numberItemsActivate, AIProcess::lowProcessFlags, AIProcess::processLevel, MiddleLowProcessData, MiddleHighProcessData, HighProcessData, CachedValues, BSResponse, BSResponse::backupResponse, AnimResponse: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // ExtraDataList::SetHeadingTargetRefHandle, ExtraDataList::SetSoul, TESBoundObject::GetDestructibleForm, TESObjectREFR::FindReferenceFor3D, TESObjectREFR::SetScale, TESObjectREFR::SetRotationX: CRASHLOGGER_PDB(59818@2026.10.24)
@@ -62,6 +62,9 @@
 // ExtraDataList::Function165790, ExtraDataList::Function165910, ExtraDataList::Function167c20, ExtraDataList::Function1680a0, ExtraDataList::Function1692e0, TESBoundObject::Function19ce40, TESObjectREFR::Function2e4920, TESObjectREFR::Function2e4d50, TESObjectREFR::Function345aa0, TESObjectREFR::Function345c50, TESObjectREFR::GetEnableStateChildren, TESObjectREFR::AsActor, TESForm::kPersistentBit, TESForm::kDisabledBit, TESObjectREFR::kRadiusOverrideBit, ActorState::IsSittingDownOrUp: GUESS(low)
 // SlotNN, HolderSlotNN, unkNN, ObjectRefHandlePtr, ActorRefPtr, ObjectRefHandlePtr17ebe0, g_actor31df300, g_player3230778, a_flagOn, a_reference, a_parent, a_functor, a_follower, a_level, a_extra, a_delete, a_bit, a_unattended, a_ignoreOwnership, a_horse, a_queueValue, a_part, a_wanted, a_entry, a_fromLeftHand, a_victim, a_hitSpell, a_perkUser, a_weaponForm, a_speedIdx, a_flag, a_done, a_newPackage, a_value, a_response: GUESS(low)
 // TESObjectREFR::RemoveAddonNodes::a_node: GUESS(low)
+// TESObjectREFR::GetScale2e6f30, TESObjectREFR::lock90: GUESS(low); the second is the name in the merged skyrim_shared/refs/TESObjectREFR_17fcd0.h
+// Actor::GetCurrentProcessType: SYMBOLS(tesv-2013-map); as in the merged skyrim/ai/Actor.h
+// AIProcess::~AIProcess: GUESS(low); the destructor of the class, as in the merged skyrim_shared/refs/TESObjectREFR_2f60c0.h
 // TESObjectREFR::GetWorldLocation: the merged skyrim_shared/refs/TESObjectREFR_2f0b70.h guesses GetReferencePositionInSpace for this function.
 // ActorState::IsFlying, ActorState::IsWeaponDrawn, a_ref, a_angle, a_dispatcher, a_target, a_size, a_object3D, a_actor, a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraMissingRefIDs, TESClass, TESPackage: STANDIN EXE_RTTI; used through pointers only
@@ -142,6 +145,7 @@ enum class FormType : std::uint8_t
 {
     Light = 0x1F,
     Static = 0x22,
+    NPC = 0x2B,
     Projectile = 0x32,
     SoulGem = 0x34,
     ActorCharacter = 0x3E
@@ -163,7 +167,9 @@ public:
     virtual void Slot17(); virtual void Slot18(); virtual void Slot19(); virtual void Slot1A(); virtual void Slot1B(); virtual void Slot1C();
     virtual void Slot1D(); virtual void Slot1E(); virtual void Slot1F(); virtual void Slot20(); virtual void Slot21(); virtual void Slot22();
     virtual void Slot23(); virtual void Slot24(); virtual void Slot25(); virtual void Slot26(); virtual void Slot27(); virtual void Slot28();
-    virtual void Slot29(); virtual void Slot2A(); virtual void Slot2B(); virtual void Slot2C(); virtual void Slot2D(); virtual void Slot2E();
+    virtual void Slot29(); virtual void Slot2A(); virtual void Slot2B();
+    virtual const TESObjectREFR* AsReference2() const;  // 2C
+    virtual void Slot2D(); virtual void Slot2E();
     virtual void Slot2F(); virtual void Slot30(); virtual void Slot31(); virtual void Slot32(); virtual void Slot33(); virtual void Slot34();
     virtual void Slot35(); virtual void Slot36(); virtual void Slot37(); virtual void Slot38(); virtual void Slot39(); virtual void Slot3A();
 
@@ -386,7 +392,9 @@ public:
     virtual MagicCaster* GetMagicCaster(MagicSystem::CastingSource a_source);  // 5C
     virtual void Slot5D(); virtual void Slot5E(); virtual void Slot5F(); virtual void Slot60(); virtual void Slot61(); virtual void Slot62();
     virtual void Slot63(); virtual void Slot64(); virtual void Slot65(); virtual void Slot66(); virtual void Slot67(); virtual void Slot68();
-    virtual void Slot69(); virtual void Slot6A(); virtual void Slot6B(); virtual void Slot6C(); virtual void Slot6D(); virtual void Slot6E();
+    virtual void Slot69(); virtual void Slot6A(); virtual void Slot6B();
+    virtual void Set3D(NiAVObject* a_object, bool a_queue3DTasks);  // 6C
+    virtual void Slot6D(); virtual void Slot6E();
     virtual NiAVObject* Get3D1(bool a_firstPerson) const;  // 6F
     virtual NiAVObject* Get3D2() const;  // 70
     virtual void Slot71();
@@ -416,6 +424,7 @@ public:
 
     bool                           GetVisibleDistant() const;                                          // callee at 0x2e49c0
     void                           Function2e4920(bool a_flagOn);
+    float                          GetScale2e6f30() const;                                             // callee at 0x2e6f30; the merged GetScale of TESObjectREFR.h, which also counts the scale of a person's base form
     void                           SetScale(float a_value);                                            // callee at 0x2e6f80
     TESModel*                      GetTESModel() const;                                                // callee at 0x2eebe0
     static TESObjectREFR*          FindReferenceFor3D(NiAVObject* a_object3D);                         // callee at 0x2eece0
@@ -452,7 +461,7 @@ public:
     TESObjectCELL*   parentCell;    // 60
     LOADED_REF_DATA* loadedData;    // 68
     ExtraDataList    extraList;     // 70
-    std::uint64_t    unk90;         // 90
+    BSSpinLock       lock90;        // 90
     std::uint16_t    refScale;      // 98
     std::int8_t      modelState;    // 9A
     bool             preDestroyed;  // 9B
@@ -601,9 +610,10 @@ static_assert(sizeof(ActorPackage) == 0x30, "ActorPackage size");
 class AIProcess
 {
 public:
-    static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
+    static void* operator new(std::size_t a_size);  // callee at 0x10b9f0; skyrim_shared/refs/TESObjectREFR_3033e0.h has the body that its unit expands
 
-    AIProcess();  // callee at 0x6e66a0
+    AIProcess();   // callee at 0x6e66a0
+    ~AIProcess();  // callee at 0x6f00a0
 
     ObjectRefHandle GetTarget() const;                                                      // callee at 0x6e9700
     void            SetPackageDoneOnce(bool a_done);                                        // callee at 0x6eaad0
@@ -675,7 +685,9 @@ public:
     virtual void SlotCB(); virtual void SlotCC(); virtual void SlotCD(); virtual void SlotCE(); virtual void SlotCF(); virtual void SlotD0();
     virtual void SlotD1(); virtual void SlotD2(); virtual void SlotD3(); virtual void SlotD4(); virtual void SlotD5(); virtual void SlotD6();
     virtual void SlotD7(); virtual void SlotD8(); virtual void SlotD9(); virtual void SlotDA(); virtual void SlotDB(); virtual void SlotDC();
-    virtual void SlotDD(); virtual void SlotDE(); virtual void SlotDF(); virtual void SlotE0(); virtual void SlotE1(); virtual void SlotE2();
+    virtual void SlotDD();
+    virtual void InitiateGetUpPackage();  // DE
+    virtual void SlotDF(); virtual void SlotE0(); virtual void SlotE1(); virtual void SlotE2();
     virtual void SlotE3(); virtual void SlotE4(); virtual void SlotE5(); virtual void SlotE6(); virtual void SlotE7(); virtual void SlotE8(); virtual void SlotE9();
     virtual void SlotEA(); virtual void SlotEB(); virtual void SlotEC(); virtual void SlotED(); virtual void SlotEE(); virtual void SlotEF();
     virtual void SlotF0(); virtual void SlotF1(); virtual void SlotF2(); virtual void SlotF3(); virtual void SlotF4(); virtual void SlotF5();
@@ -698,10 +710,12 @@ public:
     void ApplyAttackSpells(InventoryEntryData* a_entry, bool a_fromLeftHand, Actor* a_victim);  // compared: 0x6d5ab0
 
     bool             IsOnMount() const;                                                                               // callee at 0x285a30
+    bool             IsSittingOrSleeping(bool a_ignoreMount) const;                                                   // callee at 0x679460
     bool             InitializeChairBedQuickAnim(TESObjectREFR& apFurniture, std::uint32_t auiIndex, bool a_unattended);  // callee at 0x678cc0
     QUICK_FURN_INIT  InitializeChairBedQuickPosition();                                                               // callee at 0x6790a0
     void             SetMountDismount(bool abMountDismount);                                                          // callee at 0x686420
     TESClass*        GetClass();                                                                                      // callee at 0x686640
+    std::int32_t     GetCurrentProcessType() const;                                                                   // callee at 0x675520
     ActorHandle      GetActorHandle();                                                                                // callee at 0x687400
     void             SetProcessLevel(std::uint32_t a_level);                                                          // callee at 0x688ba0
     std::uint32_t    GetDesiredProcessLevel();                                                                        // callee at 0x688e40

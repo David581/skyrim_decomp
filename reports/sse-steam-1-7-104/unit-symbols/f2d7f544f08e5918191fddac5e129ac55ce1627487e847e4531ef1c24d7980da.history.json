@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f2d7f544f08e5918191fddac5e129ac55ce1627487e847e4531ef1c24d7980da.json",
+  "versions": [
+    {
+      "sha256": "f2d7f544f08e5918191fddac5e129ac55ce1627487e847e4531ef1c24d7980da",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?GetChildBounds@ButtonCharacter_dd8510@@QEBA?AURectF_dd8510@@AEBVMatrix2D_dd8510@@@Z",
+        "__security_cookie",
+        "?SetIdentity@GMatrix2D@@QEAAXXZ",
+        "?Prepend@Matrix2D_dd8510@@QEAAAEAV1@AEBV1@@Z",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

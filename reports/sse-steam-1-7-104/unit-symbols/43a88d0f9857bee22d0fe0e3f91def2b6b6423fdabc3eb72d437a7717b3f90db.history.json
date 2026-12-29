@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/43a88d0f9857bee22d0fe0e3f91def2b6b6423fdabc3eb72d437a7717b3f90db.json",
+  "versions": [
+    {
+      "sha256": "43a88d0f9857bee22d0fe0e3f91def2b6b6423fdabc3eb72d437a7717b3f90db",
+      "base": null,
+      "added": [
+        "?RecycleChildren@BGSProcedureSandboxExecState@@UEAAXXZ",
+        "?Function482320@BGSProcedureSandboxExecState@@QEAAXXZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "?Get45adc0@StatePools45d070@@SAPEAV1@XZ",
+        "?Find45d070@StatePools45d070@@QEAAPEAVStatePool45d070@@AEBQEBX@Z",
+        "?Get449860@StatePools@@SAPEAV1@XZ",
+        "?Find461a70@StatePools@@QEAAPEAVStatePool@@AEBQEBX@Z"
+      ]
+    }
+  ]
+}

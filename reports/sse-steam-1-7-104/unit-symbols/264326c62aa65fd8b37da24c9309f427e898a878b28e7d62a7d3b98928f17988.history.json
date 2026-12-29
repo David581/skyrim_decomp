@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/264326c62aa65fd8b37da24c9309f427e898a878b28e7d62a7d3b98928f17988.json",
+  "versions": [
+    {
+      "sha256": "264326c62aa65fd8b37da24c9309f427e898a878b28e7d62a7d3b98928f17988",
+      "base": null,
+      "added": [
+        "?RemoveTarget@CombatGroup@@QEAAXPEAVActor@@@Z",
+        "?g_invalidHandle219e55c@@3IB",
+        "?CreateRefHandle17e4b0@@YAPEAUActorHandle@@PEAU1@PEAVActor@@@Z",
+        "?RemoveTarget821480@CombatGroup@@AEAAXI@Z"
+      ]
+    }
+  ]
+}

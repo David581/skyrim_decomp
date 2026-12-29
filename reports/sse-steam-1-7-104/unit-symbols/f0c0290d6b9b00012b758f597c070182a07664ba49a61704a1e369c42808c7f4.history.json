@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0c0290d6b9b00012b758f597c070182a07664ba49a61704a1e369c42808c7f4.json",
+  "versions": [
+    {
+      "sha256": "f0c0290d6b9b00012b758f597c070182a07664ba49a61704a1e369c42808c7f4",
+      "base": null,
+      "added": [
+        "??0NiPSysAirFieldModifier@@QEAA@XZ",
+        "??0NiPSysFieldModifier@@QEAA@XZ",
+        "__xmm@80000000800000008000000080000000",
+        "??_7NiPSysAirFieldModifier@@6B@",
+        "?g_unitXPoint20ced48@@3VNiPoint3@@B",
+        "?Unitize@NiPoint3@@QEAAXXZ",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?g_unsetPosition20cf488@@3VNiPoint3@@B"
+      ]
+    }
+  ]
+}

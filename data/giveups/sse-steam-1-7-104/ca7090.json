@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xca7090",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed hierarchical model-space to local-space pose conversion under the Havok no-exception recipe",
+        "Reached 80.10 percent aligned shape and 60.68 percent exact bytes across 618 bytes"
+      ],
+      "still_differs": "Reverse parent-lookup loop and root-bone check schedule differently with extra vector copies in the inverse-parent transform multiply",
+      "suspected_cause": "Parent-index traversal order and inlined inverse-transform helper boundaries differ from target",
+      "best_similarity": 60.68,
+      "similarity_basis": "exact byte match (80.10 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ca7090.cpp"
+      }
+    }
+  ]
+}

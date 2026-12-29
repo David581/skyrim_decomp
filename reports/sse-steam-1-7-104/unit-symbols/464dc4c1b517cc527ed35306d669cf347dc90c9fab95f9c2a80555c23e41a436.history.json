@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/464dc4c1b517cc527ed35306d669cf347dc90c9fab95f9c2a80555c23e41a436.json",
+  "versions": [
+    {
+      "sha256": "464dc4c1b517cc527ed35306d669cf347dc90c9fab95f9c2a80555c23e41a436",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?IsItDayOfTheWeek@TESPackage@@QEBA_N_N@Z",
+        "?g_calendar21a05d0@@3PEAVCalendar@@EA",
+        "?GetDayOfTheWeek@Calendar@@QEBAIXZ"
+      ]
+    }
+  ]
+}

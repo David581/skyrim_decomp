@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations and the contributor-owned pack).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the contributor-owned pack).
 // Code origin: contributor-drafted from the pack listing; no upstream body adapted.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Base form: local stand-ins (no ancestor has a shared header).

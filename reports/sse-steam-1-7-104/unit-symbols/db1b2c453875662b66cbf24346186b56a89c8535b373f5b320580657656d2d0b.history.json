@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db1b2c453875662b66cbf24346186b56a89c8535b373f5b320580657656d2d0b.json",
+  "versions": [
+    {
+      "sha256": "db1b2c453875662b66cbf24346186b56a89c8535b373f5b320580657656d2d0b",
+      "base": null,
+      "added": [
+        "?InitItemImpl@EnchantmentItem@@UEAAXXZ",
+        "?InitItemImpl@MagicItemView@@UEAAXXZ",
+        "?GetFormFile@@YAPEAVTESFile@@PEBVTESForm@@H@Z",
+        "?AddFormCompileIndex@@YAXAEAIPEAVTESFile@@@Z",
+        "?FindFormByID@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVEnchantmentItem@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "??_R0?AVBGSListForm@@@8"
+      ]
+    }
+  ]
+}

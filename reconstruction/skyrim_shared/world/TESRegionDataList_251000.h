@@ -11,6 +11,7 @@
 // Slot01, Slot02: GUESS(low); virtual slots the compared code does not call
 // RegionDataType: STANDIN GUESS(low); the name the merged skyrim_shared/world/TESRegionDataList_251400.h gives the kind of region data
 // TESRegionDataList, TESRegionDataList::Find: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
+// TESRegionDataList::~TESRegionDataList, Count: GUESS(low); the image has no names for them
 // ownsRegionData: GUESS(low); when set, the list deletes what it drops
 // TESRegionDataList::Function251000, TESRegionDataList::Function251130: GUESS(low); placeholder names, the owner follows from the layout, the call to Find and the place among the functions of the class
 // a_regionData, a_type, found, entry: GUESS(low)
@@ -119,6 +120,12 @@ static_assert(sizeof(BSSimpleList<TESRegionData*>) == 0x10, "list node size");
 class TESRegionDataList : public BSSimpleList<TESRegionData*>
 {
 public:
+    ~TESRegionDataList();  // compared: 0x250e80
+
+    // Counts the entries, as the merged Obj251570::CountNonNull does.
+    // noexcept: the exception data of 0x250e80 has no entry for the call
+    std::uint32_t Count() const noexcept;  // callee at 0x251570
+
     TESRegionData* Find(RegionDataType a_type);  // separate copy at 0x251400, matched in TESRegionDataList_251400
 
     bool Function251000(TESRegionData* a_regionData);  // compared: 0x251000

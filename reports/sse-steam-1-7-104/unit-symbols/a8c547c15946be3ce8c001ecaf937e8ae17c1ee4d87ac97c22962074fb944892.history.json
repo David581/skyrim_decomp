@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a8c547c15946be3ce8c001ecaf937e8ae17c1ee4d87ac97c22962074fb944892.json",
+  "versions": [
+    {
+      "sha256": "a8c547c15946be3ce8c001ecaf937e8ae17c1ee4d87ac97c22962074fb944892",
+      "base": null,
+      "added": [
+        "__real@c0490fdb",
+        "__real@40c90fdb",
+        "__real@40490fdb",
+        "__real@42652ee0",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__real@40a00000",
+        "?CalculateIsFacingActor@Actor@@QEBA_NPEAVTESObjectREFR@@@Z",
+        "?GetHeadNode@ActorProcess@@QEBAPEAVNiAVObject@@XZ",
+        "?ToEulerAnglesXYZ@NiMatrix3@@QEBAXAEAM00@Z",
+        "?GetUnclampedZAngle@NiPoint3@@QEBAMXZ",
+        "?fAIMaxAngleRangeToStartSceneDialogue@@3USetting@@A",
+        "?g_movementQueryDeltasName@@3VBSFixedString@@B",
+        "?fAIMaxAngleRangeMovingToStartSceneDialogue@@3USetting@@A",
+        "?Function723560@ActorProcess@@QEBA_NXZ",
+        "?GetFixedStrings@@YAPEAUFixedStrings@@XZ"
+      ]
+    }
+  ]
+}

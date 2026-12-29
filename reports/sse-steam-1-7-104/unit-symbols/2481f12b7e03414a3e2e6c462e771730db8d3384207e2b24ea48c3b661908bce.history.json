@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2481f12b7e03414a3e2e6c462e771730db8d3384207e2b24ea48c3b661908bce.json",
+  "versions": [
+    {
+      "sha256": "2481f12b7e03414a3e2e6c462e771730db8d3384207e2b24ea48c3b661908bce",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functionff3d10@@YAXPEAUNode_ff3d10@@@Z",
+        "?g_key_ff3d10@@3_KA",
+        "?FindExtraData_eeae90@Node_ff3d10@@QEAAPEAUExtraMap_ff3d10@@PEB_K@Z",
+        "?Destroy_f00b30@Entry_ff3d10@@QEAAXPEA_K@Z",
+        "?ReleaseKey_eb1100@Entry_ff3d10@@QEAAXXZ",
+        "?Populate_ff3ea0@Node_ff3d10@@QEAAXPEAPEAUMap_ff3d10@@@Z",
+        "?g_memInit_ff3d10@@3IA",
+        "?g_memMgr_ff3d10@@3UMemoryManager_ff3d10@@A",
+        "?Init_cde810@MemoryManager_ff3d10@@QEAAXPEAI@Z",
+        "?Alloc_cde250@MemoryManager_ff3d10@@QEAAPEAX_KI_N@Z",
+        "??0ExtraDataBase_ff3d10@@QEAA@PEB_K@Z",
+        "??_7ExtraMap_ff3d10@@6B@",
+        "?g_sentinel_ff3d10@@3IA",
+        "?AddExtraData_eeac90@Node_ff3d10@@QEAAXPEB_KPEAUExtraDataBase_ff3d10@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1ExtraDataBase_ff3d10@@UEAA@XZ",
+        "??1Map_ff3d10@@QEAA@XZ"
+      ]
+    }
+  ]
+}

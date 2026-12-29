@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/879e1520a5bbdce5e7e4f13b38061c705162acf8b53b6539759cdfe3602dbe08.json",
+  "versions": [
+    {
+      "sha256": "879e1520a5bbdce5e7e4f13b38061c705162acf8b53b6539759cdfe3602dbe08",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0GraphStatebd74b0@@QEAA@IIIIIIIIIIII@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??0?$RoomyScrapArraybd74b0@UNamedWordbd74b0@@@@QEAA@I@Z",
+        "??0?$RoomyScrapArraybd74b0@UNamedBytebd74b0@@@@QEAA@I@Z",
+        "??1?$RoomyScrapArraybd74b0@UItem000bd74b0@@@@QEAA@XZ",
+        "??1?$RoomyScrapArraybd74b0@UNamedWordbd74b0@@@@QEAA@XZ",
+        "??1?$RoomyScrapArraybd74b0@UNamedBytebd74b0@@@@QEAA@XZ",
+        "??1?$RoomyScrapArraybd74b0@UItem080bd74b0@@@@QEAA@XZ",
+        "??1?$RoomyScrapArraybd74b0@UItem0E0bd74b0@@@@QEAA@XZ",
+        "??1?$RoomyScrapArraybd74b0@UItem120bd74b0@@@@QEAA@XZ",
+        "??1?$RoomyScrapArraybd74b0@UItem140bd74b0@@@@QEAA@XZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

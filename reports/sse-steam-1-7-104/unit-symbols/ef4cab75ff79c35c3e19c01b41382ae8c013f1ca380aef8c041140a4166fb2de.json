@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0BSOcclusionPlane@@QEAA@AEBUNiPoint3@@AEBUNiPoint2@@AEBUNiMatrix3@@@Z": {
+      "rva": 16680512,
+      "size": 288
+    },
+    "??0NiObject@@QEAA@XZ": {
+      "rva": 15584192,
+      "size": null
+    },
+    "??_7BSOcclusionShape@@6B@": {
+      "rva": 27703976,
+      "size": null
+    },
+    "??_7BSOcclusionPlane@@6B@": {
+      "rva": 27712936,
+      "size": null
+    },
+    "??0NiPlane@@QEAA@XZ": {
+      "rva": 15692848,
+      "size": null
+    },
+    "??1BSOcclusionShape@@UEAA@XZ": {
+      "rva": 16679392,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSOcclusionPlane@@QEAA@AEBUNiPoint3@@AEBUNiPoint2@@AEBUNiMatrix3@@@Z",
+        "rva": "0xfe8640",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiObject@@QEAA@XZ",
+        "rva": "0xedcbc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSOcclusionShape@@6B@",
+        "rva": "0x1a6baa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSOcclusionPlane@@6B@",
+        "rva": "0x1a6dda8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiPlane@@QEAA@XZ",
+        "rva": "0xef7430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSOcclusionShape@@UEAA@XZ",
+        "rva": "0xfe81e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

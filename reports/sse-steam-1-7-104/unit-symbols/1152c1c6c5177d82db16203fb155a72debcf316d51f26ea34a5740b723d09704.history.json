@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1152c1c6c5177d82db16203fb155a72debcf316d51f26ea34a5740b723d09704.json",
+  "versions": [
+    {
+      "sha256": "1152c1c6c5177d82db16203fb155a72debcf316d51f26ea34a5740b723d09704",
+      "base": null,
+      "added": [
+        "?Load@MovementPlannerAgentKeepOffset_7a8c90@@QEAAXPEAVLoadStream_7a8c90@@@Z",
+        "?LookupFormByID@@YAPEAVTESForm@@I@Z",
+        "?Function687400@BSPointerHandleManagerInterface@@SAPEAIPEAUBSHandleSource@@PEAI@Z"
+      ]
+    }
+  ]
+}

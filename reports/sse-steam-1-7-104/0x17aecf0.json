@@ -26,11 +26,12 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "1019363b15f574d3642d0860512ec61b6c8d71ff5c3b4521a53f756632c3a7ec",
+        "object_sha256": "14860e4c7be854420a7848661afcc2140ca505316704b22c77aa2ff230c2ff94",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTEventSink.h",
           "reconstruction/bscore/BSTSmartPointer.h",
+          "reconstruction/bscore/Unlockce43d0.h",
           "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
           "reconstruction/unmapped/support/FreeFunction_a228a0.h"
         ]
@@ -38,7 +39,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "3b33d3369a02ecd38f970711e4e8c1afdd90ac23",
+    "base_sha": "928e6f525ccf96122a148fdf25bb8c79c5da3979",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -49,7 +50,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "7009f4061fbd6f2b55e0dabeacaf934c9149eb37",
+    "head_sha": "86f2517a6ee7db718088c1db1a502cbc80946bbd",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -62,10 +63,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52208204197,
+    "run_id": 52406794154,
     "rva": "0x17aecf0",
     "schema": 2,
-    "source_sha256": "d58d17e76c916f8ef24b2fa2389fec0cff5395584224737122aadb1369287014",
+    "source_sha256": "348fab76165e76945fb24d789972d24ede2f2278540dd7ee4ec3cd33d9a29eb2",
     "status": "pass",
     "symbols": [
       "??__Fmover@?1??GetTeleportHelper@@YAPEAVLatentPlayerMover@SkyrimScript@@XZ@YAXXZ"
@@ -99,9 +100,9 @@
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
-          "code_section_sha256": "e09bf8513464ed2521e185d6d0b394bf229e52747425353ba3f14bb78fa64a63",
+          "code_section_sha256": "c33dbe3274609e14b34425232b2e00c217d458d1058d77c3c56d10db96c3dfc7",
           "code_sections": 1,
-          "object_sha256": "1019363b15f574d3642d0860512ec61b6c8d71ff5c3b4521a53f756632c3a7ec"
+          "object_sha256": "14860e4c7be854420a7848661afcc2140ca505316704b22c77aa2ff230c2ff94"
         },
         "comparator": {
           "source_sha256": "cf7e68c444f92558792952b6032ed3f9aeb48a6264d881ef2946a025bd1ca643",
@@ -142,13 +143,13 @@
           "internal_identity": {
             "entry_offset": 0,
             "identity_schema": 1,
-            "map_key": "local-7qwlplcm-yaok6cds-zb7h5bdt-gnso7k6b-ykxxtagw-ndbctshk-2rja",
-            "object_sha256": "1019363b15f574d3642d0860512ec61b6c8d71ff5c3b4521a53f756632c3a7ec",
+            "map_key": "local-cyjk3x4k-7g3dmzfl-ww243rmj-wmg3eijc-4h3xdgeq-tjwjzghe-bdva",
+            "object_sha256": "14860e4c7be854420a7848661afcc2140ca505316704b22c77aa2ff230c2ff94",
             "section_name": ".text$yd",
             "section_number": 13,
             "source_digest_method": "tu-sha256-v1",
             "source_path": "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
-            "source_revision": "d58d17e76c916f8ef24b2fa2389fec0cff5395584224737122aadb1369287014",
+            "source_revision": "348fab76165e76945fb24d789972d24ede2f2278540dd7ee4ec3cd33d9a29eb2",
             "storage_class": 3,
             "symbol_type": 32
           },
@@ -177,9 +178,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
-          "source_revision": "d58d17e76c916f8ef24b2fa2389fec0cff5395584224737122aadb1369287014"
+          "source_revision": "348fab76165e76945fb24d789972d24ede2f2278540dd7ee4ec3cd33d9a29eb2"
         },
-        "symbol_map_sha256": "da0354908e67fbebde5ea2f1a64ac1929ec3cebbe709cb05fb0d5734969e104a",
+        "symbol_map_sha256": "cda61292f5c967d38bd6d0bbc207b9ed30c8595982622ab52102518c8e6a7d0b",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -190,19 +191,20 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
-    "digest": "d58d17e76c916f8ef24b2fa2389fec0cff5395584224737122aadb1369287014",
+    "digest": "348fab76165e76945fb24d789972d24ede2f2278540dd7ee4ec3cd33d9a29eb2",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTEventSink.h",
       "reconstruction/bscore/BSTSmartPointer.h",
+      "reconstruction/bscore/Unlockce43d0.h",
       "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
       "reconstruction/unmapped/support/FreeFunction_a228a0.h"
     ]
   },
   "submitter": "tooandrew",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/da0354908e67fbebde5ea2f1a64ac1929ec3cebbe709cb05fb0d5734969e104a.json",
-    "sha256": "da0354908e67fbebde5ea2f1a64ac1929ec3cebbe709cb05fb0d5734969e104a"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/cda61292f5c967d38bd6d0bbc207b9ed30c8595982622ab52102518c8e6a7d0b.json",
+    "sha256": "cda61292f5c967d38bd6d0bbc207b9ed30c8595982622ab52102518c8e6a7d0b"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

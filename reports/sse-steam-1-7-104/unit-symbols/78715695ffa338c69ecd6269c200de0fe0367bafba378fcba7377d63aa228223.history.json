@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/78715695ffa338c69ecd6269c200de0fe0367bafba378fcba7377d63aa228223.json",
+  "versions": [
+    {
+      "sha256": "78715695ffa338c69ecd6269c200de0fe0367bafba378fcba7377d63aa228223",
+      "base": null,
+      "added": [
+        "?AttackPlayerOnSight@Actor@@QEAA_NXZ",
+        "?GetCrimeFaction@Actor@@QEBAPEAVTESFaction@@XZ",
+        "?Function3b4a90@TESFaction@@QEBA_NXZ",
+        "?GetPlayerCrimeList@ExtraDataList@@QEBAPEAU?$SimpleListNode@PEAVCrime@@@@XZ",
+        "?g_nullHandle@@3IB",
+        "?CreateActorHandle@@YA?AVActorHandle@@PEAVActor@@@Z",
+        "?DoesActorKnowAboutCrime@Crime@@QEBA_NVActorHandle@@@Z",
+        "?CalculateValueOfStolenItem@Crime@@QEBAHXZ",
+        "?iCrimeValueAttackValue@@3USetting@@A",
+        "?g_player@@3PEAVPlayerCharacter@@EA",
+        "?iAttackOnSightViolent@@3USetting@@A",
+        "?iAttackOnSightNonViolent@@3USetting@@A"
+      ]
+    }
+  ]
+}

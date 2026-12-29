@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x338c60 ConditionFunctions::IsKiller
+// CI hash: 0x338c60 ?IsKiller@ConditionFunctions@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z
 // Adapted bodies: none
 #include "ConditionFunctions_338c60.h"
 

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/36c9ae0270860ef949eee3e6e9bc139c291642de8688179d832e3f2683aa9fcc.json",
+  "versions": [
+    {
+      "sha256": "36c9ae0270860ef949eee3e6e9bc139c291642de8688179d832e3f2683aa9fcc",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GetMineReactsToTarget@Projectile@@QEAA_NPEAVActor@@0PEAVTESFaction@@@Z",
+        "?iProjectileMineShooterCanTrigger@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetFactionRank@Actor@@QEAAHPEAVTESFaction@@_N@Z",
+        "?GetFactionFightReaction@Actor@@QEBA?AW4FIGHT_REACTION@@PEAV1@@Z",
+        "?GetCommandingActor@Actor@@QEBA?AV?$BSPointerHandle@VActor@@@@XZ",
+        "?kNullHandle@@3V?$BSPointerHandle@VActor@@@@B",
+        "?CreateRefHandle@@YAXAEAV?$BSPointerHandle@VActor@@@@PEAVActor@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

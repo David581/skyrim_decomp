@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcb1280",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed four-wide 48-bit quaternion packing kernel under the Havok no-exception recipe",
+        "Reached 94.05 percent aligned shape and 79.11 percent exact bytes across 991 bytes"
+      ],
+      "still_differs": "Vector lane permutation and bit-packing tail diverge in register coloring and sign-normalization scheduling",
+      "suspected_cause": "Largest-component selection mask and 15-bit integer quantization helper layout differ slightly from target",
+      "best_similarity": 79.11,
+      "similarity_basis": "exact byte match (94.05 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/cb1280.cpp"
+      }
+    }
+  ]
+}

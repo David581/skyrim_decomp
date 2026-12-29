@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fd27f0a36f2b1d7b61950f9232b07c2c58a31a9d16c60d77aa735175fda63887.json",
+  "versions": [
+    {
+      "sha256": "fd27f0a36f2b1d7b61950f9232b07c2c58a31a9d16c60d77aa735175fda63887",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "?ComputeFromData@NiBound@@QEAAXHPEBVNiPoint3@@@Z",
+        "?g_pointOrigin331c458@@3VNiPoint3@@B"
+      ]
+    }
+  ]
+}

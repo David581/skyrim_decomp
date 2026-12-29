@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2dd52034ed934098f5531fc84df836d3c4c01770bfc28fb0b217671b6f9519fe.json",
+  "versions": [
+    {
+      "sha256": "2dd52034ed934098f5531fc84df836d3c4c01770bfc28fb0b217671b6f9519fe",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0?$NativeFunction1_9fdac0@VBGSRefAlias@@XPEAVTESForm@@@BSScript@@QEAA@PEBD0P6AXPEAVIVirtualMachine@1@IPEAVBGSRefAlias@@PEAVTESForm@@@ZAEBV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0NativeFunctionBase_9fdac0@BSScript@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction1_9fdac0@VBGSRefAlias@@XPEAVTESForm@@@BSScript@@6B@",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NativeFunctionBase_9fdac0@BSScript@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VObjectTypeInfo@BSScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "6d24bea3abc383221fde52536dee7c505d24df9f721c1b711b13fe86cd63ee18",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/gamebryo/nimain/BSOcclusionBox_fe6d90.cpp",
+          "reconstruction/gamebryo/nimain/BSOcclusionBox_fe6d90.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "f0cf72259c268c25b453f8e32b1155a93486cb24",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "bbf5182f4448bc7d3c5624ec887e9db8ea70a1e3",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "861100770ac657811c9c4c98be6433871524c09d2c494f2937a97a4bbdc212fc",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "b6eb808903fcfaa75258c413fcf89c646d721584cc4ec567915aad7c839b27fb",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52414554401,
+    "rva": "0xfe6d90",
+    "schema": 2,
+    "source_sha256": "4d4d2f3676e2da88d601b54b67e325c0a174ad657f4e7377bb132640ab32a971",
+    "status": "pass",
+    "symbols": [
+      "?IsPotentiallyVisible@BSOcclusionBox@@QEAA_NAEBVNiCamera@@AEBUNiFrustumPlanes@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "861100770ac657811c9c4c98be6433871524c09d2c494f2937a97a4bbdc212fc",
+      "normalized_sha256": "b6eb808903fcfaa75258c413fcf89c646d721584cc4ec567915aad7c839b27fb",
+      "rva": 16674192,
+      "size": 2531
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/nimain/BSOcclusionBox_fe6d90.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude (claude-opus-5-6)",
+  "function_id": "sse-steam-1-7-104-0xfe6d90",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "f36630f1e7eb51215d6af8bd6010f7716a843aa06785816df7abad0a086731db",
+          "code_sections": 1,
+          "object_sha256": "6d24bea3abc383221fde52536dee7c505d24df9f721c1b711b13fe86cd63ee18"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 28,
+          "code_bytes_exact": 2503,
+          "code_bytes_total": 2531,
+          "eh": {
+            "bytes": 196,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 18,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 7
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 124,
+          "unwind_chained_entries": 6,
+          "unwind_entries": 7
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 16674192,
+          "size": 2531,
+          "symbol": "?IsPotentiallyVisible@BSOcclusionBox@@QEAA_NAEBVNiCamera@@AEBUNiFrustumPlanes@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/nimain/BSOcclusionBox_fe6d90.cpp",
+          "source_revision": "4d4d2f3676e2da88d601b54b67e325c0a174ad657f4e7377bb132640ab32a971"
+        },
+        "symbol_map_sha256": "15a1fb14fcc911049509346f86c06dc0d2dd9d3af9867079e23fefae30623c84",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xfe6d90"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/nimain/BSOcclusionBox_fe6d90.cpp",
+    "digest": "4d4d2f3676e2da88d601b54b67e325c0a174ad657f4e7377bb132640ab32a971",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/gamebryo/nimain/BSOcclusionBox_fe6d90.cpp",
+      "reconstruction/gamebryo/nimain/BSOcclusionBox_fe6d90.h"
+    ]
+  },
+  "submitter": "tooandrew",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/15a1fb14fcc911049509346f86c06dc0d2dd9d3af9867079e23fefae30623c84.json",
+    "sha256": "15a1fb14fcc911049509346f86c06dc0d2dd9d3af9867079e23fefae30623c84"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

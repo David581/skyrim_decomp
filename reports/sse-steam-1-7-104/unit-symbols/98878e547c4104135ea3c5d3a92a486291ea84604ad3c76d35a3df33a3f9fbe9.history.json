@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/98878e547c4104135ea3c5d3a92a486291ea84604ad3c76d35a3df33a3f9fbe9.json",
+  "versions": [
+    {
+      "sha256": "98878e547c4104135ea3c5d3a92a486291ea84604ad3c76d35a3df33a3f9fbe9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function7bcbc0@@YA_NPEAULinkedChain_7bcbc0@@AEAV?$BSPointerHandle@VTESObjectREFR_7bcbc0@@@@_N@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR_7bcbc0@@@@SA_NAEAV?$BSPointerHandle@VTESObjectREFR_7bcbc0@@@@AEAV?$NiPointer@VTESObjectREFR_7bcbc0@@@@@Z",
+        "?Function2e4920@TESObjectREFR_7bcbc0@@QEAAX_N@Z",
+        "?CreateRefHandle@TESObjectREFR_7bcbc0@@QEAA?AV?$BSPointerHandle@VTESObjectREFR_7bcbc0@@@@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?GetLinkedRef@TESObjectREFR_7bcbc0@@QEAAPEAV1@PEBX@Z",
+        "?Function18fc50@@YAIAEAV?$BSTArray@V?$BSPointerHandle@VTESObjectREFR_7bcbc0@@@@VBSTArrayHeapAllocator@@@@AEBV?$BSPointerHandle@VTESObjectREFR_7bcbc0@@@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR_7bcbc0@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR_7bcbc0@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

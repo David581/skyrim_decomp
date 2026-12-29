@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3d08850a": {
+      "rva": 26122540,
+      "size": null
+    },
+    "__real@c1f00625": {
+      "rva": 26122552,
+      "size": null
+    },
+    "__real@41f00625": {
+      "rva": 26122548,
+      "size": null
+    },
+    "?GetAnimationEndpoint@AnimationSystemUtils@@YA_NPEBVTESObjectREFR@@AEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@AEAVNiPoint3@@2AEAM2222@Z": {
+      "rva": 5541568,
+      "size": 692
+    },
+    "?GetAnimationEndTime@AnimationSystemUtils@@YAMAEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@@Z": {
+      "rva": 5538448,
+      "size": null
+    },
+    "?SampleAnimation547cf0@AnimationSystemUtils@@YA_NAEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@MAEAVNiPoint3@@AEAUNiQuaternion@@@Z": {
+      "rva": 5537008,
+      "size": null
+    },
+    "?GetScale@TESObjectREFR@@QEBAMXZ": {
+      "rva": 3043120,
+      "size": null
+    },
+    "?ToRotation@NiQuaternion@@QEBAXAEAVNiMatrix3@@@Z": {
+      "rva": 3128816,
+      "size": null
+    },
+    "?ToEulerAngles@NiMatrix3@@QEBA_NAEAM00@Z": {
+      "rva": 15595520,
+      "size": null
+    },
+    "??DNiMatrix3@@QEBA?AV0@AEBV0@@Z": {
+      "rva": 15592432,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3d08850a",
+        "rva": "0x18e992c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@c1f00625",
+        "rva": "0x18e9938",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@41f00625",
+        "rva": "0x18e9934",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAnimationEndpoint@AnimationSystemUtils@@YA_NPEBVTESObjectREFR@@AEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@AEAVNiPoint3@@2AEAM2222@Z",
+        "rva": "0x548ec0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAnimationEndTime@AnimationSystemUtils@@YAMAEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@@Z",
+        "rva": "0x548290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SampleAnimation547cf0@AnimationSystemUtils@@YA_NAEBV?$BSScrapArray@UUtilsClipData@AnimationSystemUtils@@@@MAEAVNiPoint3@@AEAUNiQuaternion@@@Z",
+        "rva": "0x547cf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetScale@TESObjectREFR@@QEBAMXZ",
+        "rva": "0x2e6f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToRotation@NiQuaternion@@QEBAXAEAVNiMatrix3@@@Z",
+        "rva": "0x2fbdf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToEulerAngles@NiMatrix3@@QEBA_NAEAM00@Z",
+        "rva": "0xedf800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??DNiMatrix3@@QEBA?AV0@AEBV0@@Z",
+        "rva": "0xedebf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

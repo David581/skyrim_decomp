@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/019bdd2c7811ea4bfb6e6b8dbf062d4d351383d041fde25e6320ac51c50724c9.json",
+  "versions": [
+    {
+      "sha256": "019bdd2c7811ea4bfb6e6b8dbf062d4d351383d041fde25e6320ac51c50724c9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@CombatBehaviorSpawnParallel_870a80@@QEAAXPEAULoadBuffer_870740@@@Z",
+        "?LoadDataEndian@LoadBuffer_870740@@QEAAXPEAXII@Z",
+        "?LoadCount@LoadBuffer_870740@@QEAAIXZ",
+        "?Allocate@Owner_870740@@QEAA_NII@Z",
+        "?Grow@Owner_870740@@QEAA_NIIIII@Z",
+        "?Init@Item_870740@@QEAAXPEAUSubObjA_870740@@@Z",
+        "?LoadItem_870740@@YAXPEAULoadBuffer_870740@@PEAUItem_870740@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0Item_870740@@QEAA@PEAUSubObjB_870740@@PEAU0@@Z",
+        "?g_tlsContext_870740@@3PEAUItem_870740@@EA"
+      ]
+    }
+  ]
+}

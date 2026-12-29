@@ -3,6 +3,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0xf67d10 NiBlendTransformInterpolator::Update1
+// CI hash: 0xf67d10 ?Update1@NiBlendTransformInterpolator@@QEAA_NMPEAXAEAUNiBlendTransform@@@Z
 // Adapted bodies: none.
 #include "NiBlendTransformInterpolator_f67d10.h"
 

@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3c888889": {
+      "rva": 26040016,
+      "size": null
+    },
+    "__real@41c00000": {
+      "rva": 25543060,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?QualifyAsCurrentPackage@TESPackage@@QEAA_NPEAVActor@@@Z": {
+      "rva": 4839424,
+      "size": 747
+    },
+    "?GetLocType@PackageLocation@@QEBAHXZ": {
+      "rva": 4863104,
+      "size": null
+    },
+    "?GetLinkedRef@TESObjectREFR@@QEAAPEAV1@PEAVBGSKeyword@@@Z": {
+      "rva": 3154000,
+      "size": null
+    },
+    "?Function165460@ExtraDataList@@QEAA_NPEAX@Z": {
+      "rva": 1463392,
+      "size": null
+    },
+    "?GetStartHour@PackageSchedule@@QEBAMXZ": {
+      "rva": 4871888,
+      "size": null
+    },
+    "?IsItDayOfTheWeek@TESPackage@@QEBA_N_N@Z": {
+      "rva": 4838240,
+      "size": null
+    },
+    "?g_calendar21a05d0@@3PEAVCalendar@@EA": {
+      "rva": 35259856,
+      "size": null
+    },
+    "?GetDay@Calendar@@QEBACXZ": {
+      "rva": 6578112,
+      "size": null
+    },
+    "?GetMonth@Calendar@@QEBAHXZ": {
+      "rva": 6578080,
+      "size": null
+    },
+    "?GetHour@Calendar@@QEBAMXZ": {
+      "rva": 6578144,
+      "size": null
+    },
+    "??0ConditionCheckParams@@QEAA@PEAVTESObjectREFR@@0PEAVTESForm@@@Z": {
+      "rva": 4875872,
+      "size": null
+    },
+    "?GetTargReference@PackageTarget@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ": {
+      "rva": 4875792,
+      "size": null
+    },
+    "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z": {
+      "rva": 1568000,
+      "size": null
+    },
+    "?IsTrue@TESCondition@@QEBA_NAEAUConditionCheckParams@@@Z": {
+      "rva": 4877936,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ": {
+      "rva": 1555616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3c888889",
+        "rva": "0x18d56d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@41c00000",
+        "rva": "0x185c194",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QualifyAsCurrentPackage@TESPackage@@QEAA_NPEAVActor@@@Z",
+        "rva": "0x49d800",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLocType@PackageLocation@@QEBAHXZ",
+        "rva": "0x4a3480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLinkedRef@TESObjectREFR@@QEAAPEAV1@PEAVBGSKeyword@@@Z",
+        "rva": "0x302050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function165460@ExtraDataList@@QEAA_NPEAX@Z",
+        "rva": "0x165460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetStartHour@PackageSchedule@@QEBAMXZ",
+        "rva": "0x4a56d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsItDayOfTheWeek@TESPackage@@QEBA_N_N@Z",
+        "rva": "0x49d360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_calendar21a05d0@@3PEAVCalendar@@EA",
+        "rva": "0x21a05d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDay@Calendar@@QEBACXZ",
+        "rva": "0x645fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMonth@Calendar@@QEBAHXZ",
+        "rva": "0x645fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHour@Calendar@@QEBAMXZ",
+        "rva": "0x645fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ConditionCheckParams@@QEAA@PEAVTESObjectREFR@@0PEAVTESForm@@@Z",
+        "rva": "0x4a6660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTargReference@PackageTarget@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "rva": "0x4a6610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "rva": "0x17ed00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsTrue@TESCondition@@QEBA_NAEAUConditionCheckParams@@@Z",
+        "rva": "0x4a6e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "rva": "0x17bca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

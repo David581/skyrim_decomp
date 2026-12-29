@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9078c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "memcmp",
+        "about ten hand-written shapes of the four-character compare; best: a counted loop that returns false at the first difference"
+      ],
+      "still_differs": "only the addressing inside the compare loop, with the offsets that follow; ours is two bytes longer",
+      "suspected_cause": "the compare helper of the original is not identified",
+      "best_similarity": 81.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

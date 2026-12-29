@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "21bcd12c12f4c18e6bc9cd1ae24f2cb5d8cbde696c9520313fe818f75adc4653",
+        "object_sha256": "064f5f1bf0758baa255d5542c82a8d59fda4e4ad84d26d81e5e39fd519ce9f29",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bssystem/MemoryHooks.h",
@@ -36,6 +36,7 @@
           "reconstruction/unmapped/support/FreeFunction_14261c0.h",
           "reconstruction/unmapped/support/GrowthAllocator.h",
           "reconstruction/unmapped/support/InstanceCounted.h",
+          "reconstruction/unmapped/support/MovableCallback.h",
           "reconstruction/unmapped/support/MovedCallback14252e0.h",
           "reconstruction/unmapped/support/Mutex12ed460.h",
           "reconstruction/unmapped/support/PeerLink1284e80.h",
@@ -50,7 +51,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "8b57e7f21e8f2ffd2c9e46269d7190b086e53426",
+    "base_sha": "961be582acddd90db84bf24129e5f8dd73c90ec4",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -61,7 +62,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "66ea9fd2a86b79a39c539eefb8820b2c5e82393a",
+    "head_sha": "762c90d6784de0dabb2eb5b0478d7f5ba2651d04",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -74,10 +75,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52109195306,
+    "run_id": 52450480221,
     "rva": "0x1421d00",
     "schema": 2,
-    "source_sha256": "2925624be99b503869496d0ecb5b93ecdd9e7847fa8976642a219e083a89fe60",
+    "source_sha256": "b0839438286cfb7ab19cbcbb644839f69a0ca09f4ca0752fd958dd6bd7113d9d",
     "status": "pass",
     "symbols": [
       "??0StreamJob1421d00@@QEAA@AEBV?$shared_ptr@VPeer1421d00@@@std@@AEBQEAXAEBV?$Callback@Uvoid_t@bnet_std@@VHttpResponseInfo@bnet@@@bnet@@@Z"
@@ -113,7 +114,7 @@
         "candidate": {
           "code_section_sha256": "bee031141b1bc1db83953f66e15cfff1183195e703e3d2245c581808793022e1",
           "code_sections": 7,
-          "object_sha256": "21bcd12c12f4c18e6bc9cd1ae24f2cb5d8cbde696c9520313fe818f75adc4653"
+          "object_sha256": "064f5f1bf0758baa255d5542c82a8d59fda4e4ad84d26d81e5e39fd519ce9f29"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -210,7 +211,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/StreamJob1421d00.cpp",
-          "source_revision": "2925624be99b503869496d0ecb5b93ecdd9e7847fa8976642a219e083a89fe60"
+          "source_revision": "b0839438286cfb7ab19cbcbb644839f69a0ca09f4ca0752fd958dd6bd7113d9d"
         },
         "symbol_map_sha256": "949018584d5df43db527b5e48c20f007a8b5e5fb6efa442a6864eaee11be9fcb",
         "target": {
@@ -223,7 +224,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/StreamJob1421d00.cpp",
-    "digest": "2925624be99b503869496d0ecb5b93ecdd9e7847fa8976642a219e083a89fe60",
+    "digest": "b0839438286cfb7ab19cbcbb644839f69a0ca09f4ca0752fd958dd6bd7113d9d",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bssystem/MemoryHooks.h",
@@ -233,6 +234,7 @@
       "reconstruction/unmapped/support/FreeFunction_14261c0.h",
       "reconstruction/unmapped/support/GrowthAllocator.h",
       "reconstruction/unmapped/support/InstanceCounted.h",
+      "reconstruction/unmapped/support/MovableCallback.h",
       "reconstruction/unmapped/support/MovedCallback14252e0.h",
       "reconstruction/unmapped/support/Mutex12ed460.h",
       "reconstruction/unmapped/support/PeerLink1284e80.h",

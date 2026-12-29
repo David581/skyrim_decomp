@@ -219,7 +219,7 @@ public:
         }
     }
 
-    void*     unk28[23];  // 28
+    void*     unk48[19];  // 48
     CrimeList crimes;     // E0
 };
 static_assert(offsetof(AlarmPackage, crimes) == 0xE0, "AlarmPackage::crimes offset");

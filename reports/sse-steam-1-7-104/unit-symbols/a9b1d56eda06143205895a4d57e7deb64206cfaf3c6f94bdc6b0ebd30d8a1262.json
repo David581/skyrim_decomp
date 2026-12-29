@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?UpdateSync@hkbPoseMatchingGenerator@@QEAAXAEBVhkbContext@@AEAUhkbNodeInfo@@@Z": {
+      "rva": 11553712,
+      "size": 357
+    },
+    "?updateSync@hkbBlenderGenerator@@QEAAXAEBVhkbContext@@AEAUhkbNodeInfo@@@Z": {
+      "rva": 11542096,
+      "size": null
+    },
+    "?GetNodeClone@hkbBehaviorGraph@@QEBAPEBVhkbNode@@PEBV2@@Z": {
+      "rva": 11331168,
+      "size": null
+    },
+    "?GetWithDefault@NodeIndexMap_b04bb0@@QEBA_KPEBVhkbNode@@_K@Z": {
+      "rva": 11168096,
+      "size": null
+    },
+    "?Functionacdfe0@hkbBehaviorGraph@@QEAAXPEAVhkbGenerator@@M@Z": {
+      "rva": 11329504,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?UpdateSync@hkbPoseMatchingGenerator@@QEAAXAEBVhkbContext@@AEAUhkbNodeInfo@@@Z",
+        "rva": "0xb04bb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?updateSync@hkbBlenderGenerator@@QEAAXAEBVhkbContext@@AEAUhkbNodeInfo@@@Z",
+        "rva": "0xb01e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNodeClone@hkbBehaviorGraph@@QEBAPEBVhkbNode@@PEBV2@@Z",
+        "rva": "0xace660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWithDefault@NodeIndexMap_b04bb0@@QEBA_KPEBVhkbNode@@_K@Z",
+        "rva": "0xaa6960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionacdfe0@hkbBehaviorGraph@@QEAAXPEAVhkbGenerator@@M@Z",
+        "rva": "0xacdfe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

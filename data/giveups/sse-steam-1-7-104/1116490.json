@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1116490",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed basis-axis advance and Gram-Schmidt orthonormalization under the Havok no-exception recipe",
+        "Matched exact 441-byte function size and 91.16 percent aligned shape"
+      ],
+      "still_differs": "Exact 441-byte size matches, but unwind metadata differs and five general registers are renamed in the cross-product and normalization sequence",
+      "suspected_cause": "Prologue register save order and vector temporary reuse across the two Gram-Schmidt normalization passes differ from target",
+      "best_similarity": 65.53,
+      "similarity_basis": "exact byte match (91.16 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1116490.cpp"
+      }
+    }
+  ]
+}

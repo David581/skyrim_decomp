@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ce62c148f89f964449b7ea4e5a92409a6af7b54db85c6220078ff482709dd483.json",
+  "versions": [
+    {
+      "sha256": "ce62c148f89f964449b7ea4e5a92409a6af7b54db85c6220078ff482709dd483",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??1Unit650300@@QEAA@XZ",
+        "?Deallocate@ArrayAllocator650300@@QEAAXXZ",
+        "??1ArrayHeader650300@@QEAA@XZ",
+        "??1ArrayAllocator650300@@QEAA@XZ"
+      ]
+    }
+  ]
+}

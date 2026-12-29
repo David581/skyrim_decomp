@@ -8,7 +8,7 @@
 // CombatAimController::magicCaster, CombatAimController::position, CombatAimController::unk24, CombatAimController::combatController, CombatAimController::target, CombatAimController::priority1, CombatAimController::priority2, CombatAimController::flags, CombatAimController::timer, MagicCaster: CRASHLOGGER_PDB(59818@2026.10.24); the layout of the merged unit skyrim/ai/combat/CombatAimController_80a970.h
 // DetectionState::level, DetectionState::hasLOS, DetectionState::unk15, DetectionState::unk16, DetectionState::unk18, DetectionState::unk1C, DetectionState::unk28, DetectionState::unk2C, DetectionState::unk38, DetectionState::unk3C: CRASHLOGGER_PDB(59818@2026.10.24)
 // AITimer, AITimer::aiTimer, AITimer::timer, DETECTION_PRIORITY, DETECTION_PRIORITY::kNormal, a_target, a_priority: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// CombatAimController::IsStale, CombatAimController::GetTargetHandle, Function6a2300, DetectionState::unk17, a_stamp, a_location, a_attacker, g_lastSeenMaxAge20a30b0: GUESS(low); 0x6a2300 is declared as this caller uses it, the merged unit unmapped/support/Obj6a2300.h has it with whole numbers
+// CombatAimController::IsStale, CombatAimController::Function80a4b0, CombatAimController::GetTargetHandle, Function6a2300, DetectionState::unk17, a_stamp, a_location, a_attacker, g_lastSeenMaxAge20a30b0: GUESS(low); 0x6a2300 is declared as this caller uses it, the merged unit unmapped/support/Obj6a2300.h has it with whole numbers
 // operator==, a_lhs: GUESS(low); compares two shared handles
 // Setting450e00, CombatObject, CombatController, CombatActorRef, CombatActorLock, NiRefObject, NiPoint3, AITimeStamp, Actor, ActorHandle: from CombatMagicCasterCloak_8362c0.h, labelled there
 #pragma once
@@ -87,6 +87,7 @@ public:
     }
 
     bool GetTargetLastVisibleLocation(NiPoint3& a_location) const;  // compared: 0x80a650
+    bool Function80a4b0() const;                                    // compared: 0x80a4b0
 
     MagicCaster*      magicCaster;       // 10
     NiPoint3          position;          // 18

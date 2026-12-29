@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b64b407a161119ea99020373d873e1e756d5faa18bbd87767f9519eb8fe03ccc.json",
+  "versions": [
+    {
+      "sha256": "b64b407a161119ea99020373d873e1e756d5faa18bbd87767f9519eb8fe03ccc",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?SetFormType@BGSSaveLoadFormInfo@@QEAAXI@Z",
+        "?g_saveFormTypes3230030@@3PAEA",
+        "?g_saveFormTypeCount3230020@@3IA",
+        "?formEnumString@@3PAUFORM_ENUM_STRING@@A",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_unsavedFormTypeFormat190ba50@@3QBDB",
+        "?LogLoadGameError@@YAXPEBDZZ"
+      ]
+    }
+  ]
+}

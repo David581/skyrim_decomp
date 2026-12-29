@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/309309da3d82e723b0651ceb3f250da924a0dff1927e7799961d54733a53438b.json",
+  "versions": [
+    {
+      "sha256": "309309da3d82e723b0651ceb3f250da924a0dff1927e7799961d54733a53438b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GTESModel_1ec350@@UEAAPEAXI@Z",
+        "??_7TESModel_1ec350@@6B@",
+        "??1TESModelTextureEntry@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??_V@YAXPEAX_K@Z",
+        "?g_tesModelMemMgrState@@3IA",
+        "?g_tesModelMemMgr@@3UTESModelMemManager@@A",
+        "?InitTESModelMemMgr@@YAXPEAUTESModelMemManager@@PEAI@Z",
+        "?FreeTESModelMem@@YAXPEAUTESModelMemManager@@PEAX_N@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??_7TESModelBaseComponent@@6B@",
+        "??3@YAXPEAX_K@Z",
+        "?g_tesModelTlsMemTag@@3IA"
+      ]
+    }
+  ]
+}

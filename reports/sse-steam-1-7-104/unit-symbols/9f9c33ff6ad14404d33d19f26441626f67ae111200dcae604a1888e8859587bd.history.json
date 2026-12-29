@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9f9c33ff6ad14404d33d19f26441626f67ae111200dcae604a1888e8859587bd.json",
+  "versions": [
+    {
+      "sha256": "9f9c33ff6ad14404d33d19f26441626f67ae111200dcae604a1888e8859587bd",
+      "base": null,
+      "added": [
+        "?removeIsland@hkpWorldOperationUtil@@SAXPEAVhkpWorld_b5b0b0@@PEAUhkpSimulationIsland_b5b0b0@@@Z",
+        "?removeIslandFromDirtyList_b61f30@hkpWorldOperationUtil@@SAXPEAVhkpWorld_b5b0b0@@PEAUhkpSimulationIsland_b5b0b0@@@Z"
+      ]
+    }
+  ]
+}

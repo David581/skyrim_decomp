@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b872c65a71da7a5c56e3b658720771a8131553f31950d4111f497f7bdc14d97b.json",
+  "versions": [
+    {
+      "sha256": "b872c65a71da7a5c56e3b658720771a8131553f31950d4111f497f7bdc14d97b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Resize@?$BSTArray@UBSString@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "?Resize@?$BSTArray@UBSString@@VBSScrapArrayAllocator@@@@QEAA_NI@Z",
+        "?Resize@?$BSTArray@VGFxValue@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "?Resize@?$BSTArray@UArrayItem_c42f90@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "?ConstructItems@?$BSTArray@UBSString@@VBSTArrayHeapAllocator@@@@AEAAXII@Z",
+        "?DestroyItems@?$BSTArray@UBSString@@VBSTArrayHeapAllocator@@@@AEAAXII@Z",
+        "?Allocate@BSScrapArrayAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSScrapArrayAllocator@@QEAA_NIIIII@Z",
+        "?ConstructItems@?$BSTArray@UBSString@@VBSScrapArrayAllocator@@@@AEAAXII@Z",
+        "?DestroyItems@?$BSTArray@UBSString@@VBSScrapArrayAllocator@@@@AEAAXII@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?ConstructItems@?$BSTArray@VGFxValue@@VBSTArrayHeapAllocator@@@@AEAAXII@Z",
+        "?DestroyItems@?$BSTArray@VGFxValue@@VBSTArrayHeapAllocator@@@@AEAAXII@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "?ConstructItems@?$BSTArray@UArrayItem_c42f90@@VBSTArrayHeapAllocator@@@@AEAAXII@Z",
+        "?DestroyItems@?$BSTArray@UArrayItem_c42f90@@VBSTArrayHeapAllocator@@@@AEAAXII@Z"
+      ]
+    }
+  ]
+}

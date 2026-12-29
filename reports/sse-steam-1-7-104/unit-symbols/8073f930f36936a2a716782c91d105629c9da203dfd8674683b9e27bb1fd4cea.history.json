@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8073f930f36936a2a716782c91d105629c9da203dfd8674683b9e27bb1fd4cea.json",
+  "versions": [
+    {
+      "sha256": "8073f930f36936a2a716782c91d105629c9da203dfd8674683b9e27bb1fd4cea",
+      "base": null,
+      "added": [
+        "?setLinearVelocityAsCriticalOperation@hkpRigidBody_b4cff0@@QEAAXAEBUhkVector4@@@Z",
+        "?setAngularVelocityAsCriticalOperation@hkpRigidBody_b4cff0@@QEAAXAEBUhkVector4@@@Z",
+        "?queueOperation@hkpWorld@@QEAAXAEBUBaseOperation@hkWorldOperation@@@Z",
+        "?activate@hkpRigidBody@@QEAAXXZ"
+      ]
+    }
+  ]
+}

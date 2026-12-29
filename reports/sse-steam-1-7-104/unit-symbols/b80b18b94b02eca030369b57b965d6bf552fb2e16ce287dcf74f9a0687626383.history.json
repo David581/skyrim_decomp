@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b80b18b94b02eca030369b57b965d6bf552fb2e16ce287dcf74f9a0687626383.json",
+  "versions": [
+    {
+      "sha256": "b80b18b94b02eca030369b57b965d6bf552fb2e16ce287dcf74f9a0687626383",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GPrecipitation@@UEAAPEAXI@Z",
+        "??_7Precipitation@@6B@",
+        "??1OcclusionMapData@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

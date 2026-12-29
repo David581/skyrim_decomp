@@ -24,6 +24,8 @@
 // BSTHashMap: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ObstacleDataPointer, ObstacleUndoDataPointer: GUESS(low); CommonLibSSE-NG holds both kinds in a NiPointer, which counts the same way
 // FindRandomPointWithinRadius, MoveAwayFromEdge: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// ComputeTriangleZForLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged BSPathingLocation.h
+// Function11e31d0, Function11e3850, a_triangle, a_inside, a_height: GUESS(low); the first as in the merged Pathing_4d7ac0.h
 // FindTriangleForLocationFilter: EXE_RTTI STANDIN
 // BSNavmesh::kNoTriangle, Function11e2ed0, a_center, a_radius, a_result, a_point, a_filter, a_distance: GUESS(low); the second as in the merged unit BSNavmesh_11e2ed0
 // BSNavmesh::AddObstacle, BSNavmesh::RemoveObstacle, BSNavmesh::AddClosedDoor, BSNavmesh::RemoveClosedDoor, NavMeshCuts_4d5d20, ObstacleOwner_4d5d20, a_obstacle, a_cuts, a_door, a_doorID, a_size: GUESS(low)
@@ -38,10 +40,10 @@
 #include <cstdint>
 #include <intrin.h>
 
-#include "../../bscore/BSTArray_ce0a20.h"
-#include "../../bscore/BSTScatterTable.h"
-#include "../../bsscript/Actor_6c5220.h"
-#include "PathingDoor_4e1950.h"
+#include "bscore/BSTArray_ce0a20.h"
+#include "bscore/BSTScatterTable.h"
+#include "bsscript/Actor_6c5220.h"
+#include "skyrim_shared/pathfinding/PathingDoor_4e1950.h"
 
 class NiRefObject
 {
@@ -285,6 +287,12 @@ public:
 
     std::uint16_t Function11e2ed0(const NiPoint3& a_point, const FindTriangleForLocationFilter& a_filter);  // callee at 0x11e2ed0
     NiPoint3      MoveAwayFromEdge(const NiPoint3& a_point, float a_distance);                              // callee at 0x11e45d0
+    // Tells whether a search with the default filter finds a triangle for a point.
+    bool Function11e3850(const NiPoint3& a_point);  // callee at 0x11e3850
+    // guess: finds the triangle for a point with the default filter and tells whether the point lies inside it; false when there is none.
+    bool Function11e31d0(const NiPoint3& a_point, std::uint16_t& a_triangle, bool& a_inside);  // callee at 0x11e31d0
+    // Gives the height of a triangle at a point; false when it has none there.
+    bool ComputeTriangleZForLocation(std::uint16_t a_triangle, const NiPoint3& a_point, float& a_height) const;  // callee at 0x11e3a50
 
     // Put an obstacle or a closed door into the mesh or take it out again; each says whether that was done.
     // guess: putting an obstacle in records the edges it changes in the two lists of a_cuts.

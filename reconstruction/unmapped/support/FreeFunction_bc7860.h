@@ -11,6 +11,8 @@ extern "C" __declspec(dllimport) void __stdcall Sleep(unsigned long a_millisecon
 
 struct Entrybc7860
 {
+    ~Entrybc7860();  // callee at 0xbc6930
+
     std::uint64_t unk00;  // 00
     std::uint64_t unk08;  // 08
     void*         unk10;  // 10, the part the release call receives

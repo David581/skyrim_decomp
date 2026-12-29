@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Box42a650, FirstPart42a650, SecondPart42a650, Box9b7330, FirstPart9b7330, SecondPart9b7330, Box9cafb0, FirstPart9cafb0, SecondPart9cafb0, Box1212ca0, FirstPart1212ca0, SecondPart1212ca0, Box14c7830, FirstPart14c7830, SecondPart14c7830: GUESS(low) STANDIN; what each box holds is not known
 // BoxPointer, box, refCount, first, second, data: GUESS(low)
-// unk04, unk08, unk10, unk18, unk20, unk28, unk30, unk38, unk40, unk48, unk50, unk58, unk60, unk68, unk70, unk78, unk80, unk88, unk90, unk98, unkA0, unkA8, unkB0, unkB8, unkC0, unkC8, unkD0, unkD8, unkE0, unkE8, unkF0, unkF8, unk100, unk108, unk110, unk118, unk120, unk128, unk130, unk138, unk140, unk148, unk150, unk158, unk160, unk168, unk170, unk178, unk180, unk188, unk190, unk198, unk1A0, unk1A8, unk1B0, unk1B8, unk1C0, unk1C8, unk1D0, unk1D8, unk1E0, unk1E8, unk1F0, unk1F8, unk200, unk208, unk210, unk218, unk220, unk228, unk230, unk238, unk240, unk248, unk250, unk258, unk260, unk268, unk270, unk278, unk280, unk288, unk290, unk298, unk2A0, unk2A8, unk2B0: GUESS(low)
+// unk04, unk08, unk10, unk18, unk20, unk28, unk30, unk38, unk40, unk48, unk50, unk58, unk60, unk68, unk70, unk78, unk80, unk88, unk90, unk98, unkA0, unkA8, unkB0, unkB8, unkC0, unkC8, unkD0, unkD8, unkE0, unkE8, unkF0, unkF8, unk100, unk108, unk110, unk118, unk120, unk128, unk130, unk138, unk140, unk148, unk150, unk158, unk160, unk168, unk170, unk178, unk180, unk188, unk190, unk198, unk1A0, unk1A8, unk1B0, unk1B8, unk1C0, unk1C8, unk1D0, unk1D8, unk1E0, unk1E8, unk1F0, unk1F8, unk200, unk208, unk210, unk218, unk220, unk228, unk230, unk238, unk240, unk248, unk250, unk258, unk260, unk268, unk270, unk278, unk280, unk288, unk290, unk298, unk2A0, unk2A8, isStopped: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -218,7 +218,6 @@ struct FirstPart1212ca0
     std::uint64_t unk298;  // 298
     std::uint64_t unk2A0;  // 2A0
     std::uint64_t unk2A8;  // 2A8
-    std::uint64_t unk2B0;  // 2B0
 };
 
 struct SecondPart1212ca0
@@ -240,6 +239,7 @@ struct Box1212ca0
     volatile long refCount;  // 00
     std::uint32_t unk04;     // 04
     FirstPart1212ca0 first;  // 08
+    std::uint32_t isStopped;  // 2B8, guess: set on every box before the owner at 0x1212860 lets go of it
     SecondPart1212ca0 second;  // 2C0
 };
 static_assert(sizeof(Box1212ca0) == 0x2F8, "the size the release gives");

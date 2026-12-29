@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/174fb767404e36bb51bf6688356ff50c90510d9c17cac51b03c3b6f8e52c9c60.json",
+  "versions": [
+    {
+      "sha256": "174fb767404e36bb51bf6688356ff50c90510d9c17cac51b03c3b6f8e52c9c60",
+      "base": null,
+      "added": [
+        "local-jw3esggb-gsbtinuc-oeppjikw-7fgn2cea-psy3hqwi-4blogpnr-l4uq",
+        "?CheckTarget@ValueModifierEffect_92f90@@SA_NAEAUCheckTargetArgs@ActiveEffectFactory@@@Z",
+        "?Create@ValueAndConditionsEffect@@SAPEAV1@PEAX00@Z",
+        "?g_ValueAndConditionsEffectRegistration@@3VAutoAERegistrar@ActiveEffectFactory@@A",
+        "??0AutoAERegistrar@ActiveEffectFactory@@QEAA@HPEAX00@Z"
+      ]
+    }
+  ]
+}

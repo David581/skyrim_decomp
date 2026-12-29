@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a020f9ac307fc8d6bec277a0ac33d6ec7717c19fa4f6195443c3722918daf570.json",
+  "versions": [
+    {
+      "sha256": "a020f9ac307fc8d6bec277a0ac33d6ec7717c19fa4f6195443c3722918daf570",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?DoClone@AsyncArchiveStream_ec9b20@BSResource@@UEBAXAEAVAsyncStreamPtr_ec9b20@2@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7StreamBase_ec9b20@BSResource@@6B@",
+        "??_7AsyncStream_ec9b20@BSResource@@6B@",
+        "??_7AsyncArchiveStream_ec9b20@BSResource@@6B@",
+        "??4AsyncStreamPtr_ec9b20@BSResource@@QEAAAEAV01@PEAVAsyncStream_ec9b20@1@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

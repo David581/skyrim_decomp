@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db9faa721a234396e19c97db381ac0557ac9e9535df699f4652696bac0faff89.json",
+  "versions": [
+    {
+      "sha256": "db9faa721a234396e19c97db381ac0557ac9e9535df699f4652696bac0faff89",
+      "base": null,
+      "added": [
+        "?TransformPoint_edbef0@@YAXAEBUNiPoint3@@AEBUNiTransform@@AEAU1@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b8ccda31e5b85244805b2c51ce543d04ba6e6ff0bb75e693630b66d13a4193a3.json",
+  "versions": [
+    {
+      "sha256": "b8ccda31e5b85244805b2c51ce543d04ba6e6ff0bb75e693630b66d13a4193a3",
+      "base": null,
+      "added": [
+        "?SaveGame@ActorKnowledge_7c40d0@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?SaveActorReference@BGSSaveGameBuffer@@QEAAXAEBV?$BSPointerHandle@VActor@@@@I@Z",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "?SaveGame@AITimeStamp@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?WriteToSaveGame@DetectionState@@QEAAXPEAVBGSSaveGameBuffer@@@Z"
+      ]
+    }
+  ]
+}

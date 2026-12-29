@@ -10,6 +10,10 @@
 // HandleManager18ff80, BSPointerHandle, BSPointerHandleSmartPointer, NiPointer, BGSSaveGameBuffer, ObjectRefHandle: from the included shared headers, labelled there
 // Adapted bodies: none known in this header. The origin check reports NiRefObject::IncRefCount as similar to momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:15 (CC0-1.0); that file was not opened while drafting and nothing was adapted from it.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:15
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141060000_9_f4.cpp:417 holds the same helper as CombatMagicCaster::CombatMagicCaster (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141b5cbe0.cpp:35 holds the same helper as NiRefObject::NiRefObject (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140070000_f_o2.cpp:116 holds the same helper as NiRefObject::IncRefCount (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140410000_5_o2.cpp:104 holds the same helper as NiRefObject::DecRefCount (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?GetObjectTypeFromForm@TESPackage@@SA?AW4PACKAGE_OBJECT_TYPE@@PEAVTESForm@@@Z": {
+      "rva": 4841520,
+      "size": 556
+    },
+    "?IsSpellOrScrollForm@@YA_NPEBVTESForm@@@Z": {
+      "rva": 1995184,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetObjectTypeFromForm@TESPackage@@SA?AW4PACKAGE_OBJECT_TYPE@@PEAVTESForm@@@Z",
+        "rva": "0x49e030",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsSpellOrScrollForm@@YA_NPEBVTESForm@@@Z",
+        "rva": "0x1e71b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

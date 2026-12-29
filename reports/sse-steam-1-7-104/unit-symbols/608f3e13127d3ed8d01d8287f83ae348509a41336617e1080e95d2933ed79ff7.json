@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3c6a161e": {
+      "rva": 25157212,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Cast@PhantomContacts@@QEAA_NPEAVbhkWorld@@AEBUNiPoint3@@1M@Z": {
+      "rva": 4192512,
+      "size": 519
+    },
+    "?g_collisionFilter21a3e00@@3PEAVbhkCollisionFilter@@EA": {
+      "rva": 35274240,
+      "size": null
+    },
+    "?Function107cb70@@YAXPEAVbhkCollisionFilter@@H_K@Z": {
+      "rva": 17288048,
+      "size": null
+    },
+    "?SetPosition@bhkSimpleShapePhantom@@QEAAXAEBUhkVector4@@@Z": {
+      "rva": 17331328,
+      "size": null
+    },
+    "?LockForRead@bhkWorld@@QEAAXXZ": {
+      "rva": 17104032,
+      "size": null
+    },
+    "?LinearCast@ahkpWorld@@QEBAXPEBUhkpCollidable@@AEBUhkpLinearCastInput@@AEAVhkpCdPointCollector@@PEAV4@@Z": {
+      "rva": 11902336,
+      "size": null
+    },
+    "?UnlockForRead@bhkWorld@@QEAAXXZ": {
+      "rva": 17104064,
+      "size": null
+    },
+    "?SortHits@hkpAllCdPointCollector@@QEAAXXZ": {
+      "rva": 11772176,
+      "size": null
+    },
+    "??1ReadLock@@QEAA@XZ": {
+      "rva": 1781856,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3c6a161e",
+        "rva": "0x17fde5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Cast@PhantomContacts@@QEAA_NPEAVbhkWorld@@AEBUNiPoint3@@1M@Z",
+        "rva": "0x3ff900",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_collisionFilter21a3e00@@3PEAVbhkCollisionFilter@@EA",
+        "rva": "0x21a3e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function107cb70@@YAXPEAVbhkCollisionFilter@@H_K@Z",
+        "rva": "0x107cb70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetPosition@bhkSimpleShapePhantom@@QEAAXAEBUhkVector4@@@Z",
+        "rva": "0x1087480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForRead@bhkWorld@@QEAAXXZ",
+        "rva": "0x104fca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LinearCast@ahkpWorld@@QEBAXPEBUhkpCollidable@@AEBUhkpLinearCastInput@@AEAVhkpCdPointCollector@@PEAV4@@Z",
+        "rva": "0xb59d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForRead@bhkWorld@@QEAAXXZ",
+        "rva": "0x104fcc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SortHits@hkpAllCdPointCollector@@QEAAXXZ",
+        "rva": "0xb3a110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ReadLock@@QEAA@XZ",
+        "rva": "0x1b3060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

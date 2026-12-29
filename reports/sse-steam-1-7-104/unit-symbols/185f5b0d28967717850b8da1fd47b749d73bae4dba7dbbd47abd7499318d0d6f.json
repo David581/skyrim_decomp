@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@bf800000": {
+      "rva": 25045024,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function437990@@YAXPEAUMorph_437990@@PEAUObject_437990@@M@Z": {
+      "rva": 4422032,
+      "size": 477
+    },
+    "?morphData_437990@@3UName_437990@@A": {
+      "rva": 52328104,
+      "size": null
+    },
+    "?ExtraData@Object_437990@@QEAAPEAUExtraData_437990@@AEBUName_437990@@@Z": {
+      "rva": 15642256,
+      "size": null
+    },
+    "??0Guard_437990@@QEAA@XZ": {
+      "rva": 13518848,
+      "size": null
+    },
+    "?Vertices_437990@ExtraData_437990@@QEAAPEBUPoint_437990@@AEAUGuard_437990@@@Z": {
+      "rva": 4426960,
+      "size": null
+    },
+    "?Data_437990@Shape_437990@@QEAAPEAUDynamicData_437990@@XZ": {
+      "rva": 15718064,
+      "size": null
+    },
+    "?Memory_437990_Instance@@YAPEAUMemory_437990@@XZ": {
+      "rva": 1096112,
+      "size": null
+    },
+    "?ThreadHeap_437990@Memory_437990@@QEAAPEAUScrapHeap_437990@@I@Z": {
+      "rva": 13490144,
+      "size": null
+    },
+    "?Allocate_437990@ScrapHeap_437990@@QEAAPEAX_K0@Z": {
+      "rva": 13497952,
+      "size": null
+    },
+    "?Copy_437990@DynamicData_437990@@QEAAXPEAUPoint_437990@@I@Z": {
+      "rva": 16878432,
+      "size": null
+    },
+    "?Write_437990@Shape_437990@@QEAAXPEBUPoint_437990@@I@Z": {
+      "rva": 15718336,
+      "size": null
+    },
+    "?Refresh_437990@Shape_437990@@QEAAXXZ": {
+      "rva": 15718160,
+      "size": null
+    },
+    "?Deallocate_437990@ScrapHeap_437990@@QEAAXPEAX@Z": {
+      "rva": 13499488,
+      "size": null
+    },
+    "??1Guard_437990@@QEAA@XZ": {
+      "rva": 13519040,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@bf800000",
+        "rva": "0x17e2820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function437990@@YAXPEAUMorph_437990@@PEAUObject_437990@@M@Z",
+        "rva": "0x437990",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?morphData_437990@@3UName_437990@@A",
+        "rva": "0x31e76a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ExtraData@Object_437990@@QEAAPEAUExtraData_437990@@AEBUName_437990@@@Z",
+        "rva": "0xeeae90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Guard_437990@@QEAA@XZ",
+        "rva": "0xce4800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Vertices_437990@ExtraData_437990@@QEAAPEBUPoint_437990@@AEAUGuard_437990@@@Z",
+        "rva": "0x438cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Data_437990@Shape_437990@@QEAAPEAUDynamicData_437990@@XZ",
+        "rva": "0xefd6b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Memory_437990_Instance@@YAPEAUMemory_437990@@XZ",
+        "rva": "0x10b9b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ThreadHeap_437990@Memory_437990@@QEAAPEAUScrapHeap_437990@@I@Z",
+        "rva": "0xcdd7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate_437990@ScrapHeap_437990@@QEAAPEAX_K0@Z",
+        "rva": "0xcdf660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Copy_437990@DynamicData_437990@@QEAAXPEAUPoint_437990@@I@Z",
+        "rva": "0x1018b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Write_437990@Shape_437990@@QEAAXPEBUPoint_437990@@I@Z",
+        "rva": "0xefd7c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Refresh_437990@Shape_437990@@QEAAXXZ",
+        "rva": "0xefd710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate_437990@ScrapHeap_437990@@QEAAXPEAX@Z",
+        "rva": "0xcdfc60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Guard_437990@@QEAA@XZ",
+        "rva": "0xce48c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

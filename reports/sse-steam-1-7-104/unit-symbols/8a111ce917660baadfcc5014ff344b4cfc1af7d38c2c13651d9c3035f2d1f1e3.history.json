@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8a111ce917660baadfcc5014ff344b4cfc1af7d38c2c13651d9c3035f2d1f1e3.json",
+  "versions": [
+    {
+      "sha256": "8a111ce917660baadfcc5014ff344b4cfc1af7d38c2c13651d9c3035f2d1f1e3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetNavMeshInfoMap@TES_1a9290@@QEAAPEAVNavMeshInfoMap@@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NavMeshInfoMap@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

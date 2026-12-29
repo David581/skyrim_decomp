@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/648833498cb5eb5a3cf7630a0b23400749e12ef61a83b1a31e64815e59134daf.json",
+  "versions": [
+    {
+      "sha256": "648833498cb5eb5a3cf7630a0b23400749e12ef61a83b1a31e64815e59134daf",
+      "base": null,
+      "added": [
+        "__imp__strnicmp",
+        "?Function2fe9f0@@YAPEAUFactory_2fe9f0@@PEBD@Z",
+        "?g_factoryHead_2fe9f0@@3PEAUFactory_2fe9f0@@EA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/63f6a86fa314a0489b17f84088997d052294f464e2d37f4ffb37e59cb3c307d7.json",
+  "versions": [
+    {
+      "sha256": "63f6a86fa314a0489b17f84088997d052294f464e2d37f4ffb37e59cb3c307d7",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__xmm@3f800000000000000000000000000000",
+        "__xmm@000000003f8000003f8000003f800000",
+        "?CreateScreenQuadShape@@YAPEAVBSTriShape@@MMMM@Z",
+        "?CreateTriShape@Utility@BSGraphics@@YAPEAVBSTriShape@@IPEBGIPEBUNiPoint3@@PEBUNiPoint2@@PEBUNiColorA@@11133PEBE33PEBM@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6f2258833ff4ef3422d940cd88e6f8aad97ae071e74a34eaf750c98f769226b2.json",
+  "versions": [
+    {
+      "sha256": "6f2258833ff4ef3422d940cd88e6f8aad97ae071e74a34eaf750c98f769226b2",
+      "base": null,
+      "added": [
+        "?Functionef8b10@Unlockef8b10@@SAPEAUQuaternionef8b10@@PEBU2@PEAU2@@Z",
+        "?g_allSigns1b5c730@@3T__m128@@B"
+      ]
+    }
+  ]
+}

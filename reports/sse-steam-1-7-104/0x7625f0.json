@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "homelab-wine": {
+      "mac-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "bd692143f879fab2988cd94be792732e81686ba29492b707c542cfeb20694d3c",
+        "object_sha256": "5eda96f7d1527be7dbf4ea495f134ce9fae8e75b4a88171bf1e7c6cf149ad597",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSFixedString.h",
@@ -41,18 +41,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e3afe6243f0059b77089d5c8c1c04cd5d4c62aec",
+    "base_sha": "3424c07c7a17557ea44f7286a4c7fe1c1d959060",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "homelab-wine",
+      "host_id": "mac-wine",
       "loader": "wine",
-      "machine": "homelab-podman",
-      "os": "linux"
+      "machine": "maintainer-mac",
+      "os": "macos"
     },
-    "head_sha": "7c3f98ba32c99e3449b7608f25f4b9300103c9a1",
+    "head_sha": "cd64738d723f7597430151a11fb0d4b857e5b47c",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -65,10 +65,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52097553712,
+    "run_id": 52370646879,
     "rva": "0x7625f0",
     "schema": 2,
-    "source_sha256": "373f14df4b5d25b82ecb61ac369802e6201eb601b4eb13547cd14f24f08b02e7",
+    "source_sha256": "429b187494c4da30dd5b572a0427e368359e18753ddbace3d9e0a839a8e8701b",
     "status": "pass",
     "symbols": [
       "?Function7625f0@@YAXI@Z"
@@ -97,14 +97,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "homelab-wine",
-      "compiled_on": "homelab-wine",
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
-          "code_section_sha256": "0039f45042abd0769c3e9632f5b8852dc04d14d9d915a24bf19bd0469fa9b314",
+          "code_section_sha256": "37571656a9f19cf7aca55aac1e6dd17c0d46380dce1c9bed66f1e3454c17874c",
           "code_sections": 3,
-          "object_sha256": "bd692143f879fab2988cd94be792732e81686ba29492b707c542cfeb20694d3c"
+          "object_sha256": "5eda96f7d1527be7dbf4ea495f134ce9fae8e75b4a88171bf1e7c6cf149ad597"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -196,9 +196,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/FreeFunction_7625f0.cpp",
-          "source_revision": "373f14df4b5d25b82ecb61ac369802e6201eb601b4eb13547cd14f24f08b02e7"
+          "source_revision": "429b187494c4da30dd5b572a0427e368359e18753ddbace3d9e0a839a8e8701b"
         },
-        "symbol_map_sha256": "2db21a270a71fd31a6322f6968d4f15ed3f68b8a542eadb1c347b150b8bd4a9c",
+        "symbol_map_sha256": "740b49165fbb6f95f07f277da2e446cbf49fdd33cef419477eb98354c530116f",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -209,7 +209,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/FreeFunction_7625f0.cpp",
-    "digest": "373f14df4b5d25b82ecb61ac369802e6201eb601b4eb13547cd14f24f08b02e7",
+    "digest": "429b187494c4da30dd5b572a0427e368359e18753ddbace3d9e0a839a8e8701b",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSFixedString.h",
@@ -223,8 +223,8 @@
   },
   "submitter": "awarebayes",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/2db21a270a71fd31a6322f6968d4f15ed3f68b8a542eadb1c347b150b8bd4a9c.json",
-    "sha256": "2db21a270a71fd31a6322f6968d4f15ed3f68b8a542eadb1c347b150b8bd4a9c"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/740b49165fbb6f95f07f277da2e446cbf49fdd33cef419477eb98354c530116f.json",
+    "sha256": "740b49165fbb6f95f07f277da2e446cbf49fdd33cef419477eb98354c530116f"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

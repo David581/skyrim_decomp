@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/69b85d0879adcad04085ff0e65d4e179774297bb0fa9b50383aebeac30015810.json",
+  "versions": [
+    {
+      "sha256": "69b85d0879adcad04085ff0e65d4e179774297bb0fa9b50383aebeac30015810",
+      "base": null,
+      "added": [
+        "?InitItemImpl@BGSMovableStatic@@UEAAXXZ",
+        "?InitItem@BGSDestructibleObjectForm@@QEAAXPEAVTESForm@@@Z",
+        "?InitItem@TESModelTextureSwap@@QEAAXPEAVTESForm@@@Z",
+        "?GetFormFile@@YAPEAVTESFile@@PEAVTESForm@@H@Z",
+        "?ResolveFormID@@YAXAEAIPEAVTESFile@@@Z",
+        "?LookupFormByID@@YAPEAVTESForm@@I@Z",
+        "?PostInitForm@TESObjectSTAT@@QEAAX_N@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a4fc228fa7161906d5d0114674f1e81c7d1f3a3af8578e158d48602369934151.json",
+  "versions": [
+    {
+      "sha256": "a4fc228fa7161906d5d0114674f1e81c7d1f3a3af8578e158d48602369934151",
+      "base": null,
+      "added": [
+        "?Slot07@MovementStateTweener@@UEAAXAEAUNiPoint3@@@Z",
+        "?g_interfaceId3351160@@3UInterfaceId@@B",
+        "?SetMatrixFromAngles120e350@@YAXMMMPEAVNiMatrix3@@@Z",
+        "??DNiMatrix3@@QEBA?AV0@AEBV0@@Z",
+        "?ToEulerAngles@NiMatrix3@@QEBAXAEAM00@Z"
+      ]
+    }
+  ]
+}

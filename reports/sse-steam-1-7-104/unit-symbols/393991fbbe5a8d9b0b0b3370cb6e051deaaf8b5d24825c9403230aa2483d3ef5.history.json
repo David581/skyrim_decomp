@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/393991fbbe5a8d9b0b0b3370cb6e051deaaf8b5d24825c9403230aa2483d3ef5.json",
+  "versions": [
+    {
+      "sha256": "393991fbbe5a8d9b0b0b3370cb6e051deaaf8b5d24825c9403230aa2483d3ef5",
+      "base": null,
+      "added": [
+        "??0BSParticleShaderCubeEmitter@@QEAA@W4EMITTER_TYPE@BSParticleShaderEmitter@@@Z",
+        "??_7NiRefObject@@6B@",
+        "?g_refObjectCount331c620@@3JA",
+        "??_7BSParticleShaderCubeEmitter@@6B@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0dbc98b2d10267d1648dfa9f592155c28cf3df5ae779a8660066e42e7eb96a7c.json",
+  "versions": [
+    {
+      "sha256": "0dbc98b2d10267d1648dfa9f592155c28cf3df5ae779a8660066e42e7eb96a7c",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?WriteByte@Obj4e41c0@@QEAA_NE@Z"
+      ]
+    }
+  ]
+}

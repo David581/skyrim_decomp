@@ -16,6 +16,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "plain, range, iterator and index loops over the groups",
+        "function pointer, functor, lambda and destructor helpers"
+      ],
+      "still_differs": "without a call that may throw and is removed later, the function has no exception frame",
+      "suspected_cause": "a call inside the loop that the compiler removed after it had made the frame",
+      "best_similarity": 1.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

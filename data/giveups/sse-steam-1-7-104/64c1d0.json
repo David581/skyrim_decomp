@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x64c1d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling LaunchProjectile with inline launch data",
+        "several places for the gravity local",
+        "a getter for it",
+        "const global"
+      ],
+      "still_differs": "only the place where the global gravity is loaded among the first stores of the launch data, and the float registers that follow",
+      "suspected_cause": "the source shape around the gravity read",
+      "best_similarity": 60.99,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

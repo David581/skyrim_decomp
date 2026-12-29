@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x306c10",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the New Vegas sibling InitItem",
+        "an inline empty warning for a missing spell",
+        "a resolver that returns whether it found the spell",
+        "a local for the spell, a found flag, nested tests, a helper that reads the health"
+      ],
+      "still_differs": "the size is equal; right after the spell is resolved the target tests it and leaves the health section, and tests the member again where both paths meet",
+      "suspected_cause": "a warning or check that the release build strips late",
+      "best_similarity": 77.42,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

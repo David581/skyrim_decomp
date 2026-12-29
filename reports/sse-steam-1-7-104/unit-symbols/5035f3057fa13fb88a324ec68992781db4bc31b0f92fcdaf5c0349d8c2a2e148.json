@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp__stricmp": {
+      "rva": 24941032,
+      "size": null
+    },
+    "?DoIsCopy@BSLightingShaderMaterialBase@@UEAA_NPEAVBSShaderMaterial@@@Z": {
+      "rva": 22165872,
+      "size": 175
+    },
+    "?DoIsCopy@BSShaderMaterial@@UEAA_NPEAV1@@Z": {
+      "rva": 22501168,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp__stricmp",
+        "rva": "0x17c91e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoIsCopy@BSLightingShaderMaterialBase@@UEAA_NPEAVBSShaderMaterial@@@Z",
+        "rva": "0x1523970",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoIsCopy@BSShaderMaterial@@UEAA_NPEAV1@@Z",
+        "rva": "0x1575730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

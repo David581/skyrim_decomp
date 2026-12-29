@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??8PathingCell@@QEBA_NAEBUBSPathingCellPtr@@@Z": {
+      "rva": 5113120,
+      "size": 162
+    },
+    "?g_pathingCellType31ed2f8@@3IA": {
+      "rva": 52351736,
+      "size": null
+    },
+    "?kPathingCellName18dd180@@3QBDB": {
+      "rva": 26071424,
+      "size": null
+    },
+    "?GenerateCRC_ce2240@@YAXPEAIPEBDI@Z": {
+      "rva": 13509184,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??8PathingCell@@QEBA_NAEBUBSPathingCellPtr@@@Z",
+        "rva": "0x4e0520",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pathingCellType31ed2f8@@3IA",
+        "rva": "0x31ed2f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPathingCellName18dd180@@3QBDB",
+        "rva": "0x18dd180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GenerateCRC_ce2240@@YAXPEAIPEBDI@Z",
+        "rva": "0xce2240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15a8050",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "A vector argument, packed arithmetic and a scalar threshold test."
+      ],
+      "still_differs": "The floating-point operations differ in scheduling and register choice.",
+      "suspected_cause": "The types of the intermediate values and the source formulation are uncertain.",
+      "best_similarity": 15.71,
+      "similarity_basis": "11 of 70 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

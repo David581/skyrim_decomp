@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fdaf79bf8b6f091b8c5870f5c3e57e29b7720359cee5ca7b0b54ca24021759c7.json",
+  "versions": [
+    {
+      "sha256": "fdaf79bf8b6f091b8c5870f5c3e57e29b7720359cee5ca7b0b54ca24021759c7",
+      "base": null,
+      "added": [
+        "?Destroy@BSSystemUtility_1599310@@QEAAXXZ",
+        "?GetSingleton@BSSysInfoSystemUtility@@SAPEAV1@XZ",
+        "?Reset@BSSysInfoSystemUtility@@QEAAXXZ",
+        "?GetSingleton@BSDiscBootSystemUtility@@SAPEAV1@XZ",
+        "?GetSingleton@BSWin32SaveDataSystemUtility@@SAPEAV1@XZ",
+        "?GetSingleton@BSSystemUtilitiesStrings@@SAPEAV1@XZ",
+        "?GetSingleton@BSWin32GameDataSystemUtility@@SAPEAV1@XZ",
+        "?Reset@BSWin32GameDataSystemUtility@@QEAAXXZ",
+        "?GetSingleton@BSCacheDriveSystemUtility@@SAPEAV1@XZ",
+        "?Reset@BSCacheDriveSystemUtility@@QEAAXXZ",
+        "memset"
+      ]
+    }
+  ]
+}

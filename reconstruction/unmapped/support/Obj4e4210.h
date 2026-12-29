@@ -1,34 +1,19 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// Obj4e4210, Obj4e4210::Function4e4210, g_unk4e4210_0, g_unk4e4210_1, a_arg1, Obj4e4210::unk00, Obj4e4210::unk08, Obj4e4210::unk10, PtrA4e4210, PtrA4e4210::unk00, PtrB4e4210, PtrB4e4210::unk00: GUESS(low) STANDIN; the owner class and the fields are not identified, only the moves the function makes
+// Obj4e4210, Obj4e4210::WriteByte, Obj4e4210::unk00, Obj4e4210::cursor, a_value: GUESS(low) STANDIN; nothing in the image refers to the function, so its class is not known; the matched function at 0x4e4130, close before it, belongs to MasterFilePathingStreamWriteToBuffer
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 
-struct PtrA4e4210;
-struct PtrB4e4210;
-
-struct PtrA4e4210
-{
-    std::uint32_t unk00;  // 00
-};
-
-struct PtrB4e4210
-{
-    std::uint8_t unk00;  // 00
-};
-
-extern PtrA4e4210* (*g_unk4e4210_0)();
-extern void (*g_unk4e4210_1)();
-
-// A partial view of the class that owns the function.
+// A stream that writes into a buffer in memory.
 class Obj4e4210
 {
 public:
-    bool Function4e4210(std::uint8_t a_arg1);
+    bool WriteByte(std::uint8_t a_value);  // compared: 0x4e4210
 
-    std::uint64_t unk00;  // 00
-    std::uint64_t unk08;  // 08
-    PtrB4e4210* unk10;  // 10
+    std::uint8_t  unk00[0x10];  // 00
+    std::uint8_t* cursor;       // 10, where the next byte goes
 };
+static_assert(offsetof(Obj4e4210, cursor) == 0x10, "Obj4e4210::cursor offset");

@@ -1,16 +1,17 @@
-// Source exposure: mixed
-// Code origin: Component transfer adapted from the cited Fallout 3 sibling. Stamped as a twin of matched 0xedbfb0 (gamebryo/nimain/Unlockedbfb0): source copied, names replaced by placeholders.
-// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipoint3.cpp:7
-// Unlockef2f10: GUESS(low) STANDIN; original owner is unknown
-// Functionef2f10: GUESS(low); provisional entry name
-// 0xef2f10 Unlockef2f10::Functionef2f10
-// CI hash: 0xef2f10 ?Functionef2f10@Unlockef2f10@@QEAAXPEAUContextef2f10@@@Z
+// Source exposure: mixed (sibling source; community declarations; the pinned image listing).
+// Code origin: adapted from the cited Fallout 3 sibling; the stream declarations come from the included headers.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/nipoint3.cpp:6
+// SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// 0xef2f10 Unlockef2f10::LoadBinary
+// CI hash: 0xef2f10 ?LoadBinary@Unlockef2f10@@QEAAXAEAVNiStream@@@Z
+// Adapted bodies: Unlockef2f10::LoadBinary, from NiColor::LoadBinary of the sibling source above
 #include "Unlockef2f10.h"
 
-// guess: same compiled code as matched 0xedbfb0 apart from relocated fields; its role here is not established.
-void Unlockef2f10::Functionef2f10(Contextef2f10* context)
+// Reads the three components one after the other.
+void Unlockef2f10::LoadBinary(NiStream& a_stream)
 {
-    context->stream->Read(&x);
-    context->stream->Read(&y);
-    context->stream->Read(&z);
+    NiStreamValue::Read(a_stream.iStr, r);
+    NiStreamValue::Read(a_stream.iStr, g);
+    NiStreamValue::Read(a_stream.iStr, b);
 }

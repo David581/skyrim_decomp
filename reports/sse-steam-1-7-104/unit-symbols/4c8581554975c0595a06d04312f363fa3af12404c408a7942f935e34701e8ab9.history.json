@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4c8581554975c0595a06d04312f363fa3af12404c408a7942f935e34701e8ab9.json",
+  "versions": [
+    {
+      "sha256": "4c8581554975c0595a06d04312f363fa3af12404c408a7942f935e34701e8ab9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0EventSources_ed0130@BSResource@@QEAA@XZ",
+        "?g_eventSources331b538@BSResource@@3PEAVEventSources_ed0130@1@EA",
+        "??_7EventSources_ed0130@BSResource@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1?$SingletonBaseed0130@VEventSources_ed0130@BSResource@@@BSResource@@QEAA@XZ",
+        "??1?$BSTEventSource@UFirstEvented0130@BSResource@@@@QEAA@XZ",
+        "??1?$BSTEventSource@USecondEvented0130@BSResource@@@@QEAA@XZ",
+        "??1?$BSTArray@PEAV?$BSTEventSink@UFirstEvented0130@BSResource@@@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArray@PEAV?$BSTEventSink@USecondEvented0130@BSResource@@@@@@QEAA@XZ",
+        "??1?$BSTArray@PEAV?$BSTEventSink@UThirdEvented0130@BSResource@@@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

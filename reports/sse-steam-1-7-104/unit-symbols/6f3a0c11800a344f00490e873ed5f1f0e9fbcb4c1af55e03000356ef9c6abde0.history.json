@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6f3a0c11800a344f00490e873ed5f1f0e9fbcb4c1af55e03000356ef9c6abde0.json",
+  "versions": [
+    {
+      "sha256": "6f3a0c11800a344f00490e873ed5f1f0e9fbcb4c1af55e03000356ef9c6abde0",
+      "base": null,
+      "added": [
+        "?PostCreate@TESProcessor@@UEAAXAEBUArgsType@DBTraits@BSModelDB@@PEBDAEAV?$NiPointer@VModelRoot_1d18c0@@@@AEAI@Z",
+        "?ProcessEditorMarkers@NiNode@@SA_NPEAV1@@Z",
+        "?g_forgetRoot2077660@@3_NA",
+        "?g_rtti331dd58@@3VNiRTTI@@B",
+        "?PostCreate@BSModelProcessor@BSModelDB@@UEAAXAEBUArgsType@DBTraits@2@PEBDAEAV?$NiPointer@VModelRoot_1d18c0@@@@AEAI@Z",
+        "?ProcessValueNodesIfMarked@ModelRoot_1d18c0@@QEAAXXZ",
+        "?Update@BSFadeNode@@QEAAXAEAUNiUpdateData@@@Z",
+        "?g_gridsToLoad2079eb0@@3IA",
+        "?Function224ae0@BSFadeNode@@QEAAXM_N@Z",
+        "?Function14e6a10@BSFadeNode@@QEAAXI@Z"
+      ]
+    }
+  ]
+}

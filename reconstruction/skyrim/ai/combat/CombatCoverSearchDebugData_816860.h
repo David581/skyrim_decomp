@@ -1,6 +1,7 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations through the included headers; sibling-build symbol names).
+// Source exposure: mixed (CrashLogger PDB names and layout seen, none taken as a name of this unit; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations through BSTDerivedCreator.h; community declarations; sibling-build symbol names through the included headers; CombatPathT_8e8f40.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// CombatPathingRequest: from skyrim/ai/combat/CombatPathT_8e8f40.h, labelled there
 // CombatCoverSearchDebugData, CombatPathingDebugData: EXE_RTTI; named by the type descriptors of the creators and of the classes' virtual tables
 // NiPointer, _ptr: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the empty start has a body
 // DebugElement10, DebugElement28, DebugElement40: GUESS(low); placeholder names for the element types, after the offsets of the arrays

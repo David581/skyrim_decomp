@@ -7,7 +7,7 @@
 // TESObjectCELL, TESWorldSpace, sourceFiles, formFlags, formID, inGameFormFlags, formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // objectReference, angle, location, data, parentCell, extraList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetGoldValue, Get3D, Get3D2, GetBiped, GetBiped2, GetFaceNode, GetFaceNodeSkinned, GetMustUpdate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// WorldLookup, worldLookup, unk020, unk068, storage, FunctionSlot declarations, partial TESForm and TESObjectREFR views: STANDIN GUESS(low)
+// WorldLookup, worldLookup, unk020, unk068, writerOwner, readerCount, AsActorReference, FunctionSlot declarations, partial TESForm and TESObjectREFR views: STANDIN GUESS(low)
 // Function1f37b0, Function15eb00, Function172b80, Function170b50, Function1a2200: GUESS(low)
 // Function166af0, Function16c9c0, Function16c9f0, Function16cb90, Function16a8a0, Function1675c0: GUESS(low)
 // Function2df5b0, Function2e3a80, Function2e3bf0, Function2e4950, Function2e4a20, Function2e4b10: GUESS(low)
@@ -15,15 +15,18 @@
 // Function2f6280, Function2ffa40, Function300250, Function3002f0, Function300310, Function300ed0: GUESS(low)
 // Function300ee0, Function301940, Function301bc0, Function302060: GUESS(low)
 
+// BSExtraData, PresenceBitfield, ExtraDataList::data, ExtraDataList::presence: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstdint>
 
 class BGSDecalGroup;
 class BipedAnim;
+class BSExtraData;
 class BSFaceGenNiNode;
 class InventoryChanges;
 class NiAVObject;
+struct PresenceBitfield;
 class TESBoundObject;
 class TESObjectCELL;
 class TESObjectREFR;
@@ -68,9 +71,14 @@ public:
     void Function16a8a0(bool value);
     TESObjectREFR* Function1675c0() const;
 
-private:
-    std::uint8_t storage[0x20];
+    virtual ~ExtraDataList();  // 00
+
+    BSExtraData* data;           // 08
+    PresenceBitfield* presence;  // 10
+    std::uint32_t writerOwner;   // 18; the lock of the list: its owner, then the readers
+    std::uint32_t readerCount;   // 1C
 };
+static_assert(sizeof(ExtraDataList) == 0x20, "ExtraDataList size");
 
 class TESForm
 {
@@ -230,6 +238,8 @@ public:
     bool Function2e4950() const;
     bool Function2e4a20() const;
     bool Function2e4b10() const;
+    // Returns this reference when it is an actor, otherwise null.
+    const TESObjectREFR* AsActorReference() const { return formType == FormType::ActorCharacter ? this : nullptr; }
     bool Function2e6600() const;
     void Function2e6a70();
     TESObjectREFR* Function2e7b40() const;

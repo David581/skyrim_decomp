@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/34509ec436295d8dfaf6ee0eb7a845d3d7cc0b266cf6ec36807334226bbf8f5f.json",
+  "versions": [
+    {
+      "sha256": "34509ec436295d8dfaf6ee0eb7a845d3d7cc0b266cf6ec36807334226bbf8f5f",
+      "base": null,
+      "added": [
+        "Function60ca70",
+        "??1Partce7b10@@QEAA@XZ",
+        "??1Parteb1100@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "FreeArray_60ca70"
+      ]
+    }
+  ]
+}

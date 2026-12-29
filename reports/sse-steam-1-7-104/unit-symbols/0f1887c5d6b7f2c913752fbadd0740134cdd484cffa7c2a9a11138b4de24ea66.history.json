@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0f1887c5d6b7f2c913752fbadd0740134cdd484cffa7c2a9a11138b4de24ea66.json",
+  "versions": [
+    {
+      "sha256": "0f1887c5d6b7f2c913752fbadd0740134cdd484cffa7c2a9a11138b4de24ea66",
+      "base": null,
+      "added": [
+        "?MovePlayer@LatentPlayerMover@SkyrimScript@@QEAAXAEBVBSFixedString@@W4MoveType@12@IPEAVCountedVirtualMachine_a228a0@@@Z",
+        "?Functionce43d0@Unlockce43d0@@SA_JXZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?AddEventSink@?$BSTEventSource@UBGSActorCellEvent@@@@QEAAXPEAV?$BSTEventSink@UBGSActorCellEvent@@@@@Z",
+        "?Function1e59a0@@YAPEAXPEBQEBD@Z",
+        "?g_invalidHandle219e55c@@3IB",
+        "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ",
+        "?RequestPositionPlayer@PlayerCharacter@@QEAAXAEBUPLAYER_TARGET_LOC@@@Z",
+        "?g_text199d7e8@@3QBDB",
+        "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ",
+        "?CenterOnCell_Impl@PlayerCharacter@@QEAAXPEBDPEAVTESObjectCELL@@@Z"
+      ]
+    }
+  ]
+}

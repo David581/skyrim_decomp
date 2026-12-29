@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8fa2d04d974d2821179d08ccf8e8429af3f1641305b0448f121c48d9f5e946fb.json",
+  "versions": [
+    {
+      "sha256": "8fa2d04d974d2821179d08ccf8e8429af3f1641305b0448f121c48d9f5e946fb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function676210@Actor@@QEAAXXZ",
+        "?Enable2f2840@@YAXPEAVTESObjectREFR@@@Z",
+        "?Function1e6b60@TESObjectREFR@@QEAAXG_N@Z",
+        "?Function2f3830@TESObjectREFR@@QEBA_NXZ",
+        "?GetLeveledNPC@ExtraDataList@@QEBAPEAVTESNPC@@XZ",
+        "?Set3D17fcd0@@YAXPEAVTESObjectREFR@@PEAVNiAVObject@@_N@Z",
+        "?Function3016e0@TESObjectREFR@@QEAAXII@Z",
+        "?g_garbageCollector219e5d0@@3PEAVGarbageCollector@@EA",
+        "?Function64df30@GarbageCollector@@QEAAXPEAVTESForm@@@Z",
+        "?HasLeveledBaseTemplate@TESActorBaseData@@QEBA_NXZ",
+        "?Function1dcba0@TESActorBaseData@@QEAAXPEAVActor@@PEAX@Z",
+        "?HasExtraAliasInstance@ExtraDataList@@QEBA_NXZ",
+        "?Function2e5ac0@TESObjectREFR@@QEBA_NXZ",
+        "?Function2f3980@TESObjectREFR@@QEAAXXZ",
+        "?GetAshPileRef@ExtraDataList@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_taskQueue3242650@@3PEAVTaskQueueInterface@@EA",
+        "?Function668170@TaskQueueInterface@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?g_saveLoadGame3223e18@@3PEAVBGSSaveLoadGame@@EA",
+        "?Function618240@BGSSaveLoadGame@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?RemoveSavedAnimation@ExtraDataList@@QEAAXXZ",
+        "?RemoveSavedHavokData@ExtraDataList@@QEAAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ActorProcess@@QEAA@XZ",
+        "?g_nullHandle219e55c@@3IB",
+        "?CreateRefHandle17e4b0@@YA?AV?$BSPointerHandle@VActor@@@@PEAVActor@@@Z",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?Function77a890@ProcessLists@@QEAAXAEBV?$BSPointerHandle@VActor@@@@W4PROCESS_TYPE@@@Z",
+        "?Function2e3c90@TESObjectREFR@@QEBA_NXZ",
+        "?Function6c57f0@Actor@@QEAAX_N@Z",
+        "?Function676610@Actor@@QEAAXXZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

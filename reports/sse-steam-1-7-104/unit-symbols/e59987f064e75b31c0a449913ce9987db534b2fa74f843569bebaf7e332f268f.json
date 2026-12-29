@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3d086595": {
+      "rva": 26469768,
+      "size": null
+    },
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25089728,
+      "size": null
+    },
+    "?ProcessImpacts@MissileProjectile@@QEAA_NXZ": {
+      "rva": 8334000,
+      "size": 315
+    },
+    "?Function7fbfa0@Projectile@@QEAAMXZ": {
+      "rva": 8372128,
+      "size": null
+    },
+    "?ProcessImpacts@Projectile@@QEAA_NXZ": {
+      "rva": 8366352,
+      "size": null
+    },
+    "?g_vats31a5720@@3PEAVVATS@@EA": {
+      "rva": 52057888,
+      "size": null
+    },
+    "?SetFirstProjectile@VATS@@QEAAXPEAVProjectile@@@Z": {
+      "rva": 8421568,
+      "size": null
+    },
+    "?SetLastProjectile@VATS@@QEAAXPEAVProjectile@@@Z": {
+      "rva": 8421696,
+      "size": null
+    },
+    "?ProcessStick@MissileProjectile@@QEAAXXZ": {
+      "rva": 8340384,
+      "size": null
+    },
+    "?ProcessImpale@MissileProjectile@@QEAAXXZ": {
+      "rva": 8335488,
+      "size": null
+    },
+    "?ProcessBounce@MissileProjectile@@QEAAXXZ": {
+      "rva": 8334336,
+      "size": null
+    },
+    "?Kill@Projectile@@QEAAXXZ": {
+      "rva": 8363376,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3d086595",
+        "rva": "0x193e588",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17ed6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessImpacts@MissileProjectile@@QEAA_NXZ",
+        "rva": "0x7f2ab0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function7fbfa0@Projectile@@QEAAMXZ",
+        "rva": "0x7fbfa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessImpacts@Projectile@@QEAA_NXZ",
+        "rva": "0x7fa910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_vats31a5720@@3PEAVVATS@@EA",
+        "rva": "0x31a5720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFirstProjectile@VATS@@QEAAXPEAVProjectile@@@Z",
+        "rva": "0x8080c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetLastProjectile@VATS@@QEAAXPEAVProjectile@@@Z",
+        "rva": "0x808140",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessStick@MissileProjectile@@QEAAXXZ",
+        "rva": "0x7f43a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessImpale@MissileProjectile@@QEAAXXZ",
+        "rva": "0x7f3080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessBounce@MissileProjectile@@QEAAXXZ",
+        "rva": "0x7f2c00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Kill@Projectile@@QEAAXXZ",
+        "rva": "0x7f9d70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

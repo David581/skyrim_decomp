@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/54420236a4b3e4c99e05ef266041ae9383f60cc4e4adfa0769a0afea818569df.json",
+  "versions": [
+    {
+      "sha256": "54420236a4b3e4c99e05ef266041ae9383f60cc4e4adfa0769a0afea818569df",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@BSLightingShaderMaterialFacegenTint@@UEAAPEAVBSShaderMaterial@@XZ",
+        "?ComputeCRC32@BSLightingShaderMaterialFacegenTint@@UEAAII@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSLightingShaderMaterialBase@@QEAA@XZ",
+        "??_7BSLightingShaderMaterialFacegenTint@@6B@",
+        "??3@YAXPEAX_K@Z",
+        "?ComputeCRC32@BSLightingShaderMaterialBase@@UEAAII@Z",
+        "CRC32Bytes_ce2510"
+      ]
+    }
+  ]
+}

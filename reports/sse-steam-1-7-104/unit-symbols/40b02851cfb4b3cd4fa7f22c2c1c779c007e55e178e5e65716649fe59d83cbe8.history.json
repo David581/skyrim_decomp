@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/40b02851cfb4b3cd4fa7f22c2c1c779c007e55e178e5e65716649fe59d83cbe8.json",
+  "versions": [
+    {
+      "sha256": "40b02851cfb4b3cd4fa7f22c2c1c779c007e55e178e5e65716649fe59d83cbe8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SetSwimming@Actor@@QEAA_N_N@Z",
+        "?DoGetMoveModeBits@ActorState@@QEBA_NI@Z",
+        "?DoSetMoveModeBits@ActorState@@QEAA_NI@Z",
+        "?DoClearMoveModeBits@ActorState@@QEAA_NI@Z",
+        "?g_playerActor@@3PEAVActor@@EA",
+        "?g_playerControls@@3PEAVPlayerControls@@EA",
+        "?DoAction@PlayerControls@@QEAA_NII@Z",
+        "?GetSingleton@BGSDefaultObjectManager@@SAPEAV1@XZ",
+        "??0ActionInput@@QEAA@IPEAVActor@@PEAVBGSAction@@PEAVTESObjectREFR@@@Z",
+        "??0ActionOutput@@QEAA@XZ",
+        "??_7TESActionData@@6B@",
+        "?Process@TESActionData@@UEAA_NXZ",
+        "??_7BGSActionData@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1ActionInput@@UEAA@XZ",
+        "??1TESActionData@@UEAA@XZ"
+      ]
+    }
+  ]
+}

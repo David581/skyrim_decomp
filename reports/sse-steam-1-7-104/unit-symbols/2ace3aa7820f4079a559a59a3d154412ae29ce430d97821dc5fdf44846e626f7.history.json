@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2ace3aa7820f4079a559a59a3d154412ae29ce430d97821dc5fdf44846e626f7.json",
+  "versions": [
+    {
+      "sha256": "2ace3aa7820f4079a559a59a3d154412ae29ce430d97821dc5fdf44846e626f7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SendLockChangedEvent@ScriptEventSourceHolder@@QEAAXAEBV?$NiPointer_2fbd10@VTESObjectREFR@@@@@Z",
+        "?SendEvent@?$BSTEventSource@UTESLockChangedEvent@@@@QEAAXPEBUTESLockChangedEvent@@@Z",
+        "??1TESLockChangedEvent@@QEAA@XZ"
+      ]
+    }
+  ]
+}

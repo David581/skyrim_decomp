@@ -8,7 +8,7 @@
 // m_wordVariableValues: CRASHLOGGER_PDB(59818@2026.10.24)
 // hkbVariableValue::i, hkbVariableValue::f, hkbBehaviorGraph: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BShkbUtils, BShkbUtils::GetCurrentVariableSetFromGraph: CRASHLOGGER_PDB(59818@2026.10.24)
-// variableIndices, BShkbHkxDB::ProjectDBData::FindVariableIndex, hkbVariableValue::hkbVariableValue, a_graph, a_value, variableSet, index, found, unk00, entry, a_out, a_key: GUESS(low)
+// variableIndices, BShkbHkxDB::ProjectDBData::FindVariableIndex, hkbVariableValue::hkbVariableValue, a_graph, a_value, variableSet, index, found, unk00, unkA0, eventNames, entry, a_out, a_key: GUESS(low)
 // hkArray: from bshavok/hkArray.h; hkReferencedObject: from bshavok/hkReferencedObject.h; BSTHashMap: from bscore/BSTHashMap_3dad50.h; BShkbAnimationGraph: from gamebryo/nianimation/BShkbAnimationGraph_bd2ff0.h; labelled there
 #pragma once
 
@@ -16,6 +16,7 @@
 #include <cstdint>
 
 #include "bscore/BSFixedString_95fb80.h"
+#include "bscore/BSTArray_3c39c0.h"
 #include "bscore/BSTHashMap_3dad50.h"
 #include "bshavok/hkArray.h"
 #include "bshavok/hkReferencedObject.h"
@@ -29,7 +30,7 @@ inline void HashKeyce25f0(std::uint32_t& a_out, const BSFixedString& a_key) { Ha
 namespace BShkbHkxDB
 {
     // What the game keeps about one behavior project.
-    // Partial view: the base class DBData and the members behind the variable table are left out.
+    // Partial view: the base class DBData and the members behind the event names are left out.
     class ProjectDBData
     {
     public:
@@ -45,7 +46,10 @@ namespace BShkbHkxDB
 
         std::uint64_t                           unk00[14];        // 00
         BSTHashMap<BSFixedString, std::int32_t> variableIndices;  // 70
+        std::uint64_t                           unkA0[6];         // A0
+        BSTArray<BSFixedString>                 eventNames;       // D0
     };
+    static_assert(offsetof(ProjectDBData, eventNames) == 0xD0, "ProjectDBData::eventNames offset");
     static_assert(offsetof(ProjectDBData, variableIndices) == 0x70, "ProjectDBData::variableIndices offset");
 }
 

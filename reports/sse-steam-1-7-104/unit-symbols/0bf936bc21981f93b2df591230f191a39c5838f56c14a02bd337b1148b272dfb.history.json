@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0bf936bc21981f93b2df591230f191a39c5838f56c14a02bd337b1148b272dfb.json",
+  "versions": [
+    {
+      "sha256": "0bf936bc21981f93b2df591230f191a39c5838f56c14a02bd337b1148b272dfb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SetAt@CallbackSet117ae60@@QEAAXPEAXAEBUNodeRef117ae60@@_K@Z",
+        "?SetCapacity@CallbackSet117ae60@@QEAAXPEAX_K@Z",
+        "??0KeyStr_117acc0@@QEAA@AEBU0@@Z",
+        "?AddRef_cf31e0@RefObj_117acc0@@QEAAXXZ",
+        "??0CallbackSlot117ae60@@QEAA@AEBU0@@Z",
+        "??4KeyStr_117acc0@@QEAAAEAU0@AEBU0@@Z",
+        "?Release_cf3250@RefObj_117acc0@@QEAAXXZ",
+        "??1KeyStr_117acc0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

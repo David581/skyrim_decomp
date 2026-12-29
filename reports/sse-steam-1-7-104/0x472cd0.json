@@ -1,0 +1,242 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "9583b0109f630c9d18a45a5b424edbba12fa2ffe22b264a2094148b478407b86",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim/ai/BGSProcedureAcquireExecState_45ec90.h",
+          "reconstruction/skyrim/ai/BGSProcedureDialogueActivateExecState_462fe0.h",
+          "reconstruction/skyrim/ai/BGSProcedureForceGreet_472cd0.cpp",
+          "reconstruction/skyrim/ai/BGSProcedureForceGreet_472cd0.h",
+          "reconstruction/skyrim/ai/PooledState.h",
+          "reconstruction/skyrim/ai/PooledStateRecycling.h",
+          "reconstruction/skyrim_shared/refs/BSHandleRefObject.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h",
+          "reconstruction/skyrim_shared/refs/HandleManager18ff80.h",
+          "reconstruction/skyrim_shared/saveload/BGSSaveGameBuffer_17ad80.h",
+          "reconstruction/skyrim_shared/saveload/HandleManager18ff80_442be0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "22ed52f15b86f49958b7824580f9218c8cb40067",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "ef825e7a467c1e4ef078f09092fc308e8a4d1ad5",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "827d46bd98ea7c2c14614d52ed3ccbdc0c024f262b7e08c716dc79f715057306",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "78b1f731c0a38532d69c6ba1d8caadb1780ae722d3e786dba5f9e48454b67895",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52414268425,
+    "rva": "0x472cd0",
+    "schema": 2,
+    "source_sha256": "ccf6d7546927e19a95951d28967a05181f576f0c705d9d6273fbd5d4b1e0e7fe",
+    "status": "pass",
+    "symbols": [
+      "?InitExecState@BGSProcedureForceGreet_472cd0@@UEBAXAEAVBGSProcessContext_472cd0@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "827d46bd98ea7c2c14614d52ed3ccbdc0c024f262b7e08c716dc79f715057306",
+      "normalized_sha256": "78b1f731c0a38532d69c6ba1d8caadb1780ae722d3e786dba5f9e48454b67895",
+      "rva": 4664528,
+      "size": 237
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/BGSProcedureForceGreet_472cd0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0x472cd0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "10bbccb966d0f81ad42500273e0f7f5c4bd7822247838d1b79853068c0161e1c",
+          "code_sections": 3,
+          "object_sha256": "9583b0109f630c9d18a45a5b424edbba12fa2ffe22b264a2094148b478407b86"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 213,
+          "code_bytes_total": 237,
+          "eh": {
+            "bytes": 124,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 13,
+            "ref_fields": 13,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 4,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 16,
+          "funclet_bytes_total": 24,
+          "funclet_end_evidence": {
+            "compared-code": 1,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23512448,
+              12
+            ],
+            [
+              23512460,
+              12
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 8
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4664528,
+          "size": 237,
+          "symbol": "?InitExecState@BGSProcedureForceGreet_472cd0@@UEBAXAEAVBGSProcessContext_472cd0@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/BGSProcedureForceGreet_472cd0.cpp",
+          "source_revision": "ccf6d7546927e19a95951d28967a05181f576f0c705d9d6273fbd5d4b1e0e7fe"
+        },
+        "symbol_map_sha256": "7e6815280f13c62e9ad2681b41ae1820c0349d6a1c894c72db33dbdb3df8b110",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x472cd0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/BGSProcedureForceGreet_472cd0.cpp",
+    "digest": "ccf6d7546927e19a95951d28967a05181f576f0c705d9d6273fbd5d4b1e0e7fe",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim/ai/BGSProcedureAcquireExecState_45ec90.h",
+      "reconstruction/skyrim/ai/BGSProcedureDialogueActivateExecState_462fe0.h",
+      "reconstruction/skyrim/ai/BGSProcedureForceGreet_472cd0.cpp",
+      "reconstruction/skyrim/ai/BGSProcedureForceGreet_472cd0.h",
+      "reconstruction/skyrim/ai/PooledState.h",
+      "reconstruction/skyrim/ai/PooledStateRecycling.h",
+      "reconstruction/skyrim_shared/refs/BSHandleRefObject.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h",
+      "reconstruction/skyrim_shared/refs/HandleManager18ff80.h",
+      "reconstruction/skyrim_shared/saveload/BGSSaveGameBuffer_17ad80.h",
+      "reconstruction/skyrim_shared/saveload/HandleManager18ff80_442be0.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/7e6815280f13c62e9ad2681b41ae1820c0349d6a1c894c72db33dbdb3df8b110.json",
+    "sha256": "7e6815280f13c62e9ad2681b41ae1820c0349d6a1c894c72db33dbdb3df8b110"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

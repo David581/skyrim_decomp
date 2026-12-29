@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9ad71808de099b43e353d49445fbd34438dbba533d3137d3298d06876134e79a.json",
+  "versions": [
+    {
+      "sha256": "9ad71808de099b43e353d49445fbd34438dbba533d3137d3298d06876134e79a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function149a8a0@@YAXIAEAVBSFixedString@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4HA",
+        "?$TSS1@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4HA",
+        "?$TSS2@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4HA",
+        "?$TSS3@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4HA",
+        "?$TSS4@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4HA",
+        "?otherName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4V2@B",
+        "?fatalName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4V2@B",
+        "?errorName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4V2@B",
+        "?warningName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4V2@B",
+        "?infoName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@4V2@B",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "_Init_thread_header",
+        "?g_text1b23e80@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__FotherName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "?g_text1ae539c@@3QBDB",
+        "??__FinfoName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@YAXXZ",
+        "?g_text1b23e64@@3QBDB",
+        "??__FerrorName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@YAXXZ",
+        "?g_text1b23e70@@3QBDB",
+        "??__FwarningName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@YAXXZ",
+        "?g_text1b23e78@@3QBDB",
+        "??__FfatalName@?1??Function149a8a0@@YAXIAEAVBSFixedString@@@Z@YAXXZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

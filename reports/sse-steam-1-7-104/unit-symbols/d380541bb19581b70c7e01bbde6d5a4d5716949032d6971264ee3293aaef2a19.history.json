@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d380541bb19581b70c7e01bbde6d5a4d5716949032d6971264ee3293aaef2a19.json",
+  "versions": [
+    {
+      "sha256": "d380541bb19581b70c7e01bbde6d5a4d5716949032d6971264ee3293aaef2a19",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__xmm@80000000800000008000000080000000",
+        "?Find@NiTriIntersect@@QEAA_NMAEAMAEAVNiPoint3@@_NPEAV2@3@Z",
+        "?FindN@NiTriIntersect@@QEAA_NXZ",
+        "?FindM@NiTriIntersect@@QEAA_NXZ",
+        "?g_epsilon20cf200@@3MB",
+        "?FindE0xF0@NiTriIntersect@@QEAA_NXZ",
+        "?FindE0xF1@NiTriIntersect@@QEAA_NXZ",
+        "?FindE0xF2@NiTriIntersect@@QEAA_NXZ",
+        "?FindE1xF0@NiTriIntersect@@QEAA_NXZ",
+        "?FindE1xF1@NiTriIntersect@@QEAA_NXZ",
+        "?FindE1xF2@NiTriIntersect@@QEAA_NXZ",
+        "?FindE2xF0@NiTriIntersect@@QEAA_NXZ",
+        "?FindE2xF1@NiTriIntersect@@QEAA_NXZ",
+        "?FindE2xF2@NiTriIntersect@@QEAA_NXZ",
+        "?g_pointOrigin331c458@@3VNiPoint3@@B",
+        "?FindMxF0@NiTriIntersect@@QEAA_NXZ",
+        "?FindMxF1@NiTriIntersect@@QEAA_NXZ",
+        "?FindMxF2@NiTriIntersect@@QEAA_NXZ",
+        "?FindNxE0@NiTriIntersect@@QEAA_NXZ",
+        "?FindNxE1@NiTriIntersect@@QEAA_NXZ",
+        "?FindNxE2@NiTriIntersect@@QEAA_NXZ",
+        "?LocateIntersection@NiTriIntersect@@QEAAXXZ",
+        "?Unitize@NiPoint3@@QEAAXXZ"
+      ]
+    }
+  ]
+}

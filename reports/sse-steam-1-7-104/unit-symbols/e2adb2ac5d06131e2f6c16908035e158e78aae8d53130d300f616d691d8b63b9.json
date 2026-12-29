@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?UpdateAabbsUInt32@hkp3AxisSweep@@UEAAXQEAPEAVhkpBroadPhaseHandle@@PEBUhkAabbUint32@@HAEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@2@Z": {
+      "rva": 12628272,
+      "size": 3530
+    },
+    "?BeginOverlapCheckMarker@hkp3AxisSweep@@SAXPEAVhkpBpMarker@1@AEBVhkpBpNode@1@I1AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z": {
+      "rva": 12651728,
+      "size": null
+    },
+    "?EndOverlapCheckMarker@hkp3AxisSweep@@SAXPEAVhkpBpMarker@1@AEBVhkpBpNode@1@I1AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z": {
+      "rva": 12651936,
+      "size": null
+    },
+    "?BeginOverlap@hkp3AxisSweep@@SAXAEBVhkpBpNode@1@0AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z": {
+      "rva": 12652176,
+      "size": null
+    },
+    "?EndOverlap@hkp3AxisSweep@@SAXAEBVhkpBpNode@1@0AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z": {
+      "rva": 12652304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?UpdateAabbsUInt32@hkp3AxisSweep@@UEAAXQEAPEAVhkpBroadPhaseHandle@@PEBUhkAabbUint32@@HAEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@2@Z",
+        "rva": "0xc0b130",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BeginOverlapCheckMarker@hkp3AxisSweep@@SAXPEAVhkpBpMarker@1@AEBVhkpBpNode@1@I1AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z",
+        "rva": "0xc10cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EndOverlapCheckMarker@hkp3AxisSweep@@SAXPEAVhkpBpMarker@1@AEBVhkpBpNode@1@I1AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z",
+        "rva": "0xc10da0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BeginOverlap@hkp3AxisSweep@@SAXAEBVhkpBpNode@1@0AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z",
+        "rva": "0xc10e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EndOverlap@hkp3AxisSweep@@SAXAEBVhkpBpNode@1@0AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z",
+        "rva": "0xc10f10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

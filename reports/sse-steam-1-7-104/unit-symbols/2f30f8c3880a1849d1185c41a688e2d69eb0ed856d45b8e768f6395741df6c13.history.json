@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2f30f8c3880a1849d1185c41a688e2d69eb0ed856d45b8e768f6395741df6c13.json",
+  "versions": [
+    {
+      "sha256": "2f30f8c3880a1849d1185c41a688e2d69eb0ed856d45b8e768f6395741df6c13",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CreateConvexShape_10aeef0@@YAPEAVbhkConvexVerticesShape_10af440@@AEBU?$hkArray@UhkVector4@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?defaultRadius@@3MA",
+        "?ExtractHull@@YAXAEBU?$hkArray@UhkVector4@@@@AEAU1@1@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0bhkConvexVerticesShape_10af440@@QEAA@PEAUbhkConvexVerticesShapeCinfo@@@Z",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1bhkConvexVerticesShapeCinfo@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

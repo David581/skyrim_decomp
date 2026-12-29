@@ -1,0 +1,198 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "c15f56b0493d7120f79a1cff458a77095dd29df8495b853ba83308fd3dd2e6b6",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bshavok/hkReferencedObject.h",
+          "reconstruction/bshavok/hkpSphereShape.h",
+          "reconstruction/unmapped/support/hkpConvexTransformShapeBase_b37830.cpp",
+          "reconstruction/unmapped/support/hkpConvexTransformShapeBase_b37830.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "f6dbc28cad23f56919b671fd28cf139ee891d462",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "e7f5e64a25551145fba35111690cb7e08cd692d7",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "31592fb095a075aa904e9799d4aa17d9589807f7e32dea75b80b175c05a82d74",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "ad9fbd882137c606b04012aebc71b3ef6800008f8b31b1d6041efc447254631b",
+    "os": "windows",
+    "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52416125900,
+    "rva": "0xb37830",
+    "schema": 2,
+    "source_sha256": "f24781da1e622a377106983742b8a641090f0907d0478efae82e9f19aa84d2b7",
+    "status": "pass",
+    "symbols": [
+      "??0hkpConvexTransformShapeBase_b37830@@QEAA@IMPEBVhkpConvexShape@@W4ReferencePolicy_b37830@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "31592fb095a075aa904e9799d4aa17d9589807f7e32dea75b80b175c05a82d74",
+      "normalized_sha256": "ad9fbd882137c606b04012aebc71b3ef6800008f8b31b1d6041efc447254631b",
+      "rva": 11761712,
+      "size": 81
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/hkpConvexTransformShapeBase_b37830.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0xb37830",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-noeh-root-includes.json",
+    "sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "704386bc00f809040541d21f5f251656817bf531bd9892277f9cc5ecef5a7f3b",
+          "code_sections": 1,
+          "object_sha256": "c15f56b0493d7120f79a1cff458a77095dd29df8495b853ba83308fd3dd2e6b6"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 12,
+          "code_bytes_exact": 69,
+          "code_bytes_total": 81,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 3
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 11761712,
+          "size": 81,
+          "symbol": "??0hkpConvexTransformShapeBase_b37830@@QEAA@IMPEBVhkpConvexShape@@W4ReferencePolicy_b37830@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/hkpConvexTransformShapeBase_b37830.cpp",
+          "source_revision": "f24781da1e622a377106983742b8a641090f0907d0478efae82e9f19aa84d2b7"
+        },
+        "symbol_map_sha256": "8e866a75e5f1144144a303bc5ea2fab1eefa123491281c245eaf2a9fb6a3d3c0",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xb37830"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/hkpConvexTransformShapeBase_b37830.cpp",
+    "digest": "f24781da1e622a377106983742b8a641090f0907d0478efae82e9f19aa84d2b7",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bshavok/hkReferencedObject.h",
+      "reconstruction/bshavok/hkpSphereShape.h",
+      "reconstruction/unmapped/support/hkpConvexTransformShapeBase_b37830.cpp",
+      "reconstruction/unmapped/support/hkpConvexTransformShapeBase_b37830.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/8e866a75e5f1144144a303bc5ea2fab1eefa123491281c245eaf2a9fb6a3d3c0.json",
+    "sha256": "8e866a75e5f1144144a303bc5ea2fab1eefa123491281c245eaf2a9fb6a3d3c0"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

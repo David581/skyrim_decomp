@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/acbd31fe0b782ba1948a3326bca0b8b006a24a9d26543659e63c660d00ae7a6e.json",
+  "versions": [
+    {
+      "sha256": "acbd31fe0b782ba1948a3326bca0b8b006a24a9d26543659e63c660d00ae7a6e",
+      "base": null,
+      "added": [
+        "local-yldzmc4u-fozkadsg-2icj2lol-afsb5tmv-enlbrgkc-sluchjtv-zajq",
+        "_Init_thread_epoch",
+        "?GetMovementTweenerArbiterName_1230c40@@YAAEBVBSFixedString@@XZ",
+        "??_7?$AutoRegisterFactory_1c710@U?$BSTDerivedCreator@VMovementTweenerArbiter@@VMovementArbiter@@@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@6B@",
+        "local-5s7nmk2u-tb3boxeg-hra3ejjt-nptrpqrb-pmeqym6d-nvzhccky-xmka",
+        "?$TSS0@?1??GetSingleton@?$FactoryManager_1c710@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@SAPEAV2@XZ@4HA",
+        "?singleton@?1??GetSingleton@?$FactoryManager_1c710@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@SAPEAV2@XZ@4V2@A",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor_11d54e0@@@ScatterTable_11d54e0@@QEAA_NAEBUFixedString_11d54e0@@AEBQEAXAEAUNoOpPreviousValueFunctor_11d54e0@@@Z",
+        "??_7?$AutoRegisterMovementArbiterCreator_f1870@VMovementTweenerArbiter@@@@6B@",
+        "?Function1220970@MovementArbiter@@SAXEPEAX@Z",
+        "local-brobvmzk-axc77nb2-r6ij4bwd-px4yhart-mzkhwnat-tud6qut3-sk4a",
+        "atexit",
+        "_Init_thread_header",
+        "memset",
+        "?Sentinel_20b80b0@@3PAPEAXA",
+        "??__Fsingleton@?1??GetSingleton@?$FactoryManager_1c710@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@SAPEAV1@XZ@YAXXZ",
+        "_Init_thread_footer",
+        "??1?$AutoRegisterCreator_1c710@VMovementTweenerArbiter@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@UEAA@XZ",
+        "??1?$BSTDerivedCreator@VMovementTweenerArbiter@@VMovementArbiter@@@@UEAA@XZ",
+        "__CxxFrameHandler3"
+      ]
+    }
+  ]
+}

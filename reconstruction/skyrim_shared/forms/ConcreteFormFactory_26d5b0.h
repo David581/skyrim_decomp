@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; ConcreteFormFactory.h and TESForm_264530.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; the TESFlora constructor body follows the merged unit for 0x26d7c0; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_264530.h and ConcreteFormFactory.h, labelled there
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// BaseFormComponent, Flora, FormType, TESBoundObject, TESForm, TESObjectACTI: from skyrim_shared/forms/TESForm_264530.h, labelled there
 // TESFlora: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESFlora::TESFlora: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger calls it TESFlora::ctor
 // TESProduceForm: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the empty TESMagicTargetForm base of the community header is left out
@@ -9,6 +10,7 @@
 // harvestSound, produceItem, produceChance: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSSoundDescriptorForm: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named as pointer types
 // unk1C: GUESS(low); the community header treats them as padding
+// CopyComponent, a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include "ConcreteFormFactory.h"

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??_GNonActorMagicTarget@@UEAAPEAXI@Z": {
+      "rva": 1564592,
+      "size": 75
+    },
+    "??1?$BSSimpleList@PEAVActiveEffect@@@@QEAA@XZ": {
+      "rva": 1554272,
+      "size": null
+    },
+    "??1MagicTarget@@UEAA@XZ": {
+      "rva": 6098272,
+      "size": null
+    },
+    "??_7BSExtraData@@6B@": {
+      "rva": 25059104,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??_GNonActorMagicTarget@@UEAAPEAXI@Z",
+        "rva": "0x17dfb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSSimpleList@PEAVActiveEffect@@@@QEAA@XZ",
+        "rva": "0x17b760",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MagicTarget@@UEAA@XZ",
+        "rva": "0x5d0d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSExtraData@@6B@",
+        "rva": "0x17e5f20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

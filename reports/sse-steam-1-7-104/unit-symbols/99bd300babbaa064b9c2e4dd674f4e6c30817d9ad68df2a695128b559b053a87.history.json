@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/99bd300babbaa064b9c2e4dd674f4e6c30817d9ad68df2a695128b559b053a87.json",
+  "versions": [
+    {
+      "sha256": "99bd300babbaa064b9c2e4dd674f4e6c30817d9ad68df2a695128b559b053a87",
+      "base": null,
+      "added": [
+        "?ProcessEvent@DialogueMenu@@QEAA?AW4BSEventNotifyControl@@PEBUMenuOpenCloseEvent@@PEAX@Z",
+        "?g_ui219e5c0@@3PEAVUI@@EA",
+        "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA",
+        "?Create@MessageDataFactory@@YAPEAVDialogueVisibilityData@@AEBVBSFixedString@@@Z",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "?g_flag32563f9@@3_NA",
+        "?Function116b6e0@UI@@QEAAXAEBVBSFixedString@@_N@Z",
+        "?g_owner31df408@@3PEAVOwner31df408@@EA",
+        "?Get@Owner31df408@@QEBA_NAEAPEAVObject5f0a50@@@Z",
+        "?Function98e5a0@@YAXXZ"
+      ]
+    }
+  ]
+}

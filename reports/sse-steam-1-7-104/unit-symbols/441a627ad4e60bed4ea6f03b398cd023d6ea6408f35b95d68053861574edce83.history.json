@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/441a627ad4e60bed4ea6f03b398cd023d6ea6408f35b95d68053861574edce83.json",
+  "versions": [
+    {
+      "sha256": "441a627ad4e60bed4ea6f03b398cd023d6ea6408f35b95d68053861574edce83",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Unk_2E@bhkWorld_104d480@@UEAAXPEAUhkSerializableCinfo@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpWorld_104d480@@QEAA@AEBVhkpWorldCinfo_104d480@@I@Z",
+        "??_7ahkpWorld_104d480@@6B@",
+        "?RemoveReference@hkpWorld_104d480@@QEAAXXZ",
+        "??4hkpWorldCinfo_104d480@@QEAAAEAV0@AEBV0@@Z",
+        "?g_worldLockEnabled@@3_NA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?g_worldCollisionFilter3336510@@3PEAVbhkCollisionFilter@@EA",
+        "?SetCollisionFilter@hkpWorld_104d480@@QEAAXPEAVbhkCollisionFilter@@_NHH@Z",
+        "?g_collectViolatedConstraints20d18b8@@3_NA",
+        "?AddConstraintListener@hkpWorld_104d480@@QEAAXPEAVbhkConstraintProjector_104d480@@@Z",
+        "??0hkpSuspendInactiveAgentsUtil_104d480@@QEAA@PEAVhkpWorld_104d480@@HH@Z",
+        "?RegisterAllAgents@hkpAgentRegisterUtil@@SAXPEAVhkpCollisionDispatcher@@@Z",
+        "?Register@ListBvAgent@@SAXAEAVhkpCollisionDispatcher@@@Z",
+        "?Function1082450@@YAPEAXPEBX@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3ahkpWorld_104d480@@SAXPEAX_K@Z",
+        "??1WorldLock_104d480@@QEAA@XZ",
+        "??3hkpSuspendInactiveAgentsUtil_104d480@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/314153b68518f4c68839da7272486abc0284832eb7a2f93a379a1ba25afb397d.json",
+  "versions": [
+    {
+      "sha256": "314153b68518f4c68839da7272486abc0284832eb7a2f93a379a1ba25afb397d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function15f7f0@ExtraDataList@@QEAAPEAVExtraLight@@PEAUREFR_LIGHT@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?GetByType@ExtraDataListBase@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ExtraLight@@QEAA@PEAUREFR_LIGHT@@@Z",
+        "?Add@ExtraDataListBase@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ",
+        "??3BSExtraData@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

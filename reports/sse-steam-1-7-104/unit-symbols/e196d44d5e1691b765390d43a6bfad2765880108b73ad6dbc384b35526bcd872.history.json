@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e196d44d5e1691b765390d43a6bfad2765880108b73ad6dbc384b35526bcd872.json",
+  "versions": [
+    {
+      "sha256": "e196d44d5e1691b765390d43a6bfad2765880108b73ad6dbc384b35526bcd872",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateHandlers@PlayerControls@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7MovementHandler@@6B@",
+        "??_7LookHandler@@6B@",
+        "??0SixaxisEvent@@QEAA@XZ",
+        "??_7SprintHandler@@6B@",
+        "??_7ReadyWeaponHandler@@6B@",
+        "??_7AutoMoveHandler@@6B@",
+        "??_7ToggleRunHandler@@6B@",
+        "??_7ActivateHandler@@6B@",
+        "??_7JumpHandler@@6B@",
+        "??_7ShoutHandler@@6B@",
+        "??_7AttackBlockHandler@@6B@",
+        "?g_string19352a0@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?g_string19352b0@@3QBDB",
+        "?g_string19352c0@@3QBDB",
+        "?g_string19352d0@@3QBDB",
+        "?g_string19352e0@@3QBDB",
+        "?g_string19352f8@@3QBDB",
+        "?g_string1935310@@3QBDB",
+        "?g_string1935328@@3QBDB",
+        "??_7RunHandler@@6B@",
+        "??_7SneakHandler@@6B@",
+        "??_7TogglePOVHandler@@6B@",
+        "?RegisterHandler@PlayerControls@@QEAAXPEAVPlayerInputHandler@@_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1PlayerInputHandler@@UEAA@XZ",
+        "??1HeldStateHandler@@UEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

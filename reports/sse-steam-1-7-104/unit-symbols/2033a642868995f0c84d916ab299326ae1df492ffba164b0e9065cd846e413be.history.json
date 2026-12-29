@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2033a642868995f0c84d916ab299326ae1df492ffba164b0e9065cd846e413be.json",
+  "versions": [
+    {
+      "sha256": "2033a642868995f0c84d916ab299326ae1df492ffba164b0e9065cd846e413be",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Handle@SkyrimVM@@UEAAIPEBUTESActivateEvent@@@Z",
+        "_Init_thread_epoch",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?$TSS0@?1??Handle@SkyrimVM@@UEAAIPEBUTESActivateEvent@@@Z@4HA",
+        "??_7SingleReferenceArguments@BSScript@@6B@",
+        "?eventName@?1??Handle@SkyrimVM@@UEAAIPEBUTESActivateEvent@@@Z@4VScriptEventName@@A",
+        "?SendRegisteredEvent@SkyrimVM@@QEAAX_KAEBVBSFixedString@@PEAVIFunctionArguments@BSScript@@PEBX@Z",
+        "??1IFunctionArguments@BSScript@@UEAA@XZ",
+        "_Init_thread_header",
+        "??_C@_0L@MNFHCI@OnActivate@",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__FeventName@?1??Handle@SkyrimVM@@UEAAIPEBUTESActivateEvent@@@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1SingleReferenceArguments@BSScript@@UEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

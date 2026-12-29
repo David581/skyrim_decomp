@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d98de8fe3c125beaa8d7f69dae28ad27b2e29b6bf99b1501264ad052a53b4e4e.json",
+  "versions": [
+    {
+      "sha256": "d98de8fe3c125beaa8d7f69dae28ad27b2e29b6bf99b1501264ad052a53b4e4e",
+      "base": null,
+      "added": [
+        "?SetNamedObject@GFxEditTextCharacter@@QEAAXPEBDPEAVGRefCountNTSImpl@@@Z",
+        "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA",
+        "??0NameTextd8ed70@@QEAA@PEBD@Z",
+        "?BernsteinHashFunctionCIS@GString@@SA_KPEBX_K1@Z",
+        "??4HeapString@@QEAAXAEBV0@@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "??$Add@UNodeRef@?$GHashNode@VLocalHeapString@@VObjectRefd8ed70@@UNoCaseHashFunctor@HeapString@@@@@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@VObjectRefd8ed70@@UNoCaseHashFunctor@HeapString@@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@VObjectRefd8ed70@@UNoCaseHashFunctor@HeapString@@@@UNodeHashF@1@@@@@QEAAXPEAXAEBUNodeRef@?$GHashNode@VLocalHeapString@@VObjectRefd8ed70@@UNoCaseHashFunctor@HeapString@@@@_K@Z"
+      ]
+    }
+  ]
+}

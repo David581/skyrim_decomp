@@ -1,10 +1,11 @@
-// Source exposure: mixed (CrashLogger PDB names; community declarations through the included shared headers; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; community declarations through the included shared headers; the pinned image listing; sibling source).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // InventoryChanges_22b760: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the merged InventoryChanges does not declare this constructor
 // InventoryChanges_22b760::InventoryChanges_22b760: CRASHLOGGER_PDB(59818@2026.10.24); InventoryChanges::Ctor there
 // BSSimpleList, item, next, TESObjectREFR, Actor: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // kInventoryContext, kFormTypeActor, kUnknownWeight, InvalidateWeight, AsActor, a_reference, formType, unk200, unk00, unk1B, a_owner: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f00000_6_o2.cpp:134 holds the same helper as BSSimpleList::operatornew (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

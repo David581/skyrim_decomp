@@ -1,0 +1,408 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestMultiGoal@@VCombatPathDestinationLocations@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ": {
+      "rva": 9342784,
+      "size": 202
+    },
+    "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestMultiGoal@@VCombatPathDestinationRefs@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ": {
+      "rva": 9343216,
+      "size": 164
+    },
+    "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestWeightedMultiGoal@@VCombatPathDestinationLocations@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ": {
+      "rva": 9343616,
+      "size": 208
+    },
+    "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestWeightedMultiGoal@@VCombatPathDestinationRefs@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ": {
+      "rva": 9344048,
+      "size": 170
+    },
+    "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestFlight@@VCombatPathDestinationRef@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ": {
+      "rva": 9345776,
+      "size": 244
+    },
+    "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestHover@@VCombatPathDestinationNone@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ": {
+      "rva": 9347184,
+      "size": 159
+    },
+    "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestFlyingAttack@@VCombatPathDestinationNone@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ": {
+      "rva": 9347568,
+      "size": 159
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??_7NiRefObject@@6B@": {
+      "rva": 25165752,
+      "size": null
+    },
+    "?ms_totalObjects@NiRefObject@@2JC": {
+      "rva": 53593632,
+      "size": null
+    },
+    "??_7CombatPath@@6B@": {
+      "rva": 26560416,
+      "size": null
+    },
+    "??0BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13503664,
+      "size": null
+    },
+    "??0BSTArrayBase@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "??_7?$CombatPathT@VCombatPathRequestMultiGoal@@VCombatPathDestinationLocations@@@@6B@": {
+      "rva": 26647576,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1CombatPath@@UEAA@XZ": {
+      "rva": 9276448,
+      "size": null
+    },
+    "??1CombatPathRequestMultiGoal@@QEAA@XZ": {
+      "rva": 9295728,
+      "size": null
+    },
+    "??1BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    },
+    "??0CombatPathDestinationRefs@@QEAA@XZ": {
+      "rva": 9367536,
+      "size": null
+    },
+    "??_7?$CombatPathT@VCombatPathRequestMultiGoal@@VCombatPathDestinationRefs@@@@6B@": {
+      "rva": 26647688,
+      "size": null
+    },
+    "??0CombatPathRequestWeightedMultiGoal@@QEAA@XZ": {
+      "rva": 9283216,
+      "size": null
+    },
+    "??_7?$CombatPathT@VCombatPathRequestWeightedMultiGoal@@VCombatPathDestinationLocations@@@@6B@": {
+      "rva": 26647800,
+      "size": null
+    },
+    "??1CombatPathRequestWeightedMultiGoal@@QEAA@XZ": {
+      "rva": 9369424,
+      "size": null
+    },
+    "??_7?$CombatPathT@VCombatPathRequestWeightedMultiGoal@@VCombatPathDestinationRefs@@@@6B@": {
+      "rva": 26647912,
+      "size": null
+    },
+    "??0CombatPathRequestFlight@@QEAA@XZ": {
+      "rva": 9285328,
+      "size": null
+    },
+    "?g_zeroPoint331c458@@3VNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?g_float19675c0@@3MB": {
+      "rva": 26637760,
+      "size": null
+    },
+    "??_7?$CombatPathT@VCombatPathRequestFlight@@VCombatPathDestinationRef@@@@6B@": {
+      "rva": 26647352,
+      "size": null
+    },
+    "??0CombatPathRequestHover@@QEAA@XZ": {
+      "rva": 9286336,
+      "size": null
+    },
+    "??_7?$CombatPathT@VCombatPathRequestHover@@VCombatPathDestinationNone@@@@6B@": {
+      "rva": 26648504,
+      "size": null
+    },
+    "??0CombatPathRequestFlyingAttack@@QEAA@XZ": {
+      "rva": 9287424,
+      "size": null
+    },
+    "??_7?$CombatPathT@VCombatPathRequestFlyingAttack@@VCombatPathDestinationNone@@@@6B@": {
+      "rva": 26648616,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestMultiGoal@@VCombatPathDestinationLocations@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "rva": "0x8e8f40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestMultiGoal@@VCombatPathDestinationRefs@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "rva": "0x8e90f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestWeightedMultiGoal@@VCombatPathDestinationLocations@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "rva": "0x8e9280",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestWeightedMultiGoal@@VCombatPathDestinationRefs@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "rva": "0x8e9430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestFlight@@VCombatPathDestinationRef@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "rva": "0x8e9af0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestHover@@VCombatPathDestinationNone@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "rva": "0x8ea070",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@?$BSTDerivedCreator@V?$CombatPathT@VCombatPathRequestFlyingAttack@@VCombatPathDestinationNone@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "rva": "0x8ea1f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NiRefObject@@6B@",
+        "rva": "0x17fffb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ms_totalObjects@NiRefObject@@2JC",
+        "rva": "0x331c620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CombatPath@@6B@",
+        "rva": "0x19547a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CombatPathT@VCombatPathRequestMultiGoal@@VCombatPathDestinationLocations@@@@6B@",
+        "rva": "0x1969c18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatPath@@UEAA@XZ",
+        "rva": "0x8d8c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatPathRequestMultiGoal@@QEAA@XZ",
+        "rva": "0x8dd770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CombatPathDestinationRefs@@QEAA@XZ",
+        "rva": "0x8eeff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CombatPathT@VCombatPathRequestMultiGoal@@VCombatPathDestinationRefs@@@@6B@",
+        "rva": "0x1969c88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CombatPathRequestWeightedMultiGoal@@QEAA@XZ",
+        "rva": "0x8da690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CombatPathT@VCombatPathRequestWeightedMultiGoal@@VCombatPathDestinationLocations@@@@6B@",
+        "rva": "0x1969cf8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatPathRequestWeightedMultiGoal@@QEAA@XZ",
+        "rva": "0x8ef750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CombatPathT@VCombatPathRequestWeightedMultiGoal@@VCombatPathDestinationRefs@@@@6B@",
+        "rva": "0x1969d68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CombatPathRequestFlight@@QEAA@XZ",
+        "rva": "0x8daed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_float19675c0@@3MB",
+        "rva": "0x19675c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CombatPathT@VCombatPathRequestFlight@@VCombatPathDestinationRef@@@@6B@",
+        "rva": "0x1969b38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CombatPathRequestHover@@QEAA@XZ",
+        "rva": "0x8db2c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CombatPathT@VCombatPathRequestHover@@VCombatPathDestinationNone@@@@6B@",
+        "rva": "0x1969fb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CombatPathRequestFlyingAttack@@QEAA@XZ",
+        "rva": "0x8db700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CombatPathT@VCombatPathRequestFlyingAttack@@VCombatPathDestinationNone@@@@6B@",
+        "rva": "0x196a028",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

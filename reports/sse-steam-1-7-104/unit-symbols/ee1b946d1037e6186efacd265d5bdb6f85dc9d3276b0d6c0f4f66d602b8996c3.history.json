@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee1b946d1037e6186efacd265d5bdb6f85dc9d3276b0d6c0f4f66d602b8996c3.json",
+  "versions": [
+    {
+      "sha256": "ee1b946d1037e6186efacd265d5bdb6f85dc9d3276b0d6c0f4f66d602b8996c3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ActivateChainNodeCollisionRecursive@NiAVObject@@QEAAXPEAVbhkWorld@@@Z",
+        "?g_firstLinkName10808b0@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Update@NiAVObject@@QEAAXAEAUNiUpdateData@@@Z",
+        "?SetMotionType@NiAVObject@@SA_NPEAV1@W4MotionType@@_N22@Z"
+      ]
+    }
+  ]
+}

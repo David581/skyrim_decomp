@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2c17af4ebd062186721df40f3d660523db4ed20c979d73dd8114deffec610a6a.json",
+  "versions": [
+    {
+      "sha256": "2c17af4ebd062186721df40f3d660523db4ed20c979d73dd8114deffec610a6a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0MovementAgentActorAvoider@@QEAA@XZ",
+        "??0MovementAgent@@QEAA@XZ",
+        "??_7MovementAgentActorAvoider@@6BMovementAgent@@@",
+        "??_7MovementAgentActorAvoider@@6BIMovementPlannerAgent@@@",
+        "??_7MovementAgentActorAvoider@@6BIMovementPathManagerAgent@@@",
+        "??_7MovementAgentActorAvoider@@6BIMovementQueryActorAvoidance@@@",
+        "??0ArrayAllocator121d9a0@@QEAA@XZ",
+        "??0ArrayCount121d9a0@@QEAA@XZ",
+        "??1MovementAgent@@UEAA@XZ",
+        "??1IMovementPlannerAgent@@UEAA@XZ",
+        "??1IMovementPathManagerAgent@@UEAA@XZ",
+        "??1IMovementQueryActorAvoidance@@UEAA@XZ",
+        "??1Reference121d9a0@@QEAA@XZ",
+        "??1ArrayAllocator121d9a0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

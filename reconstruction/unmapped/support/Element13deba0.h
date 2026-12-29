@@ -1,26 +1,29 @@
-// Source exposure: mixed (type names in the pinned image; CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; the vector is the compiler's standard header template.
+// Source exposure: mixed (pinned image, CrashLogger boundary hint, project allocator).
+// Code origin: revised from project PR #4456 with the standard library and the project allocator.
 // SPDX-License-Identifier: CC0-1.0
-// Element13deba0: GUESS(low) STANDIN; only what the listed functions show of an item is known
-// name, value: GUESS(low)
+// Element13deba0: GUESS(low) STANDIN; the paired views follow TextPair13e2390
+// TextSlice, name, value: GUESS(low); two slices of a split line
 // Adapted bodies: deallocate and destroy, from bnet::impl::StdAllocator in unmapped/support/StdAllocator.h through GrowthAllocator.h.
 #pragma once
 
 #include <cstddef>
+#include <tuple>
 #include <vector>
 
-#include "TextSpan13e78f0.h"
+#include "GrowthAllocator.h"
 
-// A name and a value, both pieces of one text. The merged TextPair13e2390 is the same item, seen in the function that moves the vector.
+// This standard library lays out the pointer first and the length second,
+// as in the two text slices of TextPair13e2390 used by array replacement.
 struct Element13deba0
 {
-    TextSpan13e78f0 name;   // 00
-    TextSpan13e78f0 value;  // 10
+    using TextSlice = std::tuple<std::size_t, const char*>;
+
+    TextSlice name;   // 00
+    TextSlice value;  // 10
 };
 static_assert(sizeof(Element13deba0) == 0x20, "Element13deba0 size");
 
-// Functions of the library that the image has as functions of their own. They are declared here so that they are called, and are
-// not written in this unit.
+// The length error and array replacement have separate definitions.
 template <>
 void std::vector<Element13deba0, GrowthAllocator<Element13deba0>>::_Xlength();  // callee at 0x13e24f0
 

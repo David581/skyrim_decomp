@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e7c29605803763be214fbdde94f8f1fc31c776b95708ee388193ba8cbc03c794.json",
+  "versions": [
+    {
+      "sha256": "e7c29605803763be214fbdde94f8f1fc31c776b95708ee388193ba8cbc03c794",
+      "base": null,
+      "added": [
+        "local-2yt2d5z3-6xnusqcc-pk5nwsi7-jhkbwvkn-lyy2lpla-jci3vbqk-5t2q",
+        "_Init_thread_epoch",
+        "?QClassType@ClassTypeLeaf1223840@@SAAEBVBSFixedString@@XZ",
+        "??_7?$AutoRegisterFactory@U?$BSTDerivedCreator@VMovementHandlerArbiter@@VMovementArbiter@@@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@6B@",
+        "local-6dhnrump-j54bno2c-3yakwita-3u5ym77f-jikqxtkl-dkwhgkws-2f7a",
+        "?$TSS0@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@XZ@4HA",
+        "?instance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@XZ@4V1@A",
+        "?SetAtImpl@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementArbiter@@@@$0CA@@@QEAA_NAEBVBSFixedString@@AEBQEAU?$IBSTCreator@VMovementArbiter@@@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "??_7?$AutoRegisterMovementArbiterCreator@VMovementHandlerArbiter@@@@6B@",
+        "?Function1220970@MovementArbiter@@SAXEPEAX@Z",
+        "local-fq6b7zn5-7n4p4txe-eb7ifce3-els5lznm-l3dtdfnz-dv5xfoni-uhwa",
+        "atexit",
+        "_Init_thread_header",
+        "memset",
+        "?sentinel@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementArbiter@@@@$0CA@@@2IA",
+        "??__Finstance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@XZ@YAXXZ",
+        "_Init_thread_footer",
+        "??1?$AutoRegisterCreator@VMovementHandlerArbiter@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementArbiter@@$0CA@@@@@UEAA@XZ",
+        "??1?$BSTDerivedCreator@VMovementHandlerArbiter@@VMovementArbiter@@@@UEAA@XZ",
+        "__CxxFrameHandler3"
+      ]
+    }
+  ]
+}

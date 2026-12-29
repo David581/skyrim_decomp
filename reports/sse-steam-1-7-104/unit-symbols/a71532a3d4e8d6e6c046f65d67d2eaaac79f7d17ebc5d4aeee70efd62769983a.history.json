@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a71532a3d4e8d6e6c046f65d67d2eaaac79f7d17ebc5d4aeee70efd62769983a.json",
+  "versions": [
+    {
+      "sha256": "a71532a3d4e8d6e6c046f65d67d2eaaac79f7d17ebc5d4aeee70efd62769983a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function11d1740@MovementAgentPathFollowerStandard@@QEBA_NAEBVBSPathingLocation@@@Z",
+        "??0BSPathingLocation@@QEAA@XZ",
+        "?GetSpace@BSPathingLocation@@QEBAAEBUPathingSpacePointer@@XZ",
+        "?CanMoveTowards120eb90@@YA_NAEBVBSPathingLocation@@0MMAEBUMaxSpeeds@Movement@@@Z",
+        "??1BSPathingLocation@@QEAA@XZ"
+      ]
+    }
+  ]
+}

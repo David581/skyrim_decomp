@@ -1,0 +1,207 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "3ac5df75bffa26644943108f6d4b24e9003a5aaa41bd8f81f58c694fccb30131",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bsscript/IVirtualMachine.h",
+          "reconstruction/bsscript/NativeFunctionBase.h",
+          "reconstruction/bsscript/WaitingOnProcessEventScripts_9cb360.h",
+          "reconstruction/bsscript/WaitingOnSoundScripts_9ce370.cpp",
+          "reconstruction/bsscript/WaitingOnSoundScripts_9ce370.h",
+          "reconstruction/unmapped/support/Array9cac50_9cac50.h",
+          "reconstruction/unmapped/support/FreeFunction_9cbab0.h",
+          "reconstruction/unmapped/support/Function_9cad00.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "3424c07c7a17557ea44f7286a4c7fe1c1d959060",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "cd64738d723f7597430151a11fb0d4b857e5b47c",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "0c6b24ae665330a5741623cb41a446062a44906f0765fb2723e684f75998c1c6",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "65d55044b3254f99ba615cdf7476eda66f8ffb92cc1f1d3bf4af0997a608f191",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52370646879,
+    "rva": "0x9ce370",
+    "schema": 2,
+    "source_sha256": "f83e21eceab8a9beb8543da2d2869342c082d8cb74eba5d50a0cae890709d9e5",
+    "status": "pass",
+    "symbols": [
+      "?GetAt@?$BSTHashMap_9cb360@IV?$BSTSmartPointer@VWaitingOnSoundScripts@SoundMgrInternal@SkyrimScript@@@@@@QEBA_NAEBIAEAV?$BSTSmartPointer@VWaitingOnSoundScripts@SoundMgrInternal@SkyrimScript@@@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "0c6b24ae665330a5741623cb41a446062a44906f0765fb2723e684f75998c1c6",
+      "normalized_sha256": "65d55044b3254f99ba615cdf7476eda66f8ffb92cc1f1d3bf4af0997a608f191",
+      "rva": 10281840,
+      "size": 205
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bsscript/WaitingOnSoundScripts_9ce370.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "function_id": "sse-steam-1-7-104-0x9ce370",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "ab909e1e8bff11372f674a8f38a1cb14e4b4e3123c54f8d030a5bbf7be64bd5c",
+          "code_sections": 1,
+          "object_sha256": "3ac5df75bffa26644943108f6d4b24e9003a5aaa41bd8f81f58c694fccb30131"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 12,
+          "code_bytes_exact": 193,
+          "code_bytes_total": 205,
+          "eh": {
+            "bytes": 16,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 3
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10281840,
+          "size": 205,
+          "symbol": "?GetAt@?$BSTHashMap_9cb360@IV?$BSTSmartPointer@VWaitingOnSoundScripts@SoundMgrInternal@SkyrimScript@@@@@@QEBA_NAEBIAEAV?$BSTSmartPointer@VWaitingOnSoundScripts@SoundMgrInternal@SkyrimScript@@@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bsscript/WaitingOnSoundScripts_9ce370.cpp",
+          "source_revision": "f83e21eceab8a9beb8543da2d2869342c082d8cb74eba5d50a0cae890709d9e5"
+        },
+        "symbol_map_sha256": "34dc5eec3016da75ac0e5927ca88ecfce9bd2949b1cea44899e4425ec5f3f7e7",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x9ce370"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bsscript/WaitingOnSoundScripts_9ce370.cpp",
+    "digest": "f83e21eceab8a9beb8543da2d2869342c082d8cb74eba5d50a0cae890709d9e5",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bsscript/IVirtualMachine.h",
+      "reconstruction/bsscript/NativeFunctionBase.h",
+      "reconstruction/bsscript/WaitingOnProcessEventScripts_9cb360.h",
+      "reconstruction/bsscript/WaitingOnSoundScripts_9ce370.cpp",
+      "reconstruction/bsscript/WaitingOnSoundScripts_9ce370.h",
+      "reconstruction/unmapped/support/Array9cac50_9cac50.h",
+      "reconstruction/unmapped/support/FreeFunction_9cbab0.h",
+      "reconstruction/unmapped/support/Function_9cad00.h"
+    ]
+  },
+  "submitter": "nathanhikarov",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/34dc5eec3016da75ac0e5927ca88ecfce9bd2949b1cea44899e4425ec5f3f7e7.json",
+    "sha256": "34dc5eec3016da75ac0e5927ca88ecfce9bd2949b1cea44899e4425ec5f3f7e7"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

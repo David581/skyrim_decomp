@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x94d700",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "equality as member, friend, by value and by text pointer",
+        "comparison helpers",
+        "swapped and reversed operands",
+        "both float recipes"
+      ],
+      "still_differs": "the two user-event comparisons load the global in another order",
+      "suspected_cause": "an unknown spelling of the fixed-string comparison",
+      "best_similarity": 30.61,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

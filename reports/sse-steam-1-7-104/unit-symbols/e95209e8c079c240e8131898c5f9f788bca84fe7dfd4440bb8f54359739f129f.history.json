@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e95209e8c079c240e8131898c5f9f788bca84fe7dfd4440bb8f54359739f129f.json",
+  "versions": [
+    {
+      "sha256": "e95209e8c079c240e8131898c5f9f788bca84fe7dfd4440bb8f54359739f129f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?InitItemImpl@BGSCollisionLayer@@UEAAXXZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAAXAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?Deallocate@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?GetFile1e5ae0@FormView@@QEBAPEAVTESFile@@H@Z",
+        "?AddCompileIndex1e6d00@FormView@@SAXAEAIPEAVTESFile@@@Z",
+        "?LookupByID1e5860@FormView@@SAPEAV1@I@Z",
+        "?g_layers207bf08@@3VLayerMap@@A",
+        "?Insert31ab10@LayerMap@@QEAA_NAEBIAEBQEAVBGSCollisionLayer@@PEA_N@Z",
+        "?SetInitialized1e60b0@FormView@@QEAAX_N@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@PEAVBGSCollisionLayer@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

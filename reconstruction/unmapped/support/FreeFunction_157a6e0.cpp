@@ -2,11 +2,12 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // 0x157a6e0 Function157a6e0
+// CI hash: 0x157a6e0 ?Function157a6e0@@YAII@Z
 // Adapted bodies: none.
 #include "FreeFunction_157a6e0.h"
 
 // Map recognized codes to their numeric categories and return zero for other codes.
-unsigned Function157a6e0(unsigned code)
+unsigned Function157a6e0(unsigned int code)
 {
     unsigned result = 0;
     switch (code) {

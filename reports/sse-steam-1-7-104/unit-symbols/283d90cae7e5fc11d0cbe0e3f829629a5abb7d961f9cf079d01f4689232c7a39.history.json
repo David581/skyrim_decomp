@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/283d90cae7e5fc11d0cbe0e3f829629a5abb7d961f9cf079d01f4689232c7a39.json",
+  "versions": [
+    {
+      "sha256": "283d90cae7e5fc11d0cbe0e3f829629a5abb7d961f9cf079d01f4689232c7a39",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SaveGame@?$CombatPathT@V?$CombatPathRequestGeneric@VCombatPathingGoalPolicyFlee@@VCombatPathingSearchPolicyStandard@@@@VCombatPathDestinationNone@@@@UEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?SaveGame@CombatPath@@UEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "??0PathingStreamSaveGame@@QEAA@PEAVBGSSaveGameBuffer@@@Z",
+        "??1PathingStreamSaveGame@@QEAA@XZ",
+        "?SaveGame@CombatPathingGoalPolicyRetreat@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?SaveGame@CombatPathingSearchPolicyStandard@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@VBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

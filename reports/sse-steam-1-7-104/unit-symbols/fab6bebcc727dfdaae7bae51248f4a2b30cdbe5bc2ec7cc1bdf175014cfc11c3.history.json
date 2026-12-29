@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fab6bebcc727dfdaae7bae51248f4a2b30cdbe5bc2ec7cc1bdf175014cfc11c3.json",
+  "versions": [
+    {
+      "sha256": "fab6bebcc727dfdaae7bae51248f4a2b30cdbe5bc2ec7cc1bdf175014cfc11c3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0MovementPathManagerArbiter@@QEAA@XZ",
+        "_Init_thread_epoch",
+        "??0MovementArbiter@@QEAA@XZ",
+        "??_7MovementPathManagerArbiter@@6BMovementArbiter@@@",
+        "??_7MovementPathManagerArbiter@@6BIMovementSetGoal@@@",
+        "??_7MovementPathManagerArbiter@@6BIMovementQueryPathingState@@@",
+        "??0ArrayStorage11d31c0@@QEAA@XZ",
+        "??0ArrayCount11d31c0@@QEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSReadWriteLock@@QEAA@XZ",
+        "?$TSS0@?1???$QInstance@VMovementPathManagerNullTracker@@@@YAAEAVMovementPathManagerNullTracker@@XZ@4HA",
+        "?instance@?1???$QInstance@VMovementPathManagerNullTracker@@@@YAAEAVMovementPathManagerNullTracker@@XZ@4V1@A",
+        "_Init_thread_header",
+        "??_7MovementPathManagerNullTracker@@6B@",
+        "??__Finstance@?1???$QInstance@VMovementPathManagerNullTracker@@@@YAAEAVMovementPathManagerNullTracker@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1MovementArbiter@@UEAA@XZ",
+        "??1IMovementSetGoal@@UEAA@XZ",
+        "??1IMovementQueryPathingState@@UEAA@XZ",
+        "??1?$BSTArray@PEAUIMovementPathManagerAgent@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingSolution@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@UBSActorPathingMessageQueue@@@@QEAA@XZ",
+        "??1ArrayStorage11d31c0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

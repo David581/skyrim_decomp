@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15a75f4",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Typed DLL entry callback and exception forwarding."
+      ],
+      "still_differs": "The callback dispatch differs.",
+      "suspected_cause": "Possibly compiler-generated call instrumentation. The exact cause is unknown.",
+      "best_similarity": 81.25,
+      "similarity_basis": "78 of 96 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

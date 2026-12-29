@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?sub_1405B1710@Main@@QEAAXH@Z": {
+      "rva": 6647056,
+      "size": 327
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_drawing332e470@@3_NA": {
+      "rva": 53666928,
+      "size": null
+    },
+    "?g_cameraOwner3230740@@3PEAUCameraOwner3230740@@EA": {
+      "rva": 52627264,
+      "size": null
+    },
+    "?g_drawCamera3698b58@@3PEAVNiCamera@@EA": {
+      "rva": 57248600,
+      "size": null
+    },
+    "?g_scaledSkyColor33d3e70@@3UNiColor@@A": {
+      "rva": 54345328,
+      "size": null
+    },
+    "?g_renderer3331f40@@3VRenderer@BSGraphics@@A": {
+      "rva": 53681984,
+      "size": null
+    },
+    "?SetClearColors@Renderer@BSGraphics@@QEAAXMMMM@Z": {
+      "rva": 16819184,
+      "size": null
+    },
+    "?g_shadowSceneNode20d68b0@@3PEAVShadowSceneNode@@EA": {
+      "rva": 34433200,
+      "size": null
+    },
+    "?g_cameraState3436230@@3PEAUCameraState3436230@@EA": {
+      "rva": 54747696,
+      "size": null
+    },
+    "?Function1537420@@YAXXZ": {
+      "rva": 22246432,
+      "size": null
+    },
+    "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA": {
+      "rva": 35259848,
+      "size": null
+    },
+    "?g_menuManager219e5c0@@3PEAVMenuManager@@EA": {
+      "rva": 35251648,
+      "size": null
+    },
+    "?IsMenuOpen@MenuManager@@QEAA_NAEBUBSFixedString@@@Z": {
+      "rva": 18257200,
+      "size": null
+    },
+    "?Draw@Main@@QEAAXH_N@Z": {
+      "rva": 6647392,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1DrawingScope@@QEAA@XZ": {
+      "rva": 6687104,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_1405B1710@Main@@QEAAXH@Z",
+        "rva": "0x656d10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_drawing332e470@@3_NA",
+        "rva": "0x332e470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraOwner3230740@@3PEAUCameraOwner3230740@@EA",
+        "rva": "0x3230740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_drawCamera3698b58@@3PEAVNiCamera@@EA",
+        "rva": "0x3698b58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_scaledSkyColor33d3e70@@3UNiColor@@A",
+        "rva": "0x33d3e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_renderer3331f40@@3VRenderer@BSGraphics@@A",
+        "rva": "0x3331f40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetClearColors@Renderer@BSGraphics@@QEAAXMMMM@Z",
+        "rva": "0x100a3f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_shadowSceneNode20d68b0@@3PEAVShadowSceneNode@@EA",
+        "rva": "0x20d68b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cameraState3436230@@3PEAUCameraState3436230@@EA",
+        "rva": "0x3436230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1537420@@YAXXZ",
+        "rva": "0x1537420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA",
+        "rva": "0x21a05c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_menuManager219e5c0@@3PEAVMenuManager@@EA",
+        "rva": "0x219e5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsMenuOpen@MenuManager@@QEAA_NAEBUBSFixedString@@@Z",
+        "rva": "0x1169530",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Draw@Main@@QEAAXH_N@Z",
+        "rva": "0x656e60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1DrawingScope@@QEAA@XZ",
+        "rva": "0x660980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/333bbada0b2d30e1d15500f5d02e110fa9e2a855b1fa4d4a8599d4f7616a925c.json",
+  "versions": [
+    {
+      "sha256": "333bbada0b2d30e1d15500f5d02e110fa9e2a855b1fa4d4a8599d4f7616a925c",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__imp_GetCurrentDirectoryA",
+        "__imp_strncpy_s",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Init@HavokSystem@@SAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?InitializeHavok_10952f0@@YAXXZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0HavokError@@QEAA@XZ",
+        "?g_havokError325a898@@3PEAVhkReferencedObject_3fd650@@EA",
+        "?RemoveReference_aa2890@hkReferencedObject_3fd650@@QEAAXXZ",
+        "??_7HavokStreambufFactory@@6B@",
+        "?g_fileSystem325a8a0@@3PEAVhkReferencedObject_3fd650@@EA",
+        "?kRootName17f95a8@@3QBDB",
+        "strstr",
+        "?kRootName1866e44@@3QBDB",
+        "?MaterialValue_322780@@YAPEAXPEAX@Z",
+        "?g_materialValueCallback3337860@@3P6APEAXPEAX@ZEA",
+        "?MaterialFlag_3227b0@@YA_NPEAX@Z",
+        "?SetCallback_10542a0@@YAXP6A_NPEAX@Z@Z",
+        "?MaterialString_3227e0@@YAXPEAX0@Z",
+        "?g_materialStringCallback3337868@@3P6AXPEAX0@ZEA",
+        "?GarbageCollectHavokMemory_104be40@@YAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3hkReferencedObject_3fd650@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

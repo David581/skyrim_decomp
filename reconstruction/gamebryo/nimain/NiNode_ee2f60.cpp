@@ -8,10 +8,11 @@
 #include "NiNode_ee2f60.h"
 
 // NiNode::ProcessClone in the CrashLogger map; the class here is a partial view of that one.
-// Finishes the copy of this node and then of every child; whether the node has a copy is looked up, but not used here.
+// Finishes the copy of this node and then of every child.
 void NiNode_ee2f60::ProcessClone(NiCloningProcess& a_cloning)
 {
     NiAVObject::ProcessClone(a_cloning);
+    // NOTE: original quirk, the answer is not used; guess: a checked build tests it.
     // the shared header only names the class; the view beside this unit declares its map
     reinterpret_cast<const NiCloningProcess_ee2f60&>(a_cloning).Contains(this);
     for (std::uint32_t i = 0; i < childFreeIdx; ++i) {

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetStateOfStateMachine@BShkbUtils__SaveDataRestoreFunctor@@QEAAXAEAUhkbContext_c40d00@@AEAVhkbStateMachine@@H@Z": {
+      "rva": 12848384,
+      "size": 125
+    },
+    "?getNodeClone_ace660@hkbBehaviorGraph_c40d00@@QEBAPEAVhkbStateMachine@@PEAV2@@Z": {
+      "rva": 11331168,
+      "size": null
+    },
+    "?setStateOfStateMachine_ace690@hkbBehaviorGraph_c40d00@@QEAAXPEAV1@PEAVhkbStateMachine@@HAEBUhkbContext_c40d00@@_N33@Z": {
+      "rva": 11331216,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetStateOfStateMachine@BShkbUtils__SaveDataRestoreFunctor@@QEAAXAEAUhkbContext_c40d00@@AEAVhkbStateMachine@@H@Z",
+        "rva": "0xc40d00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getNodeClone_ace660@hkbBehaviorGraph_c40d00@@QEBAPEAVhkbStateMachine@@PEAV2@@Z",
+        "rva": "0xace660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setStateOfStateMachine_ace690@hkbBehaviorGraph_c40d00@@QEAAXPEAV1@PEAVhkbStateMachine@@HAEBUhkbContext_c40d00@@_N33@Z",
+        "rva": "0xace690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/318547428b3d9faa618de6dd53d59b5eb2ab9037ad4f85f56c30b3caec834693.json",
+  "versions": [
+    {
+      "sha256": "318547428b3d9faa618de6dd53d59b5eb2ab9037ad4f85f56c30b3caec834693",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BGSMessageIcon@@QEAA@XZ",
+        "??_7BGSMessageIcon@@6B@",
+        "??0TESIcon@@QEAA@XZ",
+        "??1BaseFormComponent@@UEAA@XZ",
+        "??1TESIcon@@UEAA@XZ"
+      ]
+    }
+  ]
+}

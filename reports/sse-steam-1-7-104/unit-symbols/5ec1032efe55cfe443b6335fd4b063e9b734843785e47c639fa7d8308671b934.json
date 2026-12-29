@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "??0NiPSysAirFieldModifier@@QEAA@PEBDPEAVNiObject@@MM_NMAEBVNiPoint3@@MM222M@Z": {
+      "rva": 16404208,
+      "size": 274
+    },
+    "??0NiPSysFieldModifier@@QEAA@PEBDPEAVNiObject@@MM_NM@Z": {
+      "rva": 16519440,
+      "size": null
+    },
+    "??_7NiPSysAirFieldModifier@@6B@": {
+      "rva": 27662120,
+      "size": null
+    },
+    "?SetDirection@NiPSysAirFieldModifier@@QEAAXAEBVNiPoint3@@@Z": {
+      "rva": 16408352,
+      "size": null
+    },
+    "?g_unsetPosition20cf488@@3VNiPoint3@@B": {
+      "rva": 34403464,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiPSysAirFieldModifier@@QEAA@PEBDPEAVNiObject@@MM_NMAEBVNiPoint3@@MM222M@Z",
+        "rva": "0xfa4ef0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiPSysFieldModifier@@QEAA@PEBDPEAVNiObject@@MM_NM@Z",
+        "rva": "0xfc1110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NiPSysAirFieldModifier@@6B@",
+        "rva": "0x1a61728",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetDirection@NiPSysAirFieldModifier@@QEAAXAEBVNiPoint3@@@Z",
+        "rva": "0xfa5f20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unsetPosition20cf488@@3VNiPoint3@@B",
+        "rva": "0x20cf488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

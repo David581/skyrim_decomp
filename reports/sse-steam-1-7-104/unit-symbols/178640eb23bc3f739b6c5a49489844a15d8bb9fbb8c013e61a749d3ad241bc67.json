@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0bhkLiquidAction@@QEAA@XZ": {
+      "rva": 17559680,
+      "size": 183
+    },
+    "??0bhkRefObject_1082510@@QEAA@XZ": {
+      "rva": 17310992,
+      "size": null
+    },
+    "??_7bhkAction_1082510@@6B@": {
+      "rva": 25580328,
+      "size": null
+    },
+    "??_7bhkUnaryAction_1090d30@@6B@": {
+      "rva": 25580744,
+      "size": null
+    },
+    "?g_bhkActionCount_3337a98@@3IA": {
+      "rva": 53705368,
+      "size": null
+    },
+    "??_7bhkLiquidAction@@6B@": {
+      "rva": 27855904,
+      "size": null
+    },
+    "?g_bhkUnaryActionCount_3337a50@@3IA": {
+      "rva": 53705296,
+      "size": null
+    },
+    "?ZERO@NiPoint3@@2V1@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?g_bhkLiquidActionCount_3338a70@@3IA": {
+      "rva": 53709424,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0bhkLiquidAction@@QEAA@XZ",
+        "rva": "0x10bf080",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkRefObject_1082510@@QEAA@XZ",
+        "rva": "0x1082510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkAction_1082510@@6B@",
+        "rva": "0x1865328",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkUnaryAction_1090d30@@6B@",
+        "rva": "0x18654c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bhkActionCount_3337a98@@3IA",
+        "rva": "0x3337a98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkLiquidAction@@6B@",
+        "rva": "0x1a90c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bhkUnaryActionCount_3337a50@@3IA",
+        "rva": "0x3337a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ZERO@NiPoint3@@2V1@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bhkLiquidActionCount_3338a70@@3IA",
+        "rva": "0x3338a70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

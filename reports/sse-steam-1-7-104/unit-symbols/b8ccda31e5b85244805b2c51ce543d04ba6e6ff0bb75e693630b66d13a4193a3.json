@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SaveGame@ActorKnowledge_7c40d0@@QEAAXPEAVBGSSaveGameBuffer@@@Z": {
+      "rva": 8143056,
+      "size": 173
+    },
+    "?SaveActorReference@BGSSaveGameBuffer@@QEAAXAEBV?$BSPointerHandle@VActor@@@@I@Z": {
+      "rva": 4467680,
+      "size": null
+    },
+    "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z": {
+      "rva": 6528768,
+      "size": null
+    },
+    "?SaveGame@AITimeStamp@@QEAAXPEAVBGSSaveGameBuffer@@@Z": {
+      "rva": 7565200,
+      "size": null
+    },
+    "?WriteToSaveGame@DetectionState@@QEAAXPEAVBGSSaveGameBuffer@@@Z": {
+      "rva": 8153040,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SaveGame@ActorKnowledge_7c40d0@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "rva": "0x7c40d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveActorReference@BGSSaveGameBuffer@@QEAAXAEBV?$BSPointerHandle@VActor@@@@I@Z",
+        "rva": "0x442be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "rva": "0x639f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveGame@AITimeStamp@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "rva": "0x736f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteToSaveGame@DetectionState@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "rva": "0x7c67d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

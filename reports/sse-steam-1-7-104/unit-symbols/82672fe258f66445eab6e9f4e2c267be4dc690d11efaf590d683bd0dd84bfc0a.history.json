@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/82672fe258f66445eab6e9f4e2c267be4dc690d11efaf590d683bd0dd84bfc0a.json",
+  "versions": [
+    {
+      "sha256": "82672fe258f66445eab6e9f4e2c267be4dc690d11efaf590d683bd0dd84bfc0a",
+      "base": null,
+      "added": [
+        "?AddFrameName@GFxSpriteDef@@UEAAXAEBVLabelString_d5c720@@PEAVGFxLog@@@Z",
+        "?BernsteinHashFunctionCIS@GString@@SA_KPEBX_K1@Z",
+        "?g_frameLabelErrorFmt_1a2c210@@3QBDB",
+        "?LogError@LogTarget@@QEAAXPEBDZZ",
+        "?GetLength@LabelString_d5c720@@QEBA_KXZ",
+        "??_C@_03DANAOMFK@_up@",
+        "??_C@_05BGNCOKFK@_down@",
+        "??_C@_05LFMGOJBN@_over@",
+        "??4HeapString@@QEAAXAEBV0@@Z",
+        "??$Add@UNodeRef@?$GHashNode@VLocalHeapString@@IUNoCaseHashFunctor@HeapString@@@@@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@IUNoCaseHashFunctor@HeapString@@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@IUNoCaseHashFunctor@HeapString@@@@UNodeHashF@1@@@@@QEAAXPEAXAEBUNodeRef@?$GHashNode@VLocalHeapString@@IUNoCaseHashFunctor@HeapString@@@@_K@Z"
+      ]
+    }
+  ]
+}

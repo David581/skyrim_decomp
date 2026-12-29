@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functioncd3120@@YAXPEAUSoundMessage_cd3120@@@Z": {
+      "rva": 13447456,
+      "size": 85
+    },
+    "?g_soundMessages_cd3120@@3VSoundMessageList_cd3120@@A": {
+      "rva": 52902208,
+      "size": null
+    },
+    "?AddTail@SoundMessageList_cd3120@@QEAAXPEAUSoundMessage_cd3120@@@Z": {
+      "rva": 13454896,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functioncd3120@@YAXPEAUSoundMessage_cd3120@@@Z",
+        "rva": "0xcd3120",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_soundMessages_cd3120@@3VSoundMessageList_cd3120@@A",
+        "rva": "0x3273940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddTail@SoundMessageList_cd3120@@QEAAXPEAUSoundMessage_cd3120@@@Z",
+        "rva": "0xcd4e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

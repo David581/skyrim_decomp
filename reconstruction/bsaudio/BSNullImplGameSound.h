@@ -3,7 +3,7 @@
 // Adapted bodies: none. Body synthesized from the bounded leaf template.
 // BSNullImplGameSound: EXE_RTTI
 // Unk_08: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// member, padding: GUESS(low); storage names invented for the measured member offset
+// flags5C, unk08, unk10, unk18, unk20, unk28, unk30, unk38, unk40, unk48, unk50, unk58: GUESS(low); fields named by their offsets
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xcd6bf0 compared function
 // 0xcd6bc0 compared function
@@ -18,6 +18,16 @@ public:
     void Functioncd6bf0();
     void Functioncd6bc0();
 
-    std::uint8_t pad08[0x54];  // 08
-    std::uint32_t flags5C;     // 5C
+    std::uint64_t unk08;    // 08
+    std::uint64_t unk10;    // 10
+    std::uint64_t unk18;    // 18
+    std::uint64_t unk20;    // 20
+    std::uint64_t unk28;    // 28
+    std::uint64_t unk30;    // 30
+    std::uint64_t unk38;    // 38
+    std::uint64_t unk40;    // 40
+    std::uint64_t unk48;    // 48
+    std::uint64_t unk50;    // 50
+    std::uint32_t unk58;    // 58
+    std::uint32_t flags5C;  // 5C
 };

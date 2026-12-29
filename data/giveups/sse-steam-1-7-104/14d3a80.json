@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14d3a80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling HandleArrayGetElement in the order of this game",
+        "with and without references for the array variable and the element",
+        "lookup result in a bool",
+        "named type constant, declaration order"
+      ],
+      "still_differs": "the target has 16 more bytes of stack and loads the element pointer again after taking its reference",
+      "suspected_cause": "one more local, or another way to hold the element or the lock",
+      "best_similarity": 53.08,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

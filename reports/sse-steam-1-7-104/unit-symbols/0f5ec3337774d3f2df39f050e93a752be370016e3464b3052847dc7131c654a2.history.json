@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0f5ec3337774d3f2df39f050e93a752be370016e3464b3052847dc7131c654a2.json",
+  "versions": [
+    {
+      "sha256": "0f5ec3337774d3f2df39f050e93a752be370016e3464b3052847dc7131c654a2",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@3eaaaa9f",
+        "__real@40a00000",
+        "__real@41200000",
+        "__real@3f666666",
+        "__real@3dcccccd",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ResolveToClosestNavmeshAndTriangle@BSPathingLocation_11b75a0@@QEAA_NAEBUFindTriangleForLocationFilter@@@Z",
+        "?Function11b83e0@BSPathingLocation_11b75a0@@QEAAXAEBUNiPoint3@@AEBV?$BSTSmartPointer@VBSPathingCell@@@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?CopyTo@BSNavmeshInfoArray_11b75a0@@QEBA_NAEAV?$BSScrapArray@PEAVBSNavmeshInfo_11b75a0@@@@@Z",
+        "?GetNavMesh@BSNavmeshInfo_11b75a0@@QEBA_NAEAV?$BSTSmartPointer@VBSNavmesh_11b75a0@@@@@Z",
+        "?FindClosestTriangle@BSNavmesh_11b75a0@@QEBA_NAEBUNiPoint3@@AEBUFindTriangleForLocationFilter@@AEAGAEA_N@Z",
+        "?ComputeTriangleZForLocation@BSNavmesh_11b75a0@@QEBA_NGAEBUNiPoint3@@AEAM@Z",
+        "?FindCrossedEdge@BSNavmesh_11b75a0@@QEBAXAEAUNavmeshEdgeHit_11b75a0@@GHAEBUNiPoint3@@1@Z",
+        "??_7FindTriangleForLocationFilterCheckDeltaZ@@6B@",
+        "?TestTriangle@BSNavmesh_11b75a0@@QEBA_NGAEBUNiPoint3@@AEBUFindTriangleForLocationFilter@@AEAM@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@PEAVBSNavmeshInfo_11b75a0@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSNavmesh_11b75a0@@@@QEAA@XZ",
+        "??1FindTriangleForLocationFilterCheckDeltaZ@@UEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

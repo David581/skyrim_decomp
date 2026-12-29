@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing and its run-time type information; 2013 map names; declarations from the included merged headers).
+// Source exposure: mixed (the pinned image listing and its run-time type information; 2013 map names; declarations from the included merged headers; sibling source).
 // Code origin: written from the pinned image listing; the shape of the lookup loop follows the merged unit bssystem/UIntMap3df830_3df830 (0x3df830), which has a plain value.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // SkyrimScript: EXE_RTTI
@@ -7,6 +7,8 @@
 // BSTHashMap_9cb360, GetAt, BSTScatterTableEntry_9cb360: SYMBOLS(tesv-2013-map) STANDIN; the map's BSTHashMapBase::GetAt and entry type in a simpler form
 // key, value, next, capacity, freeCount, lastFree, sentinel, entries, unk00, unk08, unk20: GUESS(low)
 // BSTSmartPointer, CRC32Calculator, Array9cac50: declared and labelled in the included headers
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141340000_a_f4.cpp:503 holds the same helper as WaitingOnProcessEventScripts::IncRef (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141340000_a_f4.cpp:504 holds the same helper as WaitingOnProcessEventScripts::DecRef (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

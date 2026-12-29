@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_VirtualFree": {
+      "rva": 24937720,
+      "size": null
+    },
+    "?mainQuit@bhkMemorySystem_10a16e0@@UEAAHUFlagSet@1@@Z": {
+      "rva": 17438432,
+      "size": 101
+    },
+    "?Function10e0820@SolverAllocator_10a16e0@@QEAAXPEAXH@Z": {
+      "rva": 17696800,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_VirtualFree",
+        "rva": "0x17c84f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?mainQuit@bhkMemorySystem_10a16e0@@UEAAHUFlagSet@1@@Z",
+        "rva": "0x10a16e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function10e0820@SolverAllocator_10a16e0@@QEAAXPEAXH@Z",
+        "rva": "0x10e0820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

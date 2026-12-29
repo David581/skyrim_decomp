@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?AddSpell@Actor@@QEAA_NPEAVSpellItem@@@Z": {
+      "rva": 7159136,
+      "size": 520
+    },
+    "?IsPermanent@MagicItem@@QEBA_NXZ": {
+      "rva": 1377040,
+      "size": null
+    },
+    "?Function5d1470@MagicTarget@@QEAA_NPEAVMagicItem@@@Z": {
+      "rva": 6100080,
+      "size": null
+    },
+    "?Function5cfde0@CastPermanentMagicFunctor@@QEAAIPEAVMagicItem@@@Z": {
+      "rva": 6094304,
+      "size": null
+    },
+    "??0StoryEvent530810@@QEAA@PEAVActor@@PEAVSpellItem@@@Z": {
+      "rva": 5441552,
+      "size": null
+    },
+    "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ": {
+      "rva": 3595408,
+      "size": null
+    },
+    "?g_storyEvent20b3a8c@@3IA": {
+      "rva": 34290316,
+      "size": null
+    },
+    "?AddEvent_Impl@BGSStoryEventManager@@QEAAIIPEBX@Z": {
+      "rva": 5454256,
+      "size": null
+    },
+    "??_7HasSpellVisitor@@6B@": {
+      "rva": 26337096,
+      "size": null
+    },
+    "?VisitSpells@Actor@@QEAAXAEAVSpellVisitor@@@Z": {
+      "rva": 7173472,
+      "size": null
+    },
+    "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$07@@@@6B@": {
+      "rva": 25386296,
+      "size": null
+    },
+    "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z": {
+      "rva": 13503008,
+      "size": null
+    },
+    "?Function561c00@CombatController@@QEAAX_N@Z": {
+      "rva": 5643264,
+      "size": null
+    },
+    "??0StoryEvent530880@@QEAA@PEAVActor@@PEAVSpellItem@@@Z": {
+      "rva": 5441664,
+      "size": null
+    },
+    "?g_storyEvent20b3a94@@3IA": {
+      "rva": 34290324,
+      "size": null
+    },
+    "?g_playerActor@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?GetEventSource@SpellsLearned@@YAPEAV?$BSTEventSource@UEvent@SpellsLearned@@@@XZ": {
+      "rva": 7190224,
+      "size": null
+    },
+    "?SendEvent@?$BSTEventSource@UEvent@SpellsLearned@@@@QEAAXPEBUEvent@SpellsLearned@@@Z": {
+      "rva": 7188704,
+      "size": null
+    },
+    "??1HasSpellVisitor@@UEAA@XZ": {
+      "rva": 7185648,
+      "size": null
+    },
+    "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$07@@@@UEAA@XZ": {
+      "rva": 3328032,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddSpell@Actor@@QEAA_NPEAVSpellItem@@@Z",
+        "rva": "0x6d3d60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsPermanent@MagicItem@@QEBA_NXZ",
+        "rva": "0x150310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5d1470@MagicTarget@@QEAA_NPEAVMagicItem@@@Z",
+        "rva": "0x5d1470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5cfde0@CastPermanentMagicFunctor@@QEAAIPEAVMagicItem@@@Z",
+        "rva": "0x5cfde0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0StoryEvent530810@@QEAA@PEAVActor@@PEAVSpellItem@@@Z",
+        "rva": "0x530810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ",
+        "rva": "0x36dc90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_storyEvent20b3a8c@@3IA",
+        "rva": "0x20b3a8c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEvent_Impl@BGSStoryEventManager@@QEAAIIPEBX@Z",
+        "rva": "0x5339b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7HasSpellVisitor@@6B@",
+        "rva": "0x191df48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?VisitSpells@Actor@@QEAAXAEAVSpellVisitor@@@Z",
+        "rva": "0x6d7560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$07@@@@6B@",
+        "rva": "0x1835d38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "rva": "0xce0a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function561c00@CombatController@@QEAAX_N@Z",
+        "rva": "0x561c00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0StoryEvent530880@@QEAA@PEAVActor@@PEAVSpellItem@@@Z",
+        "rva": "0x530880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_storyEvent20b3a94@@3IA",
+        "rva": "0x20b3a94",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_playerActor@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEventSource@SpellsLearned@@YAPEAV?$BSTEventSource@UEvent@SpellsLearned@@@@XZ",
+        "rva": "0x6db6d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent@SpellsLearned@@@@QEAAXPEBUEvent@SpellsLearned@@@Z",
+        "rva": "0x6db0e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1HasSpellVisitor@@UEAA@XZ",
+        "rva": "0x6da4f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$07@@@@UEAA@XZ",
+        "rva": "0x32c820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

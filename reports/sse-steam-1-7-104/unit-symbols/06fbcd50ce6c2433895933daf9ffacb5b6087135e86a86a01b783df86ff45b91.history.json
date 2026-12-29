@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/06fbcd50ce6c2433895933daf9ffacb5b6087135e86a86a01b783df86ff45b91.json",
+  "versions": [
+    {
+      "sha256": "06fbcd50ce6c2433895933daf9ffacb5b6087135e86a86a01b783df86ff45b91",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__imp_RegSetValueExA",
+        "?WriteSetting@RegSettingCollection@@UEAA_NPEAVRegSetting@@@Z",
+        "?GetDataSize@RegSetting@@QEBAIXZ",
+        "?GetRegSettingType@@YAIPEBD@Z"
+      ]
+    }
+  ]
+}

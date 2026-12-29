@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0dccedb512a06d1f2f899cdd7323619de9ee9e76762b3d431721c7bd09af1aa2.json",
+  "versions": [
+    {
+      "sha256": "0dccedb512a06d1f2f899cdd7323619de9ee9e76762b3d431721c7bd09af1aa2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function870740@@YAXPEAUOwner_870740@@PEAULoadBuffer_870740@@@Z",
+        "?LoadDataEndian@LoadBuffer_870740@@QEAAXPEAXII@Z",
+        "?LoadCount@LoadBuffer_870740@@QEAAIXZ",
+        "?Allocate@Owner_870740@@QEAA_NII@Z",
+        "?Grow@Owner_870740@@QEAA_NIIIII@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0Item_870740@@QEAA@PEAUSubObjB_870740@@PEAU0@@Z",
+        "?Init@Item_870740@@QEAAXPEAUSubObjA_870740@@@Z",
+        "?LoadItem_870740@@YAXPEAULoadBuffer_870740@@PEAUItem_870740@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_tlsContext_870740@@3PEAUItem_870740@@EA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x30fa00",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "node headers without a visible handle lookup",
+        "shared handle header (best)"
+      ],
+      "still_differs": "the reference count test and the release of the root node",
+      "suspected_cause": "no merged header has both the plain reference count and the visible handle lookup",
+      "best_similarity": 81.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

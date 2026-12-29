@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4ab2f1159a8273a5eb27a83e65bf02d6bf0f223eb46d93fd38373c6f4777a9f9.json",
+  "versions": [
+    {
+      "sha256": "4ab2f1159a8273a5eb27a83e65bf02d6bf0f223eb46d93fd38373c6f4777a9f9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreatePoseInterpolator@NiPoint3InterpController@@UEAAPEAVNiInterpolator@@G@Z",
+        "?SynchronizePoseInterpolator@NiPoint3InterpController@@UEAAXPEAVNiInterpolator@@G@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiPoint3Interpolator@@QEAA@VNiPoint3@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_point3InterpolatorType331ef10@@3VNiRTTI@@B",
+        "?SetPoseValue@NiPoint3Interpolator@@QEAAXVNiPoint3@@@Z"
+      ]
+    }
+  ]
+}

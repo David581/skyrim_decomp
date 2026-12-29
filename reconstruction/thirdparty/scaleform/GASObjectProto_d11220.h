@@ -1,16 +1,20 @@
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; CommonLibSSE-NG declarations).
-// Code origin: adapted from the merged units unmapped/support/MatrixPrototypeda2650 (the split into an object and its prototype part), thirdparty/scaleform/GASObject_d10ff0 (what the object starts with) and unmapped/support/FreeFunction_d11940 (the release of a function reference), with the member names of the function reference from thirdparty/scaleform/Ownerd114d0_d114d0 of the open pull request 4096 (commit 7d97c9fb04, same contributor, CC0-1.0), checked against the pinned image listing.
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names; CommonLibSSE-NG declarations; the included headers unmapped/support/FreeFunction_d11540.h, thirdparty/scaleform/GASObject_d10ed0.h, thirdparty/scaleform/GASRefCountCollector.h and thirdparty/scaleform/GHashSetBase_de8370.h, labelled there).
+// Code origin: adapted from the merged units unmapped/support/MatrixPrototypeda2650 (the split into an object and its prototype part), thirdparty/scaleform/GASObject_d10ed0 (the script object and its bases; its constructor from a string context is written after the body there) and unmapped/support/FreeFunction_d11940 (the release of a function reference), with the member names of the function reference from thirdparty/scaleform/Ownerd114d0_d114d0 of the open pull request 4096 (commit 7d97c9fb04, same contributor, CC0-1.0), checked against the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// GASObjectProto, GASObjectProto::GASObjectProto, GASObjectProto::~GASObjectProto, GASPrototypeBase, GASPrototypeBase::~GASPrototypeBase, GASStringContext, GASObject, GASRefCountBase: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
-// GASRefCountBase::GASRefCountBase, GASObject::GASObject, GASPrototypeBase::GASPrototypeBase, FunctionReferenced11220::FunctionReferenced11220, GASPrototypeBase::unk08, GASPrototypeBase::unk20, GASPrototypeBase::unk38: GUESS(low)
-// GASObjectInterface, GASGlobalContext, __proto__, unk08, unk18, unk38, unk40, unk58, unk60, refCount, globalContext: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); GASObject and its two bases are declared again because those in the merged GASObject.h leave out how the members start
+// GASObjectProto, GASObjectProto::GASObjectProto, GASObjectProto::~GASObjectProto, GASPrototypeBase, GASPrototypeBase::~GASPrototypeBase, GASStringContext: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
+// GASPrototypeBase::GASPrototypeBase, FunctionReferenced11220::FunctionReferenced11220, GASPrototypeBase::unk08, GASPrototypeBase::unk20, GASPrototypeBase::unk38: GUESS(low)
+// GASGlobalContext, unk38, globalContext: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GASPrototypeBase::Connect_d13210, GASPrototypeBase::AddFunctions_d13360, MemberFlagsd11220, bits, GASNameFunction, ScriptPrototyped11220, g_functions_1a27d50: STANDIN GUESS(low); the merged MatrixPrototypeda2650.h declares both callees on its own view of this base, whose object type has no constructor body
-// FunctionReferenced11220, FunctionReferenced11220::Release, kFrameNotCounted, kFunctionNotCounted, scriptFunction, localFrame, flags, ObjectListd11220, GASGlobalContext::Acquire, GASObjectInterface::ClearPrototype, Slot00, Slot01: STANDIN GUESS(low)
-// a_context, a_constructor, a_prototype, a_functions, a_flags, a_bits, a_node, a_unk08, a_object, first, second: GUESS(low)
-// GCNode: from GASRefCountCollector.h; GMemory: from GHashSetBase_de8370.h; Array_d11540, Functiond11540: from unmapped/support/FreeFunction_d11540.h; labelled there
+// FunctionReferenced11220, FunctionReferenced11220::Release, kFrameNotCounted, kFunctionNotCounted, scriptFunction, localFrame, flags, ObjectListd11220, GASGlobalContext::Acquire: STANDIN GUESS(low)
+// a_context, a_constructor, a_prototype, a_functions, a_flags, a_bits, a_node, a_stringContext, a_object, first, second: GUESS(low)
+// Array_d11540, Functiond11540: from unmapped/support/FreeFunction_d11540.h, labelled there
+// GRefCountBaseGC, refCount, GASObject, unk58, unk60, unk61, __proto__: from thirdparty/scaleform/GASObject_d10ed0.h, labelled there
+// GCNode, GASRefCountCollector, Releasecf6c80, kCountMask: from thirdparty/scaleform/GASRefCountCollector.h, labelled there
+// GMemory, pGlobalHeap, Free: from thirdparty/scaleform/GHashSetBase_de8370.h, labelled there
 #pragma once
 
 #include "../../unmapped/support/FreeFunction_d11540.h"
+#include "GASObject_d10ed0.h"
 #include "GASRefCountCollector.h"
 #include "GHashSetBase_de8370.h"
 
@@ -23,13 +27,12 @@ struct GASNameFunction;
 class GASGlobalContext
 {
 public:
-    void* Acquire();  // callee at 0xd27aa0, declared only
+    GASRefCountCollector* Acquire();  // callee at 0xd27aa0, declared only
 };
 
 // What script code needs to work with strings; only the first member is declared.
-class GASStringContext
+struct GASStringContext
 {
-public:
     GASGlobalContext* globalContext;  // 00
 };
 
@@ -63,65 +66,15 @@ struct FunctionReferenced11220
 };
 static_assert(sizeof(FunctionReferenced11220) == 0x18, "FunctionReferenced11220 size");
 
-// The counted base of script objects.
-class GASRefCountBase
+// Makes an empty object that belongs to the collector of a_stringContext, then clears its prototype like the merged constructors.
+inline GASObject::GASObject(GASStringContext* a_stringContext) :
+    GRefCountBaseGC(a_stringContext->globalContext ? a_stringContext->globalContext->Acquire() : nullptr),
+    unk58(nullptr),
+    unk60(false),
+    unk61(false)
 {
-public:
-    // Starts with one reference and notes the value that the global context handed out.
-    explicit GASRefCountBase(void* a_unk08) : unk08(a_unk08), refCount(1) {}
-
-    virtual void Slot00();       // 00
-    virtual void Slot01();       // 01
-    virtual ~GASRefCountBase();  // 02
-
-    void*         unk08;     // 08
-    std::uint32_t refCount;  // 10
-    std::uint64_t unk18;     // 18
-};
-static_assert(sizeof(GASRefCountBase) == 0x20, "GASRefCountBase size");
-
-// The base through which script code reaches the members of an object; it starts without a prototype.
-class GASObjectInterface
-{
-public:
-    virtual ~GASObjectInterface();  // 00
-
-    // Drops the reference to the prototype and forgets it.
-    void ClearPrototype()
-    {
-        FunctionReferenced11220::Release(__proto__);
-        __proto__ = nullptr;
-    }
-
-    std::uint64_t unk08 = 0;            // 08
-    GCNode*       __proto__ = nullptr;  // 10
-};
-static_assert(sizeof(GASObjectInterface) == 0x18, "GASObjectInterface size");
-
-// The common script object.
-class GASObject : public GASRefCountBase, public GASObjectInterface
-{
-public:
-    // Builds an object without members and without a prototype.
-    explicit GASObject(GASStringContext* a_context) :
-        GASRefCountBase(a_context->globalContext ? a_context->globalContext->Acquire() : nullptr),
-        unk38(nullptr),
-        unk58(nullptr),
-        unk60(0)
-    {
-        // NOTE: original drops the prototype once more here, although the base has just started without one
-        ClearPrototype();
-    }
-    ~GASObject() override;
-
-    void*                   unk38;  // 38
-    FunctionReferenced11220 unk40;  // 40
-    void*                   unk58;  // 58
-    std::uint16_t           unk60;  // 60
-};
-static_assert(offsetof(GASObject, unk38) == 0x38, "GASObject::unk38 offset");
-static_assert(offsetof(GASObject, unk58) == 0x58, "GASObject::unk58 offset");
-static_assert(sizeof(GASObject) == 0x68, "GASObject size");
+    __proto__ = nullptr;
+}
 
 // The property flags that a member is added with.
 struct MemberFlagsd11220

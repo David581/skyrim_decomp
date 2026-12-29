@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a9e351ad68b3d703f84f99c91ffba10e22372971fd13971d838fd57810ba65ff.json",
+  "versions": [
+    {
+      "sha256": "a9e351ad68b3d703f84f99c91ffba10e22372971fd13971d838fd57810ba65ff",
+      "base": null,
+      "added": [
+        "?ScanWideTextSecureLocale@@YAHPEB_W0PEAU__crt_locale_pointers@@ZZ",
+        "__local_stdio_scanf_options",
+        "__stdio_common_vswscanf"
+      ]
+    }
+  ]
+}

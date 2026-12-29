@@ -7,6 +7,7 @@
 // Instance: SYMBOLS(fo4-pdb)
 // GetTargetPoint3Value, a_value, a_index, a_interpolator, a_size, a_type, a_object, a_other, unk18, SetPoseValue, g_point3InterpolatorType331ef10, IsPoint3Interpolator, ToPoint3Interpolator; Slot25 to Slot3C: GUESS(low)
 // Partial declarations for this unit: other units of these classes still keep their own (open R1 work).
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c50000_6_o2.cpp:459 holds the same helper as NiPoint3InterpController::SynchronizePoseInterpolator (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

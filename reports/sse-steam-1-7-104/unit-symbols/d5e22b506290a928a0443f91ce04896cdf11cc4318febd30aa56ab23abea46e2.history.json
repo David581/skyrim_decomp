@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d5e22b506290a928a0443f91ce04896cdf11cc4318febd30aa56ab23abea46e2.json",
+  "versions": [
+    {
+      "sha256": "d5e22b506290a928a0443f91ce04896cdf11cc4318febd30aa56ab23abea46e2",
+      "base": null,
+      "added": [
+        "?sub_140A4B8F0@hkbFootIkControlsModifier_b27890@@QEAAXAEAUOutput_b27890@@PEAULeg_b27890@@H@Z",
+        "?sub_140A4B970@hkbFootIkControlsModifier_b27890@@QEAAXPEAULeg_b27890@@H@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?InitCallbacksc34880@@YAXAEAUAgentCallbacksc31090@@@Z": {
+      "rva": 12798080,
+      "size": 53
+    },
+    "?InitCallbacksc31090@@YAXAEAUAgentCallbacksc31090@@@Z": {
+      "rva": 12783760,
+      "size": null
+    },
+    "?Callbackc345b0@@YAXXZ": {
+      "rva": 12797360,
+      "size": null
+    },
+    "?Callbackc34100@@YAXXZ": {
+      "rva": 12796160,
+      "size": null
+    },
+    "?Callbackc34350@@YAXXZ": {
+      "rva": 12796752,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?InitCallbacksc34880@@YAXAEAUAgentCallbacksc31090@@@Z",
+        "rva": "0xc34880",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitCallbacksc31090@@YAXAEAUAgentCallbacksc31090@@@Z",
+        "rva": "0xc31090",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Callbackc345b0@@YAXXZ",
+        "rva": "0xc345b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Callbackc34100@@YAXXZ",
+        "rva": "0xc34100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Callbackc34350@@YAXXZ",
+        "rva": "0xc34350",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

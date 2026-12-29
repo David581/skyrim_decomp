@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0643b04be69907549e5f3b57044e02532a6bdd4ea11d9f7a82479a9b3ff0dd39.json",
+  "versions": [
+    {
+      "sha256": "0643b04be69907549e5f3b57044e02532a6bdd4ea11d9f7a82479a9b3ff0dd39",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function4337a0@@YAXPEAXPEAVBGSTextureSet@@PEAVBSShaderProperty@@@Z",
+        "?GetTESTexture@BGSTextureSet@@QEAAPEAVTESTexture@@H@Z",
+        "?HasValue@BSFixedString@@QEBAHXZ",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?CreateTextureImage@TES@@QEAAXPEBDAEAV?$NiPointer@VNiSourceTexture@@@@_N2@Z",
+        "?SetFlags@BSShaderProperty@@QEAAXW4EShaderPropertyFlag8@@_N@Z",
+        "?g_defaultTexture3336448@@3PEAVNiSourceTexture@@EA",
+        "?SetNormalTexture@BSShaderProperty@@QEAAXPEAVNiSourceTexture@@@Z",
+        "??1?$NiPointer@VNiSourceTexture@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

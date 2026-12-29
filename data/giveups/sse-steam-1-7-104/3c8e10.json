@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3c8e10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a local copy of the key, and the argument itself",
+        "the hash as a local and written out",
+        "a helper for the stored value",
+        "several forms of the removal",
+        "the empty case first",
+        "a separate local for the removed value"
+      ],
+      "still_differs": "the hash of the removal lies in the place of the first argument in the target and elsewhere in the draft, which makes two steps longer; all else agrees",
+      "suspected_cause": "the removal is probably a member of the hash map whose inlining gives the hash another scope",
+      "best_similarity": 90.87,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c6ed048ed036b41764968bba1cd178732dd2906a49c737bac33adbadc8f38b50.json",
+  "versions": [
+    {
+      "sha256": "c6ed048ed036b41764968bba1cd178732dd2906a49c737bac33adbadc8f38b50",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?OutputTextureUseMap@ConsoleFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "memset",
+        "?g_text18415f0@@3QBDB",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "??_7?$NiTMapBase@V?$DFALL@U?$NiTMapItem@PEAVNiTexture@@PEAUTEX_USER_DATA@@@@@@PEAVNiTexture@@PEAUTEX_USER_DATA@@@@6B@",
+        "?Functioneac790@@YAPEAX_K@Z",
+        "??_7?$NiTMap@PEAVNiTexture@@PEAUTEX_USER_DATA@@@@6B@",
+        "?Function216a40@BGSTextureUseMap@@QEAAXPEAVNiAVObject@@_N@Z",
+        "?Function217720@BGSTextureUseMap@@QEAAX_N@Z",
+        "?Function2170e0@BGSTextureUseMap@@QEAA_NPEBD@Z",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_format1841608@@3QBDB",
+        "?g_format1841628@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?Function217020@BGSTextureUseMap@@QEAAIXZ",
+        "?g_format1841640@@3QBDB",
+        "?g_format1841648@@3QBDB",
+        "?g_format1841650@@3QBDB",
+        "?Format@BSString@@QEAAHPEBDZZ",
+        "?g_text1841660@@3QBDB",
+        "??YAppendableString@@QEAAAEAV0@PEBD@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1BGSTextureUseMap@@QEAA@XZ",
+        "??1AppendableString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

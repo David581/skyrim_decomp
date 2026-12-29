@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0d9898155d9ddc1ec8703a4d1a70ac208e34ef9464b78e9ff9fc0e1754b1f98f.json",
+  "versions": [
+    {
+      "sha256": "0d9898155d9ddc1ec8703a4d1a70ac208e34ef9464b78e9ff9fc0e1754b1f98f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ProcessEvent@MenuControls@@UEAA?AW4BSEventNotifyControl@@PEBQEAVInputEvent@@PEAV?$BSTEventSource@PEAVInputEvent@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_flag95fb40@@3EA",
+        "?g_menuManager219e5c0@@3PEAVMenuManager@@EA",
+        "?Function116b270@MenuManager@@QEAAXXZ",
+        "?g_interfaceStrings21a05c8@@3PEBVInterfaceStrings@@EB",
+        "?IsMenuOpen@MenuManager@@QEAA_NAEBVBSFixedString@@@Z",
+        "?g_menuEventHandled32583c0@@3_NA",
+        "?g_menuEvent32583b8@@3PEAVInputEvent@@EA",
+        "?RegisterHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z",
+        "?UnregisterHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "?EmptyString17eed0@@YAAEBVBSFixedString@@XZ",
+        "?Send@SendUIMessageString@@SAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@0@Z",
+        "?SendKinectUserEvent@SendUIMessage@@SAXAEBVBSFixedString@@0@Z",
+        "?g_controlMap31a5690@@3PEAVControlMap@@EA",
+        "?g_mouseMessageSource3210e30@@3PEAVMouseMessageSource3210e30@@EA",
+        "?GetCharEvent@MouseMessageSource3210e30@@QEAAPEAXIE@Z",
+        "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager@@EA",
+        "?IsGamepadEnabled@BSInputDeviceManager@@QEAA_NXZ",
+        "?g_menuCursor3210e38@@3PEAVMenuCursor@@EA",
+        "?Function1172c40@MouseMessageSource3210e30@@QEAAPEAXIIMMMI@Z",
+        "?Function95fcd0@MenuControls@@QEAAPEAXPEAVInputEvent@@@Z",
+        "?g_userEvents32048d0@@3PEAVUserEvents@@EA",
+        "?Function116eca0@@YAXAEBVBSFixedString@@PEAX@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

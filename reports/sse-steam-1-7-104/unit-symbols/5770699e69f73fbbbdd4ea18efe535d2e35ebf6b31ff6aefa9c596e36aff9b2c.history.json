@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5770699e69f73fbbbdd4ea18efe535d2e35ebf6b31ff6aefa9c596e36aff9b2c.json",
+  "versions": [
+    {
+      "sha256": "5770699e69f73fbbbdd4ea18efe535d2e35ebf6b31ff6aefa9c596e36aff9b2c",
+      "base": null,
+      "added": [
+        "__real@41c00000",
+        "__real@c1c00000",
+        "__real@7f7fffff",
+        "?SetUpNextActivity@BGSProcedureSandboxExecState@@QEAAXXZ",
+        "?g_calendar21a05d0@@3PEAVCalendar@@EA",
+        "?GetMidnightsPassed@Calendar@@QEBAIXZ",
+        "?GetHour@Calendar@@QEBAMXZ",
+        "?Function41da40@@YAXHPEAM0@Z"
+      ]
+    }
+  ]
+}

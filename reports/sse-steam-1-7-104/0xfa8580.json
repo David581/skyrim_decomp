@@ -1,0 +1,196 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "c6bf3d6915dd6e6c56921bde5a640f220f1a79c7f45eb35d4807fa6faf3a5594",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/gamebryo/nimain/NiNode_ee24d0.h",
+          "reconstruction/unmapped/support/NiPSysBoundUpdateModifier_fa8580.cpp",
+          "reconstruction/unmapped/support/NiPSysBoundUpdateModifier_fa8580.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "99373c13d615ca7337991b487db013e763f3e0d3",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b61b14b344758e4cd344128803683e32ce4cc6ac",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "c106e547b445db1a14d30e24787cfa542a1ea3d4a5790d6105c7ff17bd2c8463",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "5a83b6401283cb53236d1c312a98cb755a1c2313307d62bba0c034ad37922231",
+    "os": "windows",
+    "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52457731787,
+    "rva": "0xfa8580",
+    "schema": 2,
+    "source_sha256": "410eda67747efacf3e31fdb0c4f7a20703463b1b13405ddee2765aff8611c644",
+    "status": "pass",
+    "symbols": [
+      "?Functionfa8580@NiPSysBoundUpdateModifier@@QEAAXMAEBUMeshParticleData_fa8580@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "c106e547b445db1a14d30e24787cfa542a1ea3d4a5790d6105c7ff17bd2c8463",
+      "normalized_sha256": "5a83b6401283cb53236d1c312a98cb755a1c2313307d62bba0c034ad37922231",
+      "rva": 16418176,
+      "size": 632
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/NiPSysBoundUpdateModifier_fa8580.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xfa8580",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast.json",
+    "sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "e710c2ca9ffe07eefe8ac83a25307fa5f7cc6bf705695765c37edf64d4744968",
+          "code_sections": 1,
+          "object_sha256": "c6bf3d6915dd6e6c56921bde5a640f220f1a79c7f45eb35d4807fa6faf3a5594"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 608,
+          "code_bytes_total": 632,
+          "eh": {
+            "bytes": 132,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 15,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 6
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 72,
+          "unwind_chained_entries": 5,
+          "unwind_entries": 6
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 16418176,
+          "size": 632,
+          "symbol": "?Functionfa8580@NiPSysBoundUpdateModifier@@QEAAXMAEBUMeshParticleData_fa8580@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy"
+          ],
+          "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/NiPSysBoundUpdateModifier_fa8580.cpp",
+          "source_revision": "410eda67747efacf3e31fdb0c4f7a20703463b1b13405ddee2765aff8611c644"
+        },
+        "symbol_map_sha256": "f7d90b75ffacf787d06db41d05a8cd7a9872bedfaaf2e585a6a2930f6f99e6d0",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xfa8580"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/NiPSysBoundUpdateModifier_fa8580.cpp",
+    "digest": "410eda67747efacf3e31fdb0c4f7a20703463b1b13405ddee2765aff8611c644",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/gamebryo/nimain/NiNode_ee24d0.h",
+      "reconstruction/unmapped/support/NiPSysBoundUpdateModifier_fa8580.cpp",
+      "reconstruction/unmapped/support/NiPSysBoundUpdateModifier_fa8580.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f7d90b75ffacf787d06db41d05a8cd7a9872bedfaaf2e585a6a2930f6f99e6d0.json",
+    "sha256": "f7d90b75ffacf787d06db41d05a8cd7a9872bedfaaf2e585a6a2930f6f99e6d0"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

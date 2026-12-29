@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0b296bbe23b2c77af7d743e0b078638b57b6f835452b24b3bec04d7d9a231097.json",
+  "versions": [
+    {
+      "sha256": "0b296bbe23b2c77af7d743e0b078638b57b6f835452b24b3bec04d7d9a231097",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0ThreadPool_10a1a60@@QEAA@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_threadPool326fb78@@3PEAVThreadPool_10a1a60@@EA",
+        "?g_threadCountName1a8afd0@@3QBDB",
+        "??_7?$SettingT@VINISettingCollection@@@@6B@",
+        "?GetSingleton@INISettingCollection@@SAPEAV1@XZ",
+        "??1ThreadPoolBase_10a1a60@@QEAA@XZ",
+        "??1Setting@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

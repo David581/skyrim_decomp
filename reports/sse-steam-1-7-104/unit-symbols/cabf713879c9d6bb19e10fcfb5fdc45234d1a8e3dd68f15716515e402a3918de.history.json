@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cabf713879c9d6bb19e10fcfb5fdc45234d1a8e3dd68f15716515e402a3918de.json",
+  "versions": [
+    {
+      "sha256": "cabf713879c9d6bb19e10fcfb5fdc45234d1a8e3dd68f15716515e402a3918de",
+      "base": null,
+      "added": [
+        "?LoadGame@CombatBehaviorFindWeapon@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadPackedSize@BGSLoadGameBuffer@@QEAAIXZ",
+        "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "?ConstructItems@?$BSTArray@UWeaponChoice87a240@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "?LoadGame@CombatAcquireItem@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?LoadObject@BGSLoadGameBuffer@@QEAAPEAVCombatObject@@XZ"
+      ]
+    }
+  ]
+}

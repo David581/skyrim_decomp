@@ -1,0 +1,294 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "ae8bc53b05057c312cfce030d8872f93959cfa6ced29c23a85173386db72c8db",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/generated/crashlogger_pdb/types/EnumSet_RE__hkbNode__CloneState_unsigned_char_e3102110.h",
+          "reconstruction/generated/crashlogger_pdb/types/EnumSet_RE__hkbStateMachine__StartStateMode_unsigned_char_a0aa9668.h",
+          "reconstruction/generated/crashlogger_pdb/types/EnumSet_RE__hkbStateMachine__StateMachineSelfTransitionMode_unsigned_char_86311495.h",
+          "reconstruction/generated/crashlogger_pdb/types/SystemEventIDs.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkRefVariant_a0fbadc7.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkVector4_27dd6341.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkbCharacter_d92b155b.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkbStateMachine__StateInfo_a1e9ac3f.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkbVariableValue_44d1a861.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkRefVariant_9938e2d5.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkVector4_8268593c.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkbCharacter_603a2548.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkbStateMachine__StateInfo_a85d972f.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkbVariableValue_c4bff312.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkBaseObject.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkReferencedObject_80d781c0.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbBehaviorGraphData_2bbf8b50.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbBehaviorGraph_d760ee5d.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbCharacterSetup_9a37d407.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbEventPayload_b7323dc0.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbGeneratorOutputListener_93eb3e9a.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbGenerator_b7ad52b6.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbProjectData_59f60ea6.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbRagdollDriver_7df05669.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbStateChooser_d22c753f.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbStateMachine__TransitionInfoArray_178d3b8c.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbVariableBindingSet_accb26b7.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbVariableBindingSet_accb26b7_eac793d2.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbVariableValueSet_e5ac4f49.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefVariant.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkRefVariant_5e592efa.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkReferencedObject.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkReferencedObject_2e7f2489.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkStringPtr.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkStringPtr_33d8e88b.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbBehaviorGraph_55faab91.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbBindable.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbBindable_7236c8b2.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbCharacter_b1920be0.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbContext.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbEvent.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbEventBase.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbGenerator.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbGenerator_a718bde7.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbNode.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbNode_beab977b.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbStateMachine.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbVariableValue.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkbVariableValueSet.h",
+          "reconstruction/unmapped/support/hkbStateMachine_af8b20.cpp",
+          "reconstruction/unmapped/support/hkbStateMachine_af8b20.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "f6dbc28cad23f56919b671fd28cf139ee891d462",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "e7f5e64a25551145fba35111690cb7e08cd692d7",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "6d044ca01e1223e86caa369dc3178355288e350f8918218dcb0acd6e4d8409ba",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "e6fa184259934d20e96125abbb0b71b4ecc58b87292d4d242f476b9d9c8521ad",
+    "os": "windows",
+    "recipe_sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52416125900,
+    "rva": "0xaf8b20",
+    "schema": 2,
+    "source_sha256": "88d4dc6c8410d76bbc81ef9ffc49e6174f3074ce37aebe7340de9307eff4d7b7",
+    "status": "pass",
+    "symbols": [
+      "?sub_140A1CB80@hkbStateMachine_af8b20@@QEAAXAEBUhkbContext@@H@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "6d044ca01e1223e86caa369dc3178355288e350f8918218dcb0acd6e4d8409ba",
+      "normalized_sha256": "e6fa184259934d20e96125abbb0b71b4ecc58b87292d4d242f476b9d9c8521ad",
+      "rva": 11504416,
+      "size": 92
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/hkbStateMachine_af8b20.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0xaf8b20",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.00.23918-o2-root-includes.json",
+    "sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "23c6338cd94e724c168c9743e49a0ea9f54d88e5d7554766dde11dec39f9c871",
+          "code_sections": 1,
+          "object_sha256": "ae8bc53b05057c312cfce030d8872f93959cfa6ced29c23a85173386db72c8db"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 4,
+          "code_bytes_exact": 88,
+          "code_bytes_total": 92,
+          "eh": {
+            "bytes": 12,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 11504416,
+          "size": 92,
+          "symbol": "?sub_140A1CB80@hkbStateMachine_af8b20@@QEAAXAEBUhkbContext@@H@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "6eb5a82907d122084c992c75c3f5700da764aebee8fa5371fb816a9bff770902",
+          "compiler_version": "19.00.23918 for x64 (toolset dir 14.00.23918, VS 2015 Update 2 packages of Microsoft's vs2015.2.com_enu image)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/hkbStateMachine_af8b20.cpp",
+          "source_revision": "88d4dc6c8410d76bbc81ef9ffc49e6174f3074ce37aebe7340de9307eff4d7b7"
+        },
+        "symbol_map_sha256": "2af0c389da9b2819835ec494c74141d570eb995156ed30eb4373358bcc3ef67f",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xaf8b20"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/hkbStateMachine_af8b20.cpp",
+    "digest": "88d4dc6c8410d76bbc81ef9ffc49e6174f3074ce37aebe7340de9307eff4d7b7",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/generated/crashlogger_pdb/types/EnumSet_RE__hkbNode__CloneState_unsigned_char_e3102110.h",
+      "reconstruction/generated/crashlogger_pdb/types/EnumSet_RE__hkbStateMachine__StartStateMode_unsigned_char_a0aa9668.h",
+      "reconstruction/generated/crashlogger_pdb/types/EnumSet_RE__hkbStateMachine__StateMachineSelfTransitionMode_unsigned_char_86311495.h",
+      "reconstruction/generated/crashlogger_pdb/types/SystemEventIDs.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkRefVariant_a0fbadc7.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkVector4_27dd6341.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkbCharacter_d92b155b.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkbStateMachine__StateInfo_a1e9ac3f.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArrayBase_RE__hkbVariableValue_44d1a861.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkRefVariant_9938e2d5.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkVector4_8268593c.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkbCharacter_603a2548.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkbStateMachine__StateInfo_a85d972f.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkArray_RE__hkbVariableValue_c4bff312.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkBaseObject.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkReferencedObject_80d781c0.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbBehaviorGraphData_2bbf8b50.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbBehaviorGraph_d760ee5d.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbCharacterSetup_9a37d407.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbEventPayload_b7323dc0.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbGeneratorOutputListener_93eb3e9a.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbGenerator_b7ad52b6.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbProjectData_59f60ea6.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbRagdollDriver_7df05669.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbStateChooser_d22c753f.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbStateMachine__TransitionInfoArray_178d3b8c.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbVariableBindingSet_accb26b7.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbVariableBindingSet_accb26b7_eac793d2.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefPtr_RE__hkbVariableValueSet_e5ac4f49.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefVariant.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkRefVariant_5e592efa.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkReferencedObject.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkReferencedObject_2e7f2489.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkStringPtr.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkStringPtr_33d8e88b.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbBehaviorGraph_55faab91.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbBindable.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbBindable_7236c8b2.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbCharacter_b1920be0.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbContext.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbEvent.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbEventBase.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbGenerator.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbGenerator_a718bde7.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbNode.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbNode_beab977b.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbStateMachine.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbVariableValue.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkbVariableValueSet.h",
+      "reconstruction/unmapped/support/hkbStateMachine_af8b20.cpp",
+      "reconstruction/unmapped/support/hkbStateMachine_af8b20.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/2af0c389da9b2819835ec494c74141d570eb995156ed30eb4373358bcc3ef67f.json",
+    "sha256": "2af0c389da9b2819835ec494c74141d570eb995156ed30eb4373358bcc3ef67f"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned/19.00.23918.sha256",
+    "sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84"
+  }
+}

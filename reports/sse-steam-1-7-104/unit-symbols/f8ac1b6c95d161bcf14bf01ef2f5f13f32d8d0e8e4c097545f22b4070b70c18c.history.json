@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f8ac1b6c95d161bcf14bf01ef2f5f13f32d8d0e8e4c097545f22b4070b70c18c.json",
+  "versions": [
+    {
+      "sha256": "f8ac1b6c95d161bcf14bf01ef2f5f13f32d8d0e8e4c097545f22b4070b70c18c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSFaceGenBaseMorphExtraData@@QEAA@PEAVBSGeometry@@AEBUTriFileData@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_baseMorphDataName31e76a8@@3VBSFixedString@@B",
+        "??0NiExtraData@@QEAA@AEBVBSFixedString@@@Z",
+        "??_7BSFaceGenBaseMorphExtraData@@6B@",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CompactingStoreAccessor@@QEAA@XZ",
+        "?LockDynamicData@BSDynamicTriShape@@QEAAPEAXXZ",
+        "?UnpackVertices_1018b60@@YAXPEBXPEAUNiPoint3@@I@Z",
+        "?UnlockDynamicData@BSDynamicTriShape@@QEAAXXZ",
+        "memcpy",
+        "??1CompactingStoreAccessor@@QEAA@XZ",
+        "??1NiExtraData@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

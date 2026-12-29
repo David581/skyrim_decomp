@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f52d124f6de533dbeb821673839d0c5923f2457a41bdd82c859877e5e5565f16.json",
+  "versions": [
+    {
+      "sha256": "f52d124f6de533dbeb821673839d0c5923f2457a41bdd82c859877e5e5565f16",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function92dc10@FavoritesMenu@@QEAAXXZ",
+        "??_7?$FxResponseArgs@$00@@6B@",
+        "??1GFxValue@@QEAA@XZ",
+        "??0GFxValue@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?g_unk3256400@@3PEAXEA",
+        "?g_unk3256408@@3IA",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?ObjectAddRef@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_setSelectedItem1973bd8@@3QBDB",
+        "?Invoke2@FxDelegate@@SAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1?$FxResponseArgs@$00@@UEAA@XZ",
+        "??1FxResponseArgsBase@@UEAA@XZ"
+      ]
+    }
+  ]
+}

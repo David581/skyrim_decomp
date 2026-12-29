@@ -1,6 +1,7 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations through the included headers).
+// Source exposure: mixed (CrashLogger PDB names and layout seen, none taken as a name of this unit; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations through BSTDerivedCreator.h; community declarations through the included headers; CombatPathT_8e8d90.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// BSPathingRequest: from skyrim/ai/combat/CombatPathT_8e8d90.h, labelled there
 // CombatPathingRequest, CombatPathingRequestStandard: EXE_RTTI; declared in CombatPathT_8e8d90.h
 // unk100, unk104, unk108: GUESS(low)
 // BSTDerivedCreator: from bssystem/BSTDerivedCreator.h, labelled there

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0d96fbeb796df48eb0e08745f1791f2413f896d3939e173a59e7df960ec94d3a.json",
+  "versions": [
+    {
+      "sha256": "0d96fbeb796df48eb0e08745f1791f2413f896d3939e173a59e7df960ec94d3a",
+      "base": null,
+      "added": [
+        "?GetRenderPasses@BSSkyShaderProperty@@QEAAPEAURenderPassArray@BSShaderProperty@@PEAVBSGeometry@@IPEAVBSShaderAccumulator@@@Z",
+        "?Clear@RenderPassArray@BSShaderProperty@@QEAAXXZ",
+        "?g_skyShader@@3PEAVBSShader@@EA",
+        "?g_defaultSkyTexture@@3PEAVNiSourceTexture@@EA",
+        "?AppendNew@RenderPassArray@BSShaderProperty@@QEAAPEAUBSRenderPass@@PEAVBSShader@@PEAV2@PEAVBSGeometry@@IEPEAVBSLight@@333@Z"
+      ]
+    }
+  ]
+}

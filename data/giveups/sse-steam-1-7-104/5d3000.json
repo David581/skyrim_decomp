@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5d3000",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "while, for and early-return loop forms",
+        "bit-field flag test",
+        "advancing the node early"
+      ],
+      "still_differs": "the target keeps the null test at the loop top where the draft rotates the loop, and tests the flag in two steps",
+      "suspected_cause": "a list-walk spelling not yet found",
+      "best_similarity": 56.08,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

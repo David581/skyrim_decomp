@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/87f9fe0bf24414924d2f1bb791739b83965238da554c68226d8b5597835bd94d.json",
+  "versions": [
+    {
+      "sha256": "87f9fe0bf24414924d2f1bb791739b83965238da554c68226d8b5597835bd94d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ProcessInputEventByType@MenuControls@@QEAAXPEAVInputEvent@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_controlMap31a5690@@3PEAVControlMap@@EA",
+        "?g_mouseMessageSource3210e30@@3PEAVMouseMessageSource3210e30@@EA",
+        "?GetCharEvent@MouseMessageSource3210e30@@QEAAPEAXIE@Z",
+        "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager@@EA",
+        "?IsGamepadEnabled@BSInputDeviceManager@@QEAA_NXZ",
+        "?g_menuCursor3210e38@@3PEAVMenuCursor@@EA",
+        "?Function1172c40@MouseMessageSource3210e30@@QEAAPEAXIIMMMI@Z",
+        "?Function95fcd0@MenuControls@@QEAAPEAXPEAVInputEvent@@@Z",
+        "?Function116eca0@@YAXAEBVBSFixedString@@PEAX@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "?g_interfaceStrings21a05c8@@3PEBVInterfaceStrings@@EB"
+      ]
+    }
+  ]
+}

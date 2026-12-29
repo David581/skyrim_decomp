@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2b7531feca5236854809fdcb719bf673b01a29e4ff5019605ddaf0a53eacc28a.json",
+  "versions": [
+    {
+      "sha256": "2b7531feca5236854809fdcb719bf673b01a29e4ff5019605ddaf0a53eacc28a",
+      "base": null,
+      "added": [
+        "?Functionbebd40@@YAPEAPEAUQueuedLoad_bebaf0@@PEAV?$List6b7650@UQueuedLoad_bebaf0@@VBSTArrayHeapAllocator@@@@PEAPEAU1@@Z"
+      ]
+    }
+  ]
+}

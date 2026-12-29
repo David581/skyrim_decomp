@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?IsReadyff0530@BSParticleSystemManager@@SA_NPEAVNiObject@@PEAX@Z": {
+      "rva": 16713008,
+      "size": 289
+    },
+    "?g_particlesType331f120@@3VNiRTTI@@B": {
+      "rva": 53604640,
+      "size": null
+    },
+    "?g_modifierType332e418@@3VNiRTTI@@B": {
+      "rva": 53666840,
+      "size": null
+    },
+    "?g_objectType331f510@@3VNiRTTI@@B": {
+      "rva": 53605648,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?IsReadyff0530@BSParticleSystemManager@@SA_NPEAVNiObject@@PEAX@Z",
+        "rva": "0xff0530",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_particlesType331f120@@3VNiRTTI@@B",
+        "rva": "0x331f120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_modifierType332e418@@3VNiRTTI@@B",
+        "rva": "0x332e418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_objectType331f510@@3VNiRTTI@@B",
+        "rva": "0x331f510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/01f7f03a3e27c07d082a92f34d4c054facc2be4f70f7fa817d223758b9465e8a.json",
+  "versions": [
+    {
+      "sha256": "01f7f03a3e27c07d082a92f34d4c054facc2be4f70f7fa817d223758b9465e8a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function7e2c80@ConeProjectile@@QEAA_NPEAVTESObjectREFR@@PEAVbhkWorld@@AEAUbhkPickData@@@Z",
+        "??0hkpAllRayHitTempCollector@@QEAA@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetHavokProperty@@YA?AUHavokPropertyValue1047d80@@PEBVhkpWorldObject@@I@Z",
+        "?FindReferenceFor3D@@YAPEAVTESObjectREFR@@PEAVNiAVObject@@@Z",
+        "??_7hkpAllRayHitTempCollector@@6B@",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "??1hkpAllRayHitTempCollector@@UEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

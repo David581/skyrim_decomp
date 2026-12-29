@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fae322d6f5a26efb6e12343a831b825bc878390c9c29dea39d45e9308d2febff.json",
+  "versions": [
+    {
+      "sha256": "fae322d6f5a26efb6e12343a831b825bc878390c9c29dea39d45e9308d2febff",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextRanged@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?SaveGame@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextRanged@@@@UEAAXPEAVCombatBehaviorThread@@PEAVBGSSaveGameBuffer@@@Z",
+        "?SaveGame@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextAcquireWeapon@@@@UEAAXPEAVCombatBehaviorThread@@PEAVBGSSaveGameBuffer@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorEquipContext@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextDodgeThreat@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextBlock@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextCloseMovement@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?SaveGame@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextCloseMovement@@@@UEAAXPEAVCombatBehaviorThread@@PEAVBGSSaveGameBuffer@@@Z",
+        "?Enter@?$CombatBehaviorTreeCreateContextNode@VCombatBehaviorContextFindAttackLocation@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextFindAttackLocation@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextFlankingMovement@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextHide@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextRangedMovement@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextSearch@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextShout@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?SaveGame@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextShout@@@@UEAAXPEAVCombatBehaviorThread@@PEAVBGSSaveGameBuffer@@@Z",
+        "?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextUsePotion@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?SaveGame@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextUsePotion@@@@UEAAXPEAVCombatBehaviorThread@@PEAVBGSSaveGameBuffer@@@Z",
+        "?SaveData@BGSSaveGameBuffer@@QEAAXPEBX@Z",
+        "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z",
+        "??1CombatBehaviorContextBlock@@QEAA@XZ",
+        "?Allocate@CombatBehaviorStack@@QEAA?AUObjectPtr@1@I@Z",
+        "??1CombatCasterData@@QEAA@XZ",
+        "?SaveGame@CombatCasterData@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?SaveGame@CombatAcquireItem@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "??1CombatBehaviorContextMelee@@QEAA@XZ",
+        "?EnterContext@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextFindAttackLocation@@@@IEAAXPEAVCombatBehaviorThread@@UObjectPtr@CombatBehaviorStack@@@Z"
+      ]
+    }
+  ]
+}

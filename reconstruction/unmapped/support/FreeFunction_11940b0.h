@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none.
 // Allocator11940b0, Segment11940b0, LargeAllocator11940b0, g_alignShiftTable_1ab79e0_11940b0, Function11940b0, Alloc1193770, Free1193bd0, FallbackRealloc11955e0, TryResize11a6a60, GetAlignShift11a63d0: GUESS(low) STANDIN
+// Realloc: GUESS(low)
 // unk00, kind, shift, alignMask, largeAlloc, kMinAllocSize_11940b0, kMaxTinyKind_11940b0, kLargeKind_11940b0, a_segment, a_ptr, a_newSize, a_size, a_align, a_oldSize, a_large: GUESS(low)
 #pragma once
 
@@ -47,6 +48,9 @@ class Allocator11940b0
 public:
     // Reallocates a_ptr in a_segment to at least a_newSize bytes.
     void* Function11940b0(Segment11940b0* a_segment, void* a_ptr, std::size_t a_newSize);  // compared: 0x11940b0
+
+    // Reallocates a_ptr, in whatever segment it lies, to at least a_newSize bytes.
+    void* Realloc(void* a_ptr, std::size_t a_newSize);  // compared: 0x1194210
 
     // Allocates a_size bytes with alignment a_align.
     void* Alloc1193770(std::size_t a_size, std::size_t a_align);  // external: 0x1193770

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e3af5ae5f47b80f976a11ff4b05e001020f630ce887446bb3c254979f6de6cb5.json",
+  "versions": [
+    {
+      "sha256": "e3af5ae5f47b80f976a11ff4b05e001020f630ce887446bb3c254979f6de6cb5",
+      "base": null,
+      "added": [
+        "?getCentre@hkpConvexShape@@UEBAXAEAUQuadVector@@@Z",
+        "?g_identity325a850@@3UQuadTransform@@B",
+        "?g_half19ba490@@3UQuadVector@@B"
+      ]
+    }
+  ]
+}

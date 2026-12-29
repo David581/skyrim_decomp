@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?Function4047c0@@YAMMPEAUEntry_4047c0@@_N@Z": {
+      "rva": 4212672,
+      "size": 270
+    },
+    "?fScaleA_20a9e60@@3MA": {
+      "rva": 34250336,
+      "size": null
+    },
+    "?fScaleB_20a9e78@@3MA": {
+      "rva": 34250360,
+      "size": null
+    },
+    "?fScaleC_20a9e90@@3MA": {
+      "rva": 34250384,
+      "size": null
+    },
+    "?fScaleD_20a9ed8@@3MA": {
+      "rva": 34250456,
+      "size": null
+    },
+    "?fScaleDefault_20a9ea8@@3MA": {
+      "rva": 34250408,
+      "size": null
+    },
+    "?Functionb4f4b0@@YAMPEAUData_4047c0@@@Z": {
+      "rva": 11859120,
+      "size": null
+    },
+    "?fValueLimit_20a9ec0@@3MA": {
+      "rva": 34250432,
+      "size": null
+    },
+    "?fBaseScale_20a9e48@@3MA": {
+      "rva": 34250312,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4047c0@@YAMMPEAUEntry_4047c0@@_N@Z",
+        "rva": "0x4047c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fScaleA_20a9e60@@3MA",
+        "rva": "0x20a9e60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fScaleB_20a9e78@@3MA",
+        "rva": "0x20a9e78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fScaleC_20a9e90@@3MA",
+        "rva": "0x20a9e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fScaleD_20a9ed8@@3MA",
+        "rva": "0x20a9ed8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fScaleDefault_20a9ea8@@3MA",
+        "rva": "0x20a9ea8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionb4f4b0@@YAMPEAUData_4047c0@@@Z",
+        "rva": "0xb4f4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fValueLimit_20a9ec0@@3MA",
+        "rva": "0x20a9ec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fBaseScale_20a9e48@@3MA",
+        "rva": "0x20a9e48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

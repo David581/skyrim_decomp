@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?SetAt@CallbackSet117ae60@@QEAAXPEAXAEBUNodeRef117ae60@@_K@Z": {
+      "rva": 18329184,
+      "size": 459
+    },
+    "?SetCapacity@CallbackSet117ae60@@QEAAXPEAX_K@Z": {
+      "rva": 18331232,
+      "size": null
+    },
+    "??0KeyStr_117acc0@@QEAA@AEBU0@@Z": {
+      "rva": 13616704,
+      "size": null
+    },
+    "?AddRef_cf31e0@RefObj_117acc0@@QEAAXXZ": {
+      "rva": 13578720,
+      "size": null
+    },
+    "??0CallbackSlot117ae60@@QEAA@AEBU0@@Z": {
+      "rva": 18329648,
+      "size": null
+    },
+    "??4KeyStr_117acc0@@QEAAAEAU0@AEBU0@@Z": {
+      "rva": 13619696,
+      "size": null
+    },
+    "?Release_cf3250@RefObj_117acc0@@QEAAXXZ": {
+      "rva": 13578832,
+      "size": null
+    },
+    "??1KeyStr_117acc0@@QEAA@XZ": {
+      "rva": 1181328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetAt@CallbackSet117ae60@@QEAAXPEAXAEBUNodeRef117ae60@@_K@Z",
+        "rva": "0x117ae60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetCapacity@CallbackSet117ae60@@QEAAXPEAX_K@Z",
+        "rva": "0x117b660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0KeyStr_117acc0@@QEAA@AEBU0@@Z",
+        "rva": "0xcfc640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddRef_cf31e0@RefObj_117acc0@@QEAAXXZ",
+        "rva": "0xcf31e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CallbackSlot117ae60@@QEAA@AEBU0@@Z",
+        "rva": "0x117b030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4KeyStr_117acc0@@QEAAAEAU0@AEBU0@@Z",
+        "rva": "0xcfd1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release_cf3250@RefObj_117acc0@@QEAAXXZ",
+        "rva": "0xcf3250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1KeyStr_117acc0@@QEAA@XZ",
+        "rva": "0x120690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

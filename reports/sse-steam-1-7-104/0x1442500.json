@@ -26,17 +26,24 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "b6dfb9021528e996046584b06e83d5bebb1c676dff8fd8f5aea031912df96bde",
+        "object_sha256": "0727ad6968a8647b713b866bf082ebac1f98134e2c18cc0f77f0b54a2a9db4c8",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bssystem/Owner128c340.h",
+          "reconstruction/bssystem/Win32FileType_6141c0.h",
           "reconstruction/leaves/RecordUpdates.h",
           "reconstruction/unmapped/support/Callback.h",
           "reconstruction/unmapped/support/FixedBuffer13a06d0.h",
+          "reconstruction/unmapped/support/FreeFunction_128c1a0.h",
+          "reconstruction/unmapped/support/FreeFunction_128c360.h",
+          "reconstruction/unmapped/support/FreeFunction_128c380.h",
           "reconstruction/unmapped/support/FreeFunction_13e05f0.h",
           "reconstruction/unmapped/support/FreeFunction_14261c0.h",
           "reconstruction/unmapped/support/GetContentsRequest_1442500.cpp",
           "reconstruction/unmapped/support/GetContentsRequest_1442500.h",
           "reconstruction/unmapped/support/JsonText.h",
+          "reconstruction/unmapped/support/Obj12586a0.h",
+          "reconstruction/unmapped/support/Obj12586e0.h",
           "reconstruction/unmapped/support/Obj13e0e90.h",
           "reconstruction/unmapped/support/ReplyRequest.h",
           "reconstruction/unmapped/support/ServiceRequest.h",
@@ -49,7 +56,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "c44fdc00be55325ae90aa716dce37f93e51a3ba8",
+    "base_sha": "5069d0f6d090ba69f077289d25cfe04db6336d7e",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -60,7 +67,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "528a5275246aa175d830e1e386b9aa23f78f8d51",
+    "head_sha": "ab2db5e114674e84d0a0c1195a35c0b64913c936",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -73,10 +80,10 @@
     "recipe_sha256": "0d6aa0c72602e066978398b5b7842a3b8c398c4aa5b8c0ebe18d3692b3c6927f",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52117162499,
+    "run_id": 52420077962,
     "rva": "0x1442500",
     "schema": 2,
-    "source_sha256": "922f7bf13da5cbba531111f21e09a93c2a46fc76795fa5e293448a07aea89313",
+    "source_sha256": "c6a9ef9f379b14ab716ac32b693ea1475a06a061ca47a84c08b60414a3d5fc2e",
     "status": "pass",
     "symbols": [
       "?Read@GetContentsRequest_1442500@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z"
@@ -112,7 +119,7 @@
         "candidate": {
           "code_section_sha256": "1021c187255c866af2ef0e809eca78ef4a966651cb55629daa84058d7bb227eb",
           "code_sections": 2,
-          "object_sha256": "b6dfb9021528e996046584b06e83d5bebb1c676dff8fd8f5aea031912df96bde"
+          "object_sha256": "0727ad6968a8647b713b866bf082ebac1f98134e2c18cc0f77f0b54a2a9db4c8"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -199,7 +206,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/GetContentsRequest_1442500.cpp",
-          "source_revision": "922f7bf13da5cbba531111f21e09a93c2a46fc76795fa5e293448a07aea89313"
+          "source_revision": "c6a9ef9f379b14ab716ac32b693ea1475a06a061ca47a84c08b60414a3d5fc2e"
         },
         "symbol_map_sha256": "9fa1e8e498f61d304c0e4c2c5d33d8f98b31ea2b1d6a11bff4170bd80f3b4840",
         "target": {
@@ -212,17 +219,24 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/GetContentsRequest_1442500.cpp",
-    "digest": "922f7bf13da5cbba531111f21e09a93c2a46fc76795fa5e293448a07aea89313",
+    "digest": "c6a9ef9f379b14ab716ac32b693ea1475a06a061ca47a84c08b60414a3d5fc2e",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bssystem/Owner128c340.h",
+      "reconstruction/bssystem/Win32FileType_6141c0.h",
       "reconstruction/leaves/RecordUpdates.h",
       "reconstruction/unmapped/support/Callback.h",
       "reconstruction/unmapped/support/FixedBuffer13a06d0.h",
+      "reconstruction/unmapped/support/FreeFunction_128c1a0.h",
+      "reconstruction/unmapped/support/FreeFunction_128c360.h",
+      "reconstruction/unmapped/support/FreeFunction_128c380.h",
       "reconstruction/unmapped/support/FreeFunction_13e05f0.h",
       "reconstruction/unmapped/support/FreeFunction_14261c0.h",
       "reconstruction/unmapped/support/GetContentsRequest_1442500.cpp",
       "reconstruction/unmapped/support/GetContentsRequest_1442500.h",
       "reconstruction/unmapped/support/JsonText.h",
+      "reconstruction/unmapped/support/Obj12586a0.h",
+      "reconstruction/unmapped/support/Obj12586e0.h",
       "reconstruction/unmapped/support/Obj13e0e90.h",
       "reconstruction/unmapped/support/ReplyRequest.h",
       "reconstruction/unmapped/support/ServiceRequest.h",

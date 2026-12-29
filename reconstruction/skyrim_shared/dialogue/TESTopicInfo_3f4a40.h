@@ -4,7 +4,7 @@
 // TESTopicInfo: EXE_RTTI
 // parentTopic, dataInfo, objConditions, infoIndex, saidOnce, favorLevel, TOPIC_INFO_DATA, TOPIC_INFO_DATA::flags, timeUntilReset, TESTopicInfo::data, fileOffset, TESTopic, TESTopicInfo::InitializeData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESTopicInfo::unk48: GUESS(low); the merged deleting destructor at 0x3f45f0 and the CrashLogger layout both give the class 0x50 bytes, eight more than the community header
-// TESTopicInfo::Function3f2f20, TESTopicInfo::Function3f4a40, InfoList, a_info, unk44: GUESS(low)
+// TESTopicInfo::Function3f2f20, TESTopicInfo::Function3f31b0, TESTopicInfo::Function3f4a40, InfoList, a_info, unk44: GUESS(low)
 // TESForm: from skyrim_shared/forms/TESForm_3f2180.h; BSSimpleList: from bscore/BSSimpleList_3f31b0.h; labelled there
 #pragma once
 
@@ -32,6 +32,7 @@ public:
     void InitializeData() override;  // 04
 
     void Function3f2f20(TESTopicInfo* a_info);  // 0x3f2f20
+    void Function3f31b0();  // compared: 0x3f31b0
 
     InfoList* Function3f4a40() const;  // callee at 0x3f4a40, the list kept for this info, or null
 

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@3dcccccd3dcccccd3dcccccd3dcccccd": {
+      "rva": 25589136,
+      "size": null
+    },
+    "__real@41200000": {
+      "rva": 28688000,
+      "size": null
+    },
+    "?LoadBinary@hkLimitedHingeConstraintCinfo@@UEAAXAEAVNiStream@@@Z": {
+      "rva": 17363936,
+      "size": 506
+    },
+    "?LoadBinary@hkConstraintCinfo@@UEAAXAEAVNiStream@@@Z": {
+      "rva": 17371408,
+      "size": null
+    },
+    "?SwapTransform@@YAAEAUhkTransform@@AEAU1@@Z": {
+      "rva": 17366640,
+      "size": null
+    },
+    "?LoadMotor@hkConstraintCinfo@@QEAAPEAVhkpConstraintMotor@@AEAVNiStream@@@Z": {
+      "rva": 17371888,
+      "size": null
+    },
+    "?SetMotor@hkpLimitedHingeConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z": {
+      "rva": 11947168,
+      "size": null
+    },
+    "?removeReference@hkpConstraintMotor@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "?Functionaa4160@@YAXAEAUhkTransform@@@Z": {
+      "rva": 11157856,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@3dcccccd3dcccccd3dcccccd3dcccccd",
+        "rva": "0x1867590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@41200000",
+        "rva": "0x1b5be80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadBinary@hkLimitedHingeConstraintCinfo@@UEAAXAEAVNiStream@@@Z",
+        "rva": "0x108f3e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadBinary@hkConstraintCinfo@@UEAAXAEAVNiStream@@@Z",
+        "rva": "0x1091110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SwapTransform@@YAAEAUhkTransform@@AEAU1@@Z",
+        "rva": "0x108fe70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadMotor@hkConstraintCinfo@@QEAAPEAVhkpConstraintMotor@@AEAVNiStream@@@Z",
+        "rva": "0x10912f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetMotor@hkpLimitedHingeConstraintData@@QEAAXPEAVhkpConstraintMotor@@@Z",
+        "rva": "0xb64ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeReference@hkpConstraintMotor@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaa4160@@YAXAEAUhkTransform@@@Z",
+        "rva": "0xaa4160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

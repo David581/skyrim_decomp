@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb3a430",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed plane shape ray cast with monitor timer stream hooks under the Havok no-exception recipe",
+        "Matched exact 368-byte size and zero general register renames with 82.88 percent exact bytes"
+      ],
+      "still_differs": "Exact 368-byte size matches, but unwind metadata differs and ray-plane denominator checks plus monitor timer writes schedule differently",
+      "suspected_cause": "Monitor stream macro expansion and ray-hit fraction bounds checks shift frame setup and branch placement",
+      "best_similarity": 82.88,
+      "similarity_basis": "exact byte match (88.86 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b3a430.cpp"
+      }
+    }
+  ]
+}

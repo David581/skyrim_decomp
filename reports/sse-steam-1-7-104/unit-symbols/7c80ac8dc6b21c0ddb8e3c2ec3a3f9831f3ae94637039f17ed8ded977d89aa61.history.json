@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7c80ac8dc6b21c0ddb8e3c2ec3a3f9831f3ae94637039f17ed8ded977d89aa61.json",
+  "versions": [
+    {
+      "sha256": "7c80ac8dc6b21c0ddb8e3c2ec3a3f9831f3ae94637039f17ed8ded977d89aa61",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1MistMenu@@UEAA@XZ",
+        "??_7MistMenu@@6BIMenu@@@",
+        "??_7MistMenu@@6BSimpleAnimationGraphManagerHolder@@@",
+        "??_7MistMenu@@6BMenuEventHandler@@@",
+        "?g_uiSceneManager3230a00@@3PEAVUI3DSceneManager@@EA",
+        "?DetachChildFrom@UI3DSceneManager@@QEAAXPEAVNiAVObject@@H@Z",
+        "?Release20c650@@YAXPEAVModelEntry@@@Z",
+        "?Function98adc0@UI3DSceneManager@@QEAAXI@Z",
+        "?Function98afe0@UI3DSceneManager@@QEAAXXZ",
+        "?g_mistMenu3258430@@3PEAVMistMenu@@EA",
+        "?g_menuControls31dfd78@@3PEAVMenuControls@@EA",
+        "?UnregisterHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z",
+        "?g_imageSpaceManager33d40a0@@3PEAVImageSpaceManager@@EA",
+        "?Function14eeb00@ImageSpaceManager@@QEAAXPEAX@Z",
+        "?Function14eec10@ImageSpaceManager@@QEAAXXZ",
+        "?Function14eed00@ImageSpaceManager@@QEAAXXZ",
+        "?Function153d830@ImageSpaceEffectHDR@@SAXXZ",
+        "?QClassType@ClassTypeLeaf545380@@SAAEBVBSFixedString@@XZ",
+        "?g_string3258450@@3VBSFixedString@@A",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?Function556560@SimpleAnimationGraphManagerHolder@@QEAAXXZ",
+        "??_7MenuEventHandler@@6B@",
+        "??1SimpleAnimationGraphManagerHolder@@UEAA@XZ",
+        "??1IMenu@@UEAA@XZ"
+      ]
+    }
+  ]
+}

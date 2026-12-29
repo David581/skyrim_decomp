@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetEquippedWeight@InventoryChanges@@QEAAMPEAVActor@@@Z": {
+      "rva": 2342192,
+      "size": 422
+    },
+    "?IsWorn@ExtraDataList@@QEAA_N_N0@Z": {
+      "rva": 1459760,
+      "size": null
+    },
+    "?Function1f37b0@TESBoundObject@@QEAAMXZ": {
+      "rva": 2045872,
+      "size": null
+    },
+    "?HandleEntryPoint@@YAXIPEAVActor@@ZZ": {
+      "rva": 3723248,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetEquippedWeight@InventoryChanges@@QEAAMPEAVActor@@@Z",
+        "rva": "0x23bd30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsWorn@ExtraDataList@@QEAA_N_N0@Z",
+        "rva": "0x164630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1f37b0@TESBoundObject@@QEAAMXZ",
+        "rva": "0x1f37b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HandleEntryPoint@@YAXIPEAVActor@@ZZ",
+        "rva": "0x38cff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

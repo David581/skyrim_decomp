@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/afbcef694ed80724c99d4ff18e55320337074a6104453caf61171b23585a7702.json",
+  "versions": [
+    {
+      "sha256": "afbcef694ed80724c99d4ff18e55320337074a6104453caf61171b23585a7702",
+      "base": null,
+      "added": [
+        "?UpdateCurrentInstanceGlobal@TESQuest_3d3000@@QEAA_NPEAVTESGlobal@@@Z",
+        "?UpdateValueForGlobal@BGSQuestInstanceText@@QEAA_NPEAVTESGlobal@@@Z",
+        "?AddGlobal@BGSQuestInstanceText@@QEAAXPEAVTESGlobal@@@Z",
+        "?ForEachAlias_3db930@@YAXAEBU?$BSTArray@PEAVBGSBaseAlias@@@@AEBUClearCachedText@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0MovementManager@@QEAA@XZ": {
+      "rva": 18863344,
+      "size": 667
+    },
+    "?instance@?$BSTSingletonExplicit@VMovementManager@@@@2PEAVMovementManager@@EA": {
+      "rva": 53807616,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0MovementArbitrationVectorAdd@@QEAA@XZ": {
+      "rva": 19204464,
+      "size": null
+    },
+    "??_7MovementArbitrationAverageFloat@@6B@": {
+      "rva": 28054216,
+      "size": null
+    },
+    "??_7MovementArbitrationMaxWeightPoint@@6B@": {
+      "rva": 28054360,
+      "size": null
+    },
+    "??_7MovementArbitrationMaxWeightParameters@@6B@": {
+      "rva": 28054288,
+      "size": null
+    },
+    "??0MovementMessageBlocked@@QEAA@XZ": {
+      "rva": 18974448,
+      "size": null
+    },
+    "??_7NullMovementSelectIdleResult@@6B@": {
+      "rva": 28054384,
+      "size": null
+    },
+    "??0BSPathingSolution@@QEAA@XZ": {
+      "rva": 18707056,
+      "size": null
+    },
+    "??1?$BSTSingletonExplicit@VMovementManager@@@@QEAA@XZ": {
+      "rva": 18864336,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VMovementArbitrationVectorAdd@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 18864496,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VMovementArbitrationAverageFloat@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 18864352,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VMovementArbitrationMaxWeightPoint@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 18864448,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VMovementArbitrationMaxWeightParameters@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 18864400,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VMovementMessageBlocked@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 18864544,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VIMovementPlayIdleResult@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ": {
+      "rva": 8047136,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementManager@@QEAA@XZ",
+        "rva": "0x11fd4f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?instance@?$BSTSingletonExplicit@VMovementManager@@@@2PEAVMovementManager@@EA",
+        "rva": "0x3350a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementArbitrationVectorAdd@@QEAA@XZ",
+        "rva": "0x1250970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementArbitrationAverageFloat@@6B@",
+        "rva": "0x1ac12c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementArbitrationMaxWeightPoint@@6B@",
+        "rva": "0x1ac1358",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementArbitrationMaxWeightParameters@@6B@",
+        "rva": "0x1ac1310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementMessageBlocked@@QEAA@XZ",
+        "rva": "0x12186f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NullMovementSelectIdleResult@@6B@",
+        "rva": "0x1ac1370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathingSolution@@QEAA@XZ",
+        "rva": "0x11d7270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSingletonExplicit@VMovementManager@@@@QEAA@XZ",
+        "rva": "0x11fd8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VMovementArbitrationVectorAdd@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x11fd970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VMovementArbitrationAverageFloat@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x11fd8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VMovementArbitrationMaxWeightPoint@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x11fd940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VMovementArbitrationMaxWeightParameters@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x11fd910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VMovementMessageBlocked@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x11fd9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VIMovementPlayIdleResult@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "rva": "0x7aca20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

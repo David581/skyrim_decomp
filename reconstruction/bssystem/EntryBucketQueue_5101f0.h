@@ -6,7 +6,7 @@
 // The instance is chosen by its place among the functions of BGSTerrainChunk and BGSBtrDB; the map lists this queue of two buckets for BGSTerrainChunk.obj
 #pragma once
 
-#include "../skyrim_shared/world/BGSBtrDB_5047f0.h"
+#include "../skyrim_shared/world/BGSBtrDB_510380.h"
 #include "EntryBucketQueue_5046a0.h"
 
 class BGSTerrainChunk;

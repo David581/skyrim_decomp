@@ -26,9 +26,10 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "0996f766c799d4284f0fd2e14e0283e443a6645ee47578a044db9c40776fc60e",
+        "object_sha256": "a81371795cbc6032cb22f7d754783a93d6c0facd83b17501b6b5ab374b6454dd",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bscore/BSTSmartPointer_73cb60.h",
           "reconstruction/skyrim_shared/pathfinding/BSNavmeshRaycast.h",
           "reconstruction/skyrim_shared/pathfinding/BSNavmeshRaycast_120c9e0.cpp",
           "reconstruction/skyrim_shared/pathfinding/BSNavmeshRaycast_120c9e0.h"
@@ -37,7 +38,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "99cd0d4cd03c90fe2ace4e9f21653338e3b517a8",
+    "base_sha": "c3d5e177fb50d94a03a392b45312c4f256e244f2",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -48,7 +49,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "0e925ae72ac2ffae65b0453b763cd58d7a59465a",
+    "head_sha": "f54d431d7db9110d42de10272b8a1dde1107438a",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -61,10 +62,10 @@
     "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52137535409,
+    "run_id": 52412638826,
     "rva": "0x120c9e0",
     "schema": 2,
-    "source_sha256": "1f849a648d9065309a3ea9154d83e49a99c673a42e80f78765b369d4bdb6cb79",
+    "source_sha256": "42eaca0ce5cda46ef5e83a81e7b2999814114a409621963ff057dc20c8115074",
     "status": "pass",
     "symbols": [
       "??$Cast@VFindMatchingEdgeFunctorUseHandles@@$$CBVCrossingFilter120c9e0@@@BSNavmeshRaycast@@QEAA_NAEAVFindMatchingEdgeFunctorUseHandles@@AEBVCrossingFilter120c9e0@@AEAUBSFastNavmeshEdgeLocation@@@Z"
@@ -100,7 +101,7 @@
         "candidate": {
           "code_section_sha256": "687c8f73ecf7a39e12f775cf5f69dee0c693a2f0ff78bf101f15aab31d8b0630",
           "code_sections": 1,
-          "object_sha256": "0996f766c799d4284f0fd2e14e0283e443a6645ee47578a044db9c40776fc60e"
+          "object_sha256": "a81371795cbc6032cb22f7d754783a93d6c0facd83b17501b6b5ab374b6454dd"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -163,7 +164,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/pathfinding/BSNavmeshRaycast_120c9e0.cpp",
-          "source_revision": "1f849a648d9065309a3ea9154d83e49a99c673a42e80f78765b369d4bdb6cb79"
+          "source_revision": "42eaca0ce5cda46ef5e83a81e7b2999814114a409621963ff057dc20c8115074"
         },
         "symbol_map_sha256": "3928f51694decac73c0249acdab015742809a9ee070d2fc5054a34a3ac520887",
         "target": {
@@ -176,9 +177,10 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/pathfinding/BSNavmeshRaycast_120c9e0.cpp",
-    "digest": "1f849a648d9065309a3ea9154d83e49a99c673a42e80f78765b369d4bdb6cb79",
+    "digest": "42eaca0ce5cda46ef5e83a81e7b2999814114a409621963ff057dc20c8115074",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bscore/BSTSmartPointer_73cb60.h",
       "reconstruction/skyrim_shared/pathfinding/BSNavmeshRaycast.h",
       "reconstruction/skyrim_shared/pathfinding/BSNavmeshRaycast_120c9e0.cpp",
       "reconstruction/skyrim_shared/pathfinding/BSNavmeshRaycast_120c9e0.h"

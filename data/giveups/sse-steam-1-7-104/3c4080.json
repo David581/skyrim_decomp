@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3c4080",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "switch on a 32-bit form type (much better)",
+        "while form of the weapon loop",
+        "declaration orders",
+        "inline actor cast, process getter and list copy",
+        "condition order"
+      ],
+      "still_differs": "the size is equal; the registers of the actor and of the entry argument are swapped, and the exception data differs with them",
+      "suspected_cause": "register priority; the merged neighbour 0x3c43b0 has the same four form types",
+      "best_similarity": 90.04,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

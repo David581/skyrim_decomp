@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7c4a0827446d784df2de42bed6ce13251d1a160b96c14042fe638cb5ba931e36.json",
+  "versions": [
+    {
+      "sha256": "7c4a0827446d784df2de42bed6ce13251d1a160b96c14042fe638cb5ba931e36",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0?$CombatNavmeshSearchT@VCombatPathingGoalPolicySearch@@VCombatPathingSearchPolicyStandard@@@@QEAA@PEAVCombatPathBuilder@@AEBVCombatPathingRequestPtr@@@Z",
+        "??0CombatNavmeshSearch@@QEAA@PEAVCombatPathBuilder@@AEBVCombatPathingRequestPtr@@@Z",
+        "??0CombatPathingGoalPolicySearch@@QEAA@XZ",
+        "??_7?$CombatNavmeshSearchT@VCombatPathingGoalPolicySearch@@VCombatPathingSearchPolicyStandard@@@@6B@",
+        "?Setup@CombatPathingGoalPolicySearch@@QEAAXPEAVCombatNavmeshSearch@@@Z",
+        "?Setup@CombatPathingSearchPolicyStandard@@QEAAXPEAVCombatNavmeshSearch@@@Z",
+        "??1CombatNavmeshSearch@@UEAA@XZ",
+        "??1CombatPathingGoalPolicySearch@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f000000": {
+      "rva": 28687892,
+      "size": null
+    },
+    "?Functione708c0@@YA_NPEAUFontCache_e708c0@@PEAUTextRef_e708c0@@PEAUContext_e708c0@@M@Z": {
+      "rva": 15141056,
+      "size": 478
+    },
+    "?SetRenderer@GFxFontCache@@QEAAXPEAVRenderer_e73970@@@Z": {
+      "rva": 15153520,
+      "size": null
+    },
+    "?g_fontSizes_e708c0@@3QBIB": {
+      "rva": 34400244,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f000000",
+        "rva": "0x1b5be14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functione708c0@@YA_NPEAUFontCache_e708c0@@PEAUTextRef_e708c0@@PEAUContext_e708c0@@M@Z",
+        "rva": "0xe708c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRenderer@GFxFontCache@@QEAAXPEAVRenderer_e73970@@@Z",
+        "rva": "0xe73970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_fontSizes_e708c0@@3QBIB",
+        "rva": "0x20ce7f4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

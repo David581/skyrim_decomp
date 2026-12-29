@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e84568acaeb8ad0e2c52c3c8ac8fa8005173bb6934f06a92bfdc83d31ba9199d.json",
+  "versions": [
+    {
+      "sha256": "e84568acaeb8ad0e2c52c3c8ac8fa8005173bb6934f06a92bfdc83d31ba9199d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function68c6b0@Actor@@QEAA_NPEAV1@@Z",
+        "?Function726eb0@ActorProcess@@QEBA?AV?$BSPointerHandle@VActor@@@@XZ",
+        "?g_nullHandle219e55c@@3IB",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Function684450@Character@@QEAA_NXZ",
+        "?Function6fd9a0@ActorProcess@@QEBAHXZ",
+        "?Function6e9840@ActorProcess@@QEBA_NXZ",
+        "?g_combatManager3254a78@@3PEAVCombatManager@@EA",
+        "?Function852840@@YA_NPEAVCombatManager@@PEAVActor@@PEBV2@@Z",
+        "?IsCombatTarget@Actor@@QEAA_NPEAV1@@Z",
+        "?AttackPlayerOnSight@Actor@@QEAA_NXZ",
+        "?GetFactionFightReaction@Actor@@QEAA?AW4FIGHT_REACTION@@PEAV1@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

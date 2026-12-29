@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a842369aa4e468b98cfe56bbc3068fc2ac124e087947072fe95a1c299697abbf.json",
+  "versions": [
+    {
+      "sha256": "a842369aa4e468b98cfe56bbc3068fc2ac124e087947072fe95a1c299697abbf",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UnitTestBSSystemFile@@YAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@MemoryManager@@QEAAPEAVScrapHeap@@_N@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "?kTestText_1a42c80@@3QBDB",
+        "?kTestName_1a42c98@@3QBDB",
+        "?DoOpen@BSSystemFile@@AEAA?AW4ErrorCode@1@PEBDW4AccessMode@1@W4OpenMode@1@_K@Z",
+        "??_7BSSystemFileAsyncFunctor@@6B@",
+        "?DoWriteAsync@BSSystemFile@@AEBA?AW4ErrorCode@1@PEBX_K1AEAVBSSystemFileAsyncFunctor@@@Z",
+        "?Wait@BSSystemFileAsyncFunctor@@QEAA_N_N@Z",
+        "memset",
+        "?DoReadAsync@BSSystemFile@@AEBA?AW4ErrorCode@1@PEAX_K1AEAVBSSystemFileAsyncFunctor@@@Z",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "?DoGetInfo@BSSystemFile@@AEBA?AW4ErrorCode@1@AEAUInfo@1@@Z",
+        "??0BSSystemFile@@QEAA@XZ",
+        "??4BSSystemFile@@QEAAAEAV0@$$QEAV0@@Z",
+        "?DoClose@BSSystemFile@@AEAAXXZ",
+        "?SetTime@BSSystemFile@@SA?AW4ErrorCode@1@PEBDPEBU_FILETIME@@11@Z",
+        "?DeleteFileA@BSSystemFile@@SA?AW4ErrorCode@1@PEBD@Z",
+        "??1BSSystemFile@@QEAA@XZ",
+        "??1BSSystemFileAsyncFunctor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

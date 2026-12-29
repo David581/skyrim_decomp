@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3a5d4335ad72a400b668eb7aff926341face2a5051a0c4781ec635053ca56e4e.json",
+  "versions": [
+    {
+      "sha256": "3a5d4335ad72a400b668eb7aff926341face2a5051a0c4781ec635053ca56e4e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??RProcessDamageImpactsVisitor@@QEAA?AW4ForEachResult@@PEAXPEAUDamageImpactData@@@Z",
+        "?GetNiObject@hkpRigidBody@@QEBAPEAVSceneObjectHolder@@XZ",
+        "?g_player@@3PEAVPlayerCharacter@@EA",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?FindReferenceFor3D@TESObjectREFR@@SAPEAV1@PEAVNiAVObject@@@Z",
+        "?GetCharacterController@ActorProcess@@QEBAPEAVbhkCharacterController@@XZ",
+        "?ReportCollision@GrenadeProjectile@@QEAAXPEAVbhkCharacterController@@VNiPoint3@@1@Z",
+        "?g_playerActor@@3PEAVActor@@EA",
+        "?IsTelekinesisObject@TESHavokUtilities@@YA_NPEBVbhkRigidBody@@@Z",
+        "?GetMass@hkpMotion@@QEBAMXZ",
+        "?GetDamageForImpact@TESHavokUtilities@@YAMMM@Z",
+        "??0HitData@@QEAA@XZ",
+        "?InitializeImpactData@HitData@@QEAAXPEAVTESObjectREFR@@PEAVActor@@MPEBUDamageImpactData@@@Z",
+        "?ProcessHitEvent@Actor@@QEAAXAEBVHitData@@@Z",
+        "??1HitData@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0360e20da6a5784a7c8c19bcf5dd5b10562caa88ce959911de9c5109e1d80d37.json",
+  "versions": [
+    {
+      "sha256": "0360e20da6a5784a7c8c19bcf5dd5b10562caa88ce959911de9c5109e1d80d37",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function11eeb60@@YAXPEAXPEBUNode_11eeb60@@PEAV?$BSScrapArray@PEBUNode_11eeb60@@@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

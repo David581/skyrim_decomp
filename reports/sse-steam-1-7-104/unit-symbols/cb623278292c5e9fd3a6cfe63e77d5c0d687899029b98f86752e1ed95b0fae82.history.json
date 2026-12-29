@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cb623278292c5e9fd3a6cfe63e77d5c0d687899029b98f86752e1ed95b0fae82.json",
+  "versions": [
+    {
+      "sha256": "cb623278292c5e9fd3a6cfe63e77d5c0d687899029b98f86752e1ed95b0fae82",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateTriShape_1017bb0@@YAPEAVBSTriShape_1017bb0@@IPEAGIPEAUNiPoint3@@PEAUNiPoint2@@PEAUNiColorA@@11133PEAE33PEAM@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?PackVertexData@Utility@BSGraphics@@YA_KIPEAUNiPoint3@@PEAUNiPoint2@@PEAUNiColorA@@00022PEAE22PEAMPEADAEAIPEAGI4I@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "?g_renderer3331f40@@3VRenderer@BSGraphics@@A",
+        "?CreateTriShape@Renderer@BSGraphics@@QEAAPEAUTriShape@2@PEBXI_KPEBGI@Z",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSTriShape_1017bb0@@QEAA@PEAUTriShape@BSGraphics@@_KII@Z",
+        "?ComputeFromData@NiBound@@QEAAXHPEBUNiPoint3@@@Z",
+        "??0BSTriShape_1017bb0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

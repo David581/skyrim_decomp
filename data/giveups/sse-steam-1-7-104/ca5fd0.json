@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xca5fd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed four-wide batched inverse-transform multiplication with symmetric vector helper signatures",
+        "Reached 93.80 percent aligned shape and 73.66 percent exact bytes at 1105 versus 1097 bytes"
+      ],
+      "still_differs": "Candidate is 8 bytes larger than the 1097-byte target with unwind mismatch and two general register renames in the transposed inverse-rotation step",
+      "suspected_cause": "Helper parameter passing and quaternion-conjugate rotation ordering differ slightly from the target batch kernel",
+      "best_similarity": 73.66,
+      "similarity_basis": "exact byte match (93.80 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ca5fd0.cpp"
+      }
+    }
+  ]
+}

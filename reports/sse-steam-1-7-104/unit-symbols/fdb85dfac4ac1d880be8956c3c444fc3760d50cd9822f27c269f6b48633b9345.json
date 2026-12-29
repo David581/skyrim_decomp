@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Update1@NiBlendTransformInterpolator@@QEAA_NMPEAXAEAUNiBlendTransform@@@Z": {
+      "rva": 16153872,
+      "size": 353
+    },
+    "?g_niBlendInvalidTime@@3MB": {
+      "rva": 27601252,
+      "size": null
+    },
+    "__real@ff7fffff": {
+      "rva": 25117256,
+      "size": null
+    },
+    "?prepareWeights@NiBlendTransformInterpolator@@QEAAXXZ": {
+      "rva": 16107296,
+      "size": null
+    },
+    "?blend@NiBlendTransformInterpolator@@QEAA_NMPEAXAEAUNiBlendTransform@@@Z": {
+      "rva": 16154640,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update1@NiBlendTransformInterpolator@@QEAA_NMPEAXAEAUNiBlendTransform@@@Z",
+        "rva": "0xf67d10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_niBlendInvalidTime@@3MB",
+        "rva": "0x1a52964",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@ff7fffff",
+        "rva": "0x17f4248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?prepareWeights@NiBlendTransformInterpolator@@QEAAXXZ",
+        "rva": "0xf5c720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?blend@NiBlendTransformInterpolator@@QEAA_NMPEAXAEAUNiBlendTransform@@@Z",
+        "rva": "0xf68010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

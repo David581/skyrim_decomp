@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strcpy_s": {
+      "rva": 24941040,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0BSFile@@QEAA@PEBDW4OpenMode@NiFile@@_K_N@Z": {
+      "rva": 15460144,
+      "size": 232
+    },
+    "??0NiFile@@QEAA@XZ": {
+      "rva": 15392240,
+      "size": null
+    },
+    "??_7BSFile@@6B@": {
+      "rva": 27535960,
+      "size": null
+    },
+    "?set_endian_swap@NiBinaryStream@@QEAAX_N@Z": {
+      "rva": 15464352,
+      "size": null
+    },
+    "?FileExists@BSFile@@QEAA_NXZ": {
+      "rva": 15464224,
+      "size": null
+    },
+    "?Open@BSFile@@QEAA_N_N0@Z": {
+      "rva": 15461600,
+      "size": null
+    },
+    "??1NiFile@@UEAA@XZ": {
+      "rva": 15391728,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strcpy_s",
+        "rva": "0x17c91f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFile@@QEAA@PEBDW4OpenMode@NiFile@@_K_N@Z",
+        "rva": "0xebe730",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0NiFile@@QEAA@XZ",
+        "rva": "0xeaddf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSFile@@6B@",
+        "rva": "0x1a42a58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?set_endian_swap@NiBinaryStream@@QEAAX_N@Z",
+        "rva": "0xebf7a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FileExists@BSFile@@QEAA_NXZ",
+        "rva": "0xebf720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Open@BSFile@@QEAA_N_N0@Z",
+        "rva": "0xebece0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiFile@@UEAA@XZ",
+        "rva": "0xeadbf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

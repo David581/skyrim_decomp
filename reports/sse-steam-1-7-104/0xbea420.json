@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "mac-wine": {
+      "homelab-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "223244742e4aae0716282206dd78967bcb548fb463a4671677b9fc40ef23de37",
+        "object_sha256": "76a50ce1f64b72b25df6f91e7263d6e659f8f04e863bd564bf6f2be009bc1214",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSFixedString.h",
@@ -44,24 +44,25 @@
           "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc1100.h",
           "reconstruction/gamebryo/nianimation/BShkbAnimationGraph_bd2ff0.h",
           "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_6f6240.h",
+          "reconstruction/gamebryo/nianimation/IAnimationStreamWrite.h",
           "reconstruction/leaves/BSTEventSource.h"
         ]
       }
     }
   },
   "ci_confirmation": {
-    "base_sha": "e4392a7c7d89b57ed6703fde9b7a1143d745d51b",
+    "base_sha": "a6dda9cec47a13b3ad83b4a18debbc62c08a8067",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "mac-wine",
+      "host_id": "homelab-wine",
       "loader": "wine",
-      "machine": "maintainer-mac",
-      "os": "macos"
+      "machine": "homelab-podman",
+      "os": "linux"
     },
-    "head_sha": "9b37e5a3644dbef78536789e424b05c802a173b9",
+    "head_sha": "42bb4b6581732576ed0bf5bf1ebf302f29ea47f0",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -74,10 +75,10 @@
     "recipe_sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52197495019,
+    "run_id": 52429335229,
     "rva": "0xbea420",
     "schema": 2,
-    "source_sha256": "d5b4618f556f7ffce711252396a3dccf8195d9659a417916453845ef944ca18b",
+    "source_sha256": "42cbe23f2991d095a3d98f19275be94a1fa6225c9aada3a7ac31c3bd206e47b8",
     "status": "pass",
     "symbols": [
       "?Write@AnimationFileGroup_bea420@@QEBA_NAEAVIAnimationStreamWrite@@@Z"
@@ -106,14 +107,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "mac-wine",
-      "compiled_on": "mac-wine",
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "2f43efa6ca5bbc40dee2d69ea5788bfd09997621e4640cbb3133fbeecd729151",
           "code_sections": 1,
-          "object_sha256": "223244742e4aae0716282206dd78967bcb548fb463a4671677b9fc40ef23de37"
+          "object_sha256": "76a50ce1f64b72b25df6f91e7263d6e659f8f04e863bd564bf6f2be009bc1214"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -177,7 +178,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/gamebryo/nianimation/AnimationFileGroup_bea420.cpp",
-          "source_revision": "d5b4618f556f7ffce711252396a3dccf8195d9659a417916453845ef944ca18b"
+          "source_revision": "42cbe23f2991d095a3d98f19275be94a1fa6225c9aada3a7ac31c3bd206e47b8"
         },
         "symbol_map_sha256": "1d11bc5a5627d5a0b0ac00a9b74f7b86ffd1bc40b43807aaa0717d9c19b0019f",
         "target": {
@@ -190,7 +191,7 @@
   ],
   "source": {
     "compiled": "reconstruction/gamebryo/nianimation/AnimationFileGroup_bea420.cpp",
-    "digest": "d5b4618f556f7ffce711252396a3dccf8195d9659a417916453845ef944ca18b",
+    "digest": "42cbe23f2991d095a3d98f19275be94a1fa6225c9aada3a7ac31c3bd206e47b8",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSFixedString.h",
@@ -207,6 +208,7 @@
       "reconstruction/gamebryo/nianimation/BSAnimationGraphManager_bc1100.h",
       "reconstruction/gamebryo/nianimation/BShkbAnimationGraph_bd2ff0.h",
       "reconstruction/gamebryo/nianimation/IAnimationGraphManagerHolder_6f6240.h",
+      "reconstruction/gamebryo/nianimation/IAnimationStreamWrite.h",
       "reconstruction/leaves/BSTEventSource.h"
     ]
   },

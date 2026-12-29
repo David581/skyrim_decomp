@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/64224a7b754774d00ee5ec05e2cf09f933d0bd6389ac9b6f6e29f3922cc273e9.json",
+  "versions": [
+    {
+      "sha256": "64224a7b754774d00ee5ec05e2cf09f933d0bd6389ac9b6f6e29f3922cc273e9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Invoke@?$CallableBase@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VPurchaseResult@Wallet@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@UPurchaseHandler_12a2d60@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@V?$UniquePtr@VPurchaseResult@Wallet@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z@detail@bnet_std@@UEAAX$$QEAU?$CallbackParams@V?$UniquePtr@VPurchaseResult@Wallet@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z",
+        "??0PurchaseReply_12a2d60@@QEAA@$$QEAU?$CallbackParams@V?$UniquePtr@VPurchaseResult@Wallet@bnet@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z",
+        "?LogResponse_12b1ec0@@YAX_K0PEBVHttpResponseInfo@bnet@@@Z",
+        "?Forward_1257f80@@YAXPEAVObj1252f90@@_K@Z",
+        "?ReportPurchase_129fab0@@YAX_KAEBV?$UniquePtr@VPurchaseResult@Wallet@bnet@@@bnet@@0$$QEAV?$function@$$A6AXW4BNetResult@BSPlatform@@_KPEBD$$QEAV?$vector@VBNetEntitlementMapping@BSPlatform@@V?$allocator@VBNetEntitlementMapping@BSPlatform@@@std@@@std@@@Z@std@@@Z",
+        "??1PurchaseReply_12a2d60@@QEAA@XZ"
+      ]
+    }
+  ]
+}

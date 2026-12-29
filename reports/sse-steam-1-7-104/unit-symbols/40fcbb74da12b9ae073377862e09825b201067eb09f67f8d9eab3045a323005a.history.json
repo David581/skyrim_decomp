@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/40fcbb74da12b9ae073377862e09825b201067eb09f67f8d9eab3045a323005a.json",
+  "versions": [
+    {
+      "sha256": "40fcbb74da12b9ae073377862e09825b201067eb09f67f8d9eab3045a323005a",
+      "base": null,
+      "added": [
+        "?IntegrateAccumulators@@YAHAEBUhkpSolverInfo@@HPEAUSolverAccumulator@@1PEA_N@Z",
+        "?g_absolute17f3db0@@3T__m128@@B",
+        "?g_speedLimit1a10060@@3USolverVector@@B",
+        "?g_unitX325a850@@3USolverVector@@B",
+        "?g_zero19ba670@@3T__m128@@B"
+      ]
+    }
+  ]
+}

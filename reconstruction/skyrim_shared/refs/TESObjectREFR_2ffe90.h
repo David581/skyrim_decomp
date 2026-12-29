@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names through the included header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names through the included header; the pinned image listing; sibling source).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESObjectREFR_2ffe90::formFlags, TESObjectREFR_2ffe90::loadedData, TESObjectREFR_2ffe90::extraList, TESBoundObject_2ffe90::formType, TESObjectLIGH_2ffe90::radius, LOADED_REF_DATA_2ffe90::cachedRadius: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -6,6 +6,7 @@
 // TESObjectREFR_2ffe90::SetRadius, TESObjectREFR_2ffe90::HasFormFlag, TESObjectREFR_2ffe90::baseObject, NearlyEqual, g_static31df280, g_defaultRadius20a8588: GUESS(low)
 // kLightFormType, kStaticFormType, kRadiusFlagBit, a_radius: GUESS(low)
 // TESObjectREFR_2ffe90::unk00, TESObjectREFR_2ffe90::unk14, TESObjectREFR_2ffe90::unk48, TESBoundObject_2ffe90::unk00, TESBoundObject_2ffe90::unk1B, TESObjectLIGH_2ffe90::unk20, LOADED_REF_DATA_2ffe90::unk00: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141cf0000_b_f2_mnipoint3ops-nipoint3.cpp:35 holds the same helper as NearlyEqual (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

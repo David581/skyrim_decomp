@@ -13,7 +13,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140848730.cpp:147 resembles NiPoint3::SqrLength (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:104 resembles NiPoint3::operator- (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 resembles NiPoint3::operator= (not opened while drafting; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140890000_f_f4.cpp:74 resembles NiPointer::Acquire (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1400e0000_1_f4.cpp:19 resembles NiPointer::NiPointer (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPointer.h:19 resembles NiPointer::NiPointer (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142480000_6_o2.cpp:59 resembles NiPointer::Release (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141270000_0_f4_mbstarrayheap.cpp:290 resembles NiPointer::operator= (not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -22,15 +22,15 @@
 // BGSSaveGameBuffer, BGSLoadGameBuffer, CombatNavmeshSearch, BSTSmartPointerIntrusiveRefCount, BSPathingRequest, NiRefObject, CombatObject, BSNavmesh, BSFastNavmeshTriLocation, BSFastNavmeshEdgeHandle, CombatPathingRequest, CombatPathingSearchPolicy, CombatPathingSearchPolicyStandard: EXE_RTTI
 // CombatPathingGoalPolicy: EXE_RTTI
 // Acquire, Release, get, SaveGame, LoadGame, NiPoint3, SqrLength, Length, x, y, z, DeleteThis, GetObjectType, NiPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// _ptr, BSCRC32, BSTScatterTable: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// _ptr, BSCRC32, BSTScatterTable, _capacity, _free, _good, _sentinel, _entries: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // navMesh, triIndex, SaveDataEndian, LoadDataEndian: CRASHLOGGER_PDB(59818@2026.10.24)
 // GetClassType: SIBLING(fo4-private@1b765c70, author-permission)
 // NavmeshTriangleHandle, ObjectRefHandle, BSTHashTable: GUESS(low) STANDIN
 // BSTSmartPointer: EXE_RTTI STANDIN; for the one in bscore/BSTSmartPointer.h
 // ptr, GetTypeId, CopyTo, InitSearch, IncRefCount, DecRefCount, refCount, GetSquaredDistance, GetDistance, IsWithin, g_invalidPosition, GetID, position, edge: GUESS(low)
 // GenerateCRC, handle, SaveObject, SaveHandle, SaveValue, LoadObject, LoadHandle, LoadValue, Init, GetCost, GetNodeID, pathingRequest, GoalTest, kNo: GUESS(low)
-// kGoal, kFallback, Finish, BSTHashTableTraits, Slot*, unk*: GUESS(low)
-// Adapted bodies: none known. The origin check reports NiPoint3::operator-, SqrLength and Length as similar to CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp (MIT), and BSTSmartPointerIntrusiveRefCount::Acquire and Release to include/RE/B/BSTSmartPointer.h (MIT); those bodies were not opened while drafting and nothing was adapted from them.
+// kGoal, kFallback, Finish, Attach, BSTHashTableTraits, Slot*, unk*: GUESS(low)
+// Adapted bodies: the copy constructor and Attach of NiPointer, after AttachedReference of the merged bscore/CountedReference.h. The origin check reports NiPoint3::operator-, SqrLength and Length as similar to CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp (MIT), and BSTSmartPointerIntrusiveRefCount::Acquire and Release to include/RE/B/BSTSmartPointer.h (MIT); those bodies were not opened while drafting and nothing was adapted from them.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 resembles NiPoint3::operator= (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsmenu/tile_ob1_variant.cpp:1386 resembles NiPoint3::operator- (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/bsshaderbloodsplatter.cpp:258 resembles NiPoint3::operator- (not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -88,7 +88,7 @@ public:
         }
     }
 
-    // The image tests the pointer it was given, not the one it stored.
+    // Shares the other pointer's object and takes a count of its own.
     BSTSmartPointer(const BSTSmartPointer& a_other) : ptr(a_other.ptr)
     {
         if (a_other.ptr) {
@@ -164,7 +164,7 @@ public:
     std::uint32_t unk0C;     // 0C
 };
 
-// A point. The image copies it one coordinate at a time, so it has its own copy members.
+// A point, or a direction. It is copied one coordinate at a time.
 class NiPoint3
 {
 public:
@@ -251,8 +251,8 @@ class NiPointer
 {
 public:
     NiPointer() : _ptr(nullptr) {}
-    // RULE-EXCEPTION: R17, the image stores the pointer before the count is taken and again after it; no other spelling tried gives both.
-    NiPointer(const NiPointer& a_other) : _ptr(a_other._ptr) { _ptr = Acquire(a_other._ptr); }
+    // Shares the other pointer's object and takes a count of its own, as AttachedReference of bscore/CountedReference.h does.
+    NiPointer(const NiPointer& a_other) : _ptr(a_other._ptr) { Attach(a_other._ptr); }
 
     ~NiPointer() { Release(_ptr); }
 
@@ -260,7 +260,7 @@ public:
     {
         T* old = _ptr;
         if (old != a_other._ptr) {
-            _ptr = Acquire(a_other._ptr);
+            Attach(a_other._ptr);
             Release(old);
         }
         return *this;
@@ -270,7 +270,7 @@ public:
     {
         T* old = _ptr;
         if (old != a_object) {
-            _ptr = Acquire(a_object);
+            Attach(a_object);
             Release(old);
         }
         return *this;
@@ -282,14 +282,14 @@ public:
     T* _ptr;  // 00
 
 private:
-    // Takes one count.
-    static T* Acquire(T* a_object)
+    // Takes one count of the object, if there is one, and stores the pointer.
+    void Attach(T* a_object)
     {
         if (a_object) {
             // the count is shared between threads
             _InterlockedIncrement(&a_object->refCount);
         }
-        return a_object;
+        _ptr = a_object;
     }
 
     // Gives one count back.
@@ -313,7 +313,7 @@ public:
     virtual std::uint32_t GetID() const;  // 01
 };
 
-// One triangle of a navigation mesh. The image copies its two members one at a time, so it has its own copy members.
+// One triangle of a navigation mesh.
 struct NavmeshTriangleHandle
 {
     NavmeshTriangleHandle() {}
@@ -359,7 +359,7 @@ public:
 
 class CombatPathingRequest;
 
-// Names a loaded reference without holding it. The image passes it by address where it is passed by value, so it has its own copy member.
+// Names a loaded reference without holding it.
 class ObjectRefHandle
 {
 public:
@@ -410,7 +410,7 @@ class CombatPathingSearchPolicy
 class CombatPathingSearchPolicyStandard : public CombatPathingSearchPolicy
 {
 public:
-    // The image sets every member but unk0A.
+    // Starts without a request. NOTE: original quirk: unk0A is not set.
     CombatPathingSearchPolicyStandard() : pathingRequest(nullptr), unk08(false), unk09(false), unk0B(false) {}
 
     static unsigned int GetClassType();  // callee at 0x861130
@@ -463,8 +463,17 @@ public:
     BSTScatterTable& operator=(const BSTScatterTable& a_other);
     ~BSTScatterTable();
 
-    std::uint64_t unk00[6];  // 00
+    std::uint64_t unk00;      // 00
+    std::uint32_t unk08;      // 08
+    std::uint32_t _capacity;  // 0C
+    std::uint32_t _free;      // 10
+    std::uint32_t _good;      // 14
+    const void* _sentinel;    // 18, the end of every chain
+    std::uint64_t unk20;      // 20
+    void* _entries;           // 28
 };
+static_assert(sizeof(BSTScatterTable) == 0x30, "BSTScatterTable size");
+static_assert(offsetof(BSTScatterTable, _entries) == 0x28, "BSTScatterTable::_entries offset");
 
 // The table under the name its users see.
 class BSTHashTable : public BSTScatterTable

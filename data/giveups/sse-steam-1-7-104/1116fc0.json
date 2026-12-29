@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1116fc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed MOPP cached shape mediator projection extents loop",
+        "Removed redundant cache and direction locals to match exact 381-byte size and 95.01 percent exact bytes",
+        "Tested post-increment, pointer offset, and alternative compiler recipes"
+      ],
+      "still_differs": "Five base displacement offsets in the four-times unrolled inner loop anchor on element three instead of element two",
+      "suspected_cause": "Loop pointer initialization or unrolled indexing idiom shifts the compiler base pointer anchor by one element",
+      "best_similarity": 95.01,
+      "similarity_basis": "exact byte match (95.01 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1116fc0.cpp"
+      }
+    }
+  ]
+}

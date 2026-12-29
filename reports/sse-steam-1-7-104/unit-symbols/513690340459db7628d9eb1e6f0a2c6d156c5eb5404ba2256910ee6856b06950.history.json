@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/513690340459db7628d9eb1e6f0a2c6d156c5eb5404ba2256910ee6856b06950.json",
+  "versions": [
+    {
+      "sha256": "513690340459db7628d9eb1e6f0a2c6d156c5eb5404ba2256910ee6856b06950",
+      "base": null,
+      "added": [
+        "__real@40a00000",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?InitiateBumpReactionPackage@Actor@@QEAAXPEAVTESObjectREFR@@_N1@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?IsGhost@Actor@@QEBA_NXZ",
+        "?GetRunOncePackage@ActorProcess@@QEAAPEAVTESPackage@@XZ",
+        "?g_movementQueryDeltasName@@3VBSFixedString@@B",
+        "?Function6fde50@ActorProcess@@QEAAXXZ",
+        "?StopMoving@Actor@@QEAAXM@Z",
+        "?CreatePackage@TESPackage@@SAPEAV1@I@Z",
+        "??0PackageLocation@@QEAA@XZ",
+        "?SetLocReference@PackageLocation@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?SetPackageLocation@TESPackage@@QEAAXPEBVPackageLocation@@@Z",
+        "??0PackageTarget@@QEAA@XZ",
+        "?SetPackageTarget@TESPackage@@QEAAXPEBVPackageTarget@@@Z",
+        "?SetTargType@PackageTarget@@QEAAXW4TargetType@1@@Z",
+        "?SetTargReference@PackageTarget@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?CalculateProcedureType@TESPackage@@QEAAXPEAVActor@@@Z",
+        "?CopyAllFlags@TESPackage@@QEAAXPEBV1@@Z",
+        "?SetPickNewIdle@ActorProcess@@QEAAX_N@Z",
+        "?SetupSpecialIdle@ActorProcess@@QEAA_NPEAVActor@@IPEAVTESIdleForm@@_N2PEAVTESObjectREFR@@@Z",
+        "?ProcessGreet@ActorProcess@@QEAA_NPEAVActor@@IIPEAVTESObjectREFR@@PEAX_N333@Z",
+        "?SetPlayerActionReaction@ActorProcess@@QEAAXI@Z",
+        "??1PackageTarget@@QEAA@XZ",
+        "??1PackageLocation@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

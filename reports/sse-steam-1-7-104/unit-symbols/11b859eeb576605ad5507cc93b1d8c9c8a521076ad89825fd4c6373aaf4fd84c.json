@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?InitItem@TESResponse@@QEAAXPEAVTESForm@@@Z": {
+      "rva": 4115216,
+      "size": 461
+    },
+    "?GetFormFile_1e5ae0@@YAPEAVTESFile@@PEBVTESForm@@H@Z": {
+      "rva": 1989344,
+      "size": null
+    },
+    "?AddCompileIndex_1e6d00@@YAXAEAIPEAVTESFile@@@Z": {
+      "rva": 1993984,
+      "size": null
+    },
+    "?LookupByID_1e5860@@YAPEAVTESForm@@I@Z": {
+      "rva": 1988704,
+      "size": null
+    },
+    "??_R0?AVTESTopic@@@8": {
+      "rva": 34464568,
+      "size": null
+    },
+    "??_R0?AVTESForm@@@8": {
+      "rva": 34454008,
+      "size": null
+    },
+    "__RTDynamicCast": {
+      "rva": 22714330,
+      "size": null
+    },
+    "?g_string18623f0@@3QBDB": {
+      "rva": 25568240,
+      "size": null
+    },
+    "?ReportMissing_3ed530@@YAXPEBDPEAVTESForm@@I@Z": {
+      "rva": 4117808,
+      "size": null
+    },
+    "?GetSoundDescriptor_559a10@@YAPEAVBGSSoundDescriptorForm@@I@Z": {
+      "rva": 5610000,
+      "size": null
+    },
+    "?g_string1845468@@3QBDB": {
+      "rva": 25449576,
+      "size": null
+    },
+    "??_R0?AVTESIdleForm@@@8": {
+      "rva": 34471264,
+      "size": null
+    },
+    "?g_string1862400@@3QBDB": {
+      "rva": 25568256,
+      "size": null
+    },
+    "?g_string1862410@@3QBDB": {
+      "rva": 25568272,
+      "size": null
+    },
+    "?g_209cdb8@@3HA": {
+      "rva": 34196920,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?InitItem@TESResponse@@QEAAXPEAVTESForm@@@Z",
+        "rva": "0x3ecb10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFormFile_1e5ae0@@YAPEAVTESFile@@PEBVTESForm@@H@Z",
+        "rva": "0x1e5ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddCompileIndex_1e6d00@@YAXAEAIPEAVTESFile@@@Z",
+        "rva": "0x1e6d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LookupByID_1e5860@@YAPEAVTESForm@@I@Z",
+        "rva": "0x1e5860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_R0?AVTESTopic@@@8",
+        "rva": "0x20de338",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_R0?AVTESForm@@@8",
+        "rva": "0x20db9f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__RTDynamicCast",
+        "rva": "0x15a97da",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string18623f0@@3QBDB",
+        "rva": "0x18623f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReportMissing_3ed530@@YAXPEBDPEAVTESForm@@I@Z",
+        "rva": "0x3ed530",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSoundDescriptor_559a10@@YAPEAVBGSSoundDescriptorForm@@I@Z",
+        "rva": "0x559a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string1845468@@3QBDB",
+        "rva": "0x1845468",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_R0?AVTESIdleForm@@@8",
+        "rva": "0x20dfd60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string1862400@@3QBDB",
+        "rva": "0x1862400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string1862410@@3QBDB",
+        "rva": "0x1862410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_209cdb8@@3HA",
+        "rva": "0x209cdb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

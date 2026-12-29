@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function5cab50@MagicCaster@@QEAA_NPEAVMagicItem@@PEAVTESObjectREFR@@PEAX_N@Z": {
+      "rva": 6073168,
+      "size": 319
+    },
+    "??0?$BSPointerHandle@VTESObjectREFR@@@@QEAA@PEAVTESObjectREFR@@@Z": {
+      "rva": 1566272,
+      "size": null
+    },
+    "?g_invalidHandle219e55c@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?IsPermanent@MagicItem@@QEAA_NXZ": {
+      "rva": 1377040,
+      "size": null
+    },
+    "?sub_140552E80@MagicTarget@@QEAA_NPEAVMagicItem@@@Z": {
+      "rva": 6100080,
+      "size": null
+    },
+    "?Function5caca0@MagicCaster@@QEAA_NMAEAIPEAX_N2@Z": {
+      "rva": 6073504,
+      "size": null
+    },
+    "?InterruptCast@MagicCaster@@QEAAX_N@Z": {
+      "rva": 6073056,
+      "size": null
+    },
+    "?Fire@MagicCaster@@QEAA_NPEAX_N@Z": {
+      "rva": 6072448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function5cab50@MagicCaster@@QEAA_NPEAVMagicItem@@PEAVTESObjectREFR@@PEAX_N@Z",
+        "rva": "0x5cab50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$BSPointerHandle@VTESObjectREFR@@@@QEAA@PEAVTESObjectREFR@@@Z",
+        "rva": "0x17e640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_invalidHandle219e55c@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsPermanent@MagicItem@@QEAA_NXZ",
+        "rva": "0x150310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_140552E80@MagicTarget@@QEAA_NPEAVMagicItem@@@Z",
+        "rva": "0x5d1470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function5caca0@MagicCaster@@QEAA_NMAEAIPEAX_N2@Z",
+        "rva": "0x5caca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InterruptCast@MagicCaster@@QEAAX_N@Z",
+        "rva": "0x5caae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Fire@MagicCaster@@QEAA_NPEAX_N@Z",
+        "rva": "0x5ca880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

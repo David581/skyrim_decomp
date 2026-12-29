@@ -12,8 +12,8 @@
 // GFxValue, GFxValue::GFxValue, GFxValue::ObjectInterface, ObjectInterface::ObjectAddRef, ObjectInterface::ObjectRelease, ObjectInterface::GetMember, ObjectInterface::SetMember, ObjectInterface::Invoke, GFxValue::ValueType, ValueType::kUndefined, ValueType::kNull, ValueType::kBoolean, ValueType::kNumber, ValueType::kString, ValueType::kObject, ValueType::kArray, ValueType::kDisplayObject, GFxValue::ValueUnion, ValueUnion::obj, ValueUnion::number, ValueUnion::boolean, ValueUnion::string, GFxValue::_objectInterface, GFxValue::_type, GFxValue::_value: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GFxValue::GetType, GFxValue::IsObject, GFxValue::IsDisplayObject, GFxValue::GetMember, GFxValue::SetMember, GFxValue::GetArraySize, GFxValue::GetElement, GFxValue::GetNumber, ObjectInterface::GetArraySize, ObjectInterface::GetElement, a_idx, GFxValue::Invoke, a_value, a_data, a_name, a_result, a_args, a_numArgs, a_isDObj, a_rhs, a_val: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GPtr, GPtr::get, GPtr::_ptr, GArray, GArray::PushBack, GArrayDataBase, GArrayDataBase::data, GArrayDataBase::size, GArrayDataBase::Reserve, GArrayDataBase::ResizeNoConstruct, a_heapAddr, a_newCapacity, a_newSize, oldSize, FxResponseArgsBase, FxResponseArgsBase::GetValues, FxResponseArgsList, FxDelegate, FxDelegate::Invoke, a_params, a_movieView, a_methodName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxMovie, GFxMovie::GetVariable, GFxMovieView, GFxMovieView::SetMouseCursorCount, a_pathToVar, a_count, FxDelegateHandler, IMenu, IMenu::uiMovie, IMenu::depthPriority, IMenu::menuFlags, IMenu::inputContext, IMenu::fxDelegate: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
-// GFxValue::kManagedShift, GFxValue::IsManaged, GFxValue::unk0C, DestructItems, a_items, a_object, a_item, GArrayDataBase::capacity, FxResponseArgsList::args, FxResponseArgsList::Add, GFxMovie::Slot01 to GFxMovie::Slot18, GFxMovieView::Slot19 to GFxMovieView::Slot37, FxDelegateHandler::unk08, IMenu::unk19, IMenu::unk1A, IMenu::unk24: GUESS(low)
+// GFxMovie, GFxMovie::SetVarType, kNormal, kSticky, kPermanent, GFxMovie::SetVariable, a_value, a_setType, GFxMovie::GetVariable, GFxMovieView, GFxMovieView::SetMouseCursorCount, a_pathToVar, a_count, FxDelegateHandler, IMenu, IMenu::uiMovie, IMenu::depthPriority, IMenu::menuFlags, IMenu::inputContext, IMenu::fxDelegate: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// GFxValue::kManagedShift, GFxValue::IsManaged, GFxValue::unk0C, DestructItems, a_items, a_object, a_item, GArrayDataBase::capacity, FxResponseArgsList::args, FxResponseArgsList::Add, GFxMovie::Slot01 to GFxMovie::Slot0F, GFxMovie::Slot12 to GFxMovie::Slot18, GFxMovieView::Slot19 to GFxMovieView::Slot37, FxDelegateHandler::unk08, IMenu::unk19, IMenu::unk1A, IMenu::unk24: GUESS(low)
 // GMemoryHeap, g_globalHeap: from bsscaleform/GMemoryHeap.h, labelled there
 // GFxValue::kTypeMask: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
@@ -206,10 +206,18 @@ public:
 class GFxMovie
 {
 public:
+    enum class SetVarType : std::uint32_t
+    {
+        kNormal = 0,
+        kSticky = 1,
+        kPermanent = 2
+    };
+
     virtual ~GFxMovie();  // 00
     virtual void Slot01(); virtual void Slot02(); virtual void Slot03(); virtual void Slot04(); virtual void Slot05(); virtual void Slot06();
     virtual void Slot07(); virtual void Slot08(); virtual void Slot09(); virtual void Slot0A(); virtual void Slot0B(); virtual void Slot0C();
-    virtual void Slot0D(); virtual void Slot0E(); virtual void Slot0F(); virtual void Slot10();
+    virtual void Slot0D(); virtual void Slot0E(); virtual void Slot0F();
+    virtual bool SetVariable(const char* a_pathToVar, const GFxValue& a_value, SetVarType a_setType);  // 10
     virtual bool GetVariable(GFxValue* a_val, const char* a_pathToVar) const;  // 11
     virtual void Slot12(); virtual void Slot13(); virtual void Slot14(); virtual void Slot15(); virtual void Slot16(); virtual void Slot17();
     virtual void Slot18();

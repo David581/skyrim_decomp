@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x237e10",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "list of bscore/BSSimpleList.h",
+        "list of leaves/SimpleListDeletingDtor.h",
+        "ternary for the next node",
+        "inline per-entry helper",
+        "shared destroy helper in the list"
+      ],
+      "still_differs": "one of the two node deletions of the inner list is inlined where the target calls the deleting destructor for both",
+      "suspected_cause": "a list declaration main does not have yet; the inner removal works on the current node, not on the head of the list",
+      "best_similarity": 30.83,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

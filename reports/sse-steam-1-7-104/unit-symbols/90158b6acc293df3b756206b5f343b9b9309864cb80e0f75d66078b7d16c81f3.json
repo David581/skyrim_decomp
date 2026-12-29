@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "??0BSTaskletManagerCallback@@QEAA@W4Phase@0@@Z": {
+      "rva": 15481088,
+      "size": 157
+    },
+    "??_7BSTaskletManagerCallback@@6B@": {
+      "rva": 27537320,
+      "size": null
+    },
+    "?GetSingleton@BSTaskletManager@@SAPEAV1@XZ": {
+      "rva": 15480944,
+      "size": null
+    },
+    "?numExit@BSTaskletManagerCallback@@2HA": {
+      "rva": 53588740,
+      "size": null
+    },
+    "?exitCallbacks@BSTaskletManagerCallback@@2PAPEAV1@A": {
+      "rva": 53588880,
+      "size": null
+    },
+    "?numStartup@BSTaskletManagerCallback@@2HA": {
+      "rva": 53588736,
+      "size": null
+    },
+    "?startupCallbacks@BSTaskletManagerCallback@@2PAPEAV1@A": {
+      "rva": 53588752,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTaskletManagerCallback@@QEAA@W4Phase@0@@Z",
+        "rva": "0xec3900",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSTaskletManagerCallback@@6B@",
+        "rva": "0x1a42fa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BSTaskletManager@@SAPEAV1@XZ",
+        "rva": "0xec3870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?numExit@BSTaskletManagerCallback@@2HA",
+        "rva": "0x331b304",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?exitCallbacks@BSTaskletManagerCallback@@2PAPEAV1@A",
+        "rva": "0x331b390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?numStartup@BSTaskletManagerCallback@@2HA",
+        "rva": "0x331b300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?startupCallbacks@BSTaskletManagerCallback@@2PAPEAV1@A",
+        "rva": "0x331b310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

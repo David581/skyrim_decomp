@@ -1,111 +1,109 @@
-// Source exposure: mixed (CrashLogger PDB names; compared function from the pinned image).
-// Code origin: original, from the pinned image listing; class and method names from the CrashLogger PDB.
-// SPDX-License-Identifier: CC0-1.0
-// BSPlayerDistanceCheckController, BSPlayerDistanceCheckController::Update_1406918F0, NiRTTI, NiObjectNET, NiAVObject, PlayerCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiPoint3, DistanceCallback, IsKindOf, CastToAVObject, g_playerCharacter, g_niAVObjectRTTI, g_minValidDistance: GUESS(low)
-// GetRTTI, GetDistance, Length, Slot00, Slot01, base, worldTranslate, playerPos, target, distances, lastDistance, callback, unk00, unk08, unk40, unk54: GUESS(low)
+// Source exposure: mixed (CrashLogger PDB names; community declarations; compared function from the pinned image; sibling bodies named by the origin check only, not opened).
+// Code origin: original, from the pinned image listing; class and method names from the CrashLogger PDB; the base class and the runtime types are included
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// BSPlayerDistanceCheckController, PlayerCharacter: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSPlayerDistanceCheckController::Update: CRASHLOGGER_PDB(59818@2026.10.24); the PDB adds the function's address in another build to the name
+// PlayerCharacter::location: GUESS(low) STANDIN; OBJ_REFR::location in CommonLibSSE-NG, in the reference data at 0x40
+// PlayerCharacter::unk00: GUESS(low); everything before the location
+// g_player3230778: GUESS(low); the player, typed as most merged units declare it
+// DistanceCallback, IsKindOf, CastToAVObject, GetDistance, distances, lastDistance, callback, kDistanceCount, unk30, unk54: GUESS(low)
+// NiAVObject, NiTransform, NiMatrix3, NiPoint3: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the merged gamebryo/nimain/NiAVObject.h has the whole class, but brings its own NiRTTI without the parent type
+// NiTimeController, NiObjectNET, NiRTTI, NiRTTI_NiAVObject: from gamebryo/nianimation/BSSimpleScaleController.h, labelled there
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00560000_o2.cpp:19104 resembles IsKindOf (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141db0000_6_o2.cpp:351 resembles IsKindOf (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cmath>
 #include <cstddef>
 #include <cstdint>
 
-struct NiPoint3
-{
-    NiPoint3() = default;
-    NiPoint3(float a_x, float a_y, float a_z) : x(a_x), y(a_y), z(a_z) {}
+#include "gamebryo/nianimation/BSSimpleScaleController.h"
 
-    NiPoint3 operator-(const NiPoint3& a_rhs) const
-    {
-        return NiPoint3(x - a_rhs.x, y - a_rhs.y, z - a_rhs.z);
-    }
-
-    float Length() const
-    {
-        return std::sqrt(y * y + x * x + z * z);
-    }
-
-    float x;
-    float y;
-    float z;
-};
-static_assert(sizeof(NiPoint3) == 0x0C, "NiPoint3 size");
-
-struct NiRTTI
-{
-    const char* name;    // 0x00
-    const NiRTTI* base;  // 0x08
-};
-static_assert(offsetof(NiRTTI, base) == 0x08, "base offset");
-
-extern const NiRTTI g_niAVObjectRTTI;
-extern const float g_minValidDistance;
-
-class NiObjectNET
+class NiPoint3
 {
 public:
-    virtual void Slot00();
-    virtual void Slot01();
-    virtual const NiRTTI* GetRTTI() const;
+    float x;  // 00
+    float y;  // 04
+    float z;  // 08
 };
 
+struct NiMatrix3
+{
+    float entry[3][3];  // 00
+};
+
+class NiTransform
+{
+public:
+    NiMatrix3 rotate;     // 00
+    NiPoint3  translate;  // 24
+    float     scale;      // 30
+};
+static_assert(sizeof(NiTransform) == 0x34, "NiTransform size");
+
+// The scene object, up to the transform in the world; its own virtual functions are left out.
 class NiAVObject : public NiObjectNET
 {
 public:
-    std::uint8_t unk08[0x98];  // 0x08
-    NiPoint3 worldTranslate;   // 0xA0
+    std::uint8_t unk30[0x18];  // 30
+    NiTransform  local;        // 48
+    NiTransform  world;        // 7C
 };
-static_assert(offsetof(NiAVObject, worldTranslate) == 0xA0, "worldTranslate offset");
+static_assert(offsetof(NiAVObject, world) == 0x7C, "NiAVObject::world offset");
 
-inline bool IsKindOf(const NiObjectNET* a_obj, const NiRTTI* a_rtti)
+// Tells whether the object is of the given type or of one derived from it.
+inline bool IsKindOf(const NiObjectNET* a_object, const NiRTTI* a_type)
 {
-    for (const NiRTTI* rtti = a_obj->GetRTTI(); rtti != nullptr; rtti = rtti->base) {
-        if (rtti == a_rtti) {
+    for (const NiRTTI* type = a_object->GetRTTI(); type != nullptr; type = type->parent) {
+        if (type == a_type) {
             return true;
         }
     }
     return false;
 }
 
-inline NiAVObject* CastToAVObject(NiObjectNET* a_obj)
+inline NiAVObject* CastToAVObject(NiObjectNET* a_object)
 {
-    if (a_obj == nullptr) {
+    if (a_object == nullptr) {
         return nullptr;
     }
-    return IsKindOf(a_obj, &g_niAVObjectRTTI) ? static_cast<NiAVObject*>(a_obj) : nullptr;
+    return IsKindOf(a_object, &NiRTTI_NiAVObject) ? static_cast<NiAVObject*>(a_object) : nullptr;
 }
 
+// Only the location is modelled.
 class PlayerCharacter
 {
 public:
-    std::uint8_t unk00[0x54];  // 0x00
-    NiPoint3 playerPos;        // 0x54
+    std::uint8_t unk00[0x54];  // 00
+    NiPoint3     location;     // 54
 };
-static_assert(offsetof(PlayerCharacter, playerPos) == 0x54, "playerPos offset");
+static_assert(offsetof(PlayerCharacter, location) == 0x54, "PlayerCharacter::location offset");
 
-extern PlayerCharacter* g_playerCharacter;
+extern PlayerCharacter* g_player3230778;
 
-using DistanceCallback = void (*)(NiAVObject* a_object, std::int32_t a_index, bool a_withinRange);
-
-class BSPlayerDistanceCheckController
+// Tells a listener when the player crosses one of two distances from the target.
+class BSPlayerDistanceCheckController : public NiTimeController
 {
 public:
+    // Called with the target, the index of the distance and whether the player came within it.
+    using DistanceCallback = void (*)(NiAVObject* a_object, std::int32_t a_index, bool a_withinRange);
+
+    static constexpr std::uint32_t kDistanceCount = 2;
+
+    void Update(float a_time) override;              // 27; compared: 0x738120
+    bool TargetIsRequiredType() const override;      // 2E
+
+    // An index past the end gives the last distance.
     float GetDistance(std::uint32_t a_index) const
     {
-        return distances[a_index > 1u ? 1u : a_index];
+        return distances[a_index > kDistanceCount - 1 ? kDistanceCount - 1 : a_index];
     }
 
-    void Update_1406918F0(float a_time);  // compared: 0x738120
-
-    std::uint8_t unk00[0x38];   // 0x00
-    NiObjectNET* target;        // 0x38
-    std::uint8_t unk40[0x08];   // 0x40
-    float distances[2];         // 0x48
-    float lastDistance;         // 0x50
-    std::uint32_t unk54;        // 0x54
-    DistanceCallback callback;  // 0x58
+    float            distances[kDistanceCount];  // 48
+    float            lastDistance;               // 50; negative before the first update
+    std::uint32_t    unk54;                      // 54
+    DistanceCallback callback;                   // 58
 };
-static_assert(offsetof(BSPlayerDistanceCheckController, target) == 0x38, "target offset");
 static_assert(offsetof(BSPlayerDistanceCheckController, distances) == 0x48, "distances offset");
-static_assert(offsetof(BSPlayerDistanceCheckController, lastDistance) == 0x50, "lastDistance offset");
 static_assert(offsetof(BSPlayerDistanceCheckController, callback) == 0x58, "callback offset");
+static_assert(sizeof(BSPlayerDistanceCheckController) == 0x60, "BSPlayerDistanceCheckController size");

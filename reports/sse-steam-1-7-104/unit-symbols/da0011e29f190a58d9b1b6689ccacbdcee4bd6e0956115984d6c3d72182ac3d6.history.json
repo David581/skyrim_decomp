@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/da0011e29f190a58d9b1b6689ccacbdcee4bd6e0956115984d6c3d72182ac3d6.json",
+  "versions": [
+    {
+      "sha256": "da0011e29f190a58d9b1b6689ccacbdcee4bd6e0956115984d6c3d72182ac3d6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadSavedObject@BGSLoadGameBuffer@@QEAAPEAVSavedObject@@XZ",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?ReadBSFixedString@BGSLoadGameBuffer@@QEAAXAEAVBSFixedString@@@Z",
+        "?GetFactoryTable@@YAPEAVFactoryTable@@XZ",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,10 +1,11 @@
-// Source exposure: mixed (executable RTTI; the pinned image listing; through MemoryManager.h, community headers).
+// Source exposure: mixed (executable RTTI; the pinned image listing; through MemoryManager.h, community headers; sibling source).
 // Template from the compiler's standard headers; the source is our own instantiation.
 // Code origin: stamped as a twin of 0x1280eb0 (unmapped/support/Lambda407b4391_1280eb0, same change); only the lambda differs
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // std::shared_ptr::_Setpd: the toolchain's own <memory>
 // Lambdadc2c6e28: GUESS(low) STANDIN; a lambda, named after the first 8 characters of its RTTI name hash
 // Adapted bodies: both inline bodies, from its twin 0x1280eb0 (unmapped/support/Lambda407b4391_1280eb0.h)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400872f0.cpp:10 holds the same helper as operatornew (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

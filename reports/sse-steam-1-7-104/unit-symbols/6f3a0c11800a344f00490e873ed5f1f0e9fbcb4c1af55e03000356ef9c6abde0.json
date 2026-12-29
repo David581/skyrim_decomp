@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?PostCreate@TESProcessor@@UEAAXAEBUArgsType@DBTraits@BSModelDB@@PEBDAEAV?$NiPointer@VModelRoot_1d18c0@@@@AEAI@Z": {
+      "rva": 1906880,
+      "size": 299
+    },
+    "?ProcessEditorMarkers@NiNode@@SA_NPEAV1@@Z": {
+      "rva": 2242880,
+      "size": null
+    },
+    "?g_forgetRoot2077660@@3_NA": {
+      "rva": 34043488,
+      "size": null
+    },
+    "?g_rtti331dd58@@3VNiRTTI@@B": {
+      "rva": 53599576,
+      "size": null
+    },
+    "?PostCreate@BSModelProcessor@BSModelDB@@UEAAXAEBUArgsType@DBTraits@2@PEBDAEAV?$NiPointer@VModelRoot_1d18c0@@@@AEAI@Z": {
+      "rva": 16550688,
+      "size": null
+    },
+    "?ProcessValueNodesIfMarked@ModelRoot_1d18c0@@QEAAXXZ": {
+      "rva": 2472880,
+      "size": null
+    },
+    "?Update@BSFadeNode@@QEAAXAEAUNiUpdateData@@@Z": {
+      "rva": 15599920,
+      "size": null
+    },
+    "?g_gridsToLoad2079eb0@@3IA": {
+      "rva": 34053808,
+      "size": null
+    },
+    "?Function224ae0@BSFadeNode@@QEAAXM_N@Z": {
+      "rva": 2247392,
+      "size": null
+    },
+    "?Function14e6a10@BSFadeNode@@QEAAXI@Z": {
+      "rva": 21916176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?PostCreate@TESProcessor@@UEAAXAEBUArgsType@DBTraits@BSModelDB@@PEBDAEAV?$NiPointer@VModelRoot_1d18c0@@@@AEAI@Z",
+        "rva": "0x1d18c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessEditorMarkers@NiNode@@SA_NPEAV1@@Z",
+        "rva": "0x223940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_forgetRoot2077660@@3_NA",
+        "rva": "0x2077660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_rtti331dd58@@3VNiRTTI@@B",
+        "rva": "0x331dd58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PostCreate@BSModelProcessor@BSModelDB@@UEAAXAEBUArgsType@DBTraits@2@PEBDAEAV?$NiPointer@VModelRoot_1d18c0@@@@AEAI@Z",
+        "rva": "0xfc8b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessValueNodesIfMarked@ModelRoot_1d18c0@@QEAAXXZ",
+        "rva": "0x25bbb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@BSFadeNode@@QEAAXAEAUNiUpdateData@@@Z",
+        "rva": "0xee0930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_gridsToLoad2079eb0@@3IA",
+        "rva": "0x2079eb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function224ae0@BSFadeNode@@QEAAXM_N@Z",
+        "rva": "0x224ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function14e6a10@BSFadeNode@@QEAAXI@Z",
+        "rva": "0x14e6a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

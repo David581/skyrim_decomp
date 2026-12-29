@@ -30,8 +30,9 @@ public:
 };
 static_assert(sizeof(hkpLimitedHingeConstraintData) == 0x110, "the allocation size the wrapper requests");
 
-// The class also overrides slots 02, 03 and 04; they are left out here.
+// The overrides of slots 03 and 04 are omitted here.
 struct hkLimitedHingeConstraintCinfo : hkConstraintCinfo
 {
     void CloneConstraintData(hkpConstraintData* a_data, NiCloningProcess& a_cloning) override;  // 01
+    void LoadBinary(NiStream& a_stream) override;  // 02
 };

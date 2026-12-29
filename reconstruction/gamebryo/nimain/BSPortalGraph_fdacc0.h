@@ -1,60 +1,23 @@
-// Source exposure: mixed (community declarations, CrashLogger PDB declarations, and the contributor-owned pack).
+// Source exposure: mixed (community declarations, CrashLogger PDB declarations, and the pinned image listing; Fallout 4 sibling bodies named by the origin check only, not opened).
 // Code origin: original reconstruction written from the pinned image listing; declarations from CommonLibSSE-NG and CrashLogger PDB as labelled.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// NiRefObject, NiRefObject::DeleteThis, NiNode, NiPointer, BSTArray, BSPortalGraph, BSPortalGraph::RemoveByPointer, BSPortalGraph::~BSPortalGraph: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiNode, BSTArray, BSTArrayBase, BSTArrayBase::size, BSPortalGraph, BSPortalGraph::~BSPortalGraph, BSPortalGraph::unk10: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSPortalGraph::RemoveByPointer, BSPortalGraph::unkA8: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiRefObject::refCount, NiRefObject::unk0C, NiRefObject::DecRefCount, NiPointer::ptr, BSTArrayAllocator, BSTArrayAllocator::GetData, BSTArrayAllocator::data, BSTArrayAllocator::capacity, BSTArrayBase, BSTArrayBase::Move, BSTArrayBase::size, BSTArrayBase::unk04, BSTArray::Data, BSTArray::Find, BSTArray::Erase, BSPortalGraph::unk10, BSPortalGraph::unkC0, a_object, a_rhs, a_value, a_index, a_data, a_dstIndex, a_srcIndex, a_count, a_elemSize: GUESS(low)
+// BSTArrayAllocator, BSTArrayAllocator::GetData, BSTArrayAllocator::data, BSTArrayAllocator::capacity, BSTArrayBase::Move, BSTArrayBase::unk04, BSTArray::Data, BSTArray::Find, BSTArray::Erase, BSPortalGraph::unkC0, a_object, a_index, a_data, a_dstIndex, a_srcIndex: GUESS(low)
+// a_value, a_count, a_elemSize: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14025f0f0.cpp:30 resembles BSTArray::Data (named by the origin check only; not opened for this change, nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140020000_6_o2.cpp:479 resembles BSTArray::Find (named by the origin check only; not opened for this change, nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
-#include <intrin.h>
 
-class NiRefObject
-{
-public:
-    virtual ~NiRefObject();  // 00
-    virtual void DeleteThis();  // 01
-
-    void DecRefCount()
-    {
-        // Atomic reference count decrement.
-        const std::uint32_t count = static_cast<std::uint32_t>(_InterlockedDecrement(&refCount));
-        if (count == 0)
-        {
-            DeleteThis();
-        }
-    }
-
-    long          refCount;  // 08
-    std::uint32_t unk0C;     // 0C
-};
-static_assert(offsetof(NiRefObject, refCount) == 0x08, "NiRefObject::refCount offset");
-static_assert(sizeof(NiRefObject) == 0x10, "NiRefObject size");
+#include "NiPointer.h"
 
 class NiNode : public NiRefObject
 {
 };
 
-template <class T>
-class NiPointer
-{
-public:
-    ~NiPointer()
-    {
-        if (ptr)
-        {
-            ptr->DecRefCount();
-        }
-    }
-
-    bool operator==(const T* a_rhs) const
-    {
-        return ptr == a_rhs;
-    }
-
-    T* ptr;  // 00
-};
 static_assert(sizeof(NiPointer<NiNode>) == 0x8, "NiPointer size");
 
 class BSTArrayAllocator

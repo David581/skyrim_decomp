@@ -1,6 +1,10 @@
-// Source exposure: binary-analysis (reconstruction from the pinned image listing).
+// Source exposure: mixed (the pinned image listing; sibling sources that the origin check named after drafting, none opened).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: CC0-1.0
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/fallout/ai/actor.cpp:72 resembles operator* (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00460000_o2.cpp:902 resembles operator* (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140920000_a_f2.cpp:52 resembles operator* (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// The origin check also names operator* of powerof3/CommonLibSSE@654e55f src/RE/N/NiPoint3.cpp:155 as similar (not opened while drafting; nothing was adapted from it; GPL-3.0)
 // Vec3_f05de0, Functionf05de0: GUESS(low) STANDIN
 #pragma once
 

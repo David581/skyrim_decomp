@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/09c5f145ef4923de39acf3cd7507ad462b15f71958d7800c0067102e9cb10dcc.json",
+  "versions": [
+    {
+      "sha256": "09c5f145ef4923de39acf3cd7507ad462b15f71958d7800c0067102e9cb10dcc",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BGSSaveLoadHistory@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_useSaveGameHistory20b5410@@3_NA",
+        "??_7FleeArrayFunctor@@6B@",
+        "?SetAllocSize_ce0c10@@YA_NAEAUBSTArrayBase@@PEAUFleeArrayFunctor@@III@Z",
+        "??1HistoryNoteArray@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1FleeArrayFunctor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

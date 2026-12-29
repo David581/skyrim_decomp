@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e749025c290543ef46078a3c5a8b1aef229ad40f54754c58d9f1b5b5e70cab86.json",
+  "versions": [
+    {
+      "sha256": "e749025c290543ef46078a3c5a8b1aef229ad40f54754c58d9f1b5b5e70cab86",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?MoveForm9c3f30@Profiler@SkyrimScript@@QEAAX_K0@Z",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?HashForm@@YAXPEAI_K@Z",
+        "?Insert@ProfiledFormTable@@QEAA_NAEB_KAEBQEAVBSLog@@PEA_N@Z",
+        "?Remove@ProfiledFormMap@@QEAA_NAEB_K@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

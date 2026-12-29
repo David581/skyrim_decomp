@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/47e82daf45f18ba485d2e1c95596f6107d771e77f75fe464873116286ec75f8a.json",
+  "versions": [
+    {
+      "sha256": "47e82daf45f18ba485d2e1c95596f6107d771e77f75fe464873116286ec75f8a",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?Pseudodistance@NiSphereTriIntersector@@UEBAMAEBVNiPoint3@@0M@Z",
+        "?Compute@NiSqrDistance@@SAMAEBVNiPoint3@@AEBVNiTrigon@@AEAM2@Z"
+      ]
+    }
+  ]
+}

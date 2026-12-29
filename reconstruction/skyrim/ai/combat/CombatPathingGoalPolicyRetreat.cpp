@@ -4,7 +4,7 @@
 // CombatPathT, CombatNavmeshSearchT, CombatPathBuilderT, CombatPathingRequestGeneric, CombatPathingGoalPolicyRetreat, CombatPathingGoalPolicyFlee, CombatPathingGoalPolicyFindHideCover, CombatPathingSearchPolicyStandard: EXE_RTTI
 // CreateRequest, CopyRequest, CreateSearch, AddStart, AddNeighbor, LoadGame, InitSearch: GUESS(low); the slots are the ones of the run-time type information
 // Adapted bodies: none
-// The policies share this unit because the image calls the copy of a CombatPathingRequest here; with one policy in a unit the compiler expands it. The original grouping is not known.
+// guess: the policies were in one source file, so they share this unit. The original grouping is not known.
 // 0x888d30 CombatPathT<CombatPathRequestGeneric<CombatPathingGoalPolicyRetreat, CombatPathingSearchPolicyStandard>, CombatPathDestinationNone>::CreateRequest
 // 0x88c950 CombatPathT<CombatPathRequestGeneric<CombatPathingGoalPolicyRetreat, CombatPathingSearchPolicyStandard>, CombatPathDestinationNone>::CopyRequest
 // 0x89e970 CombatPathBuilderT<CombatPathBuilderOpen, CombatPathingGoalPolicyFlee, CombatPathingSearchPolicyStandard>::CreateSearch

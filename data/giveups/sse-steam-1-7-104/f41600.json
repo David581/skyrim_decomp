@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf41600",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "class operator new, placement new, inline append, direct SetAtGrow",
+        "allocate first and construct into the pointer, in six forms"
+      ],
+      "still_differs": "the target stores the record pointer in a stack slot right after allocating, without a null test, and builds the record through a register",
+      "suspected_cause": "the allocation form of the pick record; it is NiOBBLeaf::FindIntersections with the fast float recipe",
+      "best_similarity": 70.58,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

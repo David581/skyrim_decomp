@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/49f673bca1d7c0f5f6a557b3bac7bebae0e88d2d7bb6e440e20bf72e74acb402.json",
+  "versions": [
+    {
+      "sha256": "49f673bca1d7c0f5f6a557b3bac7bebae0e88d2d7bb6e440e20bf72e74acb402",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEachImpl@V?$Shim@VWorldSpaceMoveVisitor@@@CellReferenceTable@@@CellReferenceTable@@QEBA?AW4ForEachResult@BSContainer@@AEAV?$Shim@VWorldSpaceMoveVisitor@@@0@@Z",
+        "?GetPersistentCell@ExtraDataList@@QEBAPEAVTESObjectCELL@@XZ",
+        "?GetPersistentCell@TESWorldSpace@@QEBAPEAVTESObjectCELL@@XZ",
+        "?GetStartingWorldOrCell@ExtraDataList@@QEAAPEAVTESForm@@XZ",
+        "?Add@?$BSTArray@V?$NiPointer@VTESObjectREFR@@@@VBSScrapArrayAllocator@@@@QEAAIAEBV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function310800@TESWorldSpace@@QEAAXPEAX@Z",
+        "?AddToPersistentCell@TESWorldSpace@@QEAAXPEAVTESForm@@@Z",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

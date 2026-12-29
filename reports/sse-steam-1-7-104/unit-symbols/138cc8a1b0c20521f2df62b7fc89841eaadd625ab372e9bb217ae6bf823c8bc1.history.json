@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/138cc8a1b0c20521f2df62b7fc89841eaadd625ab372e9bb217ae6bf823c8bc1.json",
+  "versions": [
+    {
+      "sha256": "138cc8a1b0c20521f2df62b7fc89841eaadd625ab372e9bb217ae6bf823c8bc1",
+      "base": null,
+      "added": [
+        "?Function1585aa0@ImageSpaceEffectNoise_1585aa0@@QEAAXI@Z",
+        "?g_permutation20d9550@@3QBEB"
+      ]
+    }
+  ]
+}

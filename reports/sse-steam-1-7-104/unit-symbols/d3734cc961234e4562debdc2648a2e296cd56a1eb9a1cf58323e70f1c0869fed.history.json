@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d3734cc961234e4562debdc2648a2e296cd56a1eb9a1cf58323e70f1c0869fed.json",
+  "versions": [
+    {
+      "sha256": "d3734cc961234e4562debdc2648a2e296cd56a1eb9a1cf58323e70f1c0869fed",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0Crime@@QEAA@HAEBUActorHandle@@0PEAVTESBoundObject@@IPEAVTESForm@@@Z",
+        "??0BSTArrayAllocator@@QEAA@XZ",
+        "??0BSTArraySize@@QEAA@XZ",
+        "??0BSReadWriteLock@@QEAA@XZ",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?g_calendar21a05d0@@3PEAVCalendar@@EA",
+        "?GetYear@Calendar@@QEBAIXZ",
+        "?GetMonth@Calendar@@QEBAHXZ",
+        "?GetDay@Calendar@@QEBAHXZ",
+        "?g_clock324430c@@3MA",
+        "??1BSTArray@@QEAA@XZ",
+        "??1BSTArrayAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

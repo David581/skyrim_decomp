@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/86c6c71667ef147139165250621df140d1993e3cfad3ef98066d52f014d7ca54.json",
+  "versions": [
+    {
+      "sha256": "86c6c71667ef147139165250621df140d1993e3cfad3ef98066d52f014d7ca54",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateYawFromTarget@PlayerCamera@@QEAAXXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

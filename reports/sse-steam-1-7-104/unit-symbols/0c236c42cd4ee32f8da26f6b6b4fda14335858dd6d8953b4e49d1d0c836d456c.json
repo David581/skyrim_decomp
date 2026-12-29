@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Functioncd32d0@@YAXPEAURequest_cd32d0@@_N@Z": {
+      "rva": 13447888,
+      "size": 468
+    },
+    "?pending_cd32d0@@3UEntryArray_cd32d0@@A": {
+      "rva": 52902256,
+      "size": null
+    },
+    "?Stop_cd32d0@Sound_cd32d0@@QEAAXI@Z": {
+      "rva": 13456336,
+      "size": null
+    },
+    "?Deallocate_cd32d0@SoundList_cd32d0@@QEAAXXZ": {
+      "rva": 13510912,
+      "size": null
+    },
+    "??1Count_cd32d0@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "?MoveItems_cd32d0@Count_cd32d0@@QEAAXPEAXIIII@Z": {
+      "rva": 13502848,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioncd32d0@@YAXPEAURequest_cd32d0@@_N@Z",
+        "rva": "0xcd32d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?pending_cd32d0@@3UEntryArray_cd32d0@@A",
+        "rva": "0x3273970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Stop_cd32d0@Sound_cd32d0@@QEAAXI@Z",
+        "rva": "0xcd53d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate_cd32d0@SoundList_cd32d0@@QEAAXXZ",
+        "rva": "0xce2900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Count_cd32d0@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveItems_cd32d0@Count_cd32d0@@QEAAXPEAXIIII@Z",
+        "rva": "0xce0980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

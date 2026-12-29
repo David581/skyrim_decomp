@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0CompressedArchiveFile@@QEAA@PEBDPEAVArchive@@III@Z": {
+      "rva": 15441776,
+      "size": 290
+    },
+    "??0ArchiveFile@@QEAA@PEBDPEAVArchive@@III@Z": {
+      "rva": 15439936,
+      "size": null
+    },
+    "??_7CompressedArchiveFile@@6B@": {
+      "rva": 27534664,
+      "size": null
+    },
+    "?ReadNative_eb9f30@@YAIPEAVNiBinaryStream@@PEAXIPEAII@Z": {
+      "rva": 15441712,
+      "size": null
+    },
+    "?WriteNative_ebf7f0@@YAIPEAVNiBinaryStream@@PEBXIPEAII@Z": {
+      "rva": 15464432,
+      "size": null
+    },
+    "?ReadUnclamped@CompressedArchiveFile@@QEAAIPEAXI@Z": {
+      "rva": 15486240,
+      "size": null
+    },
+    "?g_maxBufferSize_33017d4@@3IA": {
+      "rva": 53483476,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??1ArchiveFile@@UEAA@XZ": {
+      "rva": 15439344,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CompressedArchiveFile@@QEAA@PEBDPEAVArchive@@III@Z",
+        "rva": "0xeb9f70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ArchiveFile@@QEAA@PEBDPEAVArchive@@III@Z",
+        "rva": "0xeb9840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CompressedArchiveFile@@6B@",
+        "rva": "0x1a42548",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadNative_eb9f30@@YAIPEAVNiBinaryStream@@PEAXIPEAII@Z",
+        "rva": "0xeb9f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteNative_ebf7f0@@YAIPEAVNiBinaryStream@@PEBXIPEAII@Z",
+        "rva": "0xebf7f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadUnclamped@CompressedArchiveFile@@QEAAIPEAXI@Z",
+        "rva": "0xec4d20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_maxBufferSize_33017d4@@3IA",
+        "rva": "0x33017d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ArchiveFile@@UEAA@XZ",
+        "rva": "0xeb95f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

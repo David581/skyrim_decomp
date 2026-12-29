@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/76050f522fcfd2cd54d113754b8f8bf3f4b52525c7bc503029a9bd11e1f681b4.json",
+  "versions": [
+    {
+      "sha256": "76050f522fcfd2cd54d113754b8f8bf3f4b52525c7bc503029a9bd11e1f681b4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1CombatInventory_823cf0@@QEAA@XZ",
+        "??1Obj82b480@@QEAA@XZ",
+        "??1Obj82b3e0@@QEAA@XZ",
+        "?KillTable@CombatItemTable_823cf0@@QEAAXXZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z"
+      ]
+    }
+  ]
+}

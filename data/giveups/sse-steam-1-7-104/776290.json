@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x776290",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "forms of the handle and the smart pointer",
+        "a distance helper",
+        "a local for the divisor",
+        "several forms of the two products"
+      ],
+      "still_differs": "3 bytes short; the target copies the speed before the two products and has the first two settings in each other's registers",
+      "suspected_cause": "the speed is probably passed to an inlined function by value",
+      "best_similarity": 86.28,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

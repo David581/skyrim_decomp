@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1377d502010e5ed6ca90b59c1cfa9023e9ccb8ce2dfd1c3e422651a8229a42bf.json",
+  "versions": [
+    {
+      "sha256": "1377d502010e5ed6ca90b59c1cfa9023e9ccb8ce2dfd1c3e422651a8229a42bf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?InitiateLandingPackage@Actor@@QEAAXPEAVTESObjectREFR@@_N1@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?CreatePackage@TESPackage@@SAPEAV1@I@Z",
+        "??0PackageLocation@@QEAA@XZ",
+        "?SetLocReference@PackageLocation@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?SetPackageLocation@TESPackage@@QEAAXPEBVPackageLocation@@@Z",
+        "?ComputeLastTimeProcessed@ActorProcess@@QEAAXXZ",
+        "?GetActorMover@Actor@@QEAAPEAVActorMover@@XZ",
+        "?GetCurrentRequest@ActorMover@@QEAAXAEAV?$BSTSmartPointer@VPathingRequest@@@@@Z",
+        "?GetStaticType@PathingRequestFlyLand@@SAIXZ",
+        "?ClearPath@Actor@@QEAAXXZ",
+        "??1PackageLocation@@UEAA@XZ",
+        "?WarpActorAndFollowers@Actor@@QEAAXPEAVTESObjectREFR@@_N11@Z",
+        "?StopFlight@Actor@@QEAAX_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VPathingRequest@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

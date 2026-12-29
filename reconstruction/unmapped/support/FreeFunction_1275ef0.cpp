@@ -1,12 +1,14 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
-// 0x1275ef0 Function1275ef0
+// 0x1275ef0 AddFirst1275ef0
+// CI hash: 0x1275ef0 ?AddFirst1275ef0@@YAXAEAVKeyedTextLists1275e80@@UCapture584b00@@_KPEBD@Z
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // Adapted bodies: none.
 #include "FreeFunction_1275ef0.h"
 
-// Forward a copy of the argument with the state of its owner.
-void Function1275ef0(Owner_1275ef0* owner, Argument_1275ef0 argument, void* first, void* second)
+// Adds a keyed text to the first list.
+void AddFirst1275ef0(KeyedTextLists1275e80& a_lists, Capture584b00 a_key, std::uint64_t a_value, const char* a_text)
 {
-    Forward_1275ef0(owner, argument, first, second, &owner->state);
+    a_lists.Add1277cd0(a_key, a_value, a_text, a_lists.first);
 }

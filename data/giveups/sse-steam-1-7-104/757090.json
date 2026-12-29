@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x757090",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "early return and if/else for the disabled path",
+        "point copy by constructor",
+        "by-value clamp helpers",
+        "the blend in place, in one expression, and through a lerp helper by value and by reference (helpers are worse)"
+      ],
+      "still_differs": "the size is equal; only the final blend differs: the target keeps the product in the register of the range, ours in that of the eased part",
+      "suspected_cause": "operand order; it is PlayerCharacter::UpdateDynamicDOF with the fast float recipe",
+      "best_similarity": 62.11,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

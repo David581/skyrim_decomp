@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2510bb28dabd66c678b62e1a502b44cda925434786aae7953ca3aea2edbbd2e0.json",
+  "versions": [
+    {
+      "sha256": "2510bb28dabd66c678b62e1a502b44cda925434786aae7953ca3aea2edbbd2e0",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?ReadReply@BufferDataRequest_1379bd0@@UEAA?AUOwnedResponse13796b0@@PEAVReply1379bd0@@@Z",
+        "__security_cookie",
+        "?GetText_13e07b0@Reply1379bd0@@QEBA?AUStringView13796b0@@XZ",
+        "?Format@StringView13796b0@@QEAA?AUFixedText13796b0@@XZ",
+        "?Append@FixedText13796b0@@QEAAXPEBD_K@Z",
+        "?SetText1328a50@@YAXPEAUFixedText13796b0@@PEBD@Z",
+        "?AddStatus@StatusList13796b0@@QEAAXAEBUStatusEntry13796b0@@@Z",
+        "?MapError13796b0@@YA_KII_K@Z",
+        "??$_Range_construct_or_tidy@PEBE@?$vector@EV?$AcquiringAllocator1302e30@E@@@std@@AEAAXPEBE0Uforward_iterator_tag@1@@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "?Function13e0e90@Obj13e0e90@@QEBA_NXZ",
+        "?ReleaseResponse13796b0@@YAXPEAX@Z",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

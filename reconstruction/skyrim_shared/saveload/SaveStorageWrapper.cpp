@@ -7,7 +7,43 @@
 // member, padding: GUESS(low); storage names invented for the measured member offset
 // 0x63a450 SaveStorageWrapper::~SaveStorageWrapper
 // 0x63a4c0 SaveStorageWrapper::GetFileSize
+// 0x148e6d0 SaveStorageWrapper::Function148e6d0
+// WritableStringTable, IVMSaveLoadInterface, WriteString: from bsscript/IFuncCallQuery_14dd8f0.h, labelled there
+// ClassTypeLeaf545380, QClassType: from unmapped/leaves/ClassTypeLeaf545380.h, labelled there
 #include "SaveStorageWrapper.h"
+#include "../../bscore/BSFixedString.h"
+#include "../../unmapped/leaves/ClassTypeLeaf545380.h"
+
+namespace BSScript
+{
+class WritableStringTable
+{
+public:
+    bool WriteString(::BSStorage& a_storage, const BSFixedString& a_string) const;  // external: 0x14ab680
+};
+
+class IVMSaveLoadInterface
+{
+public:
+    virtual ~IVMSaveLoadInterface();
+    virtual void SaveGame() = 0;
+    virtual void LoadGame() = 0;
+    virtual void MarkSaveInvalid() = 0;
+    virtual void GetSaveGameVersion() = 0;
+    virtual void CleanupSave() = 0;
+    virtual void Unk_06() = 0;
+    virtual void DropAllRunningData() = 0;
+    virtual void Unk_08() = 0;
+    virtual void Unk_09() = 0;
+    virtual void Unk_0A() = 0;
+    virtual void Unk_0B() = 0;
+    virtual void Unk_0C() = 0;
+    virtual void Unk_0D() = 0;
+    virtual void Unk_0E() = 0;
+    virtual void GetStackByID() = 0;
+    virtual const WritableStringTable& GetWritableStringTable() const = 0;
+};
+}
 
 // GetFileSize: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 std::uint32_t SaveStorageWrapper::GetFileSize() const
@@ -52,4 +88,43 @@ std::uint32_t SaveStorageWrapper::Function2fec00(std::uint64_t a_size)
         }
     }
     return result;
+}
+
+bool SaveStorageWrapper::Function148e6d0(const BSScript::IVMSaveLoadInterface& a_context)
+{
+    auto WriteValue = [&](auto a_value) -> std::uint32_t {
+        if (sizeof(a_value) > 1 && swapBytes) {
+            ByteOrder::Swap(a_value);
+        }
+        std::uint32_t status;
+        if (bWriteToBuffer && buffer) {
+            status = Function2fec00(sizeof(a_value));
+            if (status == 0) {
+                WriteBuffer* const to = buffer;
+                std::memcpy(to->head, &a_value, sizeof(a_value));
+                to->head += sizeof(a_value);
+            }
+        } else {
+            status = static_cast<std::uint32_t>(Write(static_cast<int>(sizeof(a_value)), &a_value));
+        }
+        return status;
+    };
+    if (WriteValue(static_cast<std::uint8_t>(0)) != 0) {
+        return false;
+    }
+    const BSFixedString& type = ClassTypeLeaf545380::QClassType();
+    const BSScript::WritableStringTable& table = a_context.GetWritableStringTable();
+    if (!table.WriteString(*this, type)) {
+        return false;
+    }
+    if (WriteValue(static_cast<std::uint32_t>(0)) != 0) {
+        return false;
+    }
+    if (WriteValue(static_cast<std::uint32_t>(0)) != 0) {
+        return false;
+    }
+    if (WriteValue(static_cast<std::uint32_t>(0)) != 0) {
+        return false;
+    }
+    return true;
 }

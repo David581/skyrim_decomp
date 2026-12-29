@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; names drawn from the included skyrim_shared/forms/ConcreteFormFactory.h, skyrim_shared/forms/TESForm_2636c0.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // The form bases, components, containers and the CreateImpl body: from TESForm_2636c0.h and ConcreteFormFactory.h, labelled there
@@ -10,8 +10,11 @@
 // BGSDialogueBranch, TESQuest, TESTopicInfo: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named as pointer types
 // a_dialogueType: GUESS(low)
 // kDefaultPriority, kPriorityShift: GUESS(low); the community header reads the priority from the top byte
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// Dialogue, FormType, TESForm, TESFullName: from skyrim_shared/forms/TESForm_2636c0.h, labelled there
 #pragma once
 
+#include <cstddef>
 #include "ConcreteFormFactory.h"
 #include "TESForm_2636c0.h"
 

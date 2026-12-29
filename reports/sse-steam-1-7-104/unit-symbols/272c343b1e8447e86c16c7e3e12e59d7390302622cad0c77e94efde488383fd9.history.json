@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/272c343b1e8447e86c16c7e3e12e59d7390302622cad0c77e94efde488383fd9.json",
+  "versions": [
+    {
+      "sha256": "272c343b1e8447e86c16c7e3e12e59d7390302622cad0c77e94efde488383fd9",
+      "base": null,
+      "added": [
+        "__imp_strcat_s",
+        "?SetRace@ConsoleFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?LookupByEditorID@@YAPEAVTESForm@@PEBD@Z",
+        "?g_string184258c@@3QBDB",
+        "?g_actor31df300@@3PEAVActor@@EA",
+        "?Function6ad970@Actor@@QEAAXPEAVTESRace@@_N@Z",
+        "?DoReset3D@Actor@@QEAAX_N@Z",
+        "?g_format1842598@@3QBDB",
+        "?g_format18425c8@@3QBDB",
+        "?g_format18425f0@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ"
+      ]
+    }
+  ]
+}

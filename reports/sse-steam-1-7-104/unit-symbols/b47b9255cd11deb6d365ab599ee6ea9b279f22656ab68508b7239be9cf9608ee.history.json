@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b47b9255cd11deb6d365ab599ee6ea9b279f22656ab68508b7239be9cf9608ee.json",
+  "versions": [
+    {
+      "sha256": "b47b9255cd11deb6d365ab599ee6ea9b279f22656ab68508b7239be9cf9608ee",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AddQuestStageItem@PlayerCharacter@@QEAA_NPEAVTESQuestStageItem@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?GetProcessScripts@Script@@SA_NXZ",
+        "?EnsureQuestStarted@TESQuest@@QEAA_NAEA_N_N@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

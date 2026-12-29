@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Initialize@ScratchImage_1020b60@DirectX@@QEAAJAEBUTexMetadata_1020b60@2@@Z": {
+      "rva": 16911200,
+      "size": 589
+    },
+    "?_CalculateMipLevels3D@DirectX@@YA_N_K00AEA_K@Z": {
+      "rva": 16982576,
+      "size": null
+    },
+    "?_CalculateMipLevels@DirectX@@YA_N_K0AEA_K@Z": {
+      "rva": 16982432,
+      "size": null
+    },
+    "?Release@ScratchImage_1020b60@DirectX@@QEAAXXZ": {
+      "rva": 16914528,
+      "size": null
+    },
+    "?_DetermineImageArray@DirectX@@YAXAEBUTexMetadata_1020b60@1@IAEA_K1@Z": {
+      "rva": 16914880,
+      "size": null
+    },
+    "??_U@YAPEAX_K@Z": {
+      "rva": 1096240,
+      "size": null
+    },
+    "?memset@@YAPEAXPEAXH_K@Z": {
+      "rva": 22714360,
+      "size": null
+    },
+    "?AllocAligned_1021e50@@YAPEAXI_K@Z": {
+      "rva": 16916048,
+      "size": null
+    },
+    "?_SetupImageArray@DirectX@@YA_NPEAE_KAEBUTexMetadata_1020b60@1@IPEAUImage_1020b60@1@1@Z": {
+      "rva": 16915344,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Initialize@ScratchImage_1020b60@DirectX@@QEAAJAEBUTexMetadata_1020b60@2@@Z",
+        "rva": "0x1020b60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_CalculateMipLevels3D@DirectX@@YA_N_K00AEA_K@Z",
+        "rva": "0x1032230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_CalculateMipLevels@DirectX@@YA_N_K0AEA_K@Z",
+        "rva": "0x10321a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@ScratchImage_1020b60@DirectX@@QEAAXXZ",
+        "rva": "0x1021860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_DetermineImageArray@DirectX@@YAXAEBUTexMetadata_1020b60@1@IAEA_K1@Z",
+        "rva": "0x10219c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_U@YAPEAX_K@Z",
+        "rva": "0x10ba30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?memset@@YAPEAXPEAXH_K@Z",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocAligned_1021e50@@YAPEAXI_K@Z",
+        "rva": "0x1021e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_SetupImageArray@DirectX@@YA_NPEAE_KAEBUTexMetadata_1020b60@1@IPEAUImage_1020b60@1@1@Z",
+        "rva": "0x1021b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b08ad1c292a8baa1e4f65c7772e2c876e002012e61cbae3710c0545601707c3d.json",
+  "versions": [
+    {
+      "sha256": "b08ad1c292a8baa1e4f65c7772e2c876e002012e61cbae3710c0545601707c3d",
+      "base": null,
+      "added": [
+        "?Function141cb0@@YAPEAUVectorElement11cb40@@PEAU1@00@Z",
+        "?Function142730@Owner142730@@SAXPEAUVectorElement11cb40@@0@Z"
+      ]
+    }
+  ]
+}

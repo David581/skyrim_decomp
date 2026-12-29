@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7ce31350916d1520f4530f83f5565fb548b3eebaf5e2376821c35ab64f75de0c.json",
+  "versions": [
+    {
+      "sha256": "7ce31350916d1520f4530f83f5565fb548b3eebaf5e2376821c35ab64f75de0c",
+      "base": null,
+      "added": [
+        "__imp__splitpath_s",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function60a720@@YAIPEAXAEBUContentRecord60a720@@@Z",
+        "??0ContentTexts60a720@@QEAA@AEBU0@@Z",
+        "?Function125b1d0@@YA_NUContentInfo60a720@@@Z",
+        "?Function60a410@@YAIPEAXAEBUContentRecord60a720@@@Z",
+        "?g_fileFinder_33016a0@@3PEAVFileFinder_603f40@@EA",
+        "?FindFile@FileFinder_603f40@@QEAAHPEBDPEADII@Z",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?LookupModByName@TESDataHandler@@QEAAPEAVTESFile@@PEBD@Z",
+        "?SetChecked@TESFile@@QEAAX_N@Z",
+        "?CloseTES@TESFile@@QEAA_N_N@Z",
+        "?Function1bd7e0@TESDataHandler@@QEAAXPEAVTESFile@@@Z",
+        "?Functionec0250@@YAIPEBD@Z",
+        "?g_format1905750@@3QBDB",
+        "?Format@BSString@@QEAAHPEBDZZ",
+        "?g_emptyText1b58020@@3QBDB",
+        "?Function60b4f0@@YAXPEBD@Z",
+        "?g_format1905758@@3QBDB",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1BSString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2bb2d0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "the lock as one that cannot throw",
+        "the context before the guard",
+        "the other memory context class",
+        "the lock taken outside the guard",
+        "the shared lock guard"
+      ],
+      "still_differs": "the size agrees; the target looks up the data of the thread before it takes the lock and uses it after, and the exception data has another count of ranges",
+      "suspected_cause": "the lock guard and the context may be one object, or be set up by one inlined function",
+      "best_similarity": 76.37,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

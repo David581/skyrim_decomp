@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/997427e8fd8866b5a7ce17d4e9546ace9def4dd12e6905b9000b621bd9c3a00b.json",
+  "versions": [
+    {
+      "sha256": "997427e8fd8866b5a7ce17d4e9546ace9def4dd12e6905b9000b621bd9c3a00b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@BGSProcedureWanderExecState@@QEAAXPEAVBGSLoadFormBuffer@@PEAVCustomActorPackageData@@@Z",
+        "?LoadDataEndian@BGSLoadFormBuffer@@QEAAXPEAXII@Z",
+        "?LoadString@BGSLoadFormBuffer@@QEAAXAEAVBSFixedString@@@Z",
+        "?GetLocationFactory_449860@@YAPEAVAIWorldLocationFactory@@XZ",
+        "?HashPointer_ce25f0@@YAXAEAIPEBD@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??0PathingStreamLoadGame@@QEAA@PEAVBGSLoadFormBuffer@@@Z",
+        "??1PathingStreamLoadGame@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

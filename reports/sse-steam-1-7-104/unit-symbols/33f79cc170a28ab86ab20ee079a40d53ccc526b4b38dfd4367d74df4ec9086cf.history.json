@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/33f79cc170a28ab86ab20ee079a40d53ccc526b4b38dfd4367d74df4ec9086cf.json",
+  "versions": [
+    {
+      "sha256": "33f79cc170a28ab86ab20ee079a40d53ccc526b4b38dfd4367d74df4ec9086cf",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Load@BGSIdleCollection@@QEAAXPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??_V@YAXPEAX@Z",
+        "??_U@YAPEAX_K@Z",
+        "memset",
+        "??0ChunkReader@@QEAA@PEAVTESFile@@@Z",
+        "??1ChunkReader@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

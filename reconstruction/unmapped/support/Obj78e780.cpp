@@ -15,22 +15,11 @@ void Obj78e780::Function78e780(BGSLoadGameBuffer* a_buffer)
     a_buffer->LoadDataEndian(&table->unk04, sizeof(table->unk04), sizeof(table->unk04));
     std::uint32_t count = 0;
     a_buffer->LoadDataEndian(&count, sizeof(count), sizeof(count));
+    // The entries in use come first; the save holds the unused ones after them.
     for (std::uint32_t index = 0; index < count; ++index) {
-        Entry78f0d0& entry = table->entries[index];
-        a_buffer->LoadDataEndian(&entry.unk00, sizeof(float), sizeof(float));
-        a_buffer->LoadDataEndian(&entry.unk04, sizeof(float), sizeof(float));
-        a_buffer->LoadDataEndian(&entry.unk08, sizeof(float), sizeof(float));
-        if (a_buffer->GetVersion() >= kEntryValueVersion78f0d0) {
-            a_buffer->LoadDataEndian(&table->values[index], sizeof(float), sizeof(float));
-        }
+        table->LoadEntry78f0d0(a_buffer, index);
     }
     for (std::uint32_t index = count; index < kEntryCount78f0d0; ++index) {
-        Entry78f0d0& entry = table->entries[index];
-        a_buffer->LoadDataEndian(&entry.unk00, sizeof(float), sizeof(float));
-        a_buffer->LoadDataEndian(&entry.unk04, sizeof(float), sizeof(float));
-        a_buffer->LoadDataEndian(&entry.unk08, sizeof(float), sizeof(float));
-        if (a_buffer->GetVersion() >= kEntryValueVersion78f0d0) {
-            a_buffer->LoadDataEndian(&table->values[index], sizeof(float), sizeof(float));
-        }
+        table->LoadEntry78f0d0(a_buffer, index);
     }
 }

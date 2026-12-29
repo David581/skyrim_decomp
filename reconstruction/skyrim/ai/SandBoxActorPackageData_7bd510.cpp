@@ -1,11 +1,12 @@
-// Source exposure: mixed (CrashLogger PDB declarations and the pinned image listing).
-// Code origin: original reconstruction written from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
-// 0x7bd510 SandBoxActorPackageData::ctor
+// Source exposure: mixed (CrashLogger PDB names and layout; the image's run-time type information; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0x7bd510 SandBoxActorPackageData::SandBoxActorPackageData
+// CI hash: 0x7bd510 ??0SandBoxActorPackageData@@QEAA@XZ
 // Adapted bodies: none
 #include "SandBoxActorPackageData_7bd510.h"
 
-// Constructs SandBoxActorPackageData with default invalid handles, zeroed counters, and 0x80 flag bytes.
+// Starts with every handle empty.
 SandBoxActorPackageData::SandBoxActorPackageData()
 {
     unk0C = -1;

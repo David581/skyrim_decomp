@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f18af6b9b31243c6c4b2af75d7982518fd088434aa04a75cf02b0383f73c5c5b.json",
+  "versions": [
+    {
+      "sha256": "f18af6b9b31243c6c4b2af75d7982518fd088434aa04a75cf02b0383f73c5c5b",
+      "base": null,
+      "added": [
+        "?GetString@BSLightingShaderVertexConstants@@SAPEBDI@Z",
+        "__ImageBase",
+        "?kWorldName@@3QBDB",
+        "?kPreviousWorldName@@3QBDB",
+        "?kBonesName@@3QBDB",
+        "?kEyePositionName@@3QBDB",
+        "?kLandBlendParamsName@@3QBDB",
+        "?kTexcoordOffsetName@@3QBDB",
+        "?kTreeParamsName@@3QBDB",
+        "?kWindTimersName@@3QBDB",
+        "?kIndexScaleName@@3QBDB",
+        "?kHighDetailRangeName@@3QBDB",
+        "?kFogParamName@@3QBDB",
+        "?kFogNearColorName@@3QBDB",
+        "?kFogFarColorName@@3QBDB",
+        "?kTextureProjName@@3QBDB",
+        "?kLeftEyeCenterName@@3QBDB",
+        "?kRightEyeCenterName@@3QBDB",
+        "?kWorldMapOverlayParametersName@@3QBDB",
+        "?kNoLightingVertexConstantName@@3QBDB"
+      ]
+    }
+  ]
+}

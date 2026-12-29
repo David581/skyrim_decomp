@@ -2,6 +2,7 @@
 // Code origin: contributor-drafted from the pack listing; no upstream body adapted.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x1537e0 MagicSystem::GetCannotCastString
+// CI hash: 0x1537e0 ?GetCannotCastString@MagicSystem@@SAPEBDH@Z
 // Adapted bodies: none
 #include "MagicSystem_1537e0.h"
 

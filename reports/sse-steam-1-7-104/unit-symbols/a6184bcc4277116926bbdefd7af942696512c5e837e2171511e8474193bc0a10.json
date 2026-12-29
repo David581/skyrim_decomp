@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strncmp": {
+      "rva": 24940832,
+      "size": null
+    },
+    "?Function226250@@YA_NPEAVNiObject226250@@PEBVProperty226250@@AEAH_N3@Z": {
+      "rva": 2253392,
+      "size": 355
+    },
+    "?g_rtti33d49d8@@3VNiRTTI@@B": {
+      "rva": 54348248,
+      "size": null
+    },
+    "?g_rtti33d4a10@@3VNiRTTI@@B": {
+      "rva": 54348304,
+      "size": null
+    },
+    "?gFirstPrefix226250@@3QBDB": {
+      "rva": 25180240,
+      "size": null
+    },
+    "?gSecondPrefix226250@@3QBDB": {
+      "rva": 25180248,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strncmp",
+        "rva": "0x17c9120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function226250@@YA_NPEAVNiObject226250@@PEBVProperty226250@@AEAH_N3@Z",
+        "rva": "0x226250",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_rtti33d49d8@@3VNiRTTI@@B",
+        "rva": "0x33d49d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_rtti33d4a10@@3VNiRTTI@@B",
+        "rva": "0x33d4a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gFirstPrefix226250@@3QBDB",
+        "rva": "0x1803850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gSecondPrefix226250@@3QBDB",
+        "rva": "0x1803858",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

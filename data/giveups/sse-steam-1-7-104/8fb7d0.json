@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8fb7d0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two forms of the end of the list",
+        "a template for saved values",
+        "loops by range and by index",
+        "a helper that restores the state",
+        "another order of declarations"
+      ],
+      "still_differs": "one byte longer; the zero, the list position and the restored state are in each other's registers",
+      "suspected_cause": "the order in which the locals are first used",
+      "best_similarity": 33.08,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

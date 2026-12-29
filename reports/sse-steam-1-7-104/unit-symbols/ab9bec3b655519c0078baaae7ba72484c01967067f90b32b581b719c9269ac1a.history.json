@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ab9bec3b655519c0078baaae7ba72484c01967067f90b32b581b719c9269ac1a.json",
+  "versions": [
+    {
+      "sha256": "ab9bec3b655519c0078baaae7ba72484c01967067f90b32b581b719c9269ac1a",
+      "base": null,
+      "added": [
+        "?GoToJail@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?GetCrimeFaction@Actor@@QEAAPEAVTESFaction@@XZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA"
+      ]
+    }
+  ]
+}

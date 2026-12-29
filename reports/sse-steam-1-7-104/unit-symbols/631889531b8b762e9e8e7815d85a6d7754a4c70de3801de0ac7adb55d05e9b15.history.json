@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/631889531b8b762e9e8e7815d85a6d7754a4c70de3801de0ac7adb55d05e9b15.json",
+  "versions": [
+    {
+      "sha256": "631889531b8b762e9e8e7815d85a6d7754a4c70de3801de0ac7adb55d05e9b15",
+      "base": null,
+      "added": [
+        "__xmm@3f8000003f8000003f8000003f800000",
+        "??0hkbClipGenerator@@QEAA@XZ",
+        "??_7hkbNode@@6B@",
+        "??0hkStringPtr@@QEAA@XZ",
+        "??_7hkbClipGenerator@@6B@",
+        "?g_vector19ba510@@3UhkVector4@@B"
+      ]
+    }
+  ]
+}

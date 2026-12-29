@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__GSHandlerCheck": {
+      "rva": 22710484,
+      "size": null
+    },
+    "?Functiondd95a0@@YA_NPEBUButton_dd95a0@@AEBUPoint2F_dd95a0@@E@Z": {
+      "rva": 14521760,
+      "size": 447
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "?SetIdentity@Matrix2D_dd95a0@@QEAAXXZ": {
+      "rva": 13646496,
+      "size": null
+    },
+    "?TransformByInverse@Matrix2D_dd95a0@@QEBA?AUPoint2F_dd95a0@@AEBU2@@Z": {
+      "rva": 13647584,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__GSHandlerCheck",
+        "rva": "0x15a88d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiondd95a0@@YA_NPEBUButton_dd95a0@@AEBUPoint2F_dd95a0@@E@Z",
+        "rva": "0xdd95a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetIdentity@Matrix2D_dd95a0@@QEAAXXZ",
+        "rva": "0xd03aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TransformByInverse@Matrix2D_dd95a0@@QEBA?AUPoint2F_dd95a0@@AEBU2@@Z",
+        "rva": "0xd03ee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

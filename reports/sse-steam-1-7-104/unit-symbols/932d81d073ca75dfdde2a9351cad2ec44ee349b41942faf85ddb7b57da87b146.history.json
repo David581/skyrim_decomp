@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/932d81d073ca75dfdde2a9351cad2ec44ee349b41942faf85ddb7b57da87b146.json",
+  "versions": [
+    {
+      "sha256": "932d81d073ca75dfdde2a9351cad2ec44ee349b41942faf85ddb7b57da87b146",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?BelongsInGroup@TESObjectCELL@@UEAA_NPEAUFORM@@_N1@Z",
+        "?g_tes4RecordType@@3IA",
+        "?BelongsInGroup@TESForm@@UEAA_NPEAUFORM@@_N1@Z",
+        "?FormIDMatchesWithoutIndex@TESForm@@QEAA_NI@Z",
+        "?GetGroupBlockKey@TESObjectCELL@@QEAAIXZ",
+        "?GetGroupSubBlockKey@TESObjectCELL@@QEAAIXZ"
+      ]
+    }
+  ]
+}

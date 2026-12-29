@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7ed5af4859c3f6c33c765525fe5250f3a1ab0b23b0b33326abcf63ce5e64dfc7.json",
+  "versions": [
+    {
+      "sha256": "7ed5af4859c3f6c33c765525fe5250f3a1ab0b23b0b33326abcf63ce5e64dfc7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VCombatCoverSearch@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "?Create@?$BSTDerivedCreator@VCombatTargetLocationSearch@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7NiRefObject@@6B@",
+        "?ms_totalObjects@NiRefObject@@2JC",
+        "??_7CombatCoverSearch@@6B@",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1CombatObject@@UEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??_7CombatTargetLocationSearch@@6B@",
+        "??1?$BSTArray@IVBSTArrayHeapAllocator@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

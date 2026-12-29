@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db2b68fcea3f9e9d9a9995ed3d2f9b5c16c8b8e132f475f62a4fa2f6e00040b5.json",
+  "versions": [
+    {
+      "sha256": "db2b68fcea3f9e9d9a9995ed3d2f9b5c16c8b8e132f475f62a4fa2f6e00040b5",
+      "base": null,
+      "added": [
+        "?ShiftBroadPhase@hkp3AxisSweep@@UEAAXAEBUhkVector4@@AEAU2@AEAU?$hkArray@VhkpBroadPhaseHandlePair@@@@@Z",
+        "?g_signBits1864da0@@3UhkVector4@@B",
+        "?g_vector19ba680@@3UhkVector4@@B"
+      ]
+    }
+  ]
+}

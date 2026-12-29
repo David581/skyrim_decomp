@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac61466134ee68505dfb95b60f5190d1caceba88e0b160f1de916ee1ccf7bed8.json",
+  "versions": [
+    {
+      "sha256": "ac61466134ee68505dfb95b60f5190d1caceba88e0b160f1de916ee1ccf7bed8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateInterface@EnchantConstructMenu@CraftingSubMenus@@QEAAXXZ",
+        "?Function917610@CraftingSubMenu@CraftingSubMenus@@QEAAXPEAVEnchantmentItem@@@Z",
+        "?Function9174d0@CraftingSubMenu@CraftingSubMenus@@QEAAXPEAVInventoryEntryData@@@Z",
+        "?Function9280e0@EnchantConstructMenu@CraftingSubMenus@@QEAAXXZ",
+        "?g_setting20affa8@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_setting20abe68@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?SetElement@ObjectInterface@GFxValue@@QEAA_NPEAXIAEBV2@@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?GetExtraTextDisplayData@ExtraDataList@@QEBAPEAVExtraTextDisplayData@@XZ",
+        "?g_setting20aff78@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_setting20afa50@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_string19739a8@@3QBDB",
+        "?Invoke@ObjectInterface@GFxValue@@QEAA_NPEAXPEAV2@PEBDPEBV2@_K_N@Z",
+        "??1GFxValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

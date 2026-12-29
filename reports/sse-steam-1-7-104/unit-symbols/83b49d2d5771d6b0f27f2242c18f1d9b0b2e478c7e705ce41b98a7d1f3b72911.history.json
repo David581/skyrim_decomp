@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/83b49d2d5771d6b0f27f2242c18f1d9b0b2e478c7e705ce41b98a7d1f3b72911.json",
+  "versions": [
+    {
+      "sha256": "83b49d2d5771d6b0f27f2242c18f1d9b0b2e478c7e705ce41b98a7d1f3b72911",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0bhkGroupConstraint@@QEAA@AEAUhkConstraintCinfo_1092200@@@Z",
+        "??0bhkRefObject_1082510@@QEAA@XZ",
+        "??_7bhkConstraint_1091ca0@@6B@",
+        "?g_bhkConstraintCount_3337a68@@3IA",
+        "??_7bhkGroupConstraint@@6B@",
+        "?Unk_2E@bhkConstraint_1091ca0@@UEAAXPEAUbhkCinfo@@@Z",
+        "?g_bhkGroupConstraintCount_3338980@@3IA",
+        "??1bhkConstraint_1092200@@UEAA@XZ"
+      ]
+    }
+  ]
+}

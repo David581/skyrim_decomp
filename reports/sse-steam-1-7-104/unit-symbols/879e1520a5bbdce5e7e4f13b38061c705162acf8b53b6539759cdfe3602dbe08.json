@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0GraphStatebd74b0@@QEAA@IIIIIIIIIIII@Z": {
+      "rva": 12416176,
+      "size": 582
+    },
+    "??0BSTArrayBase@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@": {
+      "rva": 25099072,
+      "size": null
+    },
+    "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z": {
+      "rva": 13502960,
+      "size": null
+    },
+    "??_7IAllocatorFunctor@BSTArrayBase@@6B@": {
+      "rva": 25039880,
+      "size": null
+    },
+    "??0?$RoomyScrapArraybd74b0@UNamedWordbd74b0@@@@QEAA@I@Z": {
+      "rva": 12414800,
+      "size": null
+    },
+    "??0?$RoomyScrapArraybd74b0@UNamedBytebd74b0@@@@QEAA@I@Z": {
+      "rva": 12414928,
+      "size": null
+    },
+    "??1?$RoomyScrapArraybd74b0@UItem000bd74b0@@@@QEAA@XZ": {
+      "rva": 12416928,
+      "size": null
+    },
+    "??1?$RoomyScrapArraybd74b0@UNamedWordbd74b0@@@@QEAA@XZ": {
+      "rva": 12416896,
+      "size": null
+    },
+    "??1?$RoomyScrapArraybd74b0@UNamedBytebd74b0@@@@QEAA@XZ": {
+      "rva": 12416976,
+      "size": null
+    },
+    "??1?$RoomyScrapArraybd74b0@UItem080bd74b0@@@@QEAA@XZ": {
+      "rva": 12417056,
+      "size": null
+    },
+    "??1?$RoomyScrapArraybd74b0@UItem0E0bd74b0@@@@QEAA@XZ": {
+      "rva": 12416912,
+      "size": null
+    },
+    "??1?$RoomyScrapArraybd74b0@UItem120bd74b0@@@@QEAA@XZ": {
+      "rva": 12416960,
+      "size": null
+    },
+    "??1?$RoomyScrapArraybd74b0@UItem140bd74b0@@@@QEAA@XZ": {
+      "rva": 12416944,
+      "size": null
+    },
+    "??1BSTArrayBase@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ": {
+      "rva": 1113248,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0GraphStatebd74b0@@QEAA@IIIIIIIIIIII@Z",
+        "rva": "0xbd74b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "rva": "0x17efb40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "rva": "0xce09f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "rva": "0x17e1408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$RoomyScrapArraybd74b0@UNamedWordbd74b0@@@@QEAA@I@Z",
+        "rva": "0xbd6f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$RoomyScrapArraybd74b0@UNamedBytebd74b0@@@@QEAA@I@Z",
+        "rva": "0xbd6fd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$RoomyScrapArraybd74b0@UItem000bd74b0@@@@QEAA@XZ",
+        "rva": "0xbd77a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$RoomyScrapArraybd74b0@UNamedWordbd74b0@@@@QEAA@XZ",
+        "rva": "0xbd7780",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$RoomyScrapArraybd74b0@UNamedBytebd74b0@@@@QEAA@XZ",
+        "rva": "0xbd77d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$RoomyScrapArraybd74b0@UItem080bd74b0@@@@QEAA@XZ",
+        "rva": "0xbd7820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$RoomyScrapArraybd74b0@UItem0E0bd74b0@@@@QEAA@XZ",
+        "rva": "0xbd7790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$RoomyScrapArraybd74b0@UItem120bd74b0@@@@QEAA@XZ",
+        "rva": "0xbd77c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$RoomyScrapArraybd74b0@UItem140bd74b0@@@@QEAA@XZ",
+        "rva": "0xbd77b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ",
+        "rva": "0x10fca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

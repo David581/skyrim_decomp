@@ -8,7 +8,7 @@
 // Adapted bodies: none
 // TESActorBase, TESNPC, TESNPC::ChangeFlags, TESNPC::ChangeFlags::ChangeFlag, TESNPC::ChangeFlags::kFullName, TESNPC::originalRace, TESNPC::headParts, TESNPC::numHeadParts, TESNPC::ProcessEvent, TESFullName, TESFullName::SetFullName, TESFullName::fullName: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // BGSHeadPart, BGSHeadPart::HeadPartType, HeadPartType::kHair, BGSHeadPart::type, BGSHeadPart::extraParts, BGSHeadPart::formEditorID, TESRace, TESRace::data, RACE_DATA, RACE_DATA::headObject, RACE_DATA::hairObject, BIPED_OBJECT, BIPED_OBJECT::kFX01, TESRace::FaceRelatedData, FaceRelatedData::headParts, TESRace::faceRelatedData, a_type, a_name: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
-// TESActorBaseData, TESContainer, TESContainer::containerObjects, TESContainer::numContainerObjects, TESSpellList, TESSpellList::actorEffects, TESAIForm, TESAIForm::aiPackages, BGSSkinForm, BGSSkinForm::skin, BGSKeywordForm, BGSKeywordForm::keywords, BGSKeywordForm::numKeywords, BGSAttackDataForm, BGSAttackDataForm::attackDataMap, BGSPerkRankArray, BGSPerkRankArray::perks, BGSPerkRankArray::perkCount, TESRaceForm, TESRaceForm::race, BGSOverridePackCollection, MenuOpenCloseEvent, a_event, a_eventSource: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
+// TESActorBaseData, TESActorBaseData::CopyFromTemplateForms, a_templateForms, TESContainer, TESContainer::containerObjects, TESContainer::numContainerObjects, TESSpellList, TESSpellList::actorEffects, TESAIForm, TESAIForm::aiPackages, BGSSkinForm, BGSSkinForm::skin, BGSKeywordForm, BGSKeywordForm::keywords, BGSKeywordForm::numKeywords, BGSAttackDataForm, BGSAttackDataForm::attackDataMap, BGSPerkRankArray, BGSPerkRankArray::perks, BGSPerkRankArray::perkCount, TESRaceForm, TESRaceForm::race, BGSOverridePackCollection, MenuOpenCloseEvent, a_event, a_eventSource: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view
 // BGSLocalizedString, BGSLocalizedString::SetString, apString: SIBLING(fo4-private@1b765c70, author-permission); the names through the merged skyrim_shared/forms/BGSQuestObjective_39afb0.h. The community header types the name as BSFixedString, the base of this class
 // TESNPC::IsFemale: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // TESNPC::GetHeadPart, TESNPC::GenerateFlattenedHeadPartArray, TESNPCHelper, MergeHeadPartsFunctor: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
@@ -29,6 +29,7 @@
 #include "skyrim_shared/refs/TESObjectREFR_6b2000.h"
 
 class MenuOpenCloseEvent;
+class TESActorBase;
 class TESRace;
 struct HeadPartVisitor3ca230;
 
@@ -124,14 +125,15 @@ public:
 static_assert(offsetof(TESRace, data) == 0xE8, "TESRace::data offset");
 static_assert(offsetof(TESRace, faceRelatedData) == 0x4A8, "TESRace::faceRelatedData offset");
 
-// The settings every actor base has. Partial view: the slots after the fourth one are left out, the members are named by number.
+// The settings every actor base has. Partial view: the slots after the fifth one are left out, the members are named by number.
 class TESActorBaseData : public BaseFormComponent
 {
 public:
-    ~TESActorBaseData() override;                           // 00
-    void InitializeDataComponent() override;                // 01
-    void ClearDataComponent() override;                     // 02
-    void CopyComponent(BaseFormComponent* a_rhs) override;  // 03
+    ~TESActorBaseData() override;                                        // 00
+    void InitializeDataComponent() override;                             // 01
+    void ClearDataComponent() override;                                  // 02
+    void CopyComponent(BaseFormComponent* a_rhs) override;               // 03
+    virtual void CopyFromTemplateForms(TESActorBase** a_templateForms);  // 04
 
     std::uint64_t unk08[10];  // 08
 };

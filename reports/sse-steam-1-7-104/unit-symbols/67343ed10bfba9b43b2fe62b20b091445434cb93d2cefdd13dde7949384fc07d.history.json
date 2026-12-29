@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/67343ed10bfba9b43b2fe62b20b091445434cb93d2cefdd13dde7949384fc07d.json",
+  "versions": [
+    {
+      "sha256": "67343ed10bfba9b43b2fe62b20b091445434cb93d2cefdd13dde7949384fc07d",
+      "base": null,
+      "added": [
+        "?FindPerPixelLighting@BSLightingShaderProperty@@SAPEAV1@PEAVNiNode@@@Z",
+        "?g_bsLightingShaderPropertyRTTI@@3UNiRTTI@@B",
+        "?FindPerPixelLighting_Recurse@BSLightingShaderProperty@@SAPEAV1@PEAVNiNode@@@Z"
+      ]
+    }
+  ]
+}

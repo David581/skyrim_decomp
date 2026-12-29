@@ -9,6 +9,8 @@
 // x, y, z, NiPoint3::NiPoint3, a_x, a_y, a_z, entry, rotate, translate, scale, center, radius: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiBound::ComputeFromData: SYMBOLS(tesv-2013-map) SYMBOLS(fo4-pdb)
 // kIdentityMatrix, MakeIdentity, CopyFrom, LoadBound, SaveBound, SaveBinary: GUESS(low)
+// NiTransform::LoadBinary, NiBound::LoadBinary: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// a_center, a_radius: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -25,6 +27,8 @@ public:
 
     NiPoint3() : x(0.0f), y(0.0f), z(0.0f) {}
     NiPoint3(float a_x, float a_y, float a_z) : x(a_x), y(a_y), z(a_z) {}
+    // Copies the three numbers one at a time, as the assignment does.
+    NiPoint3(const NiPoint3& a_src) : x(a_src.x), y(a_src.y), z(a_src.z) {}
 
     static void* operator new[](std::size_t a_size)
     {
@@ -66,6 +70,7 @@ public:
 
     void MakeIdentity();
     NiTransform operator*(const NiTransform& a_rhs) const;
+    void LoadBinary(NiStream& a_stream);  // callee at 0xef5d50
     void SaveBinary(NiStream& a_stream);
 
     NiMatrix3 rotate;     // 00
@@ -77,7 +82,12 @@ static_assert(sizeof(NiTransform) == 0x34, "NiTransform size");
 class NiBound
 {
 public:
+    NiBound() {}
+    // Takes a centre and a radius.
+    NiBound(const NiPoint3& a_center, float a_radius) : center(a_center), radius(a_radius) {}
+
     void LoadBound(NiStream& a_stream);
+    void LoadBinary(NiStream& a_stream);  // the function at 0xeff4a0
     void SaveBound(NiStream& a_stream);
     void SaveBinary(NiStream& a_stream);
     void ComputeFromData(std::int32_t a_count, const NiPoint3* a_data);

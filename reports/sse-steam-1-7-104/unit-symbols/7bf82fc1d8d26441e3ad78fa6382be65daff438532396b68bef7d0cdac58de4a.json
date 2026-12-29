@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0BSTerrainEffect@@QEAA@XZ": {
+      "rva": 4943552,
+      "size": 256
+    },
+    "??0BSTempEffect@@QEAA@PEAVTESObjectCELL@@M@Z": {
+      "rva": 4888672,
+      "size": null
+    },
+    "??_7BSTerrainEffect@@6BBSTempEffect@@@": {
+      "rva": 26052632,
+      "size": null
+    },
+    "??_7BSTerrainEffect@@6B?$BSTEventSink@UPositionPlayerEvent@@@@@": {
+      "rva": 26053080,
+      "size": null
+    },
+    "?g_identityRotation331d790@@3UNiQuaternion@@B": {
+      "rva": 53598096,
+      "size": null
+    },
+    "?g_originPoint20ced88@@3UNiPoint3@@B": {
+      "rva": 34401672,
+      "size": null
+    },
+    "??0BSTArrayAllocator@@QEAA@XZ": {
+      "rva": 13503664,
+      "size": null
+    },
+    "??0BSTArraySize@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?AddEventSink@?$BSTEventSource@UPositionPlayerEvent@@@@QEAAXPEAV?$BSTEventSink@UPositionPlayerEvent@@@@@Z": {
+      "rva": 4950608,
+      "size": null
+    },
+    "??1BSTempEffect@@UEAA@XZ": {
+      "rva": 4888800,
+      "size": null
+    },
+    "??1?$BSTEventSink@UPositionPlayerEvent@@@@UEAA@XZ": {
+      "rva": 1769136,
+      "size": null
+    },
+    "??1BSTArray@@QEAA@XZ": {
+      "rva": 4949264,
+      "size": null
+    },
+    "??1?$NiObjectPointer@VNiNode@@@@QEAA@XZ": {
+      "rva": 1340400,
+      "size": null
+    },
+    "??1?$NiObjectPointer@VbhkWorld@@@@QEAA@XZ": {
+      "rva": 4949456,
+      "size": null
+    },
+    "??1?$NiObjectPointer@VNiAVObject@@@@QEAA@XZ": {
+      "rva": 1384496,
+      "size": null
+    },
+    "??1BSTArrayAllocator@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTerrainEffect@@QEAA@XZ",
+        "rva": "0x4b6ec0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTempEffect@@QEAA@PEAVTESObjectCELL@@M@Z",
+        "rva": "0x4a9860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSTerrainEffect@@6BBSTempEffect@@@",
+        "rva": "0x18d8818",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSTerrainEffect@@6B?$BSTEventSink@UPositionPlayerEvent@@@@@",
+        "rva": "0x18d89d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_identityRotation331d790@@3UNiQuaternion@@B",
+        "rva": "0x331d790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_originPoint20ced88@@3UNiPoint3@@B",
+        "rva": "0x20ced88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayAllocator@@QEAA@XZ",
+        "rva": "0xce0cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArraySize@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@?$BSTEventSource@UPositionPlayerEvent@@@@QEAAXPEAV?$BSTEventSink@UPositionPlayerEvent@@@@@Z",
+        "rva": "0x4b8a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTempEffect@@UEAA@XZ",
+        "rva": "0x4a98e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTEventSink@UPositionPlayerEvent@@@@UEAA@XZ",
+        "rva": "0x1afeb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArray@@QEAA@XZ",
+        "rva": "0x4b8510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiObjectPointer@VNiNode@@@@QEAA@XZ",
+        "rva": "0x1473f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiObjectPointer@VbhkWorld@@@@QEAA@XZ",
+        "rva": "0x4b85d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiObjectPointer@VNiAVObject@@@@QEAA@XZ",
+        "rva": "0x152030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayAllocator@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "4dd8493f52c9e00d8c4093157ac0162415613c967967e8ff7035acce4e228a4c",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSTArray_3ac6e0.h",
+          "reconstruction/skyrim/controls/ControlMap_cf04c0.cpp",
+          "reconstruction/skyrim/controls/ControlMap_cf04c0.h",
+          "reconstruction/unmapped/represented/BSTArrayReserve.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "23b9b4a1e89e79c7597620cd36ed38904114f233",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "7de1f6f781679608cf716728a5f062efeba2452d",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "8a0e5900e92e28195aaa63904c05ea447dfc7f8faabce271d60340595c57c07a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "ae4e634106e6297631b67014c147828c3437c7175c9834f6f499e45ae20b1813",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52444651568,
+    "rva": "0xcf04c0",
+    "schema": 2,
+    "source_sha256": "64c5355ffcb01d4cb6193312de7f25ae0bde44126fa6b2324c7fdbb1c36092c2",
+    "status": "pass",
+    "symbols": [
+      "?Functioncf04c0@ControlMap@@QEAAXH@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "8a0e5900e92e28195aaa63904c05ea447dfc7f8faabce271d60340595c57c07a",
+      "normalized_sha256": "ae4e634106e6297631b67014c147828c3437c7175c9834f6f499e45ae20b1813",
+      "rva": 13567168,
+      "size": 153
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/controls/ControlMap_cf04c0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xcf04c0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "600244bb1912327b15881027a54ee41495dca842009b69c4179e9125fd3f1d7c",
+          "code_sections": 1,
+          "object_sha256": "4dd8493f52c9e00d8c4093157ac0162415613c967967e8ff7035acce4e228a4c"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 8,
+          "code_bytes_exact": 145,
+          "code_bytes_total": 153,
+          "eh": {
+            "bytes": 28,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 2
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 13567168,
+          "size": 153,
+          "symbol": "?Functioncf04c0@ControlMap@@QEAAXH@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/controls/ControlMap_cf04c0.cpp",
+          "source_revision": "64c5355ffcb01d4cb6193312de7f25ae0bde44126fa6b2324c7fdbb1c36092c2"
+        },
+        "symbol_map_sha256": "e901fe300e6094836721398876ecab5748a2a158238ec43abba732782072439a",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xcf04c0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/controls/ControlMap_cf04c0.cpp",
+    "digest": "64c5355ffcb01d4cb6193312de7f25ae0bde44126fa6b2324c7fdbb1c36092c2",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSTArray_3ac6e0.h",
+      "reconstruction/skyrim/controls/ControlMap_cf04c0.cpp",
+      "reconstruction/skyrim/controls/ControlMap_cf04c0.h",
+      "reconstruction/unmapped/represented/BSTArrayReserve.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/e901fe300e6094836721398876ecab5748a2a158238ec43abba732782072439a.json",
+    "sha256": "e901fe300e6094836721398876ecab5748a2a158238ec43abba732782072439a"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

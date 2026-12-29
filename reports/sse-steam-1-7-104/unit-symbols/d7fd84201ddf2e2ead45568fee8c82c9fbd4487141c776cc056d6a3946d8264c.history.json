@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d7fd84201ddf2e2ead45568fee8c82c9fbd4487141c776cc056d6a3946d8264c.json",
+  "versions": [
+    {
+      "sha256": "d7fd84201ddf2e2ead45568fee8c82c9fbd4487141c776cc056d6a3946d8264c",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?getInertiaWorld@hkpBoxMotion@@UEBAXAEAUInertiaMatrix_b693c0@@@Z",
+        "?g_smallest19ba540@@3UQuadVector@@B",
+        "?changeBasis@InertiaMatrix_b693c0@@QEAAXPEBUQuadVector@@@Z"
+      ]
+    }
+  ]
+}

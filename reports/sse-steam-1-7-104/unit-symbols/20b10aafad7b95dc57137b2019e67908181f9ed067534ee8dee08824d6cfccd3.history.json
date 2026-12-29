@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/20b10aafad7b95dc57137b2019e67908181f9ed067534ee8dee08824d6cfccd3.json",
+  "versions": [
+    {
+      "sha256": "20b10aafad7b95dc57137b2019e67908181f9ed067534ee8dee08824d6cfccd3",
+      "base": null,
+      "added": [
+        "??RRemoveControllersFunctor_bdfee0@@QEAA?AW4BSVisitControl@@PEAVControlledObject_bdfee0@@@Z",
+        "?g_removedControllerRTTI_331ec58@@3VNiRTTI@@B",
+        "?GetController@NiAVObject@@QEBAPEAVNiTimeController@@PEBVNiRTTI@@@Z",
+        "?RemoveController_eeb3a0@ControlledObject_bdfee0@@QEAAXPEAVNiTimeController@@@Z"
+      ]
+    }
+  ]
+}

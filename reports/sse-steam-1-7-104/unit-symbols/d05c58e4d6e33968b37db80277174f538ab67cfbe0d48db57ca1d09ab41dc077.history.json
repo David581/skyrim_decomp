@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d05c58e4d6e33968b37db80277174f538ab67cfbe0d48db57ca1d09ab41dc077.json",
+  "versions": [
+    {
+      "sha256": "d05c58e4d6e33968b37db80277174f538ab67cfbe0d48db57ca1d09ab41dc077",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Clone@hkbPoweredRagdollControlsModifier_b16da0@@QEAAPEAV1@XZ",
+        "?AddReference_aa26b0@hkbPoweredRagdollControlsModifier_b16da0@@QEAAXXZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkbPoweredRagdollControlsModifier_b16da0@@QEAA@AEBV0@@Z"
+      ]
+    }
+  ]
+}

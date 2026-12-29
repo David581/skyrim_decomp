@@ -26,11 +26,12 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "984c186390bc20210f88df6ea9d3b666747c99c725089940c0a4b5f74f75f780",
+        "object_sha256": "1300172aca32260f26b5266cc05151befb7e5315ea6fd84580607b42b66c91bc",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTEventSink.h",
           "reconstruction/bscore/BSTSmartPointer.h",
+          "reconstruction/bscore/Unlockce43d0.h",
           "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
           "reconstruction/unmapped/support/FreeFunction_a228a0.h"
         ]
@@ -38,7 +39,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "3b33d3369a02ecd38f970711e4e8c1afdd90ac23",
+    "base_sha": "928e6f525ccf96122a148fdf25bb8c79c5da3979",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -49,7 +50,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "7009f4061fbd6f2b55e0dabeacaf934c9149eb37",
+    "head_sha": "86f2517a6ee7db718088c1db1a502cbc80946bbd",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -62,10 +63,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52208204197,
+    "run_id": 52406794154,
     "rva": "0xa228a0",
     "schema": 2,
-    "source_sha256": "d58d17e76c916f8ef24b2fa2389fec0cff5395584224737122aadb1369287014",
+    "source_sha256": "348fab76165e76945fb24d789972d24ede2f2278540dd7ee4ec3cd33d9a29eb2",
     "status": "pass",
     "symbols": [
       "?GetTeleportHelper@@YAPEAVLatentPlayerMover@SkyrimScript@@XZ"
@@ -101,7 +102,7 @@
         "candidate": {
           "code_section_sha256": "9e6186ce4f02e0af4bee7228cf78b75a89e97e4008df2f85d006fbe42eb1a0de",
           "code_sections": 4,
-          "object_sha256": "984c186390bc20210f88df6ea9d3b666747c99c725089940c0a4b5f74f75f780"
+          "object_sha256": "1300172aca32260f26b5266cc05151befb7e5315ea6fd84580607b42b66c91bc"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -188,9 +189,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
-          "source_revision": "d58d17e76c916f8ef24b2fa2389fec0cff5395584224737122aadb1369287014"
+          "source_revision": "348fab76165e76945fb24d789972d24ede2f2278540dd7ee4ec3cd33d9a29eb2"
         },
-        "symbol_map_sha256": "dc10208619b6aea18942dd5448260cf8523add1212b865118ae7cd7c1f9364a0",
+        "symbol_map_sha256": "2832dac79353c61f5dded574068530b3b9490374a0959ae170e70146efb1a12d",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -201,19 +202,20 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
-    "digest": "d58d17e76c916f8ef24b2fa2389fec0cff5395584224737122aadb1369287014",
+    "digest": "348fab76165e76945fb24d789972d24ede2f2278540dd7ee4ec3cd33d9a29eb2",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTEventSink.h",
       "reconstruction/bscore/BSTSmartPointer.h",
+      "reconstruction/bscore/Unlockce43d0.h",
       "reconstruction/unmapped/support/FreeFunction_a228a0.cpp",
       "reconstruction/unmapped/support/FreeFunction_a228a0.h"
     ]
   },
   "submitter": "david581",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/dc10208619b6aea18942dd5448260cf8523add1212b865118ae7cd7c1f9364a0.json",
-    "sha256": "dc10208619b6aea18942dd5448260cf8523add1212b865118ae7cd7c1f9364a0"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/2832dac79353c61f5dded574068530b3b9490374a0959ae170e70146efb1a12d.json",
+    "sha256": "2832dac79353c61f5dded574068530b3b9490374a0959ae170e70146efb1a12d"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ddb9ad7aa0013af7e8e272f7624addd4348e919dbdf7edc0981a8ccb376425eb.json",
+  "versions": [
+    {
+      "sha256": "ddb9ad7aa0013af7e8e272f7624addd4348e919dbdf7edc0981a8ccb376425eb",
+      "base": null,
+      "added": [
+        "__xmm@42a00000449600000000000000000000",
+        "__real@42700000",
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "__CxxFrameHandler3",
+        "?AddTag@TagField@@QEAAXV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "?g_memoryManagerState369ac98@@3IA",
+        "?g_memoryManager369a810@@3VEngineHeap904df0@@A",
+        "?Initialize@EngineHeap904df0@@QEAAXPEAI@Z",
+        "?Allocate@EngineHeap904df0@@QEAAPEAX_KI_N@Z",
+        "??0UI_tag@@QEAA@PEAVUI_element@@@Z",
+        "?Layout@UI_tag@@QEAAXAEBUUIRect@@@Z",
+        "?Release@GRefCountNTSImpl@@QEAAXXZ",
+        "?SetValue@UI_tag@@QEAAXPEBD@Z",
+        "??$_Emplace_reallocate@AEBQEAVUI_tag@@@?$vector@PEAVUI_tag@@V?$allocator@PEAVUI_tag@@@std@@@std@@QEAAPEAPEAVUI_tag@@QEAPEAV2@AEBQEAV2@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAA@XZ",
+        "??3UI_tag@@SAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

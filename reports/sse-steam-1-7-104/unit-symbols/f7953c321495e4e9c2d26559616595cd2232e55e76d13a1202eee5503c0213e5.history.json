@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f7953c321495e4e9c2d26559616595cd2232e55e76d13a1202eee5503c0213e5.json",
+  "versions": [
+    {
+      "sha256": "f7953c321495e4e9c2d26559616595cd2232e55e76d13a1202eee5503c0213e5",
+      "base": null,
+      "added": [
+        "??1hkpStiffSpringChainData@@UEAA@XZ",
+        "??_7hkpStiffSpringChainData@@6B@",
+        "?g_containerAllocator20bce08@@3VContainerAllocator_b77ce0@@A",
+        "??_7hkBaseObject@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f8e3ecd084a8b050947c636055b143fa461dc8fe639d2c6fbf534024271ced3.json",
+  "versions": [
+    {
+      "sha256": "3f8e3ecd084a8b050947c636055b143fa461dc8fe639d2c6fbf534024271ced3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0CombatMagicCasterReanimate@@QEAA@PEAVCombatInventoryItemMagic@@@Z",
+        "??1CombatMagicCasterReanimate@@UEAA@XZ",
+        "?SetupAimController@CombatMagicCasterReanimate@@UEAAXPEAVCombatProjectileAimController@@@Z",
+        "?SaveGame@CombatMagicCasterReanimate@@UEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "??_7NiRefObject@@6B@",
+        "?g_refObjectCount331c620@@3JA",
+        "??_7CombatMagicCaster@@6B@",
+        "??_7CombatMagicCasterReanimate@@6B@",
+        "??1CombatObject@@UEAA@XZ",
+        "??1?$CombatPointer@VCombatInventoryItemMagic@@@@QEAA@XZ",
+        "?FindTarget837d80@@YAAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV1@PEAVCombatController@@PEAVCombatInventoryItemMagic@@@Z",
+        "?SaveGame@CombatObject@@UEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?SaveObject854fa0@@YAXPEAVBGSSaveGameBuffer@@PEAX@Z",
+        "?GetSmartPointer@?$HandleManager18ff80@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5b877f64e380040b57f10c39a576ce56278bce69defcae49611d7d111997d4c8.json",
+  "versions": [
+    {
+      "sha256": "5b877f64e380040b57f10c39a576ce56278bce69defcae49611d7d111997d4c8",
+      "base": null,
+      "added": [
+        "?GetSize@BSDistantTreeShaderVertexConstants@@SAII@Z",
+        "__ImageBase"
+      ]
+    }
+  ]
+}

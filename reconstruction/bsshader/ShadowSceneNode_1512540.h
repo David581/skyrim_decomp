@@ -45,6 +45,8 @@
 // NiPointer::NiPointer, NiFrustumPlanes, NiTListItem, NiTPointerList, MemoryContextScope::~MemoryContextScope, SetCamera: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0) STANDIN
 // BSTArrayAllocatorFunctor, BSTArrayIterator, MemoryContextScope, g_memoryContext, NiMatrix3, NiFrustum, NiColor, NiRTTIView, NiNodeChildren, MemoryManager, g_memoryManager, g_memoryManagerGuard, InitMemoryManager, AllocateGameObject, ShadowObjectArray, BoundView, g_parabolicCullingRTTI, g_mainShadowSceneNode, AppendRoomToAccumList, AppendSharedNode, AppendLightRoom, AppendLightSharedNode, FindPortalRoom, PortalGraphIsCompatibleEntry, FindArrayIndex: GUESS(low) STANDIN
 // pBuffer, iAllocSize, iSize, refCount, GetPortalGraphEntry, SetPortalGraphEntry, ContainsPoint, IntersectsBound, UpdateLightPlanes, ClearRoomAccumList, ClearVisibility, SetPortalGraph, SetRoomRoot, FindVisibility, AddVisibilityToMap, GetAlwaysRenderCount, GetAlwaysRenderAt, alwaysRender, version, openAllowed, entranceRoom, exitRoom, edgeClass, portalSharedNode, rooms, portals, portalSharedNodes, occluderList, lights, unknown00, unknown08, unknown0C, unknown10, unknown010, unknown38, unknown045, unknown060, unknown064, unknown78, unknownAC, unknownB0, unknownC4, unknown0D1, unknownF4, unknownF8, unknown110, unknown128, unknown131, unknown138, unknown13C, unknown150, unknown168, unknown16C, unknown230, unknown3019C, unknown301A8, unk44, unk70, unk301A0: GUESS(low)
+// BSTArrayBase::MoveItems: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged bscore/BSTArray_3c39c0.h
+// a_data, a_target, a_source, a_count: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -84,6 +86,7 @@ public:
 
     ~BSTArrayBase();
     std::uint32_t AddUninitialized(const IAllocatorFunctor& a_allocator, std::uint32_t a_allocSize, std::uint32_t a_itemSize);
+    void MoveItems(void* a_data, std::uint32_t a_target, std::uint32_t a_source, std::uint32_t a_count, std::uint32_t a_itemSize);  // callee at 0xce0980
 
     std::uint32_t iSize;
 };

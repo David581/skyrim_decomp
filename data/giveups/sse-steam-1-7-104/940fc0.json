@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x940fc0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "early returns",
+        "single result with a switch on form type",
+        "extra null-slot local"
+      ],
+      "still_differs": "the target keeps the process pointer as a value and shares one zero across tests; epilogue shape",
+      "suspected_cause": "the original shares one zero between the process test, the equip slot and the result",
+      "best_similarity": 60.06,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

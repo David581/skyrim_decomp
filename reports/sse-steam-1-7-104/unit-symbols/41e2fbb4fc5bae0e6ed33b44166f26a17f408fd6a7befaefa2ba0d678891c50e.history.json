@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/41e2fbb4fc5bae0e6ed33b44166f26a17f408fd6a7befaefa2ba0d678891c50e.json",
+  "versions": [
+    {
+      "sha256": "41e2fbb4fc5bae0e6ed33b44166f26a17f408fd6a7befaefa2ba0d678891c50e",
+      "base": null,
+      "added": [
+        "??RFindActiveEffectFunctor@SkyrimScript@@UEAA?AW4ForEachResult@BSContainer@@PEAVActiveEffect@@@Z"
+      ]
+    }
+  ]
+}

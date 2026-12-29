@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/961b4f618c44dfdb68bd7acfb83485b95ca297f20ce86ebc31da44613f0890fc.json",
+  "versions": [
+    {
+      "sha256": "961b4f618c44dfdb68bd7acfb83485b95ca297f20ce86ebc31da44613f0890fc",
+      "base": null,
+      "added": [
+        "__real@42c80000",
+        "__real@3c23d70a",
+        "__real@3f800000",
+        "?DetectionFormula_41d230@@YAHPEAVActor@@0MHMHH_NHHHH1@Z",
+        "?g_fSneakBaseValue_209eb58@@3MA",
+        "?g_player31df300@@3PEAVActor@@EA",
+        "?g_fPlayerDetectionSneakMult_20a1180@@3MA",
+        "?g_fPlayerDetectionSneakBase_20a1168@@3MA",
+        "?HandleEntryPoint_38cff0@@YAXIPEAVActor@@0PEAM@Z",
+        "?g_iSoundLevelVeryLoud_209ef30@@3HA",
+        "?g_fDetectEventSneakDistanceVeryLoud_209efc0@@3MA",
+        "?g_fSneakMaxDistance_209eb70@@3MA",
+        "?g_fSneakExteriorDistanceMult_209ed98@@3MA",
+        "?g_fSneakDistanceAttenuationExponent_209edc8@@3MA",
+        "powf",
+        "?g_fSneakSoundLosMult_209ebd0@@3MA",
+        "?g_fSneakActionMult_209eca8@@3MA",
+        "?g_fSneakSoundsMult_209ec30@@3MA",
+        "?g_fSneakLightExteriorMult_209ec18@@3MA",
+        "?g_fSneakLightMult_209ec00@@3MA",
+        "?g_fDetectionSneakLightMod_209ecc0@@3MA"
+      ]
+    }
+  ]
+}

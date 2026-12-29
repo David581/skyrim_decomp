@@ -1,69 +1,62 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the image's run-time type information; the pinned image listing; Fallout 4 sibling (f4_decomp) body named by the origin check only, not opened).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// Objed0750, Objed0750::Functioned0750, g_unked0750_0, Member0_ed0750, Calleeed04f0, Member1_ed0750, Calleeed0430, Member2_ed0750, Calleeed05b0, g_unked0750_1, Member3_ed0750, Objed0750::unk00, Objed0750::unk08, Objed0750::unk10, Objed0750::unk11, Objed0750::unk12, Objed0750::unk14, Objed0750::unk18, Objed0750::unk20, Objed0750::unk28, Objed0750::unk30, Objed0750::unk38, Objed0750::unk40, Objed0750::unk48, Objed0750::unk50, Objed0750::unk58, Objed0750::unk60, Objed0750::unk68, Objed0750::unk69, Objed0750::unk6A, Objed0750::unk6C, Objed0750::unk70, Objed0750::unk78, Objed0750::unk80, Objed0750::unk88, Objed0750::unk90, Objed0750::unk98, Objed0750::unkA0, Objed0750::unkA8, Objed0750::unkB0, Objed0750::unkB8, Objed0750::unkC0: GUESS(low) STANDIN; the owner class and the fields are not identified, only the moves the function makes
+// Objed0750: STANDIN EXE_RTTI; the class is BSResource::EventSources, which lies in an unnamed namespace; it keeps the name of this file here
+// Objed0750::~Objed0750: OBSERVED; its scalar deleting destructor is the matched 0xed0b00 (reconstruction/unmapped/support/Objed0b00.cpp)
+// BSTSingletonSDM: STANDIN EXE_RTTI; the image gives it template arguments that are left out here
+// EventSource10, EventSource68, EventSourceC0, BSTSingletonSDM::unk00, EventSource10::unk00, EventSource68::unk00, EventSourceC0::unk00, Objed0750::source10, Objed0750::source68, Objed0750::sourceC0, g_eventSources331b538: GUESS(low)
+// Adapted bodies: none known. The origin check reports the bodies below as similar; none of those files was opened while drafting and nothing was adapted from them.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140a90000_d_o2.cpp:827 resembles BSTSingletonSDM::~BSTSingletonSDM (not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 
-struct Member0_ed0750
+// Each source keeps the listeners of one kind of resource event.
+struct EventSource10
 {
+    ~EventSource10();  // external: 0xed05b0
+
+    std::uint64_t unk00[0xB];  // 00
 };
 
-struct Member1_ed0750
+struct EventSource68
 {
+    ~EventSource68();  // external: 0xed0430
+
+    std::uint64_t unk00[0xB];  // 00
 };
 
-struct Member2_ed0750
+struct EventSourceC0
 {
+    ~EventSourceC0();  // external: 0xed04f0
+
+    std::uint64_t unk00[0xB];  // 00
 };
 
-struct Member3_ed0750
+class Objed0750;
+
+extern Objed0750* g_eventSources331b538;
+
+// Clears the pointer to the one object of the class when that object goes away.
+struct BSTSingletonSDM
 {
+    ~BSTSingletonSDM() { g_eventSources331b538 = nullptr; }
+
+    std::uint8_t unk00;  // 00, the place that its own empty bases take
 };
 
-extern Member3_ed0750 g_unked0750_0;
-extern std::uint64_t g_unked0750_1;
-
-void Calleeed04f0(Member0_ed0750*);  // callee at 0xed04f0, declared only
-void Calleeed0430(Member1_ed0750*);  // callee at 0xed0430, declared only
-void Calleeed05b0(Member2_ed0750*);  // callee at 0xed05b0, declared only
-
-// A partial view of the class that owns the function.
-class Objed0750
+// The event sources of the resource system.
+class Objed0750 : public BSTSingletonSDM
 {
 public:
-    void Functioned0750();
+    virtual ~Objed0750();  // compared: 0xed0750
 
-    Member3_ed0750* unk00;  // 00
-    std::uint64_t unk08;  // 08
-    Member2_ed0750 unk10;  // 10
-    std::uint8_t unk11;  // 11
-    std::uint16_t unk12;  // 12
-    std::uint32_t unk14;  // 14
-    std::uint64_t unk18;  // 18
-    std::uint64_t unk20;  // 20
-    std::uint64_t unk28;  // 28
-    std::uint64_t unk30;  // 30
-    std::uint64_t unk38;  // 38
-    std::uint64_t unk40;  // 40
-    std::uint64_t unk48;  // 48
-    std::uint64_t unk50;  // 50
-    std::uint64_t unk58;  // 58
-    std::uint64_t unk60;  // 60
-    Member1_ed0750 unk68;  // 68
-    std::uint8_t unk69;  // 69
-    std::uint16_t unk6A;  // 6A
-    std::uint32_t unk6C;  // 6C
-    std::uint64_t unk70;  // 70
-    std::uint64_t unk78;  // 78
-    std::uint64_t unk80;  // 80
-    std::uint64_t unk88;  // 88
-    std::uint64_t unk90;  // 90
-    std::uint64_t unk98;  // 98
-    std::uint64_t unkA0;  // A0
-    std::uint64_t unkA8;  // A8
-    std::uint64_t unkB0;  // B0
-    std::uint64_t unkB8;  // B8
-    Member0_ed0750 unkC0;  // C0
+    EventSource10 source10;  // 10
+    EventSource68 source68;  // 68
+    EventSourceC0 sourceC0;  // C0
 };
+static_assert(offsetof(Objed0750, source10) == 0x10, "Objed0750::source10 offset");
+static_assert(offsetof(Objed0750, source68) == 0x68, "Objed0750::source68 offset");
+static_assert(offsetof(Objed0750, sourceC0) == 0xC0, "Objed0750::sourceC0 offset");
+static_assert(sizeof(Objed0750) == 0x118, "Objed0750 size");

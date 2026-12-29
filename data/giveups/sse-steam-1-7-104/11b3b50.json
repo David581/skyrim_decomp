@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11b3b50",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "memory context and pause model from the 0x11b3cd0 draft",
+        "temporaries for the new and paused movies"
+      ],
+      "still_differs": "the prologue and memory context match; the new-movie path keeps a zero and stores the allocation result differently",
+      "suspected_cause": "zero hoisting and new-expression result handling of another source shape",
+      "best_similarity": 52.39,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

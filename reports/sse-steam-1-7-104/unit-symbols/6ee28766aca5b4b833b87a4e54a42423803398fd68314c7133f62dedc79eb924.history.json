@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6ee28766aca5b4b833b87a4e54a42423803398fd68314c7133f62dedc79eb924.json",
+  "versions": [
+    {
+      "sha256": "6ee28766aca5b4b833b87a4e54a42423803398fd68314c7133f62dedc79eb924",
+      "base": null,
+      "added": [
+        "??_GTESAmmo@@UEAAPEAXI@Z",
+        "??_7TESAmmo@@6BTESBoundObject@@@",
+        "??_7TESAmmo@@6BTESFullName@@@",
+        "??_7TESAmmo@@6BTESModelTextureSwap@@@",
+        "??_7TESAmmo@@6BTESIcon_269470@@@",
+        "??_7TESAmmo@@6BBGSMessageIcon@@@",
+        "??_7TESAmmo@@6BTESValueForm@@@",
+        "??_7TESAmmo@@6BTESWeightForm@@@",
+        "??_7TESAmmo@@6BBGSDestructibleObjectForm@@@",
+        "??_7TESAmmo@@6BBGSPickupPutdownSounds@@@",
+        "??_7TESAmmo@@6BTESDescription@@@",
+        "??_7TESAmmo@@6BBGSKeywordForm@@@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1BGSKeywordForm@@UEAA@XZ",
+        "??_7BaseFormComponent@@6B@",
+        "??1BGSPickupPutdownSounds@@UEAA@XZ",
+        "??1BGSDestructibleObjectForm@@UEAA@XZ",
+        "??1TESWeightForm@@UEAA@XZ",
+        "??1TESValueForm@@UEAA@XZ",
+        "??1BGSMessageIcon@@UEAA@XZ",
+        "??1TESTexture@@UEAA@XZ",
+        "??1TESModelTextureSwap@@UEAA@XZ",
+        "??_7TESFullName@@6B@",
+        "??1TESBoundObject@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

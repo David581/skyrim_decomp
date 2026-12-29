@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fe658b7d935373d10f1779bd08cad0035863edd5657d2d6796a6a42d47781989.json",
+  "versions": [
+    {
+      "sha256": "fe658b7d935373d10f1779bd08cad0035863edd5657d2d6796a6a42d47781989",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VTESObjectLAND@@$0EI@@@UEAAPEAVTESForm@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESForm@@QEAA@XZ",
+        "??_7TESObjectLAND@@6BTESForm@@@",
+        "??_7TESObjectLAND@@6BTESChildCell@@@",
+        "?landUpdatePending@@3_NA",
+        "?Call2b3ce0@TESObjectLAND@@SAXXZ",
+        "?g_landCount31dee7c@@3IA",
+        "??3@YAXPEAX_K@Z",
+        "??1TESForm@@UEAA@XZ",
+        "??1TESChildCell@@UEAA@XZ",
+        "??1?$NiPointer@VQueuedFile@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

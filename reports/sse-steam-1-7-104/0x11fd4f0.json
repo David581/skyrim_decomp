@@ -1,0 +1,268 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "d516629baaf75a8c79c77c3e604a8569eb6dd78e0e4fa1bb5192e3685fa8997b",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSTArray_ce0a20.h",
+          "reconstruction/bscore/BSTSmartPointer_73cb60.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bsmain/INIPrefSettingCollection_cede70.h",
+          "reconstruction/bsmain/SettingT.h",
+          "reconstruction/bsscript/ConsoleFunctions_372510.h",
+          "reconstruction/gamebryo/nimain/NiMatrix3_ede280.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_7fe600.h",
+          "reconstruction/skyrim/ai/movement/MovementManager_11fd4f0.cpp",
+          "reconstruction/skyrim/ai/movement/MovementManager_11fd4f0.h",
+          "reconstruction/skyrim_shared/pathfinding/Pathing_11be0f0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "c5d3ae7e4a8384d58529b20d2dd184f735e77155",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "7838d362910d2d223f725f36e2ae3362a99e7003",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "4cf07fc2691216fa0e5732dc73c2a184413fa71db5634f0b17d3160dafb15c9b",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "2ab420cb6ef727fe0dd625ccc0f3da04205ed0a28351408f0a74392e218dba80",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52441085405,
+    "rva": "0x11fd4f0",
+    "schema": 2,
+    "source_sha256": "bdc1c7c3636734c3e8d397dfcd2077776de2d4f7db0014475f776eedf701c435",
+    "status": "pass",
+    "symbols": [
+      "??0MovementManager@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "4cf07fc2691216fa0e5732dc73c2a184413fa71db5634f0b17d3160dafb15c9b",
+      "normalized_sha256": "2ab420cb6ef727fe0dd625ccc0f3da04205ed0a28351408f0a74392e218dba80",
+      "rva": 18863344,
+      "size": 667
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/movement/MovementManager_11fd4f0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6 and muse-ember-1.1",
+  "function_id": "sse-steam-1-7-104-0x11fd4f0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "a0c8b6caad9ad8b6d089e3081b4c5fb1a42eedc4e328988425268e2a94c46945",
+          "code_sections": 11,
+          "object_sha256": "d516629baaf75a8c79c77c3e604a8569eb6dd78e0e4fa1bb5192e3685fa8997b"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 200,
+          "code_bytes_exact": 467,
+          "code_bytes_total": 667,
+          "eh": {
+            "bytes": 268,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 29,
+            "ref_fields": 29,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 13,
+              "unwind_map_entry": 10
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 40,
+          "funclet_bytes_exact": 151,
+          "funclet_bytes_total": 191,
+          "funclet_end_evidence": {
+            "compared-code": 4,
+            "pdata-end": 3,
+            "pdata-start": 3
+          },
+          "funclet_ranges": [
+            [
+              24108608,
+              12
+            ],
+            [
+              24108620,
+              29
+            ],
+            [
+              24108649,
+              12
+            ],
+            [
+              24108661,
+              16
+            ],
+            [
+              24108677,
+              16
+            ],
+            [
+              24108693,
+              16
+            ],
+            [
+              24108709,
+              29
+            ],
+            [
+              24108738,
+              16
+            ],
+            [
+              24108754,
+              16
+            ],
+            [
+              24108770,
+              29
+            ]
+          ],
+          "funclet_sections": 10,
+          "relocations_by_type": {
+            "REL32": 53,
+            "REL32_1": 7
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 36,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 4
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 18863344,
+          "size": 667,
+          "symbol": "??0MovementManager@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/movement/MovementManager_11fd4f0.cpp",
+          "source_revision": "bdc1c7c3636734c3e8d397dfcd2077776de2d4f7db0014475f776eedf701c435"
+        },
+        "symbol_map_sha256": "149960c5855a779ffebd11512c978384f4e4afb0d442581e29fbd3007bab51a5",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x11fd4f0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/movement/MovementManager_11fd4f0.cpp",
+    "digest": "bdc1c7c3636734c3e8d397dfcd2077776de2d4f7db0014475f776eedf701c435",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSTArray_ce0a20.h",
+      "reconstruction/bscore/BSTSmartPointer_73cb60.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bsmain/INIPrefSettingCollection_cede70.h",
+      "reconstruction/bsmain/SettingT.h",
+      "reconstruction/bsscript/ConsoleFunctions_372510.h",
+      "reconstruction/gamebryo/nimain/NiMatrix3_ede280.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_7fe600.h",
+      "reconstruction/skyrim/ai/movement/MovementManager_11fd4f0.cpp",
+      "reconstruction/skyrim/ai/movement/MovementManager_11fd4f0.h",
+      "reconstruction/skyrim_shared/pathfinding/Pathing_11be0f0.h"
+    ]
+  },
+  "submitter": "redwatchwanderer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/149960c5855a779ffebd11512c978384f4e4afb0d442581e29fbd3007bab51a5.json",
+    "sha256": "149960c5855a779ffebd11512c978384f4e4afb0d442581e29fbd3007bab51a5"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?GetCannotCastString@MagicSystem@@SAPEBDH@Z": {
+      "rva": 1390560,
+      "size": 160
+    },
+    "?g_cannotCastReason1@@3PEBDEB": {
+      "rva": 34041072,
+      "size": null
+    },
+    "?g_cannotCastReason2@@3PEBDEB": {
+      "rva": 34041096,
+      "size": null
+    },
+    "?g_cannotCastReason3@@3PEBDEB": {
+      "rva": 34041120,
+      "size": null
+    },
+    "?g_cannotCastReason4@@3PEBDEB": {
+      "rva": 34041144,
+      "size": null
+    },
+    "?g_cannotCastReason5@@3PEBDEB": {
+      "rva": 34041216,
+      "size": null
+    },
+    "?g_cannotCastReason7@@3PEBDEB": {
+      "rva": 34041168,
+      "size": null
+    },
+    "?g_cannotCastReason6@@3PEBDEB": {
+      "rva": 34041192,
+      "size": null
+    },
+    "?g_customCannotCastCount@@3IA": {
+      "rva": 35249952,
+      "size": null
+    },
+    "?g_customCannotCastHandlers@@3PEAP6APEBDXZEA": {
+      "rva": 35249936,
+      "size": null
+    },
+    "?g_cannotCastDefault@@3PEBDEB": {
+      "rva": 34041048,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCannotCastString@MagicSystem@@SAPEBDH@Z",
+        "rva": "0x1537e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotCastReason1@@3PEBDEB",
+        "rva": "0x2076cf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotCastReason2@@3PEBDEB",
+        "rva": "0x2076d08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotCastReason3@@3PEBDEB",
+        "rva": "0x2076d20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotCastReason4@@3PEBDEB",
+        "rva": "0x2076d38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotCastReason5@@3PEBDEB",
+        "rva": "0x2076d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotCastReason7@@3PEBDEB",
+        "rva": "0x2076d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotCastReason6@@3PEBDEB",
+        "rva": "0x2076d68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_customCannotCastCount@@3IA",
+        "rva": "0x219df20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_customCannotCastHandlers@@3PEAP6APEBDXZEA",
+        "rva": "0x219df10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotCastDefault@@3PEBDEB",
+        "rva": "0x2076cd8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

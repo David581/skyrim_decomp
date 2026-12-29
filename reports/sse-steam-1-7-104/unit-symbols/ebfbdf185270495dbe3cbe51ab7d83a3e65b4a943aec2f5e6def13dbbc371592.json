@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Assign@PackageTargetAssignView@@UEAAXPEAVIPackageData@@@Z": {
+      "rva": 4536256,
+      "size": 215
+    },
+    "??_R0?AV?$BGSPackageDataPointerTemplate@VIAITarget@@VPackageTarget@@$1?kPackageDataRef2TypeName@@3VBSFixedString@@B@@@8": {
+      "rva": 34532176,
+      "size": null
+    },
+    "??_R0?AVIPackageData@@@8": {
+      "rva": 34530928,
+      "size": null
+    },
+    "__RTDynamicCast": {
+      "rva": 22714330,
+      "size": null
+    },
+    "??1PackageTarget@@QEAA@XZ": {
+      "rva": 4872736,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?g_packageDataHeapState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_packageDataHeap@@3VPackageDataHeap@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@PackageDataHeap@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?RequestMemory@PackageDataHeap@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0PackageTarget@@QEAA@XZ": {
+      "rva": 4872224,
+      "size": null
+    },
+    "?CopyFrom@PackageTarget@@QEAAXPEBV1@@Z": {
+      "rva": 4873488,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Assign@PackageTargetAssignView@@UEAAXPEAVIPackageData@@@Z",
+        "rva": "0x4537c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_R0?AV?$BGSPackageDataPointerTemplate@VIAITarget@@VPackageTarget@@$1?kPackageDataRef2TypeName@@3VBSFixedString@@B@@@8",
+        "rva": "0x20eeb50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_R0?AVIPackageData@@@8",
+        "rva": "0x20ee670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__RTDynamicCast",
+        "rva": "0x15a97da",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PackageTarget@@QEAA@XZ",
+        "rva": "0x4a5a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_packageDataHeapState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_packageDataHeap@@3VPackageDataHeap@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@PackageDataHeap@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RequestMemory@PackageDataHeap@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PackageTarget@@QEAA@XZ",
+        "rva": "0x4a5820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyFrom@PackageTarget@@QEAAXPEBV1@@Z",
+        "rva": "0x4a5d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

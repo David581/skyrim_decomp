@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/632d55880ab99ef29b6bed27a55b7137fa7a77a709e88ace9e7e6a28e39eacc9.json",
+  "versions": [
+    {
+      "sha256": "632d55880ab99ef29b6bed27a55b7137fa7a77a709e88ace9e7e6a28e39eacc9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateDynamicLineShape@Utility@BSGraphics@@YAPEAVBSDynamicLines_10187b0@@IIPEBGIPEBVNiPoint3@@PEBUNiPoint2@@PEBUNiColorA@@11133PEBE33PEBM@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?PackVertexData@Utility@BSGraphics@@YA_KIPEBVNiPoint3@@PEBUNiPoint2@@PEBUNiColorA@@00022PEBE22PEBMPEADAEAIPEBGIPEAMI@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSDynamicLines_10187b0@@QEAA@_KIII@Z",
+        "?LockDynamicData@BSDynamicLines_10187b0@@QEAAPEAXXZ",
+        "?g_renderer@@3VRenderer@BSGraphics@@A",
+        "?CreateDynamicLineShape@Renderer@BSGraphics@@QEAAPEAUDynamicLineShape@2@PEBXI_KIPEBGI@Z",
+        "?UnlockDynamicData@BSDynamicLines_10187b0@@QEAAXXZ",
+        "?ComputeFromData@NiBound@@QEAAXHPEBVNiPoint3@@@Z",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

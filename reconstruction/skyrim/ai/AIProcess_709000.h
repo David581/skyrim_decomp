@@ -28,7 +28,12 @@
 // RequestLOS, bAmbushing, bBlocksSleepInterrupt, bUsesCover, PTYPE_FOLLOW, DETECTION_PRIORITY_3, kFlag0, kFlag9, GetInt, fValue, iValue, pName: GUESS(low)
 // unk<offset>, Slot<number>, kActorType, g_player3230778, g_fFrameTime3275608, g_pathing31df208, g_zeroVector19ba670: GUESS(low); members and slots that the compared code does not use, or whose names are chosen here
 // TESObjectREFR::GetDistanceBetweenSquared: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); as the merged unit skyrim/ai/Actor.h
-// ToActor, aiDelta: GUESS(low); names chosen here
+// ToActor, aiDelta, GetRunOncePackage: GUESS(low); names chosen here
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e50090.cpp:37 resembles TESPackage::IsWaiting (found by the origin check; CC0-1.0)
+// BSPathfindingTemporary::~BSPathfindingTemporary: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// ActorState, Actor::actorState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorState::DoSetMoveMode: CRASHLOGGER_PDB(59818@2026.10.24)
+// AIProcess::ProcessFollow_MiddleHigh: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSLoadFormData::flags, BGSLoadFormData::version: CRASHLOGGER_PDB(59818@2026.10.24)
 // hkVector4: from bshavok/hkVector4_b06940.h; NiRefObject: from gamebryo/nimain/NiRefObject_435d30.h; NiPoint3, BSPathingLocation, PathingRequest, BSTSmartPointer, BSScrapArray: from skyrim_shared/pathfinding/BSPathingLocation.h and the header it includes; BSHandleRefObject, NiPointer, BSPointerHandle, BSPointerHandleManagerInterface, HandleManager17ebe0, BSPointerHandleSmartPointer: from skyrim_shared/refs/BSPointerHandleLookup.h; all labelled there
 // BSPathfindingTemporary: the class also stands in the merged skyrim/ai/AIProcess_7197d0.h, whose text it follows
@@ -283,6 +288,23 @@ enum SIT_SLEEP_STATE
     SIT_SLEEP_SLEEPING = 7
 };
 
+// How an actor moves, sits and sleeps.
+class ActorState
+{
+public:
+    virtual ~ActorState();  // 00
+
+    // Changes nMoveMode.
+    bool DoSetMoveMode(std::uint16_t a_mode);  // external: 0x6e1490
+
+    std::uint32_t nMoveMode : 14;  // 08
+    std::uint32_t nSitSleepState : 4;
+    std::uint32_t unk08_18 : 14;
+    std::uint32_t unk0C_0 : 2;     // 0C
+    std::uint32_t bAmbushing : 1;
+};
+static_assert(sizeof(ActorState) == 0x10, "ActorState size");
+
 // Somebody who acts on their own.
 class Actor : public TESObjectREFR
 {
@@ -365,15 +387,11 @@ public:
 
     void SetChaseBip(bool abChase);                                   // external: 0x68f290
 
-    SIT_SLEEP_STATE GetSitSleepState() const { return static_cast<SIT_SLEEP_STATE>(nSitSleepState); }
-    void SetAmbushing(bool abAmbushing) { bAmbushing = abAmbushing; }
+    SIT_SLEEP_STATE GetSitSleepState() const { return static_cast<SIT_SLEEP_STATE>(actorState.nSitSleepState); }
+    void SetAmbushing(bool abAmbushing) { actorState.bAmbushing = abAmbushing; }
 
-    std::uint64_t unk68[12];       // 68
-    std::uint32_t nMoveMode : 14;  // C8
-    std::uint32_t nSitSleepState : 4;
-    std::uint32_t unkC8_18 : 14;
-    std::uint32_t unkCC_0 : 2;     // CC
-    std::uint32_t bAmbushing : 1;
+    std::uint64_t unk68[11];   // 68
+    ActorState    actorState;  // C0
 };
 static_assert(sizeof(Actor) == 0xD0, "the part of Actor that is declared here");
 
@@ -684,6 +702,9 @@ public:
     void SetupNewPackage();                                                          // external: 0x6f3ef0
     void ProcessTravel(Actor* apActor, bool abFirst, bool abSecond, std::int32_t aiProcedureIndex, bool abLast);  // external: 0x6e9fd0
 
+    // The package that a process runs once before its others; a process below the middle high level has none.
+    TESPackage* GetRunOncePackage() const { return pMiddleHigh ? pMiddleHigh->RunOncePackage.pPackage : nullptr; }
+
     // Follows the target of the package while the actor is processed at the high level; the result is always false.
     bool ProcessFollowOneHour_High(Actor* apActor, bool abInterateIndex);  // compared: 0x709000
 
@@ -691,6 +712,8 @@ public:
     void LoadCharController(BGSLoadFormBuffer* apLoadGameBuffer);  // compared: 0x728ae0
 
 private:
+    // Walks after the target of the package like ProcessFollowOneHour_MiddleHigh, in the given move mode.
+    void ProcessFollow_MiddleHigh(Actor* apActor, bool abInterateIndex, std::int32_t aiMoveMode);  // compared: 0x72d040
     // Waits at the second place of the package, in cover where there is some, until somebody to attack comes by.
     void ProcessAmbushWait_High(Actor* apActor);  // compared: 0x711cc0
     // Walks after the target of the package once it has moved far enough; true when no path could be asked for.

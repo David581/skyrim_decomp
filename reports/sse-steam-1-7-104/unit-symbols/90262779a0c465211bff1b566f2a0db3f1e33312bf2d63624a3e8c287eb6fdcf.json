@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "??$IterateOverArc@U?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@@@YA_NAEAU?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@AEBUBSPathSmootherPOV@@AEBUAngleSinCosArc@@AEBUBSFastNavmeshEdgeLocation@@3M@Z": {
+      "rva": 19149296,
+      "size": 629
+    },
+    "??R?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@QEAA_NAEBUAngleSinCos@@W4ANGLE_DIRECTION@@AEBUBSPathSmootherPOV@@AEBUBSFastNavmeshEdgeLocation@@@Z": {
+      "rva": 19150832,
+      "size": null
+    },
+    "?GetAngleLength@AngleSinCosArc@@QEBAMXZ": {
+      "rva": 19153024,
+      "size": null
+    },
+    "__libm_sse2_sincosf_": {
+      "rva": 22708304,
+      "size": null
+    },
+    "?SimpleCheckArcAgainstNavMesh@BSPathSmootherRayCast@@YA_NAEBUBSFastNavmeshEdgeLocation@@AEBUSphere@@AEBUAngleSinCosArc@@AEAU2@@Z": {
+      "rva": 18921824,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$IterateOverArc@U?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@@@YA_NAEAU?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@AEBUBSPathSmootherPOV@@AEBUAngleSinCosArc@@AEBUBSFastNavmeshEdgeLocation@@3M@Z",
+        "rva": "0x12431f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??R?$NodeAndTangentFunctor@UWaterNodeAndTangentModifyFunctor@@@@QEAA_NAEBUAngleSinCos@@W4ANGLE_DIRECTION@@AEBUBSPathSmootherPOV@@AEBUBSFastNavmeshEdgeLocation@@@Z",
+        "rva": "0x12437f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAngleLength@AngleSinCosArc@@QEBAMXZ",
+        "rva": "0x1244080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__libm_sse2_sincosf_",
+        "rva": "0x15a8050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SimpleCheckArcAgainstNavMesh@BSPathSmootherRayCast@@YA_NAEBUBSFastNavmeshEdgeLocation@@AEBUSphere@@AEBUAngleSinCosArc@@AEAU2@@Z",
+        "rva": "0x120b960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

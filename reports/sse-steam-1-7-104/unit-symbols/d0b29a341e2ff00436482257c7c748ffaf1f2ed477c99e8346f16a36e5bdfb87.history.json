@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d0b29a341e2ff00436482257c7c748ffaf1f2ed477c99e8346f16a36e5bdfb87.json",
+  "versions": [
+    {
+      "sha256": "d0b29a341e2ff00436482257c7c748ffaf1f2ed477c99e8346f16a36e5bdfb87",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0TESFile@@QEAA@PEBD0IIPEAX@Z",
+        "memset",
+        "?OpenInternal@TESFile@@QEAA_NPEBD0I_N@Z",
+        "?ReadHeader@TESFile@@QEAAHPEAX@Z",
+        "?CloseTES@TESFile@@QEAA_N_N@Z",
+        "??1?$FileList_1c9b20@UOpenGroup_1c9b20@@@@QEAA@XZ",
+        "??1?$FileList_1c9b20@D@@QEAA@XZ",
+        "??1?$FileList_1c9b20@UMasterData_1c9b20@@@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

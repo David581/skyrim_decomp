@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/019d531a48d5078e47de801b215a9a54b2f866df880f7b6a54580c48a62220a8.json",
+  "versions": [
+    {
+      "sha256": "019d531a48d5078e47de801b215a9a54b2f866df880f7b6a54580c48a62220a8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Initialize@Explosion_7e45b0@@UEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?RequestModel@@YAXPEBDAEAUModelHandle_7e45b0@@AEBUModelArgs_7e45b0@@I@Z",
+        "?g_saveLoadGame3223e18@@3PEAVBGSSaveLoadGame@@EA",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler_7e45b0@@EA",
+        "?GetWorldSpace@TESObjectREFR_7e45b0@@QEBAPEAVTESWorldSpace@@XZ",
+        "?CreateReferenceAtLocation@TESDataHandler_7e45b0@@QEAA?AV?$BSPointerHandle@VTESObjectREFR_7e45b0@@@@PEAVTESForm_7e45b0@@AEBUNiPoint3_7e45b0@@1PEAVTESObjectCELL@@PEAVTESWorldSpace@@PEAVTESObjectREFR_7e45b0@@PEAVBGSPrimitive@@PEBV2@_N7@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR_7e45b0@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR_7e45b0@@@@AEAV?$NiPointer@VTESObjectREFR_7e45b0@@@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR_7e45b0@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR_7e45b0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

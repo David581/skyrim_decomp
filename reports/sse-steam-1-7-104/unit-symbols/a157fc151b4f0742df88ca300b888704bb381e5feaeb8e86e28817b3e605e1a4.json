@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@40c90fdb": {
+      "rva": 25089696,
+      "size": null
+    },
+    "__real@c0c90fdb": {
+      "rva": 25249168,
+      "size": null
+    },
+    "?SetRotationZ@TESObjectREFR_2f0e20@@QEAAXM@Z": {
+      "rva": 3083808,
+      "size": 193
+    },
+    "?ResetStartingPosition2e7310@TESObjectREFR_2f0e20@@QEAAXXZ": {
+      "rva": 3044112,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@40c90fdb",
+        "rva": "0x17ed6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@c0c90fdb",
+        "rva": "0x1814590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRotationZ@TESObjectREFR_2f0e20@@QEAAXM@Z",
+        "rva": "0x2f0e20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResetStartingPosition2e7310@TESObjectREFR_2f0e20@@QEAAXXZ",
+        "rva": "0x2e7310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

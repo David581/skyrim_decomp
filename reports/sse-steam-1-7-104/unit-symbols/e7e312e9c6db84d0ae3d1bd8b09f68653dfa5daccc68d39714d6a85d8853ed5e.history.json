@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e7e312e9c6db84d0ae3d1bd8b09f68653dfa5daccc68d39714d6a85d8853ed5e.json",
+  "versions": [
+    {
+      "sha256": "e7e312e9c6db84d0ae3d1bd8b09f68653dfa5daccc68d39714d6a85d8853ed5e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VBGSPackageDataLocation@@VIPackageData@@@@UEBAPEAVIPackageData@@XZ",
+        "?Create@?$BSTDerivedCreator@VBGSPackageDataTargetSelector@@VIPackageData@@@@UEBAPEAVIPackageData@@XZ",
+        "?Create@?$BSTDerivedCreator@VBGSPackageDataRef@@VIPackageData@@@@UEBAPEAVIPackageData@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$BGSPackageDataPointerTemplate@VIPackageDataAIWorldLocationHandle@@VPackageLocation@@$1?kPackageDataLocationTypeName@@3VBSFixedString@@B@@6BIAIWorldLocationHandle@@@",
+        "??_7?$BGSPackageDataPointerTemplate@VIPackageDataAIWorldLocationHandle@@VPackageLocation@@$1?kPackageDataLocationTypeName@@3VBSFixedString@@B@@6BIPackageData@@@",
+        "??0PackageLocation@@QEAA@XZ",
+        "??_7BGSPackageDataLocation@@6BIAIWorldLocationHandle@@@",
+        "??_7BGSPackageDataLocation@@6BIPackageData@@@",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BGSNamedPackageData@VIPackageDataAIWorldLocationHandle@@@@UEAA@XZ",
+        "??_7?$BGSPackageDataPointerTemplate@VIPackageData@@VPackageTarget@@$1?kPackageDataTargetSelectorTypeName@@3VBSFixedString@@B@@6B@",
+        "??0PackageTarget@@QEAA@XZ",
+        "??_7BGSPackageDataTargetSelector@@6B@",
+        "??1?$BGSNamedPackageData@VIPackageData@@@@UEAA@XZ",
+        "??_7?$BGSPackageDataPointerTemplate@VIAITarget@@VPackageTarget@@$1?kPackageDataRef2TypeName@@3VBSFixedString@@B@@6BIAIWorldLocationHandle@@@",
+        "??_7?$BGSPackageDataPointerTemplate@VIAITarget@@VPackageTarget@@$1?kPackageDataRef2TypeName@@3VBSFixedString@@B@@6BIPackageData@@@",
+        "??_7BGSPackageDataRef@@6BIAIWorldLocationHandle@@@",
+        "??_7BGSPackageDataRef@@6BIPackageData@@@",
+        "??1?$BGSNamedPackageData@VIAITarget@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,29 +1,10 @@
-// Source exposure: mixed (pinned image listing).
-// Code origin: original, from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// EffectSettingCollection, EffectSettingMember14d840: GUESS(low) STANDIN
-// EffectSettingCollection::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names; the merged EffectSettingCollection_14d6a0.h with its fo4-private list type).
+// Code origin: original, from the pinned image listing; the class comes from the merged skyrim_shared/magic/EffectSettingCollection_14d6a0.h.
+// Adapted bodies: the destructor body, from the merged skyrim_shared/magic/EffectSettingCollection_14d6a0.cpp.
+// EffectSettingCollection: CRASHLOGGER_PDB(59818@2026.10.24); declared in the included EffectSettingCollection_14d6a0.h
 #pragma once
 
-#include <cstddef>
-#include <cstdint>
+#include "skyrim_shared/magic/EffectSettingCollection_14d6a0.h"
 
-struct EffectSettingMember14d840
-{
-    ~EffectSettingMember14d840();
-
-    std::uint8_t unk00[0x10];  // +0x00
-};
-
-class EffectSettingCollection
-{
-public:
-    // noexcept: the target's exception data has a terminate state covering this call.
-    virtual ~EffectSettingCollection() noexcept;  // compared: 0x14d840 (scalar deleting dtor)
-
-    void Clear();
-
-    EffectSettingMember14d840 member08;  // +0x08
-};
-static_assert(offsetof(EffectSettingCollection, member08) == 0x08, "EffectSettingCollection::member08 offset mismatch");
-static_assert(sizeof(EffectSettingCollection) == 0x18, "EffectSettingCollection size mismatch");
+static_assert(sizeof(EffectSettingCollection) == 0x18, "EffectSettingCollection size");

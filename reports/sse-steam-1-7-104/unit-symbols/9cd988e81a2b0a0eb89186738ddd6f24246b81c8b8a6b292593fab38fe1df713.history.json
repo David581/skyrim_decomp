@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9cd988e81a2b0a0eb89186738ddd6f24246b81c8b8a6b292593fab38fe1df713.json",
+  "versions": [
+    {
+      "sha256": "9cd988e81a2b0a0eb89186738ddd6f24246b81c8b8a6b292593fab38fe1df713",
+      "base": null,
+      "added": [
+        "__real@3c8efa35",
+        "__real@3c23d70a",
+        "__CxxFrameHandler3",
+        "??0BSTempEffectSimpleDecal@@QEAA@PEAVBGSDecalNode@@MAEBUDECAL_CREATION_DATA@@@Z",
+        "??0BSTempEffect@@QEAA@PEAVTESObjectCELL@@M@Z",
+        "??_7BSTempEffectSimpleDecal@@6B@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "?g_point20ced48@@3UNiPoint3@@B",
+        "??0NiPlane@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_unk20b2f10@@3HA",
+        "?g_unk2079240@@3HB",
+        "cosf",
+        "?g_decalAngleCos20b2f14@@3MA",
+        "??1BSTempEffect@@UEAA@XZ",
+        "??1?$NiPointer@VBSTriShape@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

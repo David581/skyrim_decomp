@@ -1,6 +1,6 @@
-// Source exposure: mixed (the pinned image listing; function boundaries from CrashLogger's PDB through the included headers).
+// Source exposure: mixed (the pinned image listing; function boundaries from CrashLogger's PDB through unmapped/support/ServiceRequest.h and unmapped/wrappers/JsonFieldExtractors1.h, labelled there).
 // Boundary source: CRASHLOGGER_PDB(59818@2026.10.24)
-// Code origin: written from the pinned image listing; the function body is adapted from this project's own reconstruction of 0x13e8e70 (unmapped/support/FreeFunction_13e8e70), which was not merged when this was written.
+// Code origin: written from the pinned image listing; the function body is adapted from unmapped/support/FreeFunction_13e8e70.cpp.
 // Adapted bodies: the function body, from unmapped/support/FreeFunction_13e8e70.cpp (this project, CC0-1.0)
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-gs.json
@@ -17,12 +17,11 @@ bool Function13e82a0(JsonFieldExtractors1JsonReader* a_reader, const char* a_key
     const int result = JsonReadArray_13f1260(a_reader->doc, a_key, &items);
     if (result == 0) {
         if (items.size > a_out->Capacity()) {
-            Reserve_1405e80(a_out, items.size);
+            a_out->heap.reserve(items.size);
         }
         for (const std::uint64_t& item : items) {
             Append_1404d50(a_out);
-            // The merged function for the last record types the same memory with placeholders.
-            a_convert(item, reinterpret_cast<Text13e82a0*>(Function1404390(reinterpret_cast<SmallVec1404390*>(a_out))), a_reader->errState, a_reader->errBuf);
+            a_convert(item, Back_1404390(a_out), a_reader->errState, a_reader->errBuf);
             if (a_reader->errState->code != 0) {
                 return false;
             }

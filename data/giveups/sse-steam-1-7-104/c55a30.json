@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc55a30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed backward articulated chain traversal releasing active angular limits across 1196 bytes",
+        "Reached 1160 versus 1196 bytes with two general register renames across the shrink-wrapped solver body"
+      ],
+      "still_differs": "Candidate is 36 bytes shorter than the 1196-byte target with unwind mismatch and divergent spatial-matrix update loops during limit release",
+      "suspected_cause": "Backward chain limit-release branching and inlined spatial-matrix multiply helpers differ from target",
+      "best_similarity": 45.15,
+      "similarity_basis": "exact byte match (65.64 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c55a30.cpp"
+      }
+    }
+  ]
+}

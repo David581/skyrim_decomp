@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6373448d2723f4d103a023b284c3325d0bb93fa97e6f64205603ea5b439c9844.json",
+  "versions": [
+    {
+      "sha256": "6373448d2723f4d103a023b284c3325d0bb93fa97e6f64205603ea5b439c9844",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Slot03@RelayComposite1421720@@UEAAXXZ",
+        "?AcquireSRWLockExclusive_13821f0@@YAXPEAULock13052c0@@@Z",
+        "?Slot03@JobComposite130a960@@UEAAXXZ",
+        "?ReleaseSRWLockExclusive_1382250@@YAXPEAULock13052c0@@@Z",
+        "?Enter_12ed490@QueueLock1421720@@QEAAXXZ",
+        "??$_Emplace_reallocate@V?$UniquePtr@VBaseCallback@bnet@@@bnet@@@?$vector@V?$UniquePtr@VBaseCallback@bnet@@@bnet@@V?$GrowthAllocator@V?$UniquePtr@VBaseCallback@bnet@@@bnet@@@@@std@@QEAAPEAV?$UniquePtr@VBaseCallback@bnet@@@bnet@@QEAV23@$$QEAV23@@Z",
+        "?Leave_12ed4a0@QueueLock1421720@@QEAAXXZ",
+        "??1?$UniquePtr@VBaseCallback@bnet@@@bnet@@QEAA@XZ",
+        "??1ExclusiveGuard1421720@@QEAA@XZ"
+      ]
+    }
+  ]
+}

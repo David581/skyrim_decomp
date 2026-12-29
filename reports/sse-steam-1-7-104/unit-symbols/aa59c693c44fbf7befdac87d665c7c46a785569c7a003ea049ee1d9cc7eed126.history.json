@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa59c693c44fbf7befdac87d665c7c46a785569c7a003ea049ee1d9cc7eed126.json",
+  "versions": [
+    {
+      "sha256": "aa59c693c44fbf7befdac87d665c7c46a785569c7a003ea049ee1d9cc7eed126",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function5210d0@BGSAutoWater@@QEAAXPEAVTESObjectCELL@@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Clone@NiAVObject@@QEAAPEAV1@XZ",
+        "?g_gridsToLoad2079eb0@@3IA",
+        "?GetCoordinates@TESObjectCELL@@QEAAXAEAH0@Z",
+        "?g_tes_32303b8@@3PEAVTES@@EA",
+        "?g_waterSystem21a05e8@@3PEAVTESWaterSystem@@EA",
+        "?Function5212f0@BGSAutoWater@@AEAAXPEAVTESObjectCELL@@PEAVBSGeometry@@@Z",
+        "?Function521a50@BGSAutoWater@@AEAAXPEAVTESObjectCELL@@@Z",
+        "?GeneratePlaceableWater@BGSAutoWater@@AEAAXPEAVTESObjectCELL@@PEAVNiAVObject@@@Z",
+        "?Function2bf710@TESObjectCELL@@QEAAXPEAVNiAVObject@@@Z",
+        "?Clear@CountedArray5228d0@@QEAAX_N@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

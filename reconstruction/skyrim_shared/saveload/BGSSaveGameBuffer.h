@@ -42,8 +42,8 @@ struct Block16
 };
 static_assert(sizeof(Block16) == 0x10, "Block16 size");
 
-// Producer of the block value; the target calls it with only the destination.
-extern void ProduceBlock16(Block16* a_block);
+// Makes the block, a quaternion, out of a rotation matrix; the function at 0xef9250.
+extern void ProduceBlock16(Block16* a_block, const void* a_rotation);
 
 // Save manager singleton read for its payload-suppression flag.
 struct SaveManager639f80
@@ -205,7 +205,8 @@ public:
     virtual Actor* GetActor();  // compared: 0x63a2e0
 
     // 0x639f80 BGSSaveGameBuffer::SaveBlock16
-    void SaveBlock16();
+    // Saves a rotation matrix as a quaternion; the callers also hand over the size of the matrix and the flags, which are not used.
+    void SaveBlock16(const void* a_rotation, std::uint32_t a_size, std::uint32_t a_flags);
     // callee at 0x63a070
     void ExpandBuffer(std::uint32_t a_size);
     // 0x5e9cd0 BGSSaveGameBuffer::Function5e9cd0

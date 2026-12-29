@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6d6930",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "do-while with a leading flag test and the flag set after the index step (matches, rejected by review)",
+        "for loop with the taken test in its condition",
+        "while loop with the taken test in its condition",
+        "for loop with a free flag in its condition"
+      ],
+      "still_differs": "every natural loop over the four equip slots compiles to a rotated loop; only a contrived do-while form matches",
+      "suspected_cause": "the original scans the slots through a helper or an iterator of another shape; the owner is Actor, as main calls it",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

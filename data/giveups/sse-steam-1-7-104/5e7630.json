@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5e7630",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "own views with the actor value slots, since the merged actor view lacks one",
+        "default and fast float recipes",
+        "reset, null assignment and an empty pointer for the caster",
+        "a pointer view without the lookup body"
+      ],
+      "still_differs": "the target tests the caster pointer twice when it is reset, and the compare of the killer handle has its sides the other way round",
+      "suspected_cause": "the reset of the original smart pointer; the function is ValueModifierEffect::ApplyToActor",
+      "best_similarity": 72.78,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

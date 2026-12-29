@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8031d264473b049d7b2322bdd6f15097a81ba114563975bec82e9c1736ca1dce.json",
+  "versions": [
+    {
+      "sha256": "8031d264473b049d7b2322bdd6f15097a81ba114563975bec82e9c1736ca1dce",
+      "base": null,
+      "added": [
+        "?ProcessClone@NiNode_ee2f60@@UEAAXAEAVNiCloningProcess@@@Z",
+        "?ProcessClone@NiAVObject@@UEAAXAEAVNiCloningProcess@@@Z",
+        "?HashPointer_ce25f0@@YAXPEAIPEBVNiAVObject@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0f870a3510818830941b4f97393e451e25636e8b76b09a545fa33036a2eb1269.json",
+  "versions": [
+    {
+      "sha256": "0f870a3510818830941b4f97393e451e25636e8b76b09a545fa33036a2eb1269",
+      "base": null,
+      "added": [
+        "?isValidPatch@@YAHAEBUPatchInfo_c745e0@@@Z"
+      ]
+    }
+  ]
+}

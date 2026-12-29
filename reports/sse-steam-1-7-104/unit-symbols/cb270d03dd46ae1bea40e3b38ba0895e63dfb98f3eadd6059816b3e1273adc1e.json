@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ProcessMemoryProblem@MemoryManager_cdde40@@QEAAHPEAVIMemoryHeap@@HPEA_N@Z": {
+      "rva": 13491776,
+      "size": 201
+    },
+    "?g_memoryProblemDepth_tls_0x6b4@@3HA": {
+      "kind": "thread-local",
+      "tls_offset": 1716,
+      "size": null
+    },
+    "?g_memoryPass_tls_0x6b8@@3HA": {
+      "kind": "thread-local",
+      "tls_offset": 1720,
+      "size": null
+    },
+    "?GetSingleton@MemoryProblemEventSource_cdde40@@SAPEAV1@XZ": {
+      "rva": 13495968,
+      "size": null
+    },
+    "?SendEvent@MemoryProblemEventSource_cdde40@@QEAAXPEBUMemoryProblemEvent_cdde40@@@Z": {
+      "rva": 13495392,
+      "size": null
+    },
+    "?ProcessMemoryProblemImpl@MemoryManager_cdde40@@QEAAHPEAVIMemoryHeap@@HPEA_N@Z": {
+      "rva": 6534320,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ProcessMemoryProblem@MemoryManager_cdde40@@QEAAHPEAVIMemoryHeap@@HPEA_N@Z",
+        "rva": "0xcdde40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryProblemDepth_tls_0x6b4@@3HA",
+        "tls_offset": "0x6b4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryPass_tls_0x6b8@@3HA",
+        "tls_offset": "0x6b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@MemoryProblemEventSource_cdde40@@SAPEAV1@XZ",
+        "rva": "0xcdeea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@MemoryProblemEventSource_cdde40@@QEAAXPEBUMemoryProblemEvent_cdde40@@@Z",
+        "rva": "0xcdec60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessMemoryProblemImpl@MemoryManager_cdde40@@QEAAHPEAVIMemoryHeap@@HPEA_N@Z",
+        "rva": "0x63b4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

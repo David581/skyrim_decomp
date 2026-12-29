@@ -1,0 +1,386 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@4000000000000000": {
+      "rva": 25402984,
+      "size": null
+    },
+    "__real@4010000000000000": {
+      "rva": 25403008,
+      "size": null
+    },
+    "__real@4020000000000000": {
+      "rva": 26704976,
+      "size": null
+    },
+    "__real@4030000000000000": {
+      "rva": 26689944,
+      "size": null
+    },
+    "__real@4040000000000000": {
+      "rva": 26716544,
+      "size": null
+    },
+    "__real@4050000000000000": {
+      "rva": 26716552,
+      "size": null
+    },
+    "__real@4060000000000000": {
+      "rva": 26716560,
+      "size": null
+    },
+    "__real@4070000000000000": {
+      "rva": 26716568,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Function96cfe0@RaceSexMenu@@QEAAXXZ": {
+      "rva": 9883616,
+      "size": 1335
+    },
+    "?g_flag3258470@@3_NA": {
+      "rva": 52790384,
+      "size": null
+    },
+    "?g_limitedMenuPath197f078@@3QBDB": {
+      "rva": 26734712,
+      "size": null
+    },
+    "??_7FxResponseArgsList@@6B@": {
+      "rva": 26670000,
+      "size": null
+    },
+    "?PushBack@?$GArray@VGFxValue@@@@QEAAXAEBVGFxValue@@@Z": {
+      "rva": 9459600,
+      "size": null
+    },
+    "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z": {
+      "rva": 13592720,
+      "size": null
+    },
+    "?g_emptyText1b58020@@3QBDB": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?g_textSetting20ae1f0@@3VSetting@@A": {
+      "rva": 34267632,
+      "size": null
+    },
+    "?g_textSetting20ae208@@3VSetting@@A": {
+      "rva": 34267656,
+      "size": null
+    },
+    "?g_textSetting20ae220@@3VSetting@@A": {
+      "rva": 34267680,
+      "size": null
+    },
+    "?g_textSetting20ae238@@3VSetting@@A": {
+      "rva": 34267704,
+      "size": null
+    },
+    "?g_textSetting20ae250@@3VSetting@@A": {
+      "rva": 34267728,
+      "size": null
+    },
+    "?g_textSetting20ae268@@3VSetting@@A": {
+      "rva": 34267752,
+      "size": null
+    },
+    "?g_textSetting20ae280@@3VSetting@@A": {
+      "rva": 34267776,
+      "size": null
+    },
+    "?g_textSetting20ae298@@3VSetting@@A": {
+      "rva": 34267800,
+      "size": null
+    },
+    "?g_methodName196f5b8@@3QBDB": {
+      "rva": 26670520,
+      "size": null
+    },
+    "?Invoke@FxDelegate@@SAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z": {
+      "rva": 18328016,
+      "size": null
+    },
+    "??$DestructItems@VGFxValue@@@@YAXPEAVGFxValue@@_K@Z": {
+      "rva": 9458208,
+      "size": null
+    },
+    "?g_globalHeap@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??_7FxResponseArgsBase@@6B@": {
+      "rva": 26669976,
+      "size": null
+    },
+    "??1GFxValue@@QEAA@XZ": {
+      "rva": 5724512,
+      "size": null
+    },
+    "??1FxResponseArgsList@@UEAA@XZ": {
+      "rva": 9455232,
+      "size": null
+    },
+    "??1FxResponseArgsBase@@UEAA@XZ": {
+      "rva": 9455216,
+      "size": null
+    },
+    "??1?$GArray@VGFxValue@@@@QEAA@XZ": {
+      "rva": 9454784,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@4000000000000000",
+        "rva": "0x1839e68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@4010000000000000",
+        "rva": "0x1839e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@4020000000000000",
+        "rva": "0x1977c50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@4030000000000000",
+        "rva": "0x1974198",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@4040000000000000",
+        "rva": "0x197a980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@4050000000000000",
+        "rva": "0x197a988",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@4060000000000000",
+        "rva": "0x197a990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@4070000000000000",
+        "rva": "0x197a998",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function96cfe0@RaceSexMenu@@QEAAXXZ",
+        "rva": "0x96cfe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_flag3258470@@3_NA",
+        "rva": "0x3258470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_limitedMenuPath197f078@@3QBDB",
+        "rva": "0x197f078",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7FxResponseArgsList@@6B@",
+        "rva": "0x196f3b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PushBack@?$GArray@VGFxValue@@@@QEAAXAEBVGFxValue@@@Z",
+        "rva": "0x905790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "rva": "0xcf6890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_emptyText1b58020@@3QBDB",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textSetting20ae1f0@@3VSetting@@A",
+        "rva": "0x20ae1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textSetting20ae208@@3VSetting@@A",
+        "rva": "0x20ae208",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textSetting20ae220@@3VSetting@@A",
+        "rva": "0x20ae220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textSetting20ae238@@3VSetting@@A",
+        "rva": "0x20ae238",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textSetting20ae250@@3VSetting@@A",
+        "rva": "0x20ae250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textSetting20ae268@@3VSetting@@A",
+        "rva": "0x20ae268",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textSetting20ae280@@3VSetting@@A",
+        "rva": "0x20ae280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textSetting20ae298@@3VSetting@@A",
+        "rva": "0x20ae298",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_methodName196f5b8@@3QBDB",
+        "rva": "0x196f5b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Invoke@FxDelegate@@SAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z",
+        "rva": "0x117a9d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$DestructItems@VGFxValue@@@@YAXPEAVGFxValue@@_K@Z",
+        "rva": "0x905220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7FxResponseArgsBase@@6B@",
+        "rva": "0x196f398",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1GFxValue@@QEAA@XZ",
+        "rva": "0x575960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FxResponseArgsList@@UEAA@XZ",
+        "rva": "0x904680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FxResponseArgsBase@@UEAA@XZ",
+        "rva": "0x904670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$GArray@VGFxValue@@@@QEAA@XZ",
+        "rva": "0x9044c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,16 +1,22 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; CrashLogger PDB names; class names from the Fallout 4 sibling (f4_decomp); community declarations through the included header).
-// Code origin: original, from the pinned image listing; the class names follow the opened Fallout 4 sibling.
+// Code origin: original, from the pinned image listing, except BSPathingRequest::IsStaticPath, adapted from the cited SetGoal block (CC0-1.0); the class names follow the opened Fallout 4 sibling.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424f0000_f_f4.cpp:401 MovementPathManagerArbiter::ClearGoal (the names IsValid and Reset; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424f0000_f_f4.cpp:117 MovementPathManagerArbiter::SetGoal (IsValid, IsStaticPath and actorFlags of the request; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424f0000_f_o2.cpp:536 MovementPathManagerArbiter::SetRequestRestrictions (the restricted bit; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_142734970.cpp:68 resembles BSTSmartPointerIntrusiveRefCount::Acquire (reported by the origin check after the draft; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1401f0000_e_f4_mbsfixedstring-nipoint3copy.cpp:161 resembles BSTSmartPointerIntrusiveRefCount::Release (reported by the origin check after the draft; CC0-1.0)
 // BSPathingRequest, IMovementPlayIdleResult: EXE_RTTI STANDIN; partial views
+// BSPathingRequest::unk48, BSPathingRequest::unkD4, unk34: GUESS(low)
+// BSPathingStart, start, tangent: CRASHLOGGER_PDB(59818@2026.10.24)
+// BSPathingLocation, location: from BSPathingNode.h, labelled there
 // BSPathingSolution, BSPathingRequest::GetType, BSPathingRequest::CopyTo, BSPathingRequest::Write: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSPathingNode, BSVirtualPathingNode, virtualPathingNodes, firstLoadedVirtualNodeIndex, lastLoadedVirtualNodeIndex, currentPathingNodes, bIncompletePath, bRequestGoalUnused: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSTSmallArrayHeapAllocator, capacity, heap, local: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // InlineBytes: GUESS(low)
 // BSTArray, BSTArrayHeapAllocator: from bscore/BSTArray_3aa130.h, labelled there
-// BSTSmartPointerIntrusiveRefCount, Write, IsValid, Reset: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// BSTSmartPointerIntrusiveRefCount, Write, IsValid, Reset, IsStaticPath, actorFlags: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// IsRestricted, kStaticPathBit, kRestrictedBit: GUESS(low); after IsStaticPath and the local restricted of the cited bodies
 // PathingObjectPointer, PathingRequestPointer, PathingSolutionPointer, PlayIdleResultPointer, PlayIdleResultRefCount, Replace, Retain, Drop, Acquire, AddRef, Release, Slot01: GUESS(low)
 // a_stream, a_object, a_other, held, ptr: GUESS(low)
 // BSIntrusiveRefCounted, CountedObject: from bscore/BSTSmartPointer.h, labelled there
@@ -22,6 +28,16 @@
 
 #include "../../bscore/BSTArray_3aa130.h"
 #include "../../bscore/BSTSmartPointer.h"
+#include "BSPathingNode.h"
+
+// Where a path starts and which way the mover faces there.
+struct BSPathingStart
+{
+    BSPathingLocation location;  // 00
+    float             tangent;   // 30
+    std::uint32_t     unk34;     // 34
+};
+static_assert(sizeof(BSPathingStart) == 0x38, "BSPathingStart size");
 
 class BSPathingStreamWrite;
 class BSPathingRequest;
@@ -45,7 +61,26 @@ public:
     virtual std::uint32_t GetType();                      // 01; GetTypeId in the merged CombatPathingGoalPolicy.h
     virtual void CopyTo(BSPathingRequest* a_other);       // 02
     virtual void Write(BSPathingStreamWrite* a_stream);   // 03
+
+    // Whether the request says enough to search a path for it. Callee at 0x11cc0a0, which the merged PathingRequest::Function11cc0a0 holds.
+    bool IsValid();
+
+    // Whether the request follows a path that was laid out beforehand.
+    bool IsStaticPath() const { return (actorFlags >> kStaticPathBit) & 1; }
+
+    // Presumably whether the restrictions of the request are final; the arbiter then asks no agent for more.
+    bool IsRestricted() const { return (actorFlags >> kRestrictedBit) & 1; }
+
+    BSPathingStart start;       // 10
+    std::uint8_t  unk48[0x88];  // 48
+    std::uint32_t actorFlags;   // D0; the data member of the PDB's actorAttributes
+    std::uint8_t  unkD4[0x2C];  // D4
+
+private:
+    static constexpr std::uint32_t kStaticPathBit = 8;
+    static constexpr std::uint32_t kRestrictedBit = 9;
 };
+static_assert(sizeof(BSPathingRequest) == 0x100, "BSPathingRequest size in the PDB");
 
 struct BSPathingNode;
 struct BSVirtualPathingNode;

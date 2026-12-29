@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3449b807f098a7eb11c744be3ce7818a87d89df315c32012a22216e2d89e8222.json",
+  "versions": [
+    {
+      "sha256": "3449b807f098a7eb11c744be3ce7818a87d89df315c32012a22216e2d89e8222",
+      "base": null,
+      "added": [
+        "??0hkpBroadPhase@@QEAA@GGI@Z",
+        "??_7hkpBroadPhase@@6B@",
+        "?Functionaa9690@hkMultiThreadCheck@@QEAAXXZ"
+      ]
+    }
+  ]
+}

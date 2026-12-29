@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xca7ce0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed all twelve four-wide transform blend loops for normal, add, and subtract modes",
+        "Matched exact function size of 22166 bytes and 95.34 percent aligned shape with zero general register renames",
+        "Tested inlined helper factoring, quaternion normalization order, and polynomial evaluation ordering"
+      ],
+      "still_differs": "Vector register coloring phase across the twelve inlined loops and minor scheduling differences in spherical interpolation",
+      "suspected_cause": "Compiler vector register assignment shifts globally across the twelve loops from small helper boundary and live-range differences",
+      "best_similarity": 76.45,
+      "similarity_basis": "exact byte match (95.34 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ca7ce0.cpp"
+      }
+    }
+  ]
+}

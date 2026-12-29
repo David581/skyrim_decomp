@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d9b4e533f91078b567ca145b8fcf72c71f31bafd35a4e1a4309ea101b3698a4c.json",
+  "versions": [
+    {
+      "sha256": "d9b4e533f91078b567ca145b8fcf72c71f31bafd35a4e1a4309ea101b3698a4c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetActor@BGSSaveGameBuffer@@UEAAPEAVActor@@XZ",
+        "?GetForm@BGSSaveGameBuffer@@UEAAPEAVTESForm@@XZ",
+        "?GetReference@BGSSaveGameBuffer@@UEAAPEAVTESObjectREFR@@XZ",
+        "__std_terminate",
+        "?Function5bc0d0@BGSSaveGameBuffer@@QEAAXPEAVSaveSource@@@Z",
+        "?Function5e9cd0@BGSSaveGameBuffer@@QEAAXXZ",
+        "?SaveVariable@BGSSaveGameBuffer@@QEAAXI@Z",
+        "??_GBGSSaveGameBuffer@@UEAAPEAXI@Z",
+        "?sub_1405A06B0@BGSSaveGameBuffer@@QEAAXPEAUSaveList@@@Z",
+        "?sub_1406926E0@BGSSaveGameBuffer@@QEAAXPEAUSaveRecord@@P6AII@Z@Z",
+        "?sub_1408EB9B0@BGSSaveGameBuffer@@QEAAXXZ",
+        "?SaveData3@BGSSaveGameBuffer@@QEAAXPEAXI@Z",
+        "?HasSomething@@YA_NPEAX0@Z",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "?BeginBlock@BGSSaveGameBuffer@@QEAAIXZ",
+        "?PatchVariable@BGSSaveGameBuffer@@QEAAXII@Z",
+        "?gSaveFirstRecord@@3PEAXEA",
+        "?gSaveEntryMap@@3PEAUSaveEntryMap@@EA",
+        "?GetSaveTailSingleton@@YAPEAUSaveTailSingleton@@XZ",
+        "?Save@SaveTailSingleton@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?ExpandBuffer@BGSSaveGameBuffer@@QEAAXI@Z",
+        "?gSaveManager639f80@@3PEAUSaveManager639f80@@EA",
+        "?gSaveVariableError@@3QBDB",
+        "?LogLoadGameError@@YAXPEBD@Z",
+        "??_7BGSSaveGameBuffer@@6B@",
+        "?g_memoryManagerState@@3IA",
+        "?gSaveMemoryManager@@3VSaveMemoryManager@@A",
+        "?EnsureInit@SaveMemoryManager@@QEAAXPEAI@Z",
+        "?MemoryFree@@YAXPEAVSaveMemoryManager@@PEAXI@Z",
+        "??3@YAXPEAX_K@Z",
+        "?Save@SaveElement@@QEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "?gSaveArrayA@@3USaveArrayGlobal@@A",
+        "?gSaveArrayB@@3USaveArrayGlobal@@A",
+        "?gSaveArrayC@@3USaveArrayGlobal@@A",
+        "?SaveBlock16@BGSSaveGameBuffer@@QEAAXPEBXII@Z",
+        "?ProduceBlock16@@YAXPEAUBlock16@@PEBX@Z"
+      ]
+    }
+  ]
+}

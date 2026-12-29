@@ -1,77 +1,71 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names and layouts; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x269e90 TESCombatStyle::Load
-// CI hash: 0x269e90 ?Load@TESCombatStyle@@QEAA_NPEAUTESCombatStyleStream@@@Z
+// CI hash: 0x269e90 ?Load@TESCombatStyle@@UEAA_NPEAVTESFile@@@Z
 // Adapted bodies: none.
+// kCombatStyleForm, kNameContext, kMaxEditorID, type, context, buffer, editorID: GUESS(low)
 #include "TESCombatStyle_269e90.h"
 
-// Load combat settings and preserve existing fields when a range record is short.
-bool TESCombatStyle::Load(TESCombatStyleStream* stream)
+// The form type of a combat style.
+constexpr std::uint8_t kCombatStyleForm = 0x50;
+
+// The memory context editor names are read under, and the most that is read of one.
+constexpr std::uint32_t kNameContext = 0x65;
+constexpr std::uint32_t kMaxEditorID = 512;
+
+// Reads the combat style from its record: the editor name, the scripts, the bounds, and the settings by group.
+bool TESCombatStyle::Load(TESFile* a_mod)
 {
-    if (stream->formType() != 0x50) {
+    if (a_mod->GetFormType() != kCombatStyleForm) {
         return false;
     }
 
-    dispatch->clear(this);
-    readHeader(stream);
-    setFlag(false);
+    Slot05();  // ClearData in the community TESForm
+    Function1e6900(a_mod);
+    FinishInitItem(false);
 
-    while (int type = stream->recordType()) {
+    while (const std::int32_t type = a_mod->GetCurrentSubRecordType()) {
         switch (type) {
-        case 0x44494445: { // EDID
-            TESCombatStyleTagScope scope;
-            TESCombatStyleBuffer buffer(stream->length, 8);
-            char* id = buffer.text;
-            stream->read(id, 512);
-            dispatch->setId(this, id);
+        case 0x44494445: {  // EDID
+            AutoMemContext context(kNameContext);
+            AutoScrapBuffer buffer(a_mod->chunkSize, 8);
+            char* const editorID = static_cast<char*>(buffer.QPtr());
+            a_mod->ReadData(editorID, kMaxEditorID);
+            SetFormEditorID(editorID);
             break;
         }
-        case 0x44414D56: // VMAD
-            readScripts(stream);
+        case 0x44414D56:  // VMAD
+            Function1e6640(a_mod);
             break;
-        case 0x444E424F: // OBND
-            dispatch->loadBounds(this, stream);
+        case 0x444E424F:  // OBND
+            LoadObjectBound(a_mod);
             break;
-        case 0x44475343: // CSGD
-            TESCombatStyleReadGeneral(stream, &general);
+        case 0x44475343:  // CSGD
+            ReadGeneralData26a640(a_mod, &generalData);
             break;
-        case 0x454D5343: // CSME
-            TESCombatStyleReadMelee(stream, &melee);
+        case 0x454D5343:  // CSME
+            ReadMeleeData26a780(a_mod, &meleeData);
             break;
-        case 0x4C465343: // CSFL
-            TESCombatStyleReadFlight(stream, &flight);
+        case 0x4C465343:  // CSFL
+            ReadFlightData26a570(a_mod, &flightData);
             break;
-        case 0x52435343: // CSCR
-            if (stream->swapBytes && stream->length < sizeof(closeRange)) {
-                closeRange.swapOrder();
-            }
-            stream->read(&closeRange, sizeof(closeRange));
-            if (stream->swapBytes) {
-                closeRange.swapOrder();
-            }
+        case 0x52435343:  // CSCR
+            ReadSwapped(a_mod, closeRangeData);
             break;
-        case 0x524C5343: // CSLR
-            if (stream->swapBytes && stream->length < sizeof(longRange)) {
-// Preserve unread bytes in stream order during a partial read.
-                longRange = _byteswap_ulong(longRange);
-            }
-            stream->read(&longRange, sizeof(longRange));
-            if (stream->swapBytes) {
-// Restore the combined value to native byte order.
-                longRange = _byteswap_ulong(longRange);
-            }
+        case 0x524C5343:  // CSLR
+            ReadSwapped(a_mod, longRangeData);
             break;
-        case 0x41544144: // DATA
-            stream->read(&flags, sizeof(flags));
-            if (stream->swapBytes) {
-// Decode the flags in native byte order.
+        case 0x41544144:  // DATA
+            a_mod->ReadData(&flags, sizeof(flags));
+            if (a_mod->unk2E9) {
+                // The flags are one 32-bit number in the byte order of the file.
                 flags = _byteswap_ulong(flags);
             }
             break;
         }
-        if (!stream->advance()) {
+        if (!a_mod->SeekNextSubrecord()) {
             break;
         }
     }

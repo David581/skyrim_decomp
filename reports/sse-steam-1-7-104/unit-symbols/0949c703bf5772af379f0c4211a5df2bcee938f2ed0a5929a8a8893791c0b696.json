@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Unk_2D@bhkSimpleShapePhantom@@UEAAIAEAVNiStream@@@Z": {
+      "rva": 17334048,
+      "size": 627
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Unk_2D@bhkSimpleShapePhantom@@UEAAIAEAVNiStream@@@Z",
+        "rva": "0x1087f20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

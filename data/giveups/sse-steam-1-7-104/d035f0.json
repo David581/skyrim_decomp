@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd035f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed Scaleform 2D matrix rectangle-corner enclosing transform under the VS 2017 no-exception recipe",
+        "Reached 84.81 percent aligned shape at 393 versus 395 bytes, testing member transform and min-max orderings"
+      ],
+      "still_differs": "Candidate is 2 bytes shorter than the 395-byte target with unwind mismatch and six general register renames in the four-corner min-max comparisons",
+      "suspected_cause": "Corner transform evaluation order and min-max comparison branching differ from the Scaleform matrix method",
+      "best_similarity": 36.2,
+      "similarity_basis": "exact byte match (84.81 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/d035f0.cpp"
+      }
+    }
+  ]
+}

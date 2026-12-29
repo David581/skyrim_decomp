@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetWaterShaderMacros@@YAPEAUShaderMacro@@IPEAU1@@Z": {
+      "rva": 22597248,
+      "size": 551
+    },
+    "?kWaterMacroName@@3QBDB": {
+      "rva": 26107672,
+      "size": null
+    },
+    "?kEmptyMacroValue@@3QBDB": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?kFogMacroName@@3QBDB": {
+      "rva": 28639720,
+      "size": null
+    },
+    "?kVertexColorMacroName@@3QBDB": {
+      "rva": 28220520,
+      "size": null
+    },
+    "?kNormalTexcoordMacroName@@3QBDB": {
+      "rva": 28639728,
+      "size": null
+    },
+    "?kReflectionsMacroName@@3QBDB": {
+      "rva": 28639744,
+      "size": null
+    },
+    "?kRefractionsMacroName@@3QBDB": {
+      "rva": 28639760,
+      "size": null
+    },
+    "?kDepthMacroName@@3QBDB": {
+      "rva": 28639772,
+      "size": null
+    },
+    "?kWadingMacroName@@3QBDB": {
+      "rva": 28639780,
+      "size": null
+    },
+    "?kInteriorMacroName@@3QBDB": {
+      "rva": 28639792,
+      "size": null
+    },
+    "?kVertexAlphaDepthMacroName@@3QBDB": {
+      "rva": 28639808,
+      "size": null
+    },
+    "?kCubemapMacroName@@3QBDB": {
+      "rva": 28639832,
+      "size": null
+    },
+    "?kFlowmapMacroName@@3QBDB": {
+      "rva": 28639840,
+      "size": null
+    },
+    "?kBlendNormalsMacroName@@3QBDB": {
+      "rva": 28639848,
+      "size": null
+    },
+    "?kSimpleMacroName@@3QBDB": {
+      "rva": 28639864,
+      "size": null
+    },
+    "?kStencilMacroName@@3QBDB": {
+      "rva": 28639888,
+      "size": null
+    },
+    "?kLodMacroName@@3QBDB": {
+      "rva": 28569172,
+      "size": null
+    },
+    "?kUnderwaterMacroName@@3QBDB": {
+      "rva": 28639872,
+      "size": null
+    },
+    "?kSpecularMacroName@@3QBDB": {
+      "rva": 28636808,
+      "size": null
+    },
+    "?kSpecularLightCountMacroName@@3QBDB": {
+      "rva": 28639896,
+      "size": null
+    },
+    "?gSpecularLightCountTexts@@3PAPEBDA": {
+      "rva": 34444960,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetWaterShaderMacros@@YAPEAUShaderMacro@@IPEAU1@@Z",
+        "rva": "0x158ce80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterMacroName@@3QBDB",
+        "rva": "0x18e5f18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kEmptyMacroValue@@3QBDB",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFogMacroName@@3QBDB",
+        "rva": "0x1b501e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVertexColorMacroName@@3QBDB",
+        "rva": "0x1ae9c68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNormalTexcoordMacroName@@3QBDB",
+        "rva": "0x1b501f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReflectionsMacroName@@3QBDB",
+        "rva": "0x1b50200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kRefractionsMacroName@@3QBDB",
+        "rva": "0x1b50210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDepthMacroName@@3QBDB",
+        "rva": "0x1b5021c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWadingMacroName@@3QBDB",
+        "rva": "0x1b50224",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kInteriorMacroName@@3QBDB",
+        "rva": "0x1b50230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVertexAlphaDepthMacroName@@3QBDB",
+        "rva": "0x1b50240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCubemapMacroName@@3QBDB",
+        "rva": "0x1b50258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFlowmapMacroName@@3QBDB",
+        "rva": "0x1b50260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBlendNormalsMacroName@@3QBDB",
+        "rva": "0x1b50268",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSimpleMacroName@@3QBDB",
+        "rva": "0x1b50278",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kStencilMacroName@@3QBDB",
+        "rva": "0x1b50290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kLodMacroName@@3QBDB",
+        "rva": "0x1b3ee54",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kUnderwaterMacroName@@3QBDB",
+        "rva": "0x1b50280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSpecularMacroName@@3QBDB",
+        "rva": "0x1b4f688",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSpecularLightCountMacroName@@3QBDB",
+        "rva": "0x1b50298",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gSpecularLightCountTexts@@3PAPEBDA",
+        "rva": "0x20d96a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

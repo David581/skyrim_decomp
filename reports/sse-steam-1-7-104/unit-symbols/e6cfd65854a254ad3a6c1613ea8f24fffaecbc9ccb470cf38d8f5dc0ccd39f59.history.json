@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e6cfd65854a254ad3a6c1613ea8f24fffaecbc9ccb470cf38d8f5dc0ccd39f59.json",
+  "versions": [
+    {
+      "sha256": "e6cfd65854a254ad3a6c1613ea8f24fffaecbc9ccb470cf38d8f5dc0ccd39f59",
+      "base": null,
+      "added": [
+        "__imp_VirtualAlloc",
+        "?mainInit@bhkMemorySystem@@UEAAPEAUhkMemoryRouter@@AEBUFrameInfo@hkMemorySystem@@U?$hkFlags@W4FlagBits@hkMemorySystem@@H@@@Z",
+        "?setBuffer@hkSolverAllocator@@QEAAXPEAXH@Z",
+        "?g_mainThreadName1a8ae88@@3QBDB"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 // 0x535ce0 BGSStoryManagerEventNode::InitItemImpl
+// CI hash: 0x535ce0 ?InitItemImpl@BGSStoryManagerEventNode@@UEAAXXZ
 // Source exposure: mixed (pinned image analysis and community declarations).
 // Code origin: project-authored reconstruction restored from an archived draft.
 // BGSStoryManagerEventNode::InitItemImpl: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -7,13 +8,14 @@
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 #include "BGSStoryManagerEventNode_535ce0.h"
 
+// Runs the base initialization, looks up the loaded event form id, registers the resolved event and sets the form flag.
 void BGSStoryManagerEventNode::InitItemImpl()
 {
     if (TestBit(formFlags, 3)) {
         return;
     }
-    BGSStoryManagerBranchNode::InitItemImpl();
-    const std::uint32_t formID = *reinterpret_cast<const std::uint32_t*>(reinterpret_cast<const std::uint8_t*>(this) + 0x60);
+    BGSStoryManagerNodeBase::InitItemImpl();
+    const std::uint32_t formID = eventFormID;
     const std::int32_t index = BGSStoryEventManager::GetSingleton()->FindStoryEventIndex(formID);
     if (index != -1) {
         event = BGSStoryEventManager::GetSingleton()->GetStoryEventAt(index);

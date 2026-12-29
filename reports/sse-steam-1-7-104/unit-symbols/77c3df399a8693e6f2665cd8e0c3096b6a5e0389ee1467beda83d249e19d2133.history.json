@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/77c3df399a8693e6f2665cd8e0c3096b6a5e0389ee1467beda83d249e19d2133.json",
+  "versions": [
+    {
+      "sha256": "77c3df399a8693e6f2665cd8e0c3096b6a5e0389ee1467beda83d249e19d2133",
+      "base": null,
+      "added": [
+        "?Function9536f0@MagicMenu@@QEAAXXZ",
+        "?GetSelectedItem@@YAPEAUItemListEntry@@PEAX@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetDragonSouls@PlayerCharacter@@QEBAHXZ",
+        "?g_okText20abc78@@3PEBDEB",
+        "?g_unlockShoutText20af008@@3PEBDEB",
+        "?Show@MessageBoxMenu@@YAXPEBDPEAXIII01@Z",
+        "?g_shoutingText20af020@@3PEBDEB",
+        "?ShowNotification@@YAXPEBD0_N@Z",
+        "?GetCannotCastString@MagicSystem@@YAPEBDI@Z",
+        "?g_cannotShoutText20bb238@@3PEBDEB",
+        "?kText1b58f80@@3QBDB"
+      ]
+    }
+  ]
+}

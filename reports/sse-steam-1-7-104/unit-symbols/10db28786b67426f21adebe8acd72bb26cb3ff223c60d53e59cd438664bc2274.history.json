@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/10db28786b67426f21adebe8acd72bb26cb3ff223c60d53e59cd438664bc2274.json",
+  "versions": [
+    {
+      "sha256": "10db28786b67426f21adebe8acd72bb26cb3ff223c60d53e59cd438664bc2274",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEach@UModelPrinterfc9ec0@@@?$EntryTable4294b0@UModelDatabasefc9ec0@@@@QEAAXAEAUModelPrinterfc9ec0@@@Z",
+        "?g_tombstone2077698@@3IA",
+        "?g_unnamed18e1780@@3QBDB",
+        "?g_format18e1790@@3QBDB",
+        "?Function118990@@YAHPEAD_KPEBDZZ",
+        "?AdvanceChars@NiBinaryStream@@QEAAXPEBD@Z",
+        "?unk@Global219dee8@@2PEAXEA",
+        "?Function19d710@@YAXPEAX0I@Z",
+        "??1?$EntryHandle4294b0@UModelDatabasefc9ec0@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiNode@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

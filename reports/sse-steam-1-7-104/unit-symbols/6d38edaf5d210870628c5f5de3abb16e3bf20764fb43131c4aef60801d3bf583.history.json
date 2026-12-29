@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6d38edaf5d210870628c5f5de3abb16e3bf20764fb43131c4aef60801d3bf583.json",
+  "versions": [
+    {
+      "sha256": "6d38edaf5d210870628c5f5de3abb16e3bf20764fb43131c4aef60801d3bf583",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BGSProcedureSandboxExecState@@QEAA@XZ",
+        "??_7BGSProcedureSandboxExecState@@6B@",
+        "??0BSTArrayAllocator@@QEAA@XZ",
+        "??0BSTArraySize@@QEAA@XZ",
+        "??_7BGSPackageDataPointerTemplate_450470@@6BIAIWorldLocationHandle@@@",
+        "??_7BGSPackageDataPointerTemplate_450470@@6BIPackageData@@@",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0PackageTarget@@QEAA@XZ",
+        "??_7BGSPackageDataRef@@6BIAIWorldLocationHandle@@@",
+        "??_7BGSPackageDataRef@@6BIPackageData@@@",
+        "?g_nullHandle219e55c@@3UObjectRefHandle@@A",
+        "??1IProcedureTreeExecState@@UEAA@XZ",
+        "??1BSTArray@@QEAA@XZ",
+        "??1PathRequestPtr_461720@@QEAA@XZ",
+        "??1BSTArrayAllocator@@QEAA@XZ",
+        "??1?$BGSNamedPackageData@VIAITarget@@@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

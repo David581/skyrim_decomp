@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f5e3e47a5989db1120b766263836d7d66d4e87dfed5ce61fc264b7f274998970.json",
+  "versions": [
+    {
+      "sha256": "f5e3e47a5989db1120b766263836d7d66d4e87dfed5ce61fc264b7f274998970",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0Projectile@@QEAA@XZ",
+        "??0TESObjectREFR@@QEAA@XZ",
+        "??_7Projectile@@6BTESForm@@@",
+        "??_7Projectile@@6BBSHandleRefObject@@@",
+        "??_7Projectile@@6B?$BSTEventSink@VBSAnimationGraphEvent@@@@@",
+        "??_7Projectile@@6BIAnimationGraphManagerHolder@@@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "?MakeIdentity@NiTransform@@QEAAXXZ",
+        "?g_projectileManager@@3PEAVProjectileManager@@EA",
+        "?Add@ProjectileManager@@QEAAXPEAVProjectile@@@Z",
+        "?QueueModelLoads@Projectile@@QEAAXXZ",
+        "??1TESObjectREFR@@UEAA@XZ",
+        "??1?$BSSimpleList@PEAUImpactData@@@@QEAA@XZ",
+        "??1PhantomPointer@@QEAA@XZ",
+        "??1?$NiPointer@VLightObject@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VActorCause@@@@QEAA@XZ",
+        "??1QueuedFilePointer@@QEAA@XZ",
+        "??1ModelHandle@@QEAA@XZ",
+        "??1ModelPointer@@QEAA@XZ"
+      ]
+    }
+  ]
+}

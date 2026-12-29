@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c4b4a91375cd2d290af138207f88a07135a155fb64f552f3a396eded8fdd8edd.json",
+  "versions": [
+    {
+      "sha256": "c4b4a91375cd2d290af138207f88a07135a155fb64f552f3a396eded8fdd8edd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?SetNormalizedSpeed@CombatPath@@QEAAXM@Z",
+        "?g_minRotationSpeed20a3d30@@3MA",
+        "?g_movementParametersType31ec808@@3IA",
+        "?kText18cc570@@3QBDB",
+        "?GenerateCRC@BSCRC32@@YAXAEAIPEBDI@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_accelerationMult20a3d48@@3MA",
+        "?GetNormalizedAcceleration@Actor@@QEBAMXZ",
+        "?g_decelerationMult20a3d60@@3MA",
+        "?GetNormalizedDeceleration@Actor@@QEBAMXZ",
+        "?g_rotationAccelerationMult20a3d78@@3MA",
+        "?GetNormalizedAngleAcceleration@Actor@@QEBAMXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7MovementParameters@@6B@",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

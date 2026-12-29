@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1MovementAgentActorAvoider@@UEAA@XZ": {
+      "rva": 18995776,
+      "size": 271
+    },
+    "??_7MovementAgentActorAvoider@@6BMovementAgent@@@": {
+      "rva": 28074208,
+      "size": null
+    },
+    "??_7MovementAgentActorAvoider@@6BIMovementPlannerAgent@@@": {
+      "rva": 28074320,
+      "size": null
+    },
+    "??_7MovementAgentActorAvoider@@6BIMovementPathManagerAgent@@@": {
+      "rva": 28074360,
+      "size": null
+    },
+    "??_7MovementAgentActorAvoider@@6BIMovementQueryActorAvoidance@@@": {
+      "rva": 28074424,
+      "size": null
+    },
+    "?g_avoidanceName3350b38@@3UInterfaceName121da40@@B": {
+      "rva": 53807928,
+      "size": null
+    },
+    "?Free@ArrayAllocator121d9a0@@QEAAXXZ": {
+      "rva": 13504208,
+      "size": null
+    },
+    "??1ArrayCount121d9a0@@QEAA@XZ": {
+      "rva": 13503648,
+      "size": null
+    },
+    "??1ArrayAllocator121d9a0@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    },
+    "??_7IMovementQueryActorAvoidance@@6B@": {
+      "rva": 28074176,
+      "size": null
+    },
+    "??1IMovementInterface@@UEAA@XZ": {
+      "rva": 18964384,
+      "size": null
+    },
+    "??1IPipelineStageInterface@@UEAA@XZ": {
+      "rva": 18964416,
+      "size": null
+    },
+    "??1MovementAgent@@UEAA@XZ": {
+      "rva": 19005632,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementAgentActorAvoider@@UEAA@XZ",
+        "rva": "0x121da40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentActorAvoider@@6BMovementAgent@@@",
+        "rva": "0x1ac60e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentActorAvoider@@6BIMovementPlannerAgent@@@",
+        "rva": "0x1ac6150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentActorAvoider@@6BIMovementPathManagerAgent@@@",
+        "rva": "0x1ac6178",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentActorAvoider@@6BIMovementQueryActorAvoidance@@@",
+        "rva": "0x1ac61b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_avoidanceName3350b38@@3UInterfaceName121da40@@B",
+        "rva": "0x3350b38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@ArrayAllocator121d9a0@@QEAAXXZ",
+        "rva": "0xce0ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ArrayCount121d9a0@@QEAA@XZ",
+        "rva": "0xce0ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ArrayAllocator121d9a0@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7IMovementQueryActorAvoidance@@6B@",
+        "rva": "0x1ac60c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementInterface@@UEAA@XZ",
+        "rva": "0x1215fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IPipelineStageInterface@@UEAA@XZ",
+        "rva": "0x1215fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementAgent@@UEAA@XZ",
+        "rva": "0x12200c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

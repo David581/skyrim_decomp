@@ -4,7 +4,7 @@
 // INIPrefSettingCollection, INISettingCollection, SettingCollectionList, SettingCollection, Setting: EXE_RTTI
 // INIPrefSettingCollection::ReadAllSettings: CRASHLOGGER_PDB(59818@2026.10.24)
 // InsertSetting, RemoveSetting, WriteSetting, ReadSetting, OpenHandle, CloseHandle, WriteAllSettings, subKey, handle, settings: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// SettingListNode, SettingListNode::item, SettingListNode::next, FinishRead, kSettingsMemoryContext: GUESS(low)
+// SettingListNode, SettingListNode::item, SettingListNode::next, FinishRead, kSettingsMemoryContext, GetSubKey: GUESS(low)
 // INIPrefSettingCollection size: CRASHLOGGER_PDB(59818@2026.10.24); 0x128 bytes, as in the generated layout
 #pragma once
 
@@ -38,6 +38,9 @@ public:
     virtual void FinishRead();                      // 07
     virtual void WriteAllSettings();                // 08
     virtual void ReadAllSettings();                 // 09
+
+    // The path of the file that the settings are kept in.
+    const char* GetSubKey() const { return subKey; }
 
     // 008
     char subKey[0x104];

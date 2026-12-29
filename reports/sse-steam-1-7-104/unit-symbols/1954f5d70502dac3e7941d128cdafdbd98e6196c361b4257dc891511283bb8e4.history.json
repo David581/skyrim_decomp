@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1954f5d70502dac3e7941d128cdafdbd98e6196c361b4257dc891511283bb8e4.json",
+  "versions": [
+    {
+      "sha256": "1954f5d70502dac3e7941d128cdafdbd98e6196c361b4257dc891511283bb8e4",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@3ff33333",
+        "__real@c0000000",
+        "__real@429c0000",
+        "__real@3c520d21",
+        "__real@38d1b717",
+        "__real@3c23d70a",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Update@ShaderReferenceEffect@@UEAA_NM@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?CheckTextures@ShaderReferenceEffect@@QEAA_NXZ",
+        "?Update@ReferenceEffect@@UEAA_NM@Z",
+        "?CheckAge@ReferenceEffect@@QEBA_NXZ",
+        "?NiRTTI_BSFadeNode@@3VNiRTTI@@B",
+        "?Function6d45e0@Actor@@QEAAMXZ",
+        "?GetTotalDuration@TESEffectShader@@QEBAMXZ",
+        "?EdgeEnvelopeAlpha26cef0@TESEffectShader@@QEAAMMMM_N@Z",
+        "?Function15351a0@BSParticleShaderObjectEmitter@@QEAAXM@Z",
+        "?GetFadeInAndFullDuration@TESEffectShader@@QEBAMXZ",
+        "?AnimateEffectShader@TESEffectShader@@QEAAXPEAVBSEffectShaderData@@MMM_N@Z",
+        "__xmm@80000000800000008000000080000000",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?SetMaterialAlpha@BSShaderUtil@@SAXPEAVNiAVObject@@M_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

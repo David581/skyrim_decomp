@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Create@CombatNavmeshSearchT_CombatPathingGoalPolicyFindTargetLocation_CombatPathingSearchPolicyStandard_@@SAPEAV1@PEBUCombatNavmeshSearchCreateParams@@@Z": {
+      "rva": 8751024,
+      "size": 267
+    },
+    "?gCombatNavmeshPoolInitState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?gCombatNavmeshPool@@3UCombatNavmeshSearchPool@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?InitCombatNavmeshPool@@YAXPEAUCombatNavmeshSearchPool@@PEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?AllocateCombatNavmeshPool@@YAPEAXPEAUCombatNavmeshSearchPool@@_KII@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0FindAttackNavmeshSearchBase@@QEAA@PEBUCombatNavmeshSearchCreateParams@@PEBX@Z": {
+      "rva": 9313632,
+      "size": null
+    },
+    "??_7CombatNavmeshSearchT_CombatPathingGoalPolicyFindTargetLocation_CombatPathingSearchPolicyStandard_@@6B@": {
+      "rva": 26560344,
+      "size": null
+    },
+    "?InitGoal@FindTargetGoalPolicy@@QEAAXPEAVFindAttackNavmeshSearchBase@@@Z": {
+      "rva": 8768736,
+      "size": null
+    },
+    "?RegisterSearch@CombatNavmeshSearchGoalState@@QEAAXPEAVFindAttackNavmeshSearchBase@@@Z": {
+      "rva": 9323552,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1FindAttackNavmeshSearchBase@@UEAA@XZ": {
+      "rva": 8784192,
+      "size": null
+    },
+    "??1FindTargetGoalPolicy@@QEAA@XZ": {
+      "rva": 8784432,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@CombatNavmeshSearchT_CombatPathingGoalPolicyFindTargetLocation_CombatPathingSearchPolicyStandard_@@SAPEAV1@PEBUCombatNavmeshSearchCreateParams@@@Z",
+        "rva": "0x8587b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gCombatNavmeshPoolInitState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gCombatNavmeshPool@@3UCombatNavmeshSearchPool@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitCombatNavmeshPool@@YAXPEAUCombatNavmeshSearchPool@@PEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateCombatNavmeshPool@@YAPEAXPEAUCombatNavmeshSearchPool@@_KII@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0FindAttackNavmeshSearchBase@@QEAA@PEBUCombatNavmeshSearchCreateParams@@PEBX@Z",
+        "rva": "0x8e1d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CombatNavmeshSearchT_CombatPathingGoalPolicyFindTargetLocation_CombatPathingSearchPolicyStandard_@@6B@",
+        "rva": "0x1954758",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitGoal@FindTargetGoalPolicy@@QEAAXPEAVFindAttackNavmeshSearchBase@@@Z",
+        "rva": "0x85cce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterSearch@CombatNavmeshSearchGoalState@@QEAAXPEAVFindAttackNavmeshSearchBase@@@Z",
+        "rva": "0x8e4420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FindAttackNavmeshSearchBase@@UEAA@XZ",
+        "rva": "0x860940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FindTargetGoalPolicy@@QEAA@XZ",
+        "rva": "0x860a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

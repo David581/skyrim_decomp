@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetBodyPartData@Actor@@QEBAPEAVBGSBodyPartData@@XZ": {
+      "rva": 6757104,
+      "size": 64
+    },
+    "?OnAddCellPerformQueueReference@Actor@@UEBA_NAEAVTESObjectCELL@@@Z": {
+      "rva": 6779696,
+      "size": 47
+    },
+    "?CheckForCurrentAliasPackage@Actor@@UEAAPEAVTESPackage@@XZ": {
+      "rva": 6813216,
+      "size": 89
+    },
+    "?IsAlarmed@Actor@@QEAA_NXZ": {
+      "rva": 6823264,
+      "size": 33
+    },
+    "?UpdateFadeSettings@Actor@@QEAAXPEAVbhkCharacterController@@@Z": {
+      "rva": 7018016,
+      "size": 85
+    },
+    "?GetCombatState@Actor@@QEBA?AW4ACTOR_COMBAT_STATE@@XZ": {
+      "rva": 7114928,
+      "size": 78
+    },
+    "?bodyPartOverride@@3PEAVBGSBodyPartData@@EA": {
+      "rva": 52298112,
+      "size": null
+    },
+    "?bodyPartOverrideActor@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?GetBodyPartData@TESRace@@QEAAPEAVBGSBodyPartData@@XZ": {
+      "rva": 4088400,
+      "size": null
+    },
+    "?defaultBodyPartData@@3PEAVBGSBodyPartData@@EA": {
+      "rva": 52298104,
+      "size": null
+    },
+    "?singleton@PlayerCharacter@@2PEAV1@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?Function741350@PlayerCharacter@@QEBA_NXZ": {
+      "rva": 7607120,
+      "size": null
+    },
+    "?GetAliasPackage@ExtraDataList@@QEAAPEAVTESPackage@@PEAVActor@@@Z": {
+      "rva": 1519456,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetBodyPartData@Actor@@QEBAPEAVBGSBodyPartData@@XZ",
+        "rva": "0x671af0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?OnAddCellPerformQueueReference@Actor@@UEBA_NAEAVTESObjectCELL@@@Z",
+        "rva": "0x677330",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckForCurrentAliasPackage@Actor@@UEAAPEAVTESPackage@@XZ",
+        "rva": "0x67f620",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsAlarmed@Actor@@QEAA_NXZ",
+        "rva": "0x681d60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateFadeSettings@Actor@@QEAAXPEAVbhkCharacterController@@@Z",
+        "rva": "0x6b1620",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCombatState@Actor@@QEBA?AW4ACTOR_COMBAT_STATE@@XZ",
+        "rva": "0x6c90b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?bodyPartOverride@@3PEAVBGSBodyPartData@@EA",
+        "rva": "0x31e0180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?bodyPartOverrideActor@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBodyPartData@TESRace@@QEAAPEAVBGSBodyPartData@@XZ",
+        "rva": "0x3e6250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?defaultBodyPartData@@3PEAVBGSBodyPartData@@EA",
+        "rva": "0x31e0178",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?singleton@PlayerCharacter@@2PEAV1@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function741350@PlayerCharacter@@QEBA_NXZ",
+        "rva": "0x741350",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAliasPackage@ExtraDataList@@QEAAPEAVTESPackage@@PEAVActor@@@Z",
+        "rva": "0x172f60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

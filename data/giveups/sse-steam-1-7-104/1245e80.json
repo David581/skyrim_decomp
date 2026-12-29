@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1245e80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "smart-pointer copy and assign forms",
+        "local and temporary weighted parameters",
+        "early returns",
+        "both float recipes"
+      ],
+      "still_differs": "the target has three separate exits and saves fewer registers first",
+      "suspected_cause": "smart-pointer assignment of another shape; the header with the needed operator conflicts with the path solution header",
+      "best_similarity": 44.93,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

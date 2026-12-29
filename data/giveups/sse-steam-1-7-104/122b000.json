@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x122b000",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the merged angle helpers NormalizeSignedAngle and StepAngle120e1e0",
+        "the step as a helper (it stays a call) and written out",
+        "declaration order, operand order, place of the velocity",
+        "the clamp kept apart from the turn speed (two values trade places)"
+      ],
+      "still_differs": "the last clamp is stored back where the target keeps it apart, and a few float operands sit elsewhere",
+      "suspected_cause": "allocation around the turn speed; it is MovementHandlerAgentAngleController::ProcessStage",
+      "best_similarity": 90.72,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

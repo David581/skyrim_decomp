@@ -2,6 +2,7 @@
 // Code origin: original reconstruction written from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xfdacc0 BSPortalGraph::RemoveByPointer
+// CI hash: 0xfdacc0 ?RemoveByPointer@BSPortalGraph@@QEAAXPEAVNiNode@@@Z
 // Adapted bodies: none
 #include "BSPortalGraph_fdacc0.h"
 

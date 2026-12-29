@@ -4,7 +4,7 @@
 // BGSProcedureSandboxExecState: EXE_RTTI STANDIN; the template argument of the image's creator, a partial view whose constructor is out of line and most of whose members are unknown
 // unk10, unk18, unk20, unk30, unk38, unk40, unk48, unk50, unk58, unk60, unk68, unk70, unk78, unk88, unk90, unk98, unkA0, unkB0: GUESS(low)
 // eState, pLocation, hCurrentTargetObject, cCurrentTargetMarker, bShouldPickNewProcedure, PickProcedure: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// unk0C, unk85, unkAD, a_context, a_actor, a_unk: GUESS(low)
+// unk0C, unk85, unkAD, unkAF, a_context, a_actor, a_unk: GUESS(low)
 // unkA8: GUESS(low)
 #pragma once
 
@@ -51,7 +51,8 @@ public:
     std::uint64_t unkA0;  // A0
     std::uint32_t unkA8;  // A8
     bool          bShouldPickNewProcedure;  // AC
-    std::uint8_t  unkAD[0x3];  // AD
+    std::uint8_t  unkAD[0x2];  // AD
+    std::uint8_t  unkAF;  // AF
     std::uint64_t unkB0;  // B0
 };
 static_assert(sizeof(BGSProcedureSandboxExecState) == 0xb8, "the size the creator allocates");

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/93c6c7d6511610992dd46278a321d2461db6580a8ffb32feafa7dfcf1a1f3638.json",
+  "versions": [
+    {
+      "sha256": "93c6c7d6511610992dd46278a321d2461db6580a8ffb32feafa7dfcf1a1f3638",
+      "base": null,
+      "added": [
+        "?Function121d510@@YAXAEAV?$BSTSmallArray@VBSPathingAvoidNode@@$00@@II@Z"
+      ]
+    }
+  ]
+}

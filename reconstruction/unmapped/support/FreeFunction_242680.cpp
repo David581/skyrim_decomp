@@ -1,15 +1,15 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; image RTTI and CrashLogger PDB names through bssystem/BSIStream_fe48a0.h).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// 0x242680 Function242680
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
+// 0x242680 LoadLipData_242680
+// CI hash: 0x242680 ?LoadLipData_242680@@YAXAEBV?$BSTSmartPointer@VStream@BSResource@@@@_K1PEAPEAULipData@@@Z
 // Adapted bodies: none
 #include "FreeFunction_242680.h"
 
-// Opens a stack Stream242680 for a_path and writes the Read242680 result into *a_out.
-void Function242680(const char* a_path, std::uint64_t a_u1, std::uint64_t a_u2, void** a_out)
+// Reads the lip data of a resource stream and hands it to the caller.
+void LoadLipData_242680(const BSTSmartPointer<BSResource::Stream>& a_source, std::uint64_t, std::uint64_t, LipData** a_result)
 {
-    (void)a_u1;
-    (void)a_u2;
-    Stream242680 stream(a_path);
-    *a_out = Read242680(&stream);
+    ResourceReader stream(a_source);
+    *a_result = ReadLipData_2431c0(stream);
 }

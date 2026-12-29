@@ -1,23 +1,14 @@
-// Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (the pinned image listing; through LoadQueue_bebaf0.h: sibling game code, type information and community headers).
+// Code origin: original reconstruction from the pinned image listing; the array and its elements come from the included header.
 // SPDX-License-Identifier: CC0-1.0
-// Functionbebd40, ArrayBebd40, EntryBebd40, unknown00, data00, unknown08, count10: GUESS(low)
+// Functionbebd40, LoadArray_bebd40, a_loads, a_end: GUESS(low); that the array is the one of the merged queue at 0xbebaf0, whose functions stand beside this one, is a guess from the place and the size of the elements
+// QueuedLoad_bebaf0, List6b7650, BSTArrayHeapAllocator: from LoadQueue_bebaf0.h and the headers it includes, labelled there
 #pragma once
 
-#include <cstddef>
-#include <cstdint>
+#include "LoadQueue_bebaf0.h"
 
-struct EntryBebd40
-{
-    std::uint8_t unknown00[0x10];
-};
-struct ArrayBebd40
-{
-    EntryBebd40* data00;
-    std::uint8_t unknown08[0x08];
-    std::uint32_t count10;
-};
-static_assert(offsetof(ArrayBebd40, count10) == 0x10, "ArrayBebd40::count10 offset");
-static_assert(sizeof(EntryBebd40) == 0x10, "EntryBebd40 size");
+// The array of the waiting records.
+using LoadArray_bebd40 = List6b7650<QueuedLoad_bebaf0, BSTArrayHeapAllocator>;
+static_assert(sizeof(LoadArray_bebd40) == 0x18, "LoadArray_bebd40 size");
 
-EntryBebd40** Functionbebd40(const ArrayBebd40* a_array, EntryBebd40** a_out);
+QueuedLoad_bebaf0** Functionbebd40(LoadArray_bebd40* a_loads, QueuedLoad_bebaf0** a_end);

@@ -13,7 +13,7 @@ std::uint32_t BSJobs::JobThread::ThreadProc()
 {
     constexpr unsigned long kWaitForever = 0xFFFFFFFF;
 
-    GetScrapHeapOfThread(&MemoryManager::Instance(), &g_threadHeapIndex1a42638);
+    GetThreadScrapHeap(&MemoryManager::Instance(), g_threadHeapName1a42638);
 
     void (*startHook)(void*) = g_jobThreadHook3301898;
     if (startHook) {

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RequestTexture@@YA?AW4TextureResult_fd6990@@PEBDAEAVTextureEntryHolder_fd6990@@_N2HI2@Z": {
+      "rva": 16595008,
+      "size": 339
+    },
+    "?g_textureFolder@@3QBDB": {
+      "rva": 27534816,
+      "size": null
+    },
+    "?PrepareTexturePath@@YAPEBDPEADIPEBD1@Z": {
+      "rva": 15523504,
+      "size": null
+    },
+    "?HasKnownSuffix_fd6620@@YA_NPEBD@Z": {
+      "rva": 16606752,
+      "size": null
+    },
+    "?g_textureManager31a4fb0@@3PEAUTextureManager_fd3840@@EA": {
+      "rva": 52055984,
+      "size": null
+    },
+    "??0TextureFileID@@QEAA@PEBD@Z": {
+      "rva": 15548032,
+      "size": null
+    },
+    "?Acquire@TextureLoads_fd3840@@QEAA_NAEBUTextureFileID@@AEAPEAV?$Entry@UTraitsfd4430@@@BSResource@@_N@Z": {
+      "rva": 16599904,
+      "size": null
+    },
+    "?Start@TextureLoads_fd3840@@QEAA?AW4TextureResult_fd6990@@PEBDPEAV?$Entry@UTraitsfd4430@@@BSResource@@AEAVTextureEntryHolder_fd6990@@IAEBUArgumentsFor_fd3840@@@Z": {
+      "rva": 16602032,
+      "size": null
+    },
+    "?g_onPending2079500@@3P6AXXZEA": {
+      "rva": 34051328,
+      "size": null
+    },
+    "?Release@TextureEntryHolder_fd6990@@SAXPEAX@Z": {
+      "rva": 2415648,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RequestTexture@@YA?AW4TextureResult_fd6990@@PEBDAEAVTextureEntryHolder_fd6990@@_N2HI2@Z",
+        "rva": "0xfd3840",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textureFolder@@3QBDB",
+        "rva": "0x1a425e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PrepareTexturePath@@YAPEBDPEADIPEBD1@Z",
+        "rva": "0xecdeb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasKnownSuffix_fd6620@@YA_NPEBD@Z",
+        "rva": "0xfd6620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textureManager31a4fb0@@3PEAUTextureManager_fd3840@@EA",
+        "rva": "0x31a4fb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0TextureFileID@@QEAA@PEBD@Z",
+        "rva": "0xed3e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Acquire@TextureLoads_fd3840@@QEAA_NAEBUTextureFileID@@AEAPEAV?$Entry@UTraitsfd4430@@@BSResource@@_N@Z",
+        "rva": "0xfd4b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Start@TextureLoads_fd3840@@QEAA?AW4TextureResult_fd6990@@PEBDPEAV?$Entry@UTraitsfd4430@@@BSResource@@AEAVTextureEntryHolder_fd6990@@IAEBUArgumentsFor_fd3840@@@Z",
+        "rva": "0xfd53b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_onPending2079500@@3P6AXXZEA",
+        "rva": "0x2079500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@TextureEntryHolder_fd6990@@SAXPEAX@Z",
+        "rva": "0x24dc20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

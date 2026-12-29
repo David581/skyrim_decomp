@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/461375e38b879b89043f8d4ddc207ac9ef349fb8e0e201c1cc4d62c48a2ca55a.json",
+  "versions": [
+    {
+      "sha256": "461375e38b879b89043f8d4ddc207ac9ef349fb8e0e201c1cc4d62c48a2ca55a",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Function9ba710@HandlePolicy@SkyrimScript@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?Discard@Teardown9bb600@@SAXPEA_K0@Z",
+        "?Discard@Teardown9bb610@@SAXPEA_K0@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

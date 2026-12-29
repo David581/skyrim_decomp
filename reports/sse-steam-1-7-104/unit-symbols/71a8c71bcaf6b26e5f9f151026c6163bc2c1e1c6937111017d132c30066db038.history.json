@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/71a8c71bcaf6b26e5f9f151026c6163bc2c1e1c6937111017d132c30066db038.json",
+  "versions": [
+    {
+      "sha256": "71a8c71bcaf6b26e5f9f151026c6163bc2c1e1c6937111017d132c30066db038",
+      "base": null,
+      "added": [
+        "?Function150e80@MagicItem@@QEAAXPEAVPreloadableVisitor@1@@Z",
+        "?SetCostliestEffect@MagicItem@@QEAAPEAVEffectSetting@@XZ",
+        "?GetArea@Effect@@QEBAHXZ",
+        "?HasValue@BSFixedString@@QEBAHXZ",
+        "?g_effectArchetypeInfo@@3QBUEffectArchetypeInfo@@B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e0a8a54480b64ee457d53d2e4d54561aae1b704caf61230bac5235b9df2571d5.json",
+  "versions": [
+    {
+      "sha256": "e0a8a54480b64ee457d53d2e4d54561aae1b704caf61230bac5235b9df2571d5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Update@CombatInventory_824260@@QEAAXXZ",
+        "?RefreshSpellList@CombatInventory_824260@@QEAAXXZ",
+        "?g_clock324430c@@3MA",
+        "?CompareItems_82a100@@YAHAEBV?$NiPointer@VCombatInventoryItem@@@@0@Z",
+        "?SortItems_82a320@@YAXAEAV?$BSTArray@V?$NiPointer@VCombatInventoryItem@@@@@@AEBQ6AHAEBV?$NiPointer@VCombatInventoryItem@@@@1@ZII@Z",
+        "??$GetSmartPointer@VActor@@@BSPointerHandleManagerInterface@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?Function1d7470@TESForm@@QEAAPEAVBGSEquipSlot@@XZ",
+        "?g_unarmedWeapon@@3PEAVTESObjectWEAP@@EA",
+        "?GetEquippedItem@AIProcess@@QEAAPEAVTESForm@@PEAVBGSEquipSlot@@@Z",
+        "?RemoveAt@?$BSTArray@UEquippedItem@CombatInventory@@@@QEAAXII@Z",
+        "?Function8283a0@CombatInventory_824260@@QEAAXXZ",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

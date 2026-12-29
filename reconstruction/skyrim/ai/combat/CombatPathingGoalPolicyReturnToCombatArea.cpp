@@ -4,7 +4,7 @@
 // CombatPathBuilderT, CombatNavmeshSearchT, CombatPathT, CombatPathingGoalPolicyExitWater, CombatPathingGoalPolicyReturnToCombatArea, CombatPathingSearchPolicyStandard: EXE_RTTI
 // CreateSearch, AddNeighbor, Finish, IsGoal, LoadGame, CreateRequest, CopyRequest, SaveGame: GUESS(low); the slots are the ones of the run-time type information
 // Adapted bodies: none
-// The policies share this unit because the image calls the copy of a CombatPathingRequest here; with one policy in a unit the compiler expands it. The original grouping is not known.
+// guess: the policies were in one source file, so they share this unit. The original grouping is not known.
 // 0x8bd4d0 CombatPathBuilderT<CombatPathBuilderStandard, CombatPathingGoalPolicyReturnToCombatArea, CombatPathingSearchPolicyStandard>::CreateSearch
 // 0x8bde80 CombatNavmeshSearchT<CombatPathingGoalPolicyExitWater, CombatPathingSearchPolicyStandard>::AddNeighbor
 // 0x8bdf40 CombatNavmeshSearchT<CombatPathingGoalPolicyExitWater, CombatPathingSearchPolicyStandard>::Finish

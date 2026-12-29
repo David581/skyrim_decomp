@@ -1,0 +1,200 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "4ba88c48b34f51ddebffd6897d2f71f63d5cabde4a0ed636951a69b855657922",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bshavok/AngleTable_b39240.cpp",
+          "reconstruction/bshavok/AngleTable_b39240.h",
+          "reconstruction/bshavok/hkBool.h",
+          "reconstruction/bshavok/hkpCdBody_b3fce0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "c3d5e177fb50d94a03a392b45312c4f256e244f2",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "f54d431d7db9110d42de10272b8a1dde1107438a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "3a9684a2ffe8f0fcbab4ad5489085d085833df170c606c71d3154d37f3b2d392",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "5e401e99dacf9e0900628fef03eac1f525eff7547ca0e451f5ce2dae8bce04e1",
+    "os": "windows",
+    "recipe_sha256": "f36b9488ed0e6a63aedeecee4190b52bcb9da06a35b4ba84db4c7491b7b67e1b",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52412638826,
+    "rva": "0xb39240",
+    "schema": 2,
+    "source_sha256": "dd02e2557e072bf9b263a8c561e3172a87871a6f415f149cdcbed97b1f66b746",
+    "status": "pass",
+    "symbols": [
+      "?FindSector@AngleTable@@QEBAHXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "3a9684a2ffe8f0fcbab4ad5489085d085833df170c606c71d3154d37f3b2d392",
+      "normalized_sha256": "5e401e99dacf9e0900628fef03eac1f525eff7547ca0e451f5ce2dae8bce04e1",
+      "rva": 11768384,
+      "size": 100
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/AngleTable_b39240.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xb39240",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.00.23918-o2-fpfast-noeh-reconstruction.json",
+    "sha256": "f36b9488ed0e6a63aedeecee4190b52bcb9da06a35b4ba84db4c7491b7b67e1b"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "077c5badd29f6548dbd554df38d192943f7ccef307e8a01d1c12ac9990790e69",
+          "code_sections": 1,
+          "object_sha256": "4ba88c48b34f51ddebffd6897d2f71f63d5cabde4a0ed636951a69b855657922"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 12,
+          "code_bytes_exact": 88,
+          "code_bytes_total": 100,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 3
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 11768384,
+          "size": 100,
+          "symbol": "?FindSector@AngleTable@@QEBAHXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "6eb5a82907d122084c992c75c3f5700da764aebee8fa5371fb816a9bff770902",
+          "compiler_version": "19.00.23918 for x64 (toolset dir 14.00.23918, VS 2015 Update 2 packages of Microsoft's vs2015.2.com_enu image)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "f36b9488ed0e6a63aedeecee4190b52bcb9da06a35b4ba84db4c7491b7b67e1b"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/AngleTable_b39240.cpp",
+          "source_revision": "dd02e2557e072bf9b263a8c561e3172a87871a6f415f149cdcbed97b1f66b746"
+        },
+        "symbol_map_sha256": "dec0eed5bd5c4709a1c4aba91b24a67f8f4d1d221da86451f1ab05f063fc4b08",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xb39240"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/AngleTable_b39240.cpp",
+    "digest": "dd02e2557e072bf9b263a8c561e3172a87871a6f415f149cdcbed97b1f66b746",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bshavok/AngleTable_b39240.cpp",
+      "reconstruction/bshavok/AngleTable_b39240.h",
+      "reconstruction/bshavok/hkBool.h",
+      "reconstruction/bshavok/hkpCdBody_b3fce0.h"
+    ]
+  },
+  "submitter": "nathanhikarov",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/dec0eed5bd5c4709a1c4aba91b24a67f8f4d1d221da86451f1ab05f063fc4b08.json",
+    "sha256": "dec0eed5bd5c4709a1c4aba91b24a67f8f4d1d221da86451f1ab05f063fc4b08"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned/19.00.23918.sha256",
+    "sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84"
+  }
+}

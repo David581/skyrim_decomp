@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee97a6e9fff57f394c6ba11bcaf24c24544ead29259249ae99928c9941597298.json",
+  "versions": [
+    {
+      "sha256": "ee97a6e9fff57f394c6ba11bcaf24c24544ead29259249ae99928c9941597298",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$ForEach@UEntryPrinter4294b0@@@?$EntryTable4294b0@UCoordDatabase4294b0@@@@QEAAXAEAUEntryPrinter4294b0@@@Z",
+        "??$ForEach@UEntryPrinter4294b0@@@?$EntryTable4294b0@UTriDatabase4294b0@@@@QEAAXAEAUEntryPrinter4294b0@@@Z",
+        "?g_tombstone20b06a0@@3IA",
+        "?g_format18412d0@@3QBDB",
+        "?Function118990@@YAHPEAD_KPEBDZZ",
+        "?AdvanceChars@NiBinaryStream@@QEAAXPEBD@Z",
+        "??1Owner_42b240@@QEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?unk@Global31e1178@@2PEAXEA",
+        "?Function42edf0@@YAXPEAX0I@Z",
+        "??1?$EntryHandle4294b0@UCoordDatabase4294b0@@@@QEAA@XZ",
+        "??1?$DataPointer4294b0@VCoordData@FG@BSFaceGenDB@@@@QEAA@XZ",
+        "?g_tombstone20b06a4@@3IA",
+        "?Call_42f0b0@@YAXPEAX@Z",
+        "?unk@Global31e1180@@2PEAXEA",
+        "?Function42ee60@@YAXPEAX0I@Z",
+        "??1?$EntryHandle4294b0@UTriDatabase4294b0@@@@QEAA@XZ",
+        "??1?$DataPointer4294b0@VTriData@TRI@BSFaceGenDB@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8443d84b81cd37566b2f70f6238a0fd9856ff41172775777da16c55cc57f56c1.json",
+  "versions": [
+    {
+      "sha256": "8443d84b81cd37566b2f70f6238a0fd9856ff41172775777da16c55cc57f56c1",
+      "base": null,
+      "added": [
+        "__std_terminate",
+        "??0Md5TextDigest@@QEAA@XZ",
+        "memset",
+        "InitMd5_13da8f0"
+      ]
+    }
+  ]
+}

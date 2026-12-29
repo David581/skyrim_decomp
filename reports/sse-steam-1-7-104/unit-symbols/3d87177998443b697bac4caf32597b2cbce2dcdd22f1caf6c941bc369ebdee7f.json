@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?attachActionToEntity@hkpWorld_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@PEAUhkpEntity_b5b0b0@@@Z": {
+      "rva": 11911264,
+      "size": 192
+    },
+    "?_reserveMore@hkSmallArrayUtil_c02080@@SAXPEAXH@Z": {
+      "rva": 12591232,
+      "size": null
+    },
+    "?removeAction_b7be10@hkpSimulationIsland_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@@Z": {
+      "rva": 12041744,
+      "size": null
+    },
+    "?addAction_b7bda0@hkpSimulationIsland_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@@Z": {
+      "rva": 12041632,
+      "size": null
+    },
+    "?mergeIslands@hkpWorldOperationUtil@@SAXPEAVhkpWorld_b5b0b0@@PEAUhkpEntity_b5b0b0@@1@Z": {
+      "rva": 11923104,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?attachActionToEntity@hkpWorld_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@PEAUhkpEntity_b5b0b0@@@Z",
+        "rva": "0xb5c060",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_reserveMore@hkSmallArrayUtil_c02080@@SAXPEAXH@Z",
+        "rva": "0xc02080",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?removeAction_b7be10@hkpSimulationIsland_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@@Z",
+        "rva": "0xb7be10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?addAction_b7bda0@hkpSimulationIsland_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@@Z",
+        "rva": "0xb7bda0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?mergeIslands@hkpWorldOperationUtil@@SAXPEAVhkpWorld_b5b0b0@@PEAUhkpEntity_b5b0b0@@1@Z",
+        "rva": "0xb5eea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "48b8902a7149eefbe3eac88bc1cf4134e82b76987c98c3a42580702b30219325",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/thirdparty/scaleform/GRefCountImplCore.h",
+          "reconstruction/thirdparty/scaleform/GString_cff530.h",
+          "reconstruction/unmapped/support/FontGlyphCache_dfa120.h",
+          "reconstruction/unmapped/support/FontGlyphCache_dfa340.cpp",
+          "reconstruction/unmapped/support/FontGlyphCache_dfa340.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "b76550d62b5ebe385c53bbcc2111842c555079d9",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "fb112b0e556ef1741cb2c5ffd1d7b42dea72f9c3",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "efb3fbee63258f830ee11905d17485b59b0eb739f1d3291624779d9c4d427096",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "8f6f0a8360f7d1dc11aeadfacd7f303717303f4bcbe790df4a48bc087a1a6b79",
+    "os": "windows",
+    "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52474241232,
+    "rva": "0xdfa340",
+    "schema": 2,
+    "source_sha256": "9d856a2cd91b1123519d169d9c462791ab6b2392e0718deeadaecdc74f34d596",
+    "status": "pass",
+    "symbols": [
+      "??_GFontGlyphCache_dfa340@@UEAAPEAXI@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "efb3fbee63258f830ee11905d17485b59b0eb739f1d3291624779d9c4d427096",
+      "normalized_sha256": "8f6f0a8360f7d1dc11aeadfacd7f303717303f4bcbe790df4a48bc087a1a6b79",
+      "rva": 14656320,
+      "size": 303
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/FontGlyphCache_dfa340.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xdfa340",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-noeh.json",
+    "sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "971d1bae81cc11bbefb3c75467b52bbe9e5ca5a91c6b511d7aa360c9c71cdca6",
+          "code_sections": 1,
+          "object_sha256": "48b8902a7149eefbe3eac88bc1cf4134e82b76987c98c3a42580702b30219325"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 40,
+          "code_bytes_exact": 263,
+          "code_bytes_total": 303,
+          "eh": {
+            "bytes": 16,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 10
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 14656320,
+          "size": 303,
+          "symbol": "??_GFontGlyphCache_dfa340@@UEAAPEAXI@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/FontGlyphCache_dfa340.cpp",
+          "source_revision": "9d856a2cd91b1123519d169d9c462791ab6b2392e0718deeadaecdc74f34d596"
+        },
+        "symbol_map_sha256": "91c508cf993b306636b5a433f6765db394f91f02337ef4a9b0ecbfdb5a8b676e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xdfa340"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/FontGlyphCache_dfa340.cpp",
+    "digest": "9d856a2cd91b1123519d169d9c462791ab6b2392e0718deeadaecdc74f34d596",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/thirdparty/scaleform/GRefCountImplCore.h",
+      "reconstruction/thirdparty/scaleform/GString_cff530.h",
+      "reconstruction/unmapped/support/FontGlyphCache_dfa120.h",
+      "reconstruction/unmapped/support/FontGlyphCache_dfa340.cpp",
+      "reconstruction/unmapped/support/FontGlyphCache_dfa340.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/91c508cf993b306636b5a433f6765db394f91f02337ef4a9b0ecbfdb5a8b676e.json",
+    "sha256": "91c508cf993b306636b5a433f6765db394f91f02337ef4a9b0ecbfdb5a8b676e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

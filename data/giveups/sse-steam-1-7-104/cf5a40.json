@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcf5a40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "several forms of resolving the object",
+        "target helper",
+        "string-creation helper",
+        "reassigned parameter"
+      ],
+      "still_differs": "only the registers of the name and the object are swapped; size equal",
+      "suspected_cause": "register allocation; it is GFxValue ObjectInterface GetMember; a candidate for the permuter",
+      "best_similarity": 45.52,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8cf92f6460924f403b9f075a9cba069a0067cef48341db7068654a3bbf24cff0.json",
+  "versions": [
+    {
+      "sha256": "8cf92f6460924f403b9f075a9cba069a0067cef48341db7068654a3bbf24cff0",
+      "base": null,
+      "added": [
+        "?GetObjectByName@BSFlattenedBoneTree@@UEAAPEAVNiAVObject@@AEBVBSFixedString@@@Z",
+        "?GetBoneIndex@BSFlattenedBoneTree@@QEBAHAEBVBSFixedString@@@Z",
+        "?GetBoneNode@BSFlattenedBoneTree@@QEAAPEAVNiNode@@H_N@Z",
+        "?GetObjectByName@NiNode@@UEAAPEAVNiAVObject@@AEBVBSFixedString@@@Z"
+      ]
+    }
+  ]
+}

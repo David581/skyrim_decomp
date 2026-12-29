@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0BSMultiIndexTriShape@@QEAA@PEAVBSTriShape@@@Z": {
+      "rva": 22499360,
+      "size": 357
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "??0BSTriShape@@QEAA@XZ": {
+      "rva": 15671888,
+      "size": null
+    },
+    "??_7BSMultiIndexTriShape@@6B@": {
+      "rva": 28624288,
+      "size": null
+    },
+    "?kCloneMapSentinel@@3EB": {
+      "rva": 34051352,
+      "size": null
+    },
+    "?kProcessMapSentinel@@3EB": {
+      "rva": 34051348,
+      "size": null
+    },
+    "?kDefaultCopyType@@3IB": {
+      "rva": 53593600,
+      "size": null
+    },
+    "?kDefaultAppendChar@@3DB": {
+      "rva": 34401780,
+      "size": null
+    },
+    "?CopyMembers@BSTriShape@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z": {
+      "rva": 15670176,
+      "size": null
+    },
+    "?CleanupProcessMap@@YAXPEAI@Z": {
+      "rva": 2141856,
+      "size": null
+    },
+    "?CleanupCloneMap@@YAXPEAI@Z": {
+      "rva": 2141664,
+      "size": null
+    },
+    "??1BSTriShape@@QEAA@XZ": {
+      "rva": 15671952,
+      "size": null
+    },
+    "??1?$NiPointer@VBSShaderProperty@@@@QEAA@XZ": {
+      "rva": 22500560,
+      "size": null
+    },
+    "??1ScopedMemoryContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??1NiCloningProcess@@QEAA@XZ": {
+      "rva": 2142768,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSMultiIndexTriShape@@QEAA@PEAVBSTriShape@@@Z",
+        "rva": "0x1575020",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTriShape@@QEAA@XZ",
+        "rva": "0xef2250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSMultiIndexTriShape@@6B@",
+        "rva": "0x1b4c5a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCloneMapSentinel@@3EB",
+        "rva": "0x2079518",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kProcessMapSentinel@@3EB",
+        "rva": "0x2079514",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDefaultCopyType@@3IB",
+        "rva": "0x331c600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDefaultAppendChar@@3DB",
+        "rva": "0x20cedf4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyMembers@BSTriShape@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z",
+        "rva": "0xef1ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CleanupProcessMap@@YAXPEAI@Z",
+        "rva": "0x20aea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CleanupCloneMap@@YAXPEAI@Z",
+        "rva": "0x20ade0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTriShape@@QEAA@XZ",
+        "rva": "0xef2290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VBSShaderProperty@@@@QEAA@XZ",
+        "rva": "0x15754d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ScopedMemoryContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1NiCloningProcess@@QEAA@XZ",
+        "rva": "0x20b230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

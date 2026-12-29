@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/021df4bc3262c455751049f42d5a71e1f5b6ccdd9cdbdfcd53f4ae093cf9a059.json",
+  "versions": [
+    {
+      "sha256": "021df4bc3262c455751049f42d5a71e1f5b6ccdd9cdbdfcd53f4ae093cf9a059",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?CreateClone@NiPSysPlanarCollider@@UEAAPEAVNiObject@@AEAVNiCloningProcess@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_unitY20ced58@@3VNiPoint3@@B",
+        "?g_unitXPoint20ced48@@3VNiPoint3@@B",
+        "??0NiPSysPlanarCollider@@QEAA@M_N0PEAVNiPSysSpawnModifier@@PEAVNiAVObject@@MMVNiPoint3@@3@Z",
+        "?CopyMembers@NiPSysCollider@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

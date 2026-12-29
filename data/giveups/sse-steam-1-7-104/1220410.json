@@ -45,6 +45,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "clear function with a callback and a storage flag, entry with and without a destructor, throwing and noexcept callback"
+      ],
+      "still_differs": "code equal, but a throwing callback adds clean-up states and a noexcept one removes the frame",
+      "suspected_cause": "guess: the callback has a default that the compiler removes after it made the frame",
+      "best_similarity": 1.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

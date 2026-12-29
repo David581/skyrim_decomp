@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee5ac1345dfc579f04690c27ab3e8a604e8e29232b167768b6f829eb6d1d80c6.json",
+  "versions": [
+    {
+      "sha256": "ee5ac1345dfc579f04690c27ab3e8a604e8e29232b167768b6f829eb6d1d80c6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0ConeProjectile@@QEAA@XZ",
+        "??0Projectile@@QEAA@XZ",
+        "??_7ConeProjectile@@6BTESForm@@@",
+        "??_7ConeProjectile@@6BBSHandleRefObject@@@",
+        "??_7ConeProjectile@@6B?$BSTEventSink@VBSAnimationGraphEvent@@@@@",
+        "??_7ConeProjectile@@6BIAnimationGraphManagerHolder@@@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1Projectile@@UEAA@XZ",
+        "??1ShapePointer@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

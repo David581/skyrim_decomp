@@ -1,4 +1,4 @@
-// Source exposure: mixed (executable RTTI; the pinned image listing; through the included headers, community declarations).
+// Source exposure: mixed (executable RTTI; the pinned image listing; through the included headers, community declarations; sibling source).
 // Template from the compiler's standard headers; the source is our own instantiation.
 // Code origin: original; explicit instantiation of a standard template, types as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
@@ -6,6 +6,7 @@
 // BSPlatform::BSReleaseNote: EXE_RTTI; from the type name of the table at 0x1ad4978
 // BSReleaseNote, unk00, unk28, unk38, unk48, unk50, unk60, unk70, unk78, unk80, unk98, unkA8: STANDIN GUESS(low); field types from the class constructor and destructor, meanings unknown
 // Adapted bodies: none
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400872f0.cpp:10 holds the same helper as operatornew (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function9536f0@MagicMenu@@QEAAXXZ": {
+      "rva": 9778928,
+      "size": 265
+    },
+    "?GetSelectedItem@@YAPEAUItemListEntry@@PEAX@Z": {
+      "rva": 9792528,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?GetDragonSouls@PlayerCharacter@@QEBAHXZ": {
+      "rva": 7180880,
+      "size": null
+    },
+    "?g_okText20abc78@@3PEBDEB": {
+      "rva": 34258040,
+      "size": null
+    },
+    "?g_unlockShoutText20af008@@3PEBDEB": {
+      "rva": 34271240,
+      "size": null
+    },
+    "?Show@MessageBoxMenu@@YAXPEBDPEAXIII01@Z": {
+      "rva": 9840112,
+      "size": null
+    },
+    "?g_shoutingText20af020@@3PEBDEB": {
+      "rva": 34271264,
+      "size": null
+    },
+    "?ShowNotification@@YAXPEBD0_N@Z": {
+      "rva": 10033712,
+      "size": null
+    },
+    "?GetCannotCastString@MagicSystem@@YAPEBDI@Z": {
+      "rva": 1390560,
+      "size": null
+    },
+    "?g_cannotShoutText20bb238@@3PEBDEB": {
+      "rva": 34320952,
+      "size": null
+    },
+    "?kText1b58f80@@3QBDB": {
+      "rva": 28675968,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function9536f0@MagicMenu@@QEAAXXZ",
+        "rva": "0x9536f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSelectedItem@@YAPEAUItemListEntry@@PEAX@Z",
+        "rva": "0x956c10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDragonSouls@PlayerCharacter@@QEBAHXZ",
+        "rva": "0x6d9250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_okText20abc78@@3PEBDEB",
+        "rva": "0x20abc78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unlockShoutText20af008@@3PEBDEB",
+        "rva": "0x20af008",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Show@MessageBoxMenu@@YAXPEBDPEAXIII01@Z",
+        "rva": "0x9625f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_shoutingText20af020@@3PEBDEB",
+        "rva": "0x20af020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShowNotification@@YAXPEBD0_N@Z",
+        "rva": "0x991a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCannotCastString@MagicSystem@@YAPEBDI@Z",
+        "rva": "0x1537e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_cannotShoutText20bb238@@3PEBDEB",
+        "rva": "0x20bb238",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText1b58f80@@3QBDB",
+        "rva": "0x1b58f80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

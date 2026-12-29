@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/916c2bb0678b7d4ac68b391b498b1e35edf491ddf473efd315f6e9b3e4239bdf.json",
+  "versions": [
+    {
+      "sha256": "916c2bb0678b7d4ac68b391b498b1e35edf491ddf473efd315f6e9b3e4239bdf",
+      "base": null,
+      "added": [
+        "?addProjectile@hkpProjectileGun_ba8e10@@QEAAXPEAVhkpGunProjectile_ba8e10@@@Z",
+        "?addReference_aa26b0@hkpGunProjectile_ba8e10@@QEAAXXZ",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?_reserveMore@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXH@Z",
+        "?addToWorld_ba8850@hkpGunProjectile_ba8e10@@QEAAXPEAVhkpWorld@@@Z"
+      ]
+    }
+  ]
+}

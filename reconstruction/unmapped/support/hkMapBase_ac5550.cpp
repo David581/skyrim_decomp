@@ -7,7 +7,8 @@
 // Adapted bodies: the compared body, the same as that of its twin 0xaa6b10 (unmapped/support/hkMapBase_aa6b10.cpp, pull request 3682)
 #include "hkMapBase_ac5550.h"
 
-// Checks that each stored key can be reached by probing from its hash slot.
+// Probes for each stored key from its hash slot. NOTE: the answer is always true: a key that cannot be reached would keep the
+// probe going instead of being reported. guess: a checked build tests more here.
 hkBool hkMapBase_ac5550::isOk() const
 {
     for (std::int32_t i = 0; i <= m_hashMod; ++i)

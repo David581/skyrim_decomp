@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x310930",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the array, map and lock headers of the project",
+        "a smart pointer that counts before it stores (a large gain)",
+        "seven forms of the element access"
+      ],
+      "still_differs": "the size agrees and 1031 of 1047 bytes agree",
+      "suspected_cause": "the form of the element access; docs/cookbook-notes/1587f90 has the same difference",
+      "best_similarity": 98.47,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

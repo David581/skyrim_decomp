@@ -1,22 +1,25 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
-// Functione1f0f0, SdbmHash_e1f0f0, Resource_e1f0f0, ResourceHandle_e1f0f0, EntryRef_e1f0f0, Entry_e1f0f0, Table_e1f0f0, HashMap_e1f0f0: GUESS(low) STANDIN
+// Source exposure: mixed (the pinned image listing; community headers and locations in the FO4 sibling through thirdparty/scaleform/GHashSetBase.h, labelled there).
+// Code origin: original reconstruction from the pinned image listing; the table, its lookup and its byte hash are those of thirdparty/scaleform/GHashSetBase.h, labelled there
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// GHash, GFixedSizeHash, GlobalHashAllocator, Set: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); from thirdparty/scaleform/GHashSetBase.h
+// Functione1f0f0, Resource_e1f0f0, ResourceHandle_e1f0f0, ResourceMap_e1f0f0, a_map, a_key, a_value, a_rhs, AddRef, Release, type, resource: GUESS(low) STANDIN
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+#include "../../thirdparty/scaleform/GHashSetBase.h"
+
 class Resource_e1f0f0
 {
 public:
-    void AddRef();   // compared callee: 0xd077d0
-    void Release();  // compared callee: 0xd07fb0
+    void AddRef();   // callee at 0xd077d0, declared only
+    void Release();  // callee at 0xd07fb0, declared only
 };
 
 struct ResourceHandle_e1f0f0
 {
-    // Replaces the stored resource handle, updating reference counts for resource-backed entries.
+    // Replaces the stored handle; only handles of type 0 hold a counted resource.
     ResourceHandle_e1f0f0& operator=(const ResourceHandle_e1f0f0& a_rhs)
     {
         if (a_rhs.type == 0u && a_rhs.resource) {
@@ -35,60 +38,9 @@ struct ResourceHandle_e1f0f0
 };
 static_assert(sizeof(ResourceHandle_e1f0f0) == 0x10, "ResourceHandle_e1f0f0 size");
 
-struct EntryRef_e1f0f0
-{
-    const std::uint32_t*         first;   // 00
-    const ResourceHandle_e1f0f0* second;  // 08
-};
-static_assert(sizeof(EntryRef_e1f0f0) == 0x10, "EntryRef_e1f0f0 size");
+// The table books its memory under the statistics id 2.
+using ResourceMap_e1f0f0 = GHash<std::uint32_t, ResourceHandle_e1f0f0, GFixedSizeHash<std::uint32_t>, GlobalHashAllocator<2>>;
+static_assert(sizeof(ResourceMap_e1f0f0) == 0x8, "ResourceMap_e1f0f0 size");
 
-struct Entry_e1f0f0
-{
-    std::intptr_t         nextInChain;  // 00
-    std::size_t           cachedHash;   // 08
-    std::uint32_t         key;          // 10
-    ResourceHandle_e1f0f0 value;        // 18
-};
-static_assert(sizeof(Entry_e1f0f0) == 0x28, "Entry_e1f0f0 size");
-static_assert(offsetof(Entry_e1f0f0, key) == 0x10, "Entry_e1f0f0::key offset");
-static_assert(offsetof(Entry_e1f0f0, value) == 0x18, "Entry_e1f0f0::value offset");
-
-struct Table_e1f0f0
-{
-    std::size_t  entryCount;  // 00
-    std::size_t  sizeMask;    // 08
-    Entry_e1f0f0 entries[1];  // 10
-};
-static_assert(offsetof(Table_e1f0f0, sizeMask) == 0x08, "Table_e1f0f0::sizeMask offset");
-static_assert(offsetof(Table_e1f0f0, entries) == 0x10, "Table_e1f0f0::entries offset");
-
-struct HashMap_e1f0f0
-{
-    void Add(void* a_memAddr, const EntryRef_e1f0f0& a_entry, std::size_t a_hash);  // compared callee: 0xe17a90
-
-    // Probes the hash chain starting at bucket a_index for a_key and returns its entry index, or -1 if absent.
-    std::intptr_t FindIndexCore(const std::uint32_t& a_key, std::size_t a_index) const
-    {
-        std::size_t index = a_index;
-        const Entry_e1f0f0* e = &table->entries[index];
-        if (e->nextInChain == -2 || e->cachedHash != index) {
-            return -1;
-        }
-        for (;;) {
-            if (e->cachedHash == a_index && e->key == a_key) {
-                return static_cast<std::intptr_t>(index);
-            }
-            index = static_cast<std::size_t>(e->nextInChain);
-            if (index == static_cast<std::size_t>(-1)) {
-                break;
-            }
-            e = &table->entries[index];
-        }
-        return -1;
-    }
-
-    Table_e1f0f0* table;  // 00
-};
-
-// Updates an existing hash map entry matching a_key or inserts a new key-value pair.
-void Functione1f0f0(HashMap_e1f0f0* a_self, const std::uint32_t& a_key, const ResourceHandle_e1f0f0& a_value);  // compared: 0xe1f0f0
+// Updates the entry of a_key, or adds one.
+void Functione1f0f0(ResourceMap_e1f0f0* a_map, const std::uint32_t& a_key, const ResourceHandle_e1f0f0& a_value);  // compared: 0xe1f0f0

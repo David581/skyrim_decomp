@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0854f01ec03d2d13bed488ee9219f3fc2c8df7fb05367ef995bf0d134c6cad59.json",
+  "versions": [
+    {
+      "sha256": "0854f01ec03d2d13bed488ee9219f3fc2c8df7fb05367ef995bf0d134c6cad59",
+      "base": null,
+      "added": [
+        "?BufRealloc@hkThreadMemory_10e0f10@@UEAAPEAXPEAXHAEAH@Z",
+        "?Functionaaa8a0@@YAXPEAXPEBXH@Z"
+      ]
+    }
+  ]
+}

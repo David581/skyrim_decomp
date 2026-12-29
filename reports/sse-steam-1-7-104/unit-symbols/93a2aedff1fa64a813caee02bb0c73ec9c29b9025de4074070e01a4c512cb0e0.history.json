@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/93a2aedff1fa64a813caee02bb0c73ec9c29b9025de4074070e01a4c512cb0e0.json",
+  "versions": [
+    {
+      "sha256": "93a2aedff1fa64a813caee02bb0c73ec9c29b9025de4074070e01a4c512cb0e0",
+      "base": null,
+      "added": [
+        "?appendToGeometry@hkgpMesh@@QEBAXAEAUhkGeometry@@_N@Z",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?_reserve@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXHH@Z",
+        "?reserve@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXAEAVhkMemoryAllocator@@H@Z",
+        "?insert@?$hkMapBase@_K_KUPointerKeyOperations@@@@QEAAHAEAVhkMemoryAllocator@@_K1@Z",
+        "?getWithDefault@?$hkMapBase@_K_KUPointerKeyOperations@@@@QEBA_K_K0@Z",
+        "?clearAndDeallocate@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXAEAVhkMemoryAllocator@@@Z",
+        "?destroy@?$hkPointerMap@PEBUVertex@hkgpMeshBase@@H@@AEAAXXZ"
+      ]
+    }
+  ]
+}

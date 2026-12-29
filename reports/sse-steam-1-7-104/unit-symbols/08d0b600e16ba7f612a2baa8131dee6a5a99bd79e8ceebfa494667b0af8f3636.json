@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetRelationshipRank@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z": {
+      "rva": 3565616,
+      "size": 370
+    },
+    "?GetActorBase@Actor@@QEAAPEAVTESNPC@@XZ": {
+      "rva": 6937808,
+      "size": null
+    },
+    "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ": {
+      "rva": 3427488,
+      "size": null
+    },
+    "?NumericValueToRelationship@BGSRelationship@@SA?AW4RELATIONSHIP_LEVEL@1@H@Z": {
+      "rva": 3820448,
+      "size": null
+    },
+    "?GetRelationshipLevel@BGSRelationship@@SA?AW4RELATIONSHIP_LEVEL@1@PEAVTESNPC@@0@Z": {
+      "rva": 3821056,
+      "size": null
+    },
+    "?SetRelationshipLevel@BGSRelationship@@SAPEAV1@PEAVTESNPC@@0W4RELATIONSHIP_LEVEL@1@@Z": {
+      "rva": 3820544,
+      "size": null
+    },
+    "?ClearCachedFactionFightReaction@Actor@@QEAAXPEAV1@@Z": {
+      "rva": 6934736,
+      "size": null
+    },
+    "?g_rankMap209a548@@3QBHB": {
+      "rva": 34186568,
+      "size": null
+    },
+    "??0BGSRelationshipChangeRankEvent@@QEAA@PEAVTESObjectREFR@@0HH@Z": {
+      "rva": 5441936,
+      "size": null
+    },
+    "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ": {
+      "rva": 3595408,
+      "size": null
+    },
+    "?g_eventId20b3aa4@@3IA": {
+      "rva": 34290340,
+      "size": null
+    },
+    "?AddEvent_Impl@BGSStoryEventManager@@QEAAIIPEBX@Z": {
+      "rva": 5454256,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetRelationshipRank@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "rva": "0x366830",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetActorBase@Actor@@QEAAPEAVTESNPC@@XZ",
+        "rva": "0x69dcd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "rva": "0x344ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NumericValueToRelationship@BGSRelationship@@SA?AW4RELATIONSHIP_LEVEL@1@H@Z",
+        "rva": "0x3a4ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetRelationshipLevel@BGSRelationship@@SA?AW4RELATIONSHIP_LEVEL@1@PEAVTESNPC@@0@Z",
+        "rva": "0x3a4e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRelationshipLevel@BGSRelationship@@SAPEAV1@PEAVTESNPC@@0W4RELATIONSHIP_LEVEL@1@@Z",
+        "rva": "0x3a4c00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearCachedFactionFightReaction@Actor@@QEAAXPEAV1@@Z",
+        "rva": "0x69d0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_rankMap209a548@@3QBHB",
+        "rva": "0x209a548",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BGSRelationshipChangeRankEvent@@QEAA@PEAVTESObjectREFR@@0HH@Z",
+        "rva": "0x530990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ",
+        "rva": "0x36dc90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_eventId20b3aa4@@3IA",
+        "rva": "0x20b3aa4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEvent_Impl@BGSStoryEventManager@@QEAAIIPEBX@Z",
+        "rva": "0x5339b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

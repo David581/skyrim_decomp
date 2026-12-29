@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1115c60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed strided triangle vertex projection onto the orthonormal basis under the Havok no-exception recipe",
+        "Matched function unwind metadata and loop structure across the three basis axes"
+      ],
+      "still_differs": "Candidate is 17 bytes larger than the 557-byte target with two general register renames and extra temporary spills in the strided projection loop",
+      "suspected_cause": "Pointer stride stepping and min-max accumulation order inside the inner vertex loop increase register pressure",
+      "best_similarity": 45.96,
+      "similarity_basis": "exact byte match (84.92 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1115c60.cpp"
+      }
+    }
+  ]
+}

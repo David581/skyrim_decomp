@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "mac-wine": {
+      "homelab-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "e3034c85f4c8b68494b6c037895b5b1e4b9ca7b560103507c9a8ee99609421e6",
+        "object_sha256": "a8d183bd62514c8b882bfd6db7b0f41ebb631fdae28c94fdcf40267ee30ed2de",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AutoMemContext.h",
@@ -40,18 +40,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e4392a7c7d89b57ed6703fde9b7a1143d745d51b",
+    "base_sha": "c5d3ae7e4a8384d58529b20d2dd184f735e77155",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "mac-wine",
+      "host_id": "homelab-wine",
       "loader": "wine",
-      "machine": "maintainer-mac",
-      "os": "macos"
+      "machine": "homelab-podman",
+      "os": "linux"
     },
-    "head_sha": "9b37e5a3644dbef78536789e424b05c802a173b9",
+    "head_sha": "7838d362910d2d223f725f36e2ae3362a99e7003",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -64,10 +64,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52197495019,
+    "run_id": 52441085405,
     "rva": "0x9a4e0",
     "schema": 2,
-    "source_sha256": "8c5c575436f0848df9e11629cf0cc7c709e05c9e61198f3c4514d92b123486e9",
+    "source_sha256": "6a9d27867b0d6788f89755fcadc01adb9536024ea57b78f1578b65eeda0c1747",
     "status": "pass",
     "symbols": [
       "??__EfAutosaveEveryXMins_20b5450@@YAXXZ"
@@ -83,9 +83,17 @@
     "unit": "reconstruction/bsmain/SettingT_9a4e0.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
-  "drafter_model": "claude-opus-5-6",
+  "drafter_model": "claude-opus-5-6 and claude-sonnet-5-6",
   "function_id": "sse-steam-1-7-104-0x9a4e0",
   "match_record_schema": 3,
+  "matchers": [
+    {
+      "handle": "schmuck176"
+    },
+    {
+      "handle": "donereater"
+    }
+  ],
   "notes": [
     "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
   ],
@@ -96,14 +104,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "mac-wine",
-      "compiled_on": "mac-wine",
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
-          "code_section_sha256": "6d13b29ae57ed1fa37bc62ffdf5b1509347a7c178638aa60d07eeec826f82e04",
+          "code_section_sha256": "93cc53fcb7ce324c09af70edc1a3a0764fec23b99d4f51e706456fc2214855ef",
           "code_sections": 3,
-          "object_sha256": "e3034c85f4c8b68494b6c037895b5b1e4b9ca7b560103507c9a8ee99609421e6"
+          "object_sha256": "a8d183bd62514c8b882bfd6db7b0f41ebb631fdae28c94fdcf40267ee30ed2de"
         },
         "comparator": {
           "source_sha256": "cf7e68c444f92558792952b6032ed3f9aeb48a6264d881ef2946a025bd1ca643",
@@ -162,13 +170,13 @@
           "internal_identity": {
             "entry_offset": 0,
             "identity_schema": 1,
-            "map_key": "local-mzw3p6xs-42fvdmhg-kwfwqy63-jx5gezsk-2lhs74by-4y7j6trq-agsq",
-            "object_sha256": "e3034c85f4c8b68494b6c037895b5b1e4b9ca7b560103507c9a8ee99609421e6",
+            "map_key": "local-ecj5omjt-a64r2h7q-xybxu5bt-sxmh5sm5-is4t735e-edce6ihu-eirq",
+            "object_sha256": "a8d183bd62514c8b882bfd6db7b0f41ebb631fdae28c94fdcf40267ee30ed2de",
             "section_name": ".text$di",
             "section_number": 12,
             "source_digest_method": "tu-sha256-v1",
             "source_path": "reconstruction/bsmain/SettingT_9a4e0.cpp",
-            "source_revision": "8c5c575436f0848df9e11629cf0cc7c709e05c9e61198f3c4514d92b123486e9",
+            "source_revision": "6a9d27867b0d6788f89755fcadc01adb9536024ea57b78f1578b65eeda0c1747",
             "storage_class": 3,
             "symbol_type": 32
           },
@@ -197,9 +205,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsmain/SettingT_9a4e0.cpp",
-          "source_revision": "8c5c575436f0848df9e11629cf0cc7c709e05c9e61198f3c4514d92b123486e9"
+          "source_revision": "6a9d27867b0d6788f89755fcadc01adb9536024ea57b78f1578b65eeda0c1747"
         },
-        "symbol_map_sha256": "7e522a21810dfc089bf72851ac9bc9c6a19d163099807dc8a54a8881f7cdbe05",
+        "symbol_map_sha256": "f705f34de7e14df41dd8714acc72e1d16152979aa4ecdc6dde34bc7807e17f03",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -210,7 +218,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bsmain/SettingT_9a4e0.cpp",
-    "digest": "8c5c575436f0848df9e11629cf0cc7c709e05c9e61198f3c4514d92b123486e9",
+    "digest": "6a9d27867b0d6788f89755fcadc01adb9536024ea57b78f1578b65eeda0c1747",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AutoMemContext.h",
@@ -221,10 +229,10 @@
       "reconstruction/bsscript/ConsoleFunctions_372510.h"
     ]
   },
-  "submitter": "donereater",
+  "submitter": "schmuck176",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/7e522a21810dfc089bf72851ac9bc9c6a19d163099807dc8a54a8881f7cdbe05.json",
-    "sha256": "7e522a21810dfc089bf72851ac9bc9c6a19d163099807dc8a54a8881f7cdbe05"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f705f34de7e14df41dd8714acc72e1d16152979aa4ecdc6dde34bc7807e17f03.json",
+    "sha256": "f705f34de7e14df41dd8714acc72e1d16152979aa4ecdc6dde34bc7807e17f03"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

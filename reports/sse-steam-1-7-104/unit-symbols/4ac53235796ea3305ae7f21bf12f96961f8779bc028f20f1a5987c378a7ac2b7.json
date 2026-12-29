@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?OnVisible@BSMultiBoundNode@@UEAAXAEAVNiCullingProcess@@H@Z": {
+      "rva": 16723376,
+      "size": 364
+    },
+    "?g_geometryRenderer331d7c0@@3PEAVGeometryRenderer331d7c0@@EA": {
+      "rva": 53598144,
+      "size": null
+    },
+    "?Cull@NiAVObject@@QEAAXPEAVNiCullingProcess@@H@Z": {
+      "rva": 15601456,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?OnVisible@BSMultiBoundNode@@UEAAXAEAVNiCullingProcess@@H@Z",
+        "rva": "0xff2db0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_geometryRenderer331d7c0@@3PEAVGeometryRenderer331d7c0@@EA",
+        "rva": "0x331d7c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Cull@NiAVObject@@QEAAXPEAVNiCullingProcess@@H@Z",
+        "rva": "0xee0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

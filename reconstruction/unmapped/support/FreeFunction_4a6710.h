@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
-// Function4a6710, Form_4a6710, kind, getKind, parent, linked, direct, alternate, related, Result_4a6710, selected, detail, payload, Extra_4a6710, lookup_4a6710, unknown, prefix, gap, middle, tail, reserved: GUESS(low)
+// Function4a6710, Form_4a6710, kind, getKind, parent, linked, direct, alternate, related, Result_4a6710, selected, detail, payload, Extra_4a6710, lookup_4a6710, unknown, prefix, gap, middle, tail, reserved, Result_4a6710::Result_4a6710: GUESS(low)
 #pragma once
 
 struct Form_4a6710 {
@@ -25,6 +25,8 @@ struct Extra_4a6710 {
 };
 
 struct Result_4a6710 {
+    Result_4a6710();  // callee at 0x4a6630
+
     void* prefix[2];
     Form_4a6710* selected;
     void* detail;

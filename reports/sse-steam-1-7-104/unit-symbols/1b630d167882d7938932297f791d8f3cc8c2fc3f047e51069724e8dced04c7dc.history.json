@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1b630d167882d7938932297f791d8f3cc8c2fc3f047e51069724e8dced04c7dc.json",
+  "versions": [
+    {
+      "sha256": "1b630d167882d7938932297f791d8f3cc8c2fc3f047e51069724e8dced04c7dc",
+      "base": null,
+      "added": [
+        "?InitAccumulators@@YAXAEBUhkpSolverInfo@@PEAUSolverAccumulator@@1@Z",
+        "?g_signs19ba850@@3T__m128i@@B",
+        "?g_ones19ba680@@3T__m128@@B",
+        "?g_zero19ba670@@3T__m128@@B",
+        "?g_three19ba4a0@@3T__m128@@B",
+        "?g_half19ba490@@3T__m128@@B",
+        "?g_halves19ba760@@3T__m128i@@B"
+      ]
+    }
+  ]
+}

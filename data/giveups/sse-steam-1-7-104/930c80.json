@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x930c80",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "inline owner-handle getter",
+        "ternary on the raw handle",
+        "aggregate handle local"
+      ],
+      "still_differs": "the loop matches; the target shares one stack slot between the returned handle and the local, ours does not",
+      "suspected_cause": "a handle type with constructors, as in FreeFunction_902cf0",
+      "best_similarity": 58.88,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

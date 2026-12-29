@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functiond599d0@@YAXPEAVGFxSprite@@PEAVGFxMovieRoot@@@Z": {
+      "rva": 13998544,
+      "size": 230
+    },
+    "?HasEventHandler@GFxSprite@@QEAA_NAEBUGFxEventId@@@Z": {
+      "rva": 14036304,
+      "size": null
+    },
+    "?Functiond36b00@GFxASCharacter@@QEAAXPEAVGFxMovieRoot@@@Z": {
+      "rva": 13855488,
+      "size": null
+    },
+    "?AddToPlayList@GFxASCharacter@@QEAAXPEAVGFxMovieRoot@@@Z": {
+      "rva": 13832368,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functiond599d0@@YAXPEAVGFxSprite@@PEAVGFxMovieRoot@@@Z",
+        "rva": "0xd599d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasEventHandler@GFxSprite@@QEAA_NAEBUGFxEventId@@@Z",
+        "rva": "0xd62d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiond36b00@GFxASCharacter@@QEAAXPEAVGFxMovieRoot@@@Z",
+        "rva": "0xd36b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddToPlayList@GFxASCharacter@@QEAAXPEAVGFxMovieRoot@@@Z",
+        "rva": "0xd310b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

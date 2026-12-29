@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ea5483dc74ceaebbd8d19a0a1f2c81a606398f0e11fefe65b24a7b0162801249.json",
+  "versions": [
+    {
+      "sha256": "ea5483dc74ceaebbd8d19a0a1f2c81a606398f0e11fefe65b24a7b0162801249",
+      "base": null,
+      "added": [
+        "__real@3a83126f",
+        "__real@3f800000",
+        "__real@7f7fffff",
+        "__real@3f000000",
+        "__CxxFrameHandler3",
+        "?GetScaleBasedOnLocation@TESRegionPointList@@QEAAMPEBVTESRegionPoint@@M@Z",
+        "?IsNearPoint@@YA_NPEBVTESRegionPoint@@0@Z",
+        "?IsInsideRegion@TESRegionPointList@@QEBA_NPEBVTESRegionPoint@@@Z",
+        "?GetDistanceSquared@TESRegionPoint@@QEBAMPEBV1@@Z",
+        "?DistanceTo@TESRegionPoint@@QEBAMPEBV1@@Z",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESRegionPoint@@QEAA@XZ",
+        "?Copy@TESRegionPoint@@QEBAPEAV1@PEAV1@@Z"
+      ]
+    }
+  ]
+}

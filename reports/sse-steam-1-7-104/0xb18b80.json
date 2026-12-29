@@ -27,7 +27,7 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "bd6e5311d0c7d15f77814a76735750fe7e3495fa6031c8f0518f42bbd473cb83",
+        "object_sha256": "3b3d3447b673bcd7dcea80e9959235b8c2f6422ee570ac0d373e9ee0bd5fef2e",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bshavok/hkArray.h",
@@ -36,6 +36,7 @@
           "reconstruction/bshavok/hkRefPtr.h",
           "reconstruction/bshavok/hkVector4.h",
           "reconstruction/bshavok/hkbEventQueue.h",
+          "reconstruction/bshavok/hkbEventQueue_bd0690.h",
           "reconstruction/bshavok/hkbModifier.h",
           "reconstruction/bshavok/hkbNode.h",
           "reconstruction/bshavok/hkbSenseHandleModifier_b17b20.h",
@@ -47,7 +48,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "b5a5a14a70bf31fe9de7ecfc571cccbd99d05864",
+    "base_sha": "a6dda9cec47a13b3ad83b4a18debbc62c08a8067",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
     "conclusion": "success",
@@ -58,7 +59,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "42ef99a7b2a548cb3b30a40f9579437c60ad757f",
+    "head_sha": "42bb4b6581732576ed0bf5bf1ebf302f29ea47f0",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -71,10 +72,10 @@
     "recipe_sha256": "f36b9488ed0e6a63aedeecee4190b52bcb9da06a35b4ba84db4c7491b7b67e1b",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52243655131,
+    "run_id": 52429335229,
     "rva": "0xb18b80",
     "schema": 2,
-    "source_sha256": "ee46567594e8b86169cf01f0a66a7bd39ca0f46b90d3e68a24277b8d349cab3d",
+    "source_sha256": "d159a0cd89e9dad5a8146daf8c89b6f7bd4a26a0810260b8fd8b78f2eea68d57",
     "status": "pass",
     "symbols": [
       "?UpdateOutput@hkbSenseHandleModifier@@QEAAXXZ"
@@ -110,7 +111,7 @@
         "candidate": {
           "code_section_sha256": "ecafe217985877d9af58b09f38d50db9c05cd6813a09e6aa762d5558d1a31590",
           "code_sections": 1,
-          "object_sha256": "bd6e5311d0c7d15f77814a76735750fe7e3495fa6031c8f0518f42bbd473cb83"
+          "object_sha256": "3b3d3447b673bcd7dcea80e9959235b8c2f6422ee570ac0d373e9ee0bd5fef2e"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -172,7 +173,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bshavok/hkbSenseHandleModifier_b18b80.cpp",
-          "source_revision": "ee46567594e8b86169cf01f0a66a7bd39ca0f46b90d3e68a24277b8d349cab3d"
+          "source_revision": "d159a0cd89e9dad5a8146daf8c89b6f7bd4a26a0810260b8fd8b78f2eea68d57"
         },
         "symbol_map_sha256": "111d55f96856b60b38392175477ad930de1460febe1354fcf75030e470a12bd0",
         "target": {
@@ -185,7 +186,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bshavok/hkbSenseHandleModifier_b18b80.cpp",
-    "digest": "ee46567594e8b86169cf01f0a66a7bd39ca0f46b90d3e68a24277b8d349cab3d",
+    "digest": "d159a0cd89e9dad5a8146daf8c89b6f7bd4a26a0810260b8fd8b78f2eea68d57",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bshavok/hkArray.h",
@@ -194,6 +195,7 @@
       "reconstruction/bshavok/hkRefPtr.h",
       "reconstruction/bshavok/hkVector4.h",
       "reconstruction/bshavok/hkbEventQueue.h",
+      "reconstruction/bshavok/hkbEventQueue_bd0690.h",
       "reconstruction/bshavok/hkbModifier.h",
       "reconstruction/bshavok/hkbNode.h",
       "reconstruction/bshavok/hkbSenseHandleModifier_b17b20.h",

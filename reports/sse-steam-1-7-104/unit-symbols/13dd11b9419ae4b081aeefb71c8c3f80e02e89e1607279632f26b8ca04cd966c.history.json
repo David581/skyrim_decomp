@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/13dd11b9419ae4b081aeefb71c8c3f80e02e89e1607279632f26b8ca04cd966c.json",
+  "versions": [
+    {
+      "sha256": "13dd11b9419ae4b081aeefb71c8c3f80e02e89e1607279632f26b8ca04cd966c",
+      "base": null,
+      "added": [
+        "?UpdateWorldBox@BoxPair_f4a610@@QEAAXAEBVNiTransform_f4a610@@@Z"
+      ]
+    }
+  ]
+}

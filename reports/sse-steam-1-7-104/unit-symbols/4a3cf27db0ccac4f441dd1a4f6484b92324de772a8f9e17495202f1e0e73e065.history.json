@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4a3cf27db0ccac4f441dd1a4f6484b92324de772a8f9e17495202f1e0e73e065.json",
+  "versions": [
+    {
+      "sha256": "4a3cf27db0ccac4f441dd1a4f6484b92324de772a8f9e17495202f1e0e73e065",
+      "base": null,
+      "added": [
+        "?CollidesWithSmallTransparentLayer@BGSProjectile@@QEBA_NXZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1593c70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Combined the nonzero and changed size tests to leave the success flag alone when size is unchanged",
+        "Tried alternate control flow and a local source permuter run"
+      ],
+      "still_differs": "The revised resize routine still differs in register selection",
+      "suspected_cause": "The lifetime of the success flag across the growth and construction paths may affect register allocation",
+      "best_similarity": 98.99,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

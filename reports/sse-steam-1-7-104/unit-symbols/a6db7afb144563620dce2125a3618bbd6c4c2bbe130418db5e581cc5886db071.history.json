@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a6db7afb144563620dce2125a3618bbd6c4c2bbe130418db5e581cc5886db071.json",
+  "versions": [
+    {
+      "sha256": "a6db7afb144563620dce2125a3618bbd6c4c2bbe130418db5e581cc5886db071",
+      "base": null,
+      "added": [
+        "?Function95ea10@@YAXXZ",
+        "?g_musicEnabled_95ea10@@3_NA",
+        "?g_playCount_95ea10@@3IA",
+        "?g_musicPath_95ea10@@3VBSStringT_3bacf0@@A",
+        "?g_musicFolder_95ea10@@3QBDB",
+        "?Function10c1d0@@YAHPEAX_KPEBX1@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?g_townDay04_95ea10@@3QBDB",
+        "?g_townDay01_95ea10@@3QBDB",
+        "??YBSStringT_3bacf0@@QEAAAEAV0@PEBD@Z",
+        "?g_emptyText_95ea10@@3QBDB",
+        "?g_format_95ea10@@3QBDB",
+        "sprintf_s",
+        "?g_prefix_95ea10@@3QBDB",
+        "?FormatPath_95ea10@@YAPEBDPEADIPEBD1@Z",
+        "??0SoundFileID_95ea10@@QEAA@PEBD@Z",
+        "?GetSingleton_95ea10@AudioManager_95ea10@@SAPEAU1@XZ",
+        "?g_musicSound_95ea10@@3USoundHandle_95ea10@@A",
+        "?BuildSound_95ea10@AudioManager_95ea10@@QEAAXAEAUSoundHandle_95ea10@@AEBUSoundFileID_95ea10@@IIPEBD@Z",
+        "?g_fadeTime_95ea10@@3GA",
+        "?FadeInPlay@SoundHandle_95ea10@@QEAAXG@Z",
+        "?Play@SoundHandle_95ea10@@QEAAXXZ"
+      ]
+    }
+  ]
+}

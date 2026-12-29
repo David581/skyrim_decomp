@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e660f2bab21dc29f25f1c1e1ea940cc5b9541e5011614f562a9b263b34e5020e.json",
+  "versions": [
+    {
+      "sha256": "e660f2bab21dc29f25f1c1e1ea940cc5b9541e5011614f562a9b263b34e5020e",
+      "base": null,
+      "added": [
+        "?read@StreamAdaptor@BShkbHkxDB@@UEAAHPEAXH@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?isCollisionEnabled@hkpGroupFilter@@UEBA?AUhkBool@@AEBUFilteredObject@@0@Z": {
+      "rva": 11780608,
+      "size": 35
+    },
+    "?isCollisionEnabled@hkpGroupFilter@@UEBA?AUhkBool@@AEBUFilteredRay@@AEBUFilteredObject@@@Z": {
+      "rva": 11781216,
+      "size": 35
+    },
+    "?isCollisionEnabledFilter@hkpGroupFilter@@QEBA?AUhkBool@@II@Z": {
+      "rva": 11781264,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?isCollisionEnabled@hkpGroupFilter@@UEBA?AUhkBool@@AEBUFilteredObject@@0@Z",
+        "rva": "0xb3c200",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?isCollisionEnabled@hkpGroupFilter@@UEBA?AUhkBool@@AEBUFilteredRay@@AEBUFilteredObject@@@Z",
+        "rva": "0xb3c460",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?isCollisionEnabledFilter@hkpGroupFilter@@QEBA?AUhkBool@@II@Z",
+        "rva": "0xb3c490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

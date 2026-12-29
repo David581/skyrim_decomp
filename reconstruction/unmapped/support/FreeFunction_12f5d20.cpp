@@ -1,7 +1,10 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
+// Function12f5d20, kind: GUESS(low)
 // 0x12f5d20 Function12f5d20
+// CI hash: 0x12f5d20 ?Function12f5d20@@YAPEBDH@Z
 // Adapted bodies: none.
 #include "FreeFunction_12f5d20.h"
 
@@ -21,7 +24,7 @@ const char* Function12f5d20(int kind)
         return g_Fourth_12f5d20;
     case 5:
         return g_Fifth_12f5d20;
-    case 8:
+    case 8:  // NOTE: original gives this kind the fallback label in a case of its own
         return g_Fallback_12f5d20;
     default:
         return g_Fallback_12f5d20;

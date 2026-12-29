@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers; the pinned image listing; the Fallout 3 sibling, named by the origin check only).
+// Source exposure: mixed (community headers; the pinned image listing; the Fallout 3 and Fallout 4 siblings, named by the origin check only).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x860ba0 Record860ba0::operator=
@@ -10,7 +10,6 @@
 Record860ba0& Record860ba0::operator=(const Record860ba0& a_rhs)
 {
     unk00 = a_rhs.unk00;
-    unk08 = a_rhs.unk08;
     unk10 = a_rhs.unk10;
     unk20 = a_rhs.unk20;
     unk28 = a_rhs.unk28;

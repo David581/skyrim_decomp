@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4d2345c69e2d36a7fb8832fd922c40d90d0d3d6e86298bb3ace6d7e50aecd30d.json",
+  "versions": [
+    {
+      "sha256": "4d2345c69e2d36a7fb8832fd922c40d90d0d3d6e86298bb3ace6d7e50aecd30d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1BSFaceGenModelMeshData@@QEAA@XZ",
+        "?unk@Global31e1180@@2PEAXEA",
+        "?Function42ee60@ReleaseQueue42bf50@@QEAAXPEAVEntry42bf50@@H@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/13474032d9137be65a1c2e0169add15b1c9de1cf2c5cdd8a4adf42ce1adf41e7.json",
+  "versions": [
+    {
+      "sha256": "13474032d9137be65a1c2e0169add15b1c9de1cf2c5cdd8a4adf42ce1adf41e7",
+      "base": null,
+      "added": [
+        "?SaveGame@MovementTweenerAgentFixedDelta@@UEAAXAEAVBSPathingStreamWrite@@@Z"
+      ]
+    }
+  ]
+}

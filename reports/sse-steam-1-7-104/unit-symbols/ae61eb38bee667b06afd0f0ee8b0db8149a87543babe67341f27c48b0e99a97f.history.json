@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ae61eb38bee667b06afd0f0ee8b0db8149a87543babe67341f27c48b0e99a97f.json",
+  "versions": [
+    {
+      "sha256": "ae61eb38bee667b06afd0f0ee8b0db8149a87543babe67341f27c48b0e99a97f",
+      "base": null,
+      "added": [
+        "?Functione8fc30@@YAXPEAUTessellator_e8fc30@@PEAUChainOwner_e8fc30@@PEAUSweep_e8fc30@@@Z",
+        "?Function_e900e0@Tessellator_e8fc30@@QEAAXPEAUChainOwner_e8fc30@@PEAUSweep_e8fc30@@@Z",
+        "?Function_e91320@Tessellator_e8fc30@@QEAAXPEAUChain_e8fc30@@I@Z",
+        "?Function_e8fe30@Tessellator_e8fc30@@QEAAXPEAUChainOwner_e8fc30@@PEAUSweep_e8fc30@@I@Z",
+        "?Function_e908b0@Tessellator_e8fc30@@QEAAXPEAUChainOwner_e8fc30@@PEAUSweep_e8fc30@@I@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b3d2aa3c34858b7e3585c925739849a4757210f6ac33e0614c076f2ed47b246a.json",
+  "versions": [
+    {
+      "sha256": "b3d2aa3c34858b7e3585c925739849a4757210f6ac33e0614c076f2ed47b246a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Functionbc0fc0@BSAnimationGraphManager@@QEAA_NPEAXAEBUChannelArray_bc0fc0@@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AppendTo@ChannelArray_bc0fc0@@QEBAXAEAV?$BSTArray@UChannelRef_bc0fc0@@VBSScrapArrayAllocator@@@@@Z",
+        "?Functionbc2bb0@BSAnimationGraphManager@@QEAA_NPEAXAEBV?$BSTArray@UChannelRef_bc0fc0@@VBSScrapArrayAllocator@@@@@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArray@UChannelRef_bc0fc0@@VBSScrapArrayAllocator@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

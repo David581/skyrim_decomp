@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee1831fcf892c446025ec68bd01caee4c16a730a5c727086c9bdb3cca8ddc6af.json",
+  "versions": [
+    {
+      "sha256": "ee1831fcf892c446025ec68bd01caee4c16a730a5c727086c9bdb3cca8ddc6af",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Load@TESIdleForm@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormType@TESFile@@QEAAIXZ",
+        "?Function1e6900@@YAXPEAVTESForm@@PEAVTESFile@@@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?Function1e6640@@YAXPEAVTESForm@@PEAVTESFile@@@Z",
+        "?LoadData@TESForm@@QEAAXPEAVTESFile@@PEAXG@Z",
+        "?Function4a6870@@YAXPEAVTESCondition@@PEAVTESFile@@@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?g_idleManager21a05f0@@3PEAVTESIdleManager@@EA",
+        "?Function3b8480@TESIdleManager@@QEAAXPEAVTESIdleForm@@@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1IdleEventName@@QEAA@XZ"
+      ]
+    }
+  ]
+}

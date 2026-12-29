@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xff6850",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "flat if/else chain over direct segment accesses: 294/306 B, 80/306 aligned bytes",
+        "early-continue with negated OR condition and two next-flag checks: 301/306 B, 109/306 aligned bytes"
+      ],
+      "still_differs": "candidate is 5 bytes shorter, block order differs, and the next-segment pointer/register schedule differs",
+      "suspected_cause": "MSVC chose a different control-flow layout and pointer common subexpression for the next segment",
+      "best_similarity": 35.62,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "internal",
+      "best_code": {
+        "kind": "local",
+        "ref": ".local/giveups/sse-steam-1-7-104/ff6850/1"
+      }
+    }
+  ]
+}

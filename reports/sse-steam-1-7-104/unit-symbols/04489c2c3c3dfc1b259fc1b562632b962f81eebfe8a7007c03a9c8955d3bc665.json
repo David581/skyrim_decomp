@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetDesiredProcessLevel@Actor@@QEBA?AW4ProcessLevel@@XZ": {
+      "rva": 6852160,
+      "size": 359
+    },
+    "?g_player@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?IsSleepingOrResting@PlayerCharacter@@QEBA_NXZ": {
+      "rva": 7607120,
+      "size": null
+    },
+    "?Function6abb90@Actor@@QEBA_NPEBVPlayerCharacter@@@Z": {
+      "rva": 6994832,
+      "size": null
+    },
+    "?g_saveLoadGame@@3PEAVBGSSaveLoadGame@@EA": {
+      "rva": 52575768,
+      "size": null
+    },
+    "?Get3D2@TESObjectREFR@@QEBAPEAVNiAVObject@@XZ": {
+      "rva": 3063008,
+      "size": null
+    },
+    "?g_modelLoader@@3PEAVModelLoader@@EA": {
+      "rva": 35251688,
+      "size": null
+    },
+    "?IsReferenceQueued@ModelLoader@@QEBA_NPEBVTESObjectREFR@@@Z": {
+      "rva": 1664512,
+      "size": null
+    },
+    "?OutsideSkyCellRange@Actor@@QEBA_NXZ": {
+      "rva": 6773808,
+      "size": null
+    },
+    "?g_tes@@3PEAVTES@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?IsCellLoaded@TES@@QEBA_NPEAVTESObjectCELL@@_N@Z": {
+      "rva": 1712640,
+      "size": null
+    },
+    "?Function2bb5d0@TESObjectCELL@@QEAA_NXZ": {
+      "rva": 2864592,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetDesiredProcessLevel@Actor@@QEBA?AW4ProcessLevel@@XZ",
+        "rva": "0x688e40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsSleepingOrResting@PlayerCharacter@@QEBA_NXZ",
+        "rva": "0x741350",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6abb90@Actor@@QEBA_NPEBVPlayerCharacter@@@Z",
+        "rva": "0x6abb90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_saveLoadGame@@3PEAVBGSSaveLoadGame@@EA",
+        "rva": "0x3223e18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get3D2@TESObjectREFR@@QEBAPEAVNiAVObject@@XZ",
+        "rva": "0x2ebce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_modelLoader@@3PEAVModelLoader@@EA",
+        "rva": "0x219e5e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsReferenceQueued@ModelLoader@@QEBA_NPEBVTESObjectREFR@@@Z",
+        "rva": "0x196600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?OutsideSkyCellRange@Actor@@QEBA_NXZ",
+        "rva": "0x675c30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tes@@3PEAVTES@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsCellLoaded@TES@@QEBA_NPEAVTESObjectCELL@@_N@Z",
+        "rva": "0x1a2200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2bb5d0@TESObjectCELL@@QEAA_NXZ",
+        "rva": "0x2bb5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

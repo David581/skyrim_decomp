@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bfd86f7b5669d4323fdeaaf86e2b0f218fef7736e2195dd115dbcd4899169bcc.json",
+  "versions": [
+    {
+      "sha256": "bfd86f7b5669d4323fdeaaf86e2b0f218fef7736e2195dd115dbcd4899169bcc",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@bf800000",
+        "?Update@BSTempEffectSPG@@UEAA_NM@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetCell3D@TESObjectCELL@@QEBAPEAVNiNode@@XZ",
+        "?g_sceneHolder3230740@@3PEAVSceneHolder3230740@@EA",
+        "?Update_ee0930@NiAVObject@@QEAAXAEAUNiUpdateData@@@Z",
+        "?GetInstance@Sky@@SAPEAV1@XZ",
+        "?g_precipitationWindMult209e560@@3MA",
+        "?UpdateShaderGeometry_2a0440@BGSShaderParticleGeometryData@@SAXPEAVNiAVObject@@PEAVNiCamera@@MMMMM@Z"
+      ]
+    }
+  ]
+}

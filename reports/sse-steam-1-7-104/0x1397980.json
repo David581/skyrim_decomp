@@ -1,0 +1,242 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "eccb60e82410440cb2f7abf717f2455817f32a71a9a0844a05e6cca7be77dedc",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/leaves/RecordUpdates.h",
+          "reconstruction/unmapped/support/Callback.h",
+          "reconstruction/unmapped/support/FreeFunction_13052c0.h",
+          "reconstruction/unmapped/support/FreeFunction_1391af0.h",
+          "reconstruction/unmapped/support/UniquePtr.h",
+          "reconstruction/unmapped/support/WebSocketOwner139aa40.h",
+          "reconstruction/unmapped/support/WebSocketOwner139aa40_1397980.cpp",
+          "reconstruction/unmapped/support/WebSocketOwner139aa40_1397980.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a4c9ed8c4c9f0c1d7610287e7cd2ba69abf78918",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b52e8b5c36fd59d9f512fd9f3179510078064c19",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "7b25c263b743db0046e950cc059275e76ae2dd2d574867d71f9c0fd2d98587d7",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "50f5c4be3dde0c2ff121f7939d8811aa71032875e393f101f1cde594927f986e",
+    "os": "windows",
+    "recipe_sha256": "f12f9e0e91ad36f915091a3c197af6aaba19805f555653d706aac0513205c7c3",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52423687335,
+    "rva": "0x1397980",
+    "schema": 2,
+    "source_sha256": "35b577fac33bada00c743dfa2b41584efb6c99219601c7140636632c643b3dcb",
+    "status": "pass",
+    "symbols": [
+      "?RefuseDisconnected1397980@WebSocketOwner139aa40@@AEAAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "7b25c263b743db0046e950cc059275e76ae2dd2d574867d71f9c0fd2d98587d7",
+      "normalized_sha256": "50f5c4be3dde0c2ff121f7939d8811aa71032875e393f101f1cde594927f986e",
+      "rva": 20543872,
+      "size": 335
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/WebSocketOwner139aa40_1397980.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x1397980",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-gs-reconstruction.json",
+    "sha256": "f12f9e0e91ad36f915091a3c197af6aaba19805f555653d706aac0513205c7c3"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "c96538a35cc30ad363b38956a244c13c69758232b78a997a66ac41f87cee6413",
+          "code_sections": 4,
+          "object_sha256": "eccb60e82410440cb2f7abf717f2455817f32a71a9a0844a05e6cca7be77dedc"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 40,
+          "code_bytes_exact": 295,
+          "code_bytes_total": 335,
+          "eh": {
+            "bytes": 176,
+            "handlers": {
+              "__GSHandlerCheck_EH": 1
+            },
+            "int_fields": 20,
+            "ref_fields": 19,
+            "structures": {
+              "funcinfo": 1,
+              "gs_data": 1,
+              "ip_to_state": 8,
+              "unwind_map_entry": 5
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 24,
+          "funclet_bytes_total": 36,
+          "funclet_end_evidence": {
+            "int3-padding": 3
+          },
+          "funclet_ranges": [
+            [
+              24213344,
+              12
+            ],
+            [
+              24213376,
+              12
+            ],
+            [
+              24213360,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 13
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 20543872,
+          "size": 335,
+          "symbol": "?RefuseDisconnected1397980@WebSocketOwner139aa40@@AEAAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "f12f9e0e91ad36f915091a3c197af6aaba19805f555653d706aac0513205c7c3"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/WebSocketOwner139aa40_1397980.cpp",
+          "source_revision": "35b577fac33bada00c743dfa2b41584efb6c99219601c7140636632c643b3dcb"
+        },
+        "symbol_map_sha256": "32033432ccc0c428c8ee85bea202f8a9efb9cd9ced0b7fe5af2e55703d26ad99",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x1397980"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/WebSocketOwner139aa40_1397980.cpp",
+    "digest": "35b577fac33bada00c743dfa2b41584efb6c99219601c7140636632c643b3dcb",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/leaves/RecordUpdates.h",
+      "reconstruction/unmapped/support/Callback.h",
+      "reconstruction/unmapped/support/FreeFunction_13052c0.h",
+      "reconstruction/unmapped/support/FreeFunction_1391af0.h",
+      "reconstruction/unmapped/support/UniquePtr.h",
+      "reconstruction/unmapped/support/WebSocketOwner139aa40.h",
+      "reconstruction/unmapped/support/WebSocketOwner139aa40_1397980.cpp",
+      "reconstruction/unmapped/support/WebSocketOwner139aa40_1397980.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/32033432ccc0c428c8ee85bea202f8a9efb9cd9ced0b7fe5af2e55703d26ad99.json",
+    "sha256": "32033432ccc0c428c8ee85bea202f8a9efb9cd9ced0b7fe5af2e55703d26ad99"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

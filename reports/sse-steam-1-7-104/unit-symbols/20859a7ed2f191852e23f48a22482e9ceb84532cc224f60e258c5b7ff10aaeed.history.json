@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/20859a7ed2f191852e23f48a22482e9ceb84532cc224f60e258c5b7ff10aaeed.json",
+  "versions": [
+    {
+      "sha256": "20859a7ed2f191852e23f48a22482e9ceb84532cc224f60e258c5b7ff10aaeed",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@PlayerCamera@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?SetState@TESCamera@@QEAAXPEAVTESCameraState@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0GI@@@@@6B@",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?Function8fc200@@YAIPEAVReturnStates8fbbf0@@PEAVTESCameraState@@@Z",
+        "??1?$BSTArrayAllocatorFunctor@V?$BSTSmallArrayHeapAllocator@$0GI@@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bf1836571d18b5ff241298c0b9087707185d666909c926545b357d988e0abbc9.json",
+  "versions": [
+    {
+      "sha256": "bf1836571d18b5ff241298c0b9087707185d666909c926545b357d988e0abbc9",
+      "base": null,
+      "added": [
+        "?Functiona6de20@@YAPEAURecorda6de20@@PEAU1@PEBU1@@Z",
+        "CopyBasea6de20",
+        "g_emptya6de20",
+        "SetTexta6de20",
+        "CopyContentsa6de20"
+      ]
+    }
+  ]
+}

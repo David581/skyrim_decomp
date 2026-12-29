@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7d54a1646236f58adb9a1ad19bf7706ec22d4c7d9c9c3fec3dad2b858146b4b3.json",
+  "versions": [
+    {
+      "sha256": "7d54a1646236f58adb9a1ad19bf7706ec22d4c7d9c9c3fec3dad2b858146b4b3",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__real@3f800000",
+        "?Function1012ab0@@YAXXZ",
+        "__chkstk",
+        "?g_dynamicBufferFlags@BSGraphics@@3PA_NA",
+        "?g_device@BSGraphics@@3PEAUID3D11Device@@EA",
+        "?g_dynamicBuffers@BSGraphics@@3PAPEAUID3D11Buffer@@A",
+        "?g_dynamicBufferQueries@BSGraphics@@3PAPEAUID3D11Query@@A",
+        "?g_particleIndexBuffer@BSGraphics@@3PEAUID3D11Buffer@@EA",
+        "?ConvertFloatToHalf@@YAGM@Z",
+        "?g_stripParticleIndexBuffer@BSGraphics@@3PEAUID3D11Buffer@@EA"
+      ]
+    }
+  ]
+}

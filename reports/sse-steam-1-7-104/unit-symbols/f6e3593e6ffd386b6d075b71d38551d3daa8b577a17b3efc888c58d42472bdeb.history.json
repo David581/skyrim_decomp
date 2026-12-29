@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f6e3593e6ffd386b6d075b71d38551d3daa8b577a17b3efc888c58d42472bdeb.json",
+  "versions": [
+    {
+      "sha256": "f6e3593e6ffd386b6d075b71d38551d3daa8b577a17b3efc888c58d42472bdeb",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?generate@BGSGamebryoSequenceGenerator@@UEBAXAEBVhkbContext@@PEAPEBVhkbGeneratorOutput@@AEAV3@M@Z",
+        "?g_hkMonitorStreamTlsIndex@@3IA",
+        "?g_timerGenerate@@3QBDB",
+        "?g_timerEnd@@3QBDB",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A"
+      ]
+    }
+  ]
+}

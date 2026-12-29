@@ -1,0 +1,227 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "b52cf1f6b9e5301fb63e52c06243f1e69511ad738504c5490651bdaa08e2050a",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/ByteOrder.h",
+          "reconstruction/bscore/MemoryContextScope.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim/ai/BGSProcedureBase_45ba80.cpp",
+          "reconstruction/skyrim/ai/BGSProcedureBase_45ba80.h",
+          "reconstruction/skyrim_shared/forms/TESFile.h",
+          "reconstruction/skyrim_shared/forms/TESFileNumbers.h",
+          "reconstruction/unmapped/leaves/BGSPackageDataList_44bcd0.h",
+          "reconstruction/unmapped/support/FreeFunction_45c280.h",
+          "reconstruction/unmapped/wrappers/BSTArrayResizeTrivial1.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "0803f0def5cd38b72552590661e4e25d3c500115",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "6116f26c07c18d2b0f9774a507ee98509bab1fd0",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "280c6f9e88006f0ae2a668c000c5bdcbf60452055d6df6301b628d2279416472",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "dafe4bcdbaced22923071d87c89df8a2077b25f4c1b082858de0674d70ee6d51",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52434054320,
+    "rva": "0x45ba80",
+    "schema": 2,
+    "source_sha256": "f3fb723742e0088ca63cd0841eea9adcd413cab96b7131d49be9f1fc85bc68ff",
+    "status": "pass",
+    "symbols": [
+      "?Load@BGSProcedureBase@@UEAAXPEAVTESFile@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "280c6f9e88006f0ae2a668c000c5bdcbf60452055d6df6301b628d2279416472",
+      "normalized_sha256": "dafe4bcdbaced22923071d87c89df8a2077b25f4c1b082858de0674d70ee6d51",
+      "rva": 4569728,
+      "size": 983
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/BGSProcedureBase_45ba80.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x45ba80",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "c5583bfa0e29ad99ec1a8c1ab8ec6e6dff6d3804cc0cd7d19f40a2b6fb0ed52d",
+          "code_sections": 2,
+          "object_sha256": "b52cf1f6b9e5301fb63e52c06243f1e69511ad738504c5490651bdaa08e2050a"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 124,
+          "code_bytes_exact": 859,
+          "code_bytes_total": 983,
+          "eh": {
+            "bytes": 96,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 9,
+            "ref_fields": 9,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 2,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 8,
+          "funclet_bytes_total": 12,
+          "funclet_end_evidence": {
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23507296,
+              12
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 29,
+            "REL32_1": 2,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4569728,
+          "size": 983,
+          "symbol": "?Load@BGSProcedureBase@@UEAAXPEAVTESFile@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/BGSProcedureBase_45ba80.cpp",
+          "source_revision": "f3fb723742e0088ca63cd0841eea9adcd413cab96b7131d49be9f1fc85bc68ff"
+        },
+        "symbol_map_sha256": "08942828f4581e94c42043204cedb98e53bf1a43fdbd5d871eb06cf917a33ea8",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x45ba80"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/BGSProcedureBase_45ba80.cpp",
+    "digest": "f3fb723742e0088ca63cd0841eea9adcd413cab96b7131d49be9f1fc85bc68ff",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/ByteOrder.h",
+      "reconstruction/bscore/MemoryContextScope.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim/ai/BGSProcedureBase_45ba80.cpp",
+      "reconstruction/skyrim/ai/BGSProcedureBase_45ba80.h",
+      "reconstruction/skyrim_shared/forms/TESFile.h",
+      "reconstruction/skyrim_shared/forms/TESFileNumbers.h",
+      "reconstruction/unmapped/leaves/BGSPackageDataList_44bcd0.h",
+      "reconstruction/unmapped/support/FreeFunction_45c280.h",
+      "reconstruction/unmapped/wrappers/BSTArrayResizeTrivial1.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/08942828f4581e94c42043204cedb98e53bf1a43fdbd5d871eb06cf917a33ea8.json",
+    "sha256": "08942828f4581e94c42043204cedb98e53bf1a43fdbd5d871eb06cf917a33ea8"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

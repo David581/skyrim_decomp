@@ -4,6 +4,7 @@
 // BSResource, EntryDB, EntryDBBase, EntryDBTraits, CArgs, DBTraits, Entry, Directory, FileID, IEntryDB: EXE_RTTI; the database classes with their bases and scopes as the type descriptors name them
 // LipSynchAnimDB, BSFaceGenDB, FG, TRI, BGSBtoDB, BGSBttDB, BGSBtrDB, BGSTerrainVisibilityDataDB, BShkbHkxDB, BSModelDB, BSTextureDB, ScaleformFile: EXE_RTTI
 // LipSynchAnim, CoordData, TriData, BGSDistantObjectBlock, BGSDistantTreeBlock, BGSTerrainChunk, BGSTerrainVisibilityData, DBData, FileData, NiNode, NiTexture, NiPointer, BSTSmartPointer, BSTSmartPointerIntrusiveRefCount: EXE_RTTI; the resource types in the same descriptors
+// OpaqueWideLoadArgs, OpaqueWideLoadArgs::unk00, ::unk08, ::unk10, ::unk18, ::unk20, Args: GUESS(low)
 // OpaqueLoadArgs, OpaqueLoadArgs::unk00, ::unk08, OpaqueLoadArgsPool, ::entries, ::freeList, ::freeIndex, Count, a_args, LoadArgs, LoadArgsPool, kReleaseQueues, Value, Release, a_pool: GUESS(low); the pools with a header of their own are used through it
 // Entry::FailLoad, oldArgs, expected, failed, unk00, unk08, ctrl, args, next, kRefCountMask, kFailed: GUESS(low)
 // EntryQueueLock, Acquire, state, EntryQueueList, EntryQueueBucket, EntryLink, EntryLink::next, QueuedEntry, TakeAll, Append, PopFront, a_first, a_end, a_entry, taken, first, end, lock, head, tail: GUESS(low)
@@ -49,8 +50,7 @@ class BSTSmartPointer;
 
 namespace BSResource
 {
-    // What a queued load needs, for a database where it is not known yet. Sixteen bytes is the entry size that gives the pools
-    // of these databases their sizes.
+    // What a queued load needs, for a database where it is not known yet. The size is the entry size of the database's pool.
     template <class DBTraits>
     struct OpaqueLoadArgs
     {
@@ -60,15 +60,28 @@ namespace BSResource
         std::uint64_t unk08;  // 08
     };
 
+    // The longer request that the databases of the distant object blocks and of the terrain chunks keep in their pools.
+    template <class DBTraits>
+    struct OpaqueWideLoadArgs
+    {
+        ~OpaqueWideLoadArgs();  // callee at 0x507340 in the database of the distant object blocks
+
+        std::uint64_t unk00;  // 00
+        std::uint64_t unk08;  // 08
+        std::uint64_t unk10;  // 10
+        std::uint64_t unk18;  // 18
+        std::uint64_t unk20;  // 20
+    };
+
     // The store of the load requests of such a database, laid out like the pools that have a header of their own.
-    template <class DBTraits, std::size_t Count>
+    template <class DBTraits, std::size_t Count, class Args = OpaqueLoadArgs<DBTraits>>
     struct OpaqueLoadArgsPool
     {
         // noexcept: the exception data of the database destructors treats this call as one that cannot throw. The spelling is a
         // guess; the accepted bscore/SynchronizedMap_fc5bb0.h declares a lock the same way and from the same evidence.
-        void Release(OpaqueLoadArgs<DBTraits>* a_args) noexcept;  // callee, declared only
+        void Release(Args* a_args) noexcept;  // callee, declared only
 
-        OpaqueLoadArgs<DBTraits> entries[Count];
+        Args                     entries[Count];
         // volatile: other threads change it with a locked instruction, as in the pools that have a header of their own
         void* volatile           freeList[Count];
         // volatile: other threads change it with a locked instruction, as in the pools that have a header of their own
@@ -130,8 +143,8 @@ namespace BGSBtoDB
     struct DBTraits
     {
         using Value = BGSDistantObjectBlock*;
-        using LoadArgs = BSResource::OpaqueLoadArgs<DBTraits>;
-        using LoadArgsPool = BSResource::OpaqueLoadArgsPool<DBTraits, 0x400>;
+        using LoadArgs = BSResource::OpaqueWideLoadArgs<DBTraits>;
+        using LoadArgsPool = BSResource::OpaqueLoadArgsPool<DBTraits, 0x200, LoadArgs>;
         static_assert(sizeof(LoadArgsPool) == 0x6008, "LoadArgsPool size");
         static constexpr std::uint32_t kReleaseQueues = 2;
 
@@ -157,8 +170,8 @@ namespace BGSBtrDB
     struct DBTraits
     {
         using Value = BGSTerrainChunk*;
-        using LoadArgs = BSResource::OpaqueLoadArgs<DBTraits>;
-        using LoadArgsPool = BSResource::OpaqueLoadArgsPool<DBTraits, 0x400>;
+        using LoadArgs = BSResource::OpaqueWideLoadArgs<DBTraits>;
+        using LoadArgsPool = BSResource::OpaqueLoadArgsPool<DBTraits, 0x200, LoadArgs>;
         static_assert(sizeof(LoadArgsPool) == 0x6008, "LoadArgsPool size");
         static constexpr std::uint32_t kReleaseQueues = 2;
 

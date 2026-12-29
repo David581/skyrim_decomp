@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8291f050a9a0eed9f487ef4eefe4c9cd7158a4cac0643361e2f6b15c4b4c7c59.json",
+  "versions": [
+    {
+      "sha256": "8291f050a9a0eed9f487ef4eefe4c9cd7158a4cac0643361e2f6b15c4b4c7c59",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GBarrierProjectile@@UEAAPEAXI@Z",
+        "??_7BarrierProjectile@@6BTESObjectREFR@@@",
+        "??_7BarrierProjectile@@6BBSHandleRefObject@@@",
+        "??_7BarrierProjectile@@6B?$BSTEventSink@UBSAnimationGraphEvent@@@@@",
+        "??_7BarrierProjectile@@6BIAnimationGraphManagerHolder@@@",
+        "?RemoveCollision@BarrierProjectile@@QEAAXI@Z",
+        "?Predestroy@TESObjectREFR@@QEAAXXZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1Projectile@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

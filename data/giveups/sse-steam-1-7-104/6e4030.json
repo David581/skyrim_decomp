@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6e4030",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a recursive sort as a template, with and without inline",
+        "the partition as a helper",
+        "an append without a test"
+      ],
+      "still_differs": "the target has the first pass of the sort inlined and calls it for the parts; the append of the last element has no test there",
+      "suspected_cause": "the sort of the array class and its append",
+      "best_similarity": 50.42,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

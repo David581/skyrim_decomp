@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0415ae0c04ef3241650c2e06f11bbae7ae104782bbf1be515846d9f478844c74.json",
+  "versions": [
+    {
+      "sha256": "0415ae0c04ef3241650c2e06f11bbae7ae104782bbf1be515846d9f478844c74",
+      "base": null,
+      "added": [
+        "?GetDifference@TimeOwner_7bf290@@QEAAMMM@Z",
+        "__real@42700000"
+      ]
+    }
+  ]
+}

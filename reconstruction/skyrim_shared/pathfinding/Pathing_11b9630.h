@@ -8,6 +8,8 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140580000_f_f2_mnipoint3.cpp:120 resembles operator* (found by the origin check; not opened for this file; CC0-1.0)
 // BSNavmeshVertex, BSNavmeshVertex::location, BSNavmeshTriangle, BSNavmeshTriangle::vertices, BSNavmeshTriangle::triangles, triangleFlags, traversalFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSNavmesh_11b9630: STANDIN GUESS(low); BSNavmesh of BSPathingLocation.h with the two arrays that follow its count
+// GetEdgeVertices: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged BSPathing_11ba150.h; the sibling hands the results out through pointers
+// a_startOut, a_endOut: GUESS(low); as in the merged BSPathing_11ba150.h
 // NavMeshHolder_11b9630: STANDIN GUESS(low); a counted pointer like BSTSmartPointer, the shared one stays as it is for its other users
 // TriHandle_11b9630, EdgeHandle_11b9630, EdgeLocation_11b9630, IsOpenEdge, GetTriangle, GetVertex, AppendEdge: GUESS(low)
 // EdgeCandidate_11b9630, edgeLocation, distanceSquared, heightDifference, GetCenter, kEdgeCount, kNoNeighbour, kOneThird, kInset: GUESS(low)
@@ -60,6 +62,9 @@ public:
 
     // The place of one corner; the number is not checked.
     const NiPoint3& GetVertex(std::uint32_t a_vertex) const { return vertices.data()[a_vertex].location; }
+
+    // Gives the two ends of an edge of a triangle.
+    bool GetEdgeVertices(std::uint16_t a_triangle, std::int32_t a_edge, NiPoint3& a_startOut, NiPoint3& a_endOut) const;  // callee at 0x11df7f0
 
     // The middle of a triangle.
     NiPoint3 GetCenter(std::uint16_t a_triangle) const

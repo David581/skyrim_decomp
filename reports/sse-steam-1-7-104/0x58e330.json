@@ -1,0 +1,194 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "940ab076ccaab1800b5ecb9a4b3b5b07dea06e25aab7c297458499945c543f29",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/std/StdMap58e330.cpp",
+          "reconstruction/std/StdMap58e330.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "0803f0def5cd38b72552590661e4e25d3c500115",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "cf9c17d426a0edfa14b8e288ba70a91bd77bb9c4",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "efe74fc2fb9bb1f224d8348e628a84be4bd58e6d7e8fc65c1e9c64eb83fe3160",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "c339d5a5303f64b5e97b460205793a08572d66220feda14f2172cf6a07bb809a",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52434500987,
+    "rva": "0x58e330",
+    "schema": 2,
+    "source_sha256": "98c0097e9d5236311e8acb9771e757f5285d06f18be29c7b1974bea4960535ad",
+    "status": "pass",
+    "symbols": [
+      "??$_Insert_at@AEBU?$pair@$$CBUStdMap58e330@@U1@@std@@PEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@UStdMap58e330@@U1@U?$less@UStdMap58e330@@@std@@V?$allocator@U?$pair@$$CBUStdMap58e330@@U1@@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUStdMap58e330@@U1@@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@1@AEBU?$pair@$$CBUStdMap58e330@@U1@@1@1@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "efe74fc2fb9bb1f224d8348e628a84be4bd58e6d7e8fc65c1e9c64eb83fe3160",
+      "normalized_sha256": "c339d5a5303f64b5e97b460205793a08572d66220feda14f2172cf6a07bb809a",
+      "rva": 5825328,
+      "size": 632
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/std/StdMap58e330.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "gpt-6.3-astra",
+  "function_id": "sse-steam-1-7-104-0x58e330",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "b9fd8d3a78120f4cc98296ee52caf6e37ef2a7b80d0dc040b6ed82e0c48149b0",
+          "code_sections": 1,
+          "object_sha256": "940ab076ccaab1800b5ecb9a4b3b5b07dea06e25aab7c297458499945c543f29"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 16,
+          "code_bytes_exact": 616,
+          "code_bytes_total": 632,
+          "eh": {
+            "bytes": 52,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 6,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 4
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 2,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 5825328,
+          "size": 632,
+          "symbol": "??$_Insert_at@AEBU?$pair@$$CBUStdMap58e330@@U1@@std@@PEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@UStdMap58e330@@U1@U?$less@UStdMap58e330@@@std@@V?$allocator@U?$pair@$$CBUStdMap58e330@@U1@@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUStdMap58e330@@U1@@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@1@AEBU?$pair@$$CBUStdMap58e330@@U1@@1@1@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/std/StdMap58e330.cpp",
+          "source_revision": "98c0097e9d5236311e8acb9771e757f5285d06f18be29c7b1974bea4960535ad"
+        },
+        "symbol_map_sha256": "92c6446cbfc76c8053b50cec67abc6ee527518dfaed4f1136ade3bd4d1268f6c",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x58e330"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/std/StdMap58e330.cpp",
+    "digest": "98c0097e9d5236311e8acb9771e757f5285d06f18be29c7b1974bea4960535ad",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/std/StdMap58e330.cpp",
+      "reconstruction/std/StdMap58e330.h"
+    ]
+  },
+  "submitter": "bencorbin91",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/92c6446cbfc76c8053b50cec67abc6ee527518dfaed4f1136ade3bd4d1268f6c.json",
+    "sha256": "92c6446cbfc76c8053b50cec67abc6ee527518dfaed4f1136ade3bd4d1268f6c"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

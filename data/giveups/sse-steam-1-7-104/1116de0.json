@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1116de0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed cached MOPP primitive extent copy and min-max reduction loop",
+        "Matched exact 467-byte function size, unwind metadata, and zero general register renames"
+      ],
+      "still_differs": "Exact 467-byte size and unwind metadata match, while inner loop indexing and vector min-max reduction order diverge in the tail",
+      "suspected_cause": "Unrolled extent reduction and direction-offset addressing order differ in the cached primitive loop",
+      "best_similarity": 77.52,
+      "similarity_basis": "exact byte match (81.80 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1116de0.cpp"
+      }
+    }
+  ]
+}

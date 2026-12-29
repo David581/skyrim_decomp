@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/81155851ea11eb0dd746a1d0aef2e98d107582aeb11c9acf626ebcf31e4c3f19.json",
+  "versions": [
+    {
+      "sha256": "81155851ea11eb0dd746a1d0aef2e98d107582aeb11c9acf626ebcf31e4c3f19",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?UpdateMorphs@TESNPC@@QEAAXPEAX0@Z",
+        "?g_TESNPCDefaultMorph@@3QBDB",
+        "TESNPCFormatMorph",
+        "?g_TESNPCPresets@@3QBUTESNPCPreset@@B",
+        "?g_TESNPCMorphFormat@@3QBDB",
+        "??0TESNPCMorphName@@QEAA@PEBD@Z",
+        "?g_TESNPCMorphManager@@3PEAUTESNPCMorphManager@@EA",
+        "?TESNPCApplyMorph@@YAXPEAUTESNPCMorphManager@@PEAX1PEAVTESNPC@@AEBUTESNPCMorphName@@M@Z",
+        "??1TESNPCMorphName@@QEAA@XZ",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?g_TESNPCSliders@@3QBUTESNPCSlider@@B",
+        "?TESNPCUseSpecialMorph@@YA_NPEAUTESNPCMorphRace@@@Z"
+      ]
+    }
+  ]
+}

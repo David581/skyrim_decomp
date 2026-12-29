@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetSkyTechniqueName@@YAXIPEADI@Z": {
+      "rva": 22359360,
+      "size": 232
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?kSkySunOccludeTechnique@@3QBDB": {
+      "rva": 28606704,
+      "size": null
+    },
+    "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?kSkySunGlareTechnique@@3QBDB": {
+      "rva": 28606720,
+      "size": null
+    },
+    "?kSkyMoonAndStarsMaskTechnique@@3QBDB": {
+      "rva": 28606736,
+      "size": null
+    },
+    "?kSkyStarsTechnique@@3QBDB": {
+      "rva": 28606760,
+      "size": null
+    },
+    "?kSkyCloudsTechnique@@3QBDB": {
+      "rva": 28606776,
+      "size": null
+    },
+    "?kSkyCloudsLerpTechnique@@3QBDB": {
+      "rva": 28606792,
+      "size": null
+    },
+    "?kSkyCloudsFadeTechnique@@3QBDB": {
+      "rva": 28606808,
+      "size": null
+    },
+    "?kSkyTextureTechnique@@3QBDB": {
+      "rva": 28606824,
+      "size": null
+    },
+    "?kSkyTechnique@@3QBDB": {
+      "rva": 28606840,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetSkyTechniqueName@@YAXIPEADI@Z",
+        "rva": "0x1552d40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkySunOccludeTechnique@@3QBDB",
+        "rva": "0x1b480f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkySunGlareTechnique@@3QBDB",
+        "rva": "0x1b48100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkyMoonAndStarsMaskTechnique@@3QBDB",
+        "rva": "0x1b48110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkyStarsTechnique@@3QBDB",
+        "rva": "0x1b48128",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkyCloudsTechnique@@3QBDB",
+        "rva": "0x1b48138",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkyCloudsLerpTechnique@@3QBDB",
+        "rva": "0x1b48148",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkyCloudsFadeTechnique@@3QBDB",
+        "rva": "0x1b48158",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkyTextureTechnique@@3QBDB",
+        "rva": "0x1b48168",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkyTechnique@@3QBDB",
+        "rva": "0x1b48178",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

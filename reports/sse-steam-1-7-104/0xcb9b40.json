@@ -1,0 +1,196 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "a97289c18ea778f34c5461b418add519debbe4f5a2ec7a3e0bd09c06c7963e9f",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bshavok/MotionPair_cb9b40.cpp",
+          "reconstruction/bshavok/MotionPair_cb9b40.h",
+          "reconstruction/bshavok/hkVector4_1081450.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "c3d5e177fb50d94a03a392b45312c4f256e244f2",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "42c724417db55e2696748b26623307658a9a73e9",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "267280c938dcf816a928d5ce885d807ab8d73cb67d45a8b5aab96204dcd49f9d",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "e62bf81e1606a9b55aa5850326d68a1e95d68eb8390df0e0d9c8b974094cfb42",
+    "os": "windows",
+    "recipe_sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52421338486,
+    "rva": "0xcb9b40",
+    "schema": 2,
+    "source_sha256": "93e12ecba7beb0a3d4a0ac0509f04a2447e7c113ee715ac307cae32181e0e39c",
+    "status": "pass",
+    "symbols": [
+      "?SetMul@MotionPair_cb9b40@@QEAAXAEBUMotionMatrix_cb9b40@@AEBU1@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "267280c938dcf816a928d5ce885d807ab8d73cb67d45a8b5aab96204dcd49f9d",
+      "normalized_sha256": "e62bf81e1606a9b55aa5850326d68a1e95d68eb8390df0e0d9c8b974094cfb42",
+      "rva": 13343552,
+      "size": 193
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/MotionPair_cb9b40.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Code",
+  "function_id": "sse-steam-1-7-104-0xcb9b40",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.00.23918-o2-root-includes.json",
+    "sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "17fe762f746a30075f31c004b41113fae17cc3fa2cd5c5c181160352491a6931",
+          "code_sections": 1,
+          "object_sha256": "a97289c18ea778f34c5461b418add519debbe4f5a2ec7a3e0bd09c06c7963e9f"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 0,
+          "code_bytes_exact": 193,
+          "code_bytes_total": 193,
+          "eh": {
+            "bytes": 0,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {},
+          "self_rva_fields": 0,
+          "unwind": "none-in-range",
+          "unwind_bytes_exact": 0,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 0
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 13343552,
+          "size": 193,
+          "symbol": "?SetMul@MotionPair_cb9b40@@QEAAXAEBUMotionMatrix_cb9b40@@AEBU1@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "6eb5a82907d122084c992c75c3f5700da764aebee8fa5371fb816a9bff770902",
+          "compiler_version": "19.00.23918 for x64 (toolset dir 14.00.23918, VS 2015 Update 2 packages of Microsoft's vs2015.2.com_enu image)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/MotionPair_cb9b40.cpp",
+          "source_revision": "93e12ecba7beb0a3d4a0ac0509f04a2447e7c113ee715ac307cae32181e0e39c"
+        },
+        "symbol_map_sha256": "f2b230c331a74a1413e99b1ce3238e43db1e47fa592ab5383abaa5031fa2935e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xcb9b40"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/MotionPair_cb9b40.cpp",
+    "digest": "93e12ecba7beb0a3d4a0ac0509f04a2447e7c113ee715ac307cae32181e0e39c",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bshavok/MotionPair_cb9b40.cpp",
+      "reconstruction/bshavok/MotionPair_cb9b40.h",
+      "reconstruction/bshavok/hkVector4_1081450.h"
+    ]
+  },
+  "submitter": "dunwich",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f2b230c331a74a1413e99b1ce3238e43db1e47fa592ab5383abaa5031fa2935e.json",
+    "sha256": "f2b230c331a74a1413e99b1ce3238e43db1e47fa592ab5383abaa5031fa2935e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned/19.00.23918.sha256",
+    "sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84"
+  }
+}

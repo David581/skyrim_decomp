@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aca6475f8f63c32994a884880488cd8dc1cad1d148e1d0dfa0e34ec57870f5c6.json",
+  "versions": [
+    {
+      "sha256": "aca6475f8f63c32994a884880488cd8dc1cad1d148e1d0dfa0e34ec57870f5c6",
+      "base": null,
+      "added": [
+        "__imp_MapVirtualKeyA",
+        "__imp_GetKeyState",
+        "__ImageBase",
+        "__imp_ToUnicode",
+        "?Process@BSWin32KeyboardDevice@@UEAAXM@Z",
+        "?g_directInputManager@@3PEAVBSDirectInputManager@@EA",
+        "?GetDeviceData@BSDirectInputManager@@QEAAXPEAVIDirectInputDevice8A@@PEAIPEAPEAUDIDEVICEOBJECTDATA@@@Z",
+        "?SetButtonState@BSInputDevice@@QEAAXIM_N0@Z",
+        "?keyboardState@?N@??Process@BSWin32KeyboardDevice@@UEAAXM@Z@4PAEA",
+        "?g_inputEventQueue@@3PEAVBSInputEventQueue@@EA",
+        "?EnqueueCharEvent@BSInputEventQueue@@QEAAXI@Z"
+      ]
+    }
+  ]
+}

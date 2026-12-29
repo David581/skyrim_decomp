@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/54ab201a8a756afd4fad821c2d47d8ccb2ee55c51ae38a25959dcacc88b31815.json",
+  "versions": [
+    {
+      "sha256": "54ab201a8a756afd4fad821c2d47d8ccb2ee55c51ae38a25959dcacc88b31815",
+      "base": null,
+      "added": [
+        "?CreateDisjointQueries1011d50@@YAXXZ",
+        "?g_timerFrames_3334780@@3PAUTimerFrame1011d50@@A",
+        "?g_device1012ed0@@3PEAUID3D11Device@@EA"
+      ]
+    }
+  ]
+}

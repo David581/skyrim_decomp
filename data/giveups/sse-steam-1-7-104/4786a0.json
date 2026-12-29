@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4786a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the body of the Fallout 4 sibling without its take-off step",
+        "several forms and orders of the two radii",
+        "a named reference to the path",
+        "the state by reference and by pointer"
+      ],
+      "still_differs": "the target keeps the address of the path member on the stack and tests the new request for null three times after it was used",
+      "suspected_cause": "a smart pointer whose constructor converts from a plain pointer",
+      "best_similarity": 74.92,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

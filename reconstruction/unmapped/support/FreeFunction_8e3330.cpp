@@ -1,12 +1,14 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// 0x8e3330 Function8e3330::Function8e3330
-// CI hash: 0x8e3330 ??0Function8e3330@@QEAA@XZ
+// Source exposure: mixed (CrashLogger PDB names; community declarations; the image's run-time type information; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
+// 0x8e3330 CombatPathBuildRequest::CombatPathBuildRequest
+// CI hash: 0x8e3330 ??0CombatPathBuildRequest@@QEAA@XZ
 // Adapted bodies: none.
 #include "FreeFunction_8e3330.h"
 
-// Construct both buffers and the pair with an empty handle and mode one.
-Function8e3330::Function8e3330() : handle{nullptr}, mode(1)
+// Starts without an object, with two unset locations and an empty list.
+CombatPathBuildRequest::CombatPathBuildRequest() :
+    unk68(1)
 {
 }

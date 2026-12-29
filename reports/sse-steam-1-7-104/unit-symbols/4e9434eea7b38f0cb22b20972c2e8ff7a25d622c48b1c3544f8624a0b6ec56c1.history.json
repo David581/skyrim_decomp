@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4e9434eea7b38f0cb22b20972c2e8ff7a25d622c48b1c3544f8624a0b6ec56c1.json",
+  "versions": [
+    {
+      "sha256": "4e9434eea7b38f0cb22b20972c2e8ff7a25d622c48b1c3544f8624a0b6ec56c1",
+      "base": null,
+      "added": [
+        "?LinkObject@NiPSysGravityModifier@@UEAAXAEAVNiStream@@@Z",
+        "?LinkObject@NiPSysModifier@@UEAAXAEAVNiStream@@@Z",
+        "?ReadLinkID@NiStream@@QEAAPEAVNiAVObject@@XZ",
+        "??_GNiPSysGravityModifier@@UEAAPEAXI@Z",
+        "??1NiPSysGravityModifier@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?NiBinaryStreamLoad@@YAXAEAVNiBinaryStream@@AEAI@Z",
+        "?NiStreamLoadBinary@@YAXAEAVNiStream@@AEAI@Z",
+        "?NiStreamSaveBinary@@YAXAEAVNiStream@@AEBI@Z",
+        "?SaveBinary@NiPSysGravityModifier@@UEAAXAEAVNiStream@@@Z",
+        "?SaveBinary@NiPSysModifier@@UEAAXAEAVNiStream@@@Z",
+        "?Functionedc070@Unlockedc070@@QEAAXPEAUContextedc070@@@Z"
+      ]
+    }
+  ]
+}

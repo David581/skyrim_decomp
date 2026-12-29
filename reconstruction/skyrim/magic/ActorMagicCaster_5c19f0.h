@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; the executable's run-time type information; community headers; CrashLogger PDB names).
+// Source exposure: mixed (the pinned image listing; the executable's run-time type information; community headers; CrashLogger PDB names; sibling source).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ActorMagicCaster: STANDIN EXE_RTTI
@@ -7,6 +7,7 @@
 // ShadowSceneNode::QueueLightAdd: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiPointer, NiRefObject, NiRefObject::DeleteThis, NiRefObject::DecRefCount, _refCount, BSLight, BSLight::light, NiAVObject, NiAVObject::parent, NiNode, NiNode::DetachChild2: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSLight::unk10, NiAVObject::unk10, Slot00 to Slot37: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140020000_3_o2.cpp:853 holds the same helper as NiPointer::Reset (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/909843796213e68f30f4ae4ba4482d588f119a823aca5caea9af75d82e4f06d0.json",
+  "versions": [
+    {
+      "sha256": "909843796213e68f30f4ae4ba4482d588f119a823aca5caea9af75d82e4f06d0",
+      "base": null,
+      "added": [
+        "?Func2@hkDataObjectNative_c655d0@@QEBA?AUObjectAndClass@@XZ",
+        "?hasVtable@hkClass@@QEBAPEA_NPEA_N@Z"
+      ]
+    }
+  ]
+}

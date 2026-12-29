@@ -6,6 +6,8 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1406f7dc0.cpp:75 resembles BSPointerHandleManagerInterface::GetSmartPointer (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e67e10.cpp:73 resembles BSPointerHandleManagerInterface::GetSmartPointer (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1401c0040.cpp:458 resembles BSPointerHandleSmartPointer::BSPointerHandleSmartPointer (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140010000_9_f4_mbstarray.cpp:35 resembles BSPointerHandle::operator= (found by the origin check after drafting; not opened; nothing was adapted from it; CC0-1.0)
+// Adapted bodies: BSPointerHandle::operator= from a handle of another class, from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSPointerHandle.h:146 (MIT)
 // BSHandleRefObject, BSHandleRefObject::IncRefCount, BSHandleRefObject::DecRefCount, BSHandleRefObject::kRefCountMask: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only what the compared code uses is declared
 // BSHandleRefObject::DeleteThis: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BSHandleRefObject::refCount: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); declared there in src/f4global/f4g_140d78810.cpp:103
@@ -20,9 +22,10 @@
 // HandleEntry::ptr: GUESS(low)
 // BSPointerHandleManagerInterface, BSPointerHandleManagerInterface::value_type, BSPointerHandleManagerInterface::GetSmartPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSPointerHandleManagerInterface::Lookup, BSPointerHandleManagerInterface::kIndexMask, BSPointerHandleManagerInterface::kAgeMask, BSPointerHandleManagerInterface::kInUseBit, BSPointerHandleManagerInterface::kIndexShift: GUESS(low)
+// BSPointerHandleManagerInterface::GetHandle: CRASHLOGGER_PDB(59818@2026.10.24)
 // BSPointerHandleSmartPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // a_rhs: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// a_handle, a_out, a_array, a_index, a_count: GUESS(low)
+// a_handle, a_out, a_array, a_index, a_count, a_object: GUESS(low)
 #pragma once
 
 #include "../../bscore/BSTArray_ce0a20.h"
@@ -76,6 +79,14 @@ public:
     BSPointerHandle(const BSPointerHandle& a_rhs) : handle(a_rhs.handle) {}
     BSPointerHandle& operator=(const BSPointerHandle& a_rhs) = default;
 
+    // Takes the number of a handle for another class, such as an actor's where any placed object may stand.
+    template <class U>
+    BSPointerHandle& operator=(const BSPointerHandle<U>& a_rhs)
+    {
+        handle = a_rhs.handle;
+        return *this;
+    }
+
     bool operator==(const BSPointerHandle& a_rhs) const { return handle == a_rhs.handle; }
     explicit operator bool() const { return handle != 0; }
 
@@ -102,6 +113,9 @@ class BSPointerHandleManagerInterface
 {
 public:
     using value_type = T;
+
+    // Makes the handle of an object: the null handle while nothing holds the object, the empty one without an object.
+    static BSPointerHandle<T> GetHandle(T* a_object);  // callee at 0x36d8a0 (Actor), declared only
 
     // Points the output at the object the handle names, or at nothing when the handle is empty or stale.
     static bool Lookup(const BSPointerHandle<T>& a_handle, NiPointer<T>& a_out)

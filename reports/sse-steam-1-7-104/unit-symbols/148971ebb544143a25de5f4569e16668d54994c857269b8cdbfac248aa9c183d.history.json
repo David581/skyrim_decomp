@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/148971ebb544143a25de5f4569e16668d54994c857269b8cdbfac248aa9c183d.json",
+  "versions": [
+    {
+      "sha256": "148971ebb544143a25de5f4569e16668d54994c857269b8cdbfac248aa9c183d",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?GetSquaredDistanceToSegment@FreeFunction_1121df0@@YAMAEBUhkVector4@@00AEAU2@PEAM@Z",
+        "?g_zero19ba4b0@@3UhkVector4@@B",
+        "?g_minusOne1829450@@3UhkVector4@@B"
+      ]
+    }
+  ]
+}

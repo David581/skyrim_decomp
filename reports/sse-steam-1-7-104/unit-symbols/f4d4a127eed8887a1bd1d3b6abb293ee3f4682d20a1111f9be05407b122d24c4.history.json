@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f4d4a127eed8887a1bd1d3b6abb293ee3f4682d20a1111f9be05407b122d24c4.json",
+  "versions": [
+    {
+      "sha256": "f4d4a127eed8887a1bd1d3b6abb293ee3f4682d20a1111f9be05407b122d24c4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1OptionalOwner_1259750@@QEAA@XZ"
+      ]
+    }
+  ]
+}

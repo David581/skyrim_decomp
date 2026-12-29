@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5d3a689724ba3b4606f94eada7c098c9b3b3c1b771237823424de81808884f65.json",
+  "versions": [
+    {
+      "sha256": "5d3a689724ba3b4606f94eada7c098c9b3b3c1b771237823424de81808884f65",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?InitiateUseWeaponPackage@Actor@@QEAAXPEAVTESForm@@PEAVTESObjectREFR@@1H1_N222@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?CreatePackage@TESPackage@@SAPEAV1@I@Z",
+        "?SetPackType@TESPackage@@QEAAXI@Z",
+        "??0PackageLocation@@QEAA@XZ",
+        "?SetLocReference@PackageLocation@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?SetPackageLocation@TESPackage@@QEAAXPEBVPackageLocation@@@Z",
+        "??0PackageTarget@@QEAA@XZ",
+        "?SetTargType@PackageTarget@@QEAAXW4TargetType@1@@Z",
+        "?SetTargObject@PackageTarget@@QEAAXPEAVTESForm@@@Z",
+        "?SetPackageTarget@TESPackage@@QEAAXPEBVPackageTarget@@@Z",
+        "?SetTargReference@PackageTarget@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?GetCurrentEditorPackage@Actor@@QEAAPEAVTESPackage@@XZ",
+        "?CopyAllFlags@TESPackage@@QEAAXPEBV1@@Z",
+        "?SetPackageSecondLocation@TESPackage@@QEAAXPEBVPackageLocation@@@Z",
+        "??1PackageLocation@@UEAA@XZ",
+        "?GetUseWeaponPackageData@TESPackage@@QEAAPEAVTESUseWeaponPackageData@@XZ",
+        "?SetAttackTarget@TESUseWeaponPackageData@@QEAAXPEAVPackageTarget@@@Z",
+        "?ComputeLastTimeProcessed@ActorProcess@@QEAAXXZ",
+        "??1PackageTarget@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

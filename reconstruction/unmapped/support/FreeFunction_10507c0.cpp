@@ -1,17 +1,22 @@
-// Source exposure: binary-analysis
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
-// 0x10507c0 Function10507c0
+// Source exposure: mixed (the pinned image listing; through the included headers, community declarations, CrashLogger PDB names and the executable's run-time type information).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// 0x10507c0 bhkConstraintProjector_10507c0::ProjectConstraints
+// CI hash: 0x10507c0 ?ProjectConstraints@bhkConstraintProjector_10507c0@@QEAAXXZ
 // Adapted bodies: none
-// Function10507c0, Object_10507c0, Buf_10507c0, Helper_10a20d0, Helper_10a2190, Helper_aa29b0: GUESS(low) STANDIN
+// kProjectorPreset: GUESS(low); as in the merged bshavok/bhkWorld_104ac30.cpp
 #include "FreeFunction_10507c0.h"
 
-// Serializes the array through a temporary buffer, frees the backing storage, and resets count.
-void Function10507c0(Object_10507c0* self)
+// The preset of the projector's settings for violated constraints.
+constexpr std::int32_t kProjectorPreset = 3;
+
+// Projects the constraints that were collected, then gives them back and empties the list.
+void bhkConstraintProjector_10507c0::ProjectConstraints()
 {
-    Buf_10507c0 buf;
-    Helper_10a20d0(&buf, 3u);
-    Helper_10a2190(&buf, &self->data, 0u, 0.0f);
-    Helper_aa29b0(self->data, self->count, 8u);
-    self->count = 0u;
+    Owner10a20d0 settings;
+    settings.Initialise(kProjectorPreset);
+    Project_10a2190(settings, &constraints, nullptr, 0.0f);
+    RemoveReferences(constraints._data, constraints._size, sizeof(hkpConstraintInstance*));
+    constraints._size = 0;
 }

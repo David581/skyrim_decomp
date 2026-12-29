@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa906afa7fbd33ed410c999612da47a197a7cfd8f26be1f087dc658e00aafd5e.json",
+  "versions": [
+    {
+      "sha256": "aa906afa7fbd33ed410c999612da47a197a7cfd8f26be1f087dc658e00aafd5e",
+      "base": null,
+      "added": [
+        "__real@3ee66666",
+        "__real@3f0ccccd",
+        "__real@428bfb85",
+        "__real@3f800000",
+        "?GetRandomPointInCollision405380@NiAVObject@@SA?AUNiPoint3@@PEAV1@@Z",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??$TraverseScenegraphObjects@VFirstCollisionVisitor@@@@YA?AW4BSVisitControl@@PEAVNiAVObject@@AEAVFirstCollisionVisitor@@@Z",
+        "?GetRigidBody@bhkCollisionObject@@QEAAPEAVbhkRigidBody@@XZ",
+        "?GetLocalAabb1058c70@bhkRigidBody@@QEAAXAEAUhkAabb@@@Z",
+        "?Function1d6e40@@YAMMM@Z",
+        "?NiRTTI_bhkRigidBodyT@@3UNiRTTI@@B",
+        "?GetTransform@bhkRigidBody@@UEAAPEAUhkTransform@@AEAU2@@Z",
+        "__xmm@80000000800000008000000080000000",
+        "??DNiTransform@@QEBA?AU0@AEBU0@@Z"
+      ]
+    }
+  ]
+}

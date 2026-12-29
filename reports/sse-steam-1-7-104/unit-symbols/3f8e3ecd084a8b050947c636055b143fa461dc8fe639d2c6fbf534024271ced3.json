@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??0CombatMagicCasterReanimate@@QEAA@PEAVCombatInventoryItemMagic@@@Z": {
+      "rva": 8615520,
+      "size": 123
+    },
+    "??1CombatMagicCasterReanimate@@UEAA@XZ": {
+      "rva": 8615664,
+      "size": 120
+    },
+    "?SetupAimController@CombatMagicCasterReanimate@@UEAAXPEAVCombatProjectileAimController@@@Z": {
+      "rva": 8616816,
+      "size": 114
+    },
+    "?SaveGame@CombatMagicCasterReanimate@@UEAAXPEAVBGSSaveGameBuffer@@@Z": {
+      "rva": 8616944,
+      "size": 153
+    },
+    "??_7NiRefObject@@6B@": {
+      "rva": 25165752,
+      "size": null
+    },
+    "?g_refObjectCount331c620@@3JA": {
+      "rva": 53593632,
+      "size": null
+    },
+    "??_7CombatMagicCaster@@6B@": {
+      "rva": 26556184,
+      "size": null
+    },
+    "??_7CombatMagicCasterReanimate@@6B@": {
+      "rva": 26556640,
+      "size": null
+    },
+    "??1CombatObject@@UEAA@XZ": {
+      "rva": 8736560,
+      "size": null
+    },
+    "??1?$CombatPointer@VCombatInventoryItemMagic@@@@QEAA@XZ": {
+      "rva": 8706256,
+      "size": null
+    },
+    "?FindTarget837d80@@YAAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV1@PEAVCombatController@@PEAVCombatInventoryItemMagic@@@Z": {
+      "rva": 8617344,
+      "size": null
+    },
+    "?SaveGame@CombatObject@@UEAAXPEAVBGSSaveGameBuffer@@@Z": {
+      "rva": 8736640,
+      "size": null
+    },
+    "?SaveObject854fa0@@YAXPEAVBGSSaveGameBuffer@@PEAX@Z": {
+      "rva": 8736672,
+      "size": null
+    },
+    "?GetSmartPointer@?$HandleManager18ff80@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z": {
+      "rva": 1638272,
+      "size": null
+    },
+    "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z": {
+      "rva": 6527744,
+      "size": null
+    },
+    "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VTESObjectREFR@@@@@@QEAA@XZ": {
+      "rva": 1632656,
+      "size": null
+    },
+    "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ": {
+      "rva": 1633056,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CombatMagicCasterReanimate@@QEAA@PEAVCombatInventoryItemMagic@@@Z",
+        "rva": "0x837660",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatMagicCasterReanimate@@UEAA@XZ",
+        "rva": "0x8376f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetupAimController@CombatMagicCasterReanimate@@UEAAXPEAVCombatProjectileAimController@@@Z",
+        "rva": "0x837b70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveGame@CombatMagicCasterReanimate@@UEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "rva": "0x837bf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7NiRefObject@@6B@",
+        "rva": "0x17fffb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_refObjectCount331c620@@3JA",
+        "rva": "0x331c620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CombatMagicCaster@@6B@",
+        "rva": "0x1953718",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CombatMagicCasterReanimate@@6B@",
+        "rva": "0x19538e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatObject@@UEAA@XZ",
+        "rva": "0x854f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$CombatPointer@VCombatInventoryItemMagic@@@@QEAA@XZ",
+        "rva": "0x84d8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindTarget837d80@@YAAEAV?$BSPointerHandle@VTESObjectREFR@@@@AEAV1@PEAVCombatController@@PEAVCombatInventoryItemMagic@@@Z",
+        "rva": "0x837d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveGame@CombatObject@@UEAAXPEAVBGSSaveGameBuffer@@@Z",
+        "rva": "0x854f80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveObject854fa0@@YAXPEAVBGSSaveGameBuffer@@PEAX@Z",
+        "rva": "0x854fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSmartPointer@?$HandleManager18ff80@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "rva": "0x18ff80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z",
+        "rva": "0x639b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VTESObjectREFR@@@@@@QEAA@XZ",
+        "rva": "0x18e990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "rva": "0x18eb20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/adcc6bd540e24c6b1ae096e2385625fa1d0aee1b14b81147b90d74ae8f31e899.json",
+  "versions": [
+    {
+      "sha256": "adcc6bd540e24c6b1ae096e2385625fa1d0aee1b14b81147b90d74ae8f31e899",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "__CxxFrameHandler3",
+        "?Function60f560@@YAXV?$function@$$A6AXPEAURequestItem60f560@@W4LoginResult60f560@@@Z@std@@PEAURequestItem60f560@@@Z",
+        "?Function1598ef0@BSWin32SystemUtility@@SAPEAV1@XZ",
+        "?g_queueLock3220b20@@3VBSCriticalSection@@A",
+        "?g_loginDone3220b1c@@3_NA",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?g_loginQueue3220b48@@3VLoginQueue60f560@@A",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?Function15993d0@BSWin32SystemUtility@@QEAA_NXZ",
+        "?g_loginStarted3220b1d@@3_NA",
+        "?Function60fa80@@YAXXZ",
+        "?Function1599430@BSWin32SystemUtility@@QEAAXXZ",
+        "??1?$function@$$A6AXPEAURequestItem60f560@@W4LoginResult60f560@@@Z@std@@QEAA@XZ",
+        "??1?$BSAutoLock@VBSCriticalSection@@@@QEAA@XZ",
+        "??1LoginRequest60f560@@QEAA@XZ",
+        "??1?$_Func_class@XPEAURequestItem60f560@@W4LoginResult60f560@@@std@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

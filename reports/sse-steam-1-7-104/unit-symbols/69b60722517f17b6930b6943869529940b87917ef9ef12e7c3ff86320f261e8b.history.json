@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/69b60722517f17b6930b6943869529940b87917ef9ef12e7c3ff86320f261e8b.json",
+  "versions": [
+    {
+      "sha256": "69b60722517f17b6930b6943869529940b87917ef9ef12e7c3ff86320f261e8b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSPathingLOSGridMap@@QEAA@XZ",
+        "??_7BSPathingLOSGridMap@@6B@",
+        "?g_losGridTableSentinel@@3IB",
+        "??0BSPathingLocation@@QEAA@XZ",
+        "??0BSReadWriteLock@@QEAA@XZ",
+        "??1LOSGridTable1200230@@QEAA@XZ",
+        "??1BSPathingLocation@@QEAA@XZ"
+      ]
+    }
+  ]
+}

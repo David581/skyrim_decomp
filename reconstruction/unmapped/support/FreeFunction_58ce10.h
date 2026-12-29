@@ -1,7 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
-// Function58ce10, Source_58ce10, Buffer_58ce10, Text_58ce10, Reader_58ce10, ReaderVec_58ce10, g_sources_58ce10, unk00, name20, data00, size08, unk00_80, contentId80, unk88, flagD5, unkD6, first00, last08, end10, Set_10d710, Ready_15bd060, PushBack, EmplaceReallocate_11de30, CStr, Equals, a_out, a_text, a_maxLen, a_other, a_rhs, a_where, a_val: GUESS(low)
+// Function58ce10, Source_58ce10, Buffer_58ce10, Text_58ce10, Reader_58ce10, ReaderVec_58ce10, g_sources_58ce10, unk00, name20, data00, size08, unk00_80, contentId80, unk88, flagD4, flagD5, unkD6, first00, last08, end10, Set_10d710, Ready_15bd060, PushBack, EmplaceReallocate_11de30, CStr, Equals, a_out, a_text, a_maxLen, a_other, a_rhs, a_where, a_val: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -72,11 +72,13 @@ struct Reader_58ce10
 
     std::uint8_t unk00_80[0x80];  // 0x00
     Buffer_58ce10 contentId80;    // 0x80
-    std::uint8_t unk88[0x45];     // 0x90
+    std::uint8_t unk88[0x44];     // 0x90
+    bool flagD4;                  // 0xD4
     bool flagD5;                  // 0xD5
     std::uint8_t unkD6[0x9A];     // 0xD6
 };
 static_assert(offsetof(Reader_58ce10, contentId80) == 0x80, "Reader_58ce10::contentId80 offset");
+static_assert(offsetof(Reader_58ce10, flagD4) == 0xD4, "Reader_58ce10::flagD4 offset");
 static_assert(offsetof(Reader_58ce10, flagD5) == 0xD5, "Reader_58ce10::flagD5 offset");
 static_assert(sizeof(Reader_58ce10) == 0x170, "Reader_58ce10 size");
 

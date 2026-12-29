@@ -1,12 +1,12 @@
 // Source exposure: mixed (the pinned image listing; CrashLogger PDB names; CommonLibSSE-NG declarations).
-// Code origin: adapted from the merged units unmapped/support/MatrixPrototypeda2650 (the split into an object and its prototype part), thirdparty/scaleform/GASObject_d10ff0 (what the object starts with) and unmapped/support/FreeFunction_d11940 (the release of a function reference), with the member names of the function reference from thirdparty/scaleform/Ownerd114d0_d114d0 of the open pull request 4096 (commit 7d97c9fb04, same contributor, CC0-1.0), checked against the pinned image listing.
+// Code origin: adapted from the merged units unmapped/support/MatrixPrototypeda2650 (the split into an object and its prototype part), thirdparty/scaleform/GASObject_d10ed0 (the script object and its bases; its constructor from a string context is written after the body there) and unmapped/support/FreeFunction_d11940 (the release of a function reference), with the member names of the function reference from thirdparty/scaleform/Ownerd114d0_d114d0 of the open pull request 4096 (commit 7d97c9fb04, same contributor, CC0-1.0), checked against the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-noeh.json
 // 0xd11220 GASObjectProto::GASObjectProto
 // 0xd11840 GASPrototypeBase::~GASPrototypeBase
-// CI hash: 0xd11220 ??0GASObjectProto@@QEAA@PEAVGASStringContext@@AEBUFunctionReferenced11220@@@Z
+// CI hash: 0xd11220 ??0GASObjectProto@@QEAA@PEAUGASStringContext@@AEBUFunctionReferenced11220@@@Z
 // CI hash: 0xd11840 ??1GASPrototypeBase@@UEAA@XZ
-// Adapted bodies: GASObjectProto::GASObjectProto and ScriptPrototyped11220 from MatrixPrototypeda2650, GASObject::GASObject from GASObject::Functiond10ff0, GASPrototypeBase::~GASPrototypeBase from Functiond11940, all merged units of this repository.
+// Adapted bodies: GASObjectProto::GASObjectProto and ScriptPrototyped11220 from MatrixPrototypeda2650, GASObject::GASObject from the constructor in GASObject_d10ed0, GASPrototypeBase::~GASPrototypeBase from Functiond11940, all merged units of this repository.
 #include "GASObjectProto_d11220.h"
 
 // Builds the script object without a prototype of its own, links the constructor function and adds the prototype's functions.

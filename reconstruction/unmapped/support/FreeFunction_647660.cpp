@@ -1,12 +1,13 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; community headers).
 // Code origin: original reconstruction from the pinned image listing.
-// 0x647660 Function647660
-// Adapted bodies: none.
+// Adapted bodies: none
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0x647660 GetManifestPath647660
+// CI hash: 0x647660 ?GetManifestPath647660@@YAXAEBUDownloadedContent@@AEAUBSFixedString@@@Z
 #include "FreeFunction_647660.h"
 
-// Pass copies of both records to the shared context with the supplied argument.
-void Function647660(const Source647660* source, void* argument)
+// Gives the path of the manifest file of a content.
+void GetManifestPath647660(const DownloadedContent& a_content, BSFixedString& a_path)
 {
-    Submit647660(source->second, source->first, g_context647660, argument);
+    BuildManifestPath(a_content.name, a_content.version, g_contentFolder20b4ce8, a_path);
 }

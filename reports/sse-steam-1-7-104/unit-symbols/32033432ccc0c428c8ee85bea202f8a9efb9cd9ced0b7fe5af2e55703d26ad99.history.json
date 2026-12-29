@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/32033432ccc0c428c8ee85bea202f8a9efb9cd9ced0b7fe5af2e55703d26ad99.json",
+  "versions": [
+    {
+      "sha256": "32033432ccc0c428c8ee85bea202f8a9efb9cd9ced0b7fe5af2e55703d26ad99",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?RefuseDisconnected1397980@WebSocketOwner139aa40@@AEAAXPEAUUnk1397980@@PEAUCompletion1397980@@@Z",
+        "__security_cookie",
+        "Text_1b007d0",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?append@FixedString1391af0@@QEAAXPEBD_K@Z",
+        "??4RecordText1391af0@@QEAAAEAV0@$$QEAV0@@Z",
+        "?g_allocFn1391af0@@3P6APEAX_K@ZEA",
+        "?g_freeFn1391af0@@3P6AXPEAX@ZEA",
+        "?Add@Unk1397980@@QEAAX$$QEAV?$UniquePtr@VBaseCallback@bnet@@@bnet@@@Z",
+        "__security_check_cookie",
+        "??1?$UniquePtr@V?$Callback@Uvoid_t@bnet_std@@URefusal1397980@@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VBaseCallback@bnet@@@bnet@@QEAA@XZ",
+        "??1RecordText1391af0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

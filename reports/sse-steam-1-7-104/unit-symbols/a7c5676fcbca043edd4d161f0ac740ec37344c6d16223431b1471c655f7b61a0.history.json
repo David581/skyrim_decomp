@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a7c5676fcbca043edd4d161f0ac740ec37344c6d16223431b1471c655f7b61a0.json",
+  "versions": [
+    {
+      "sha256": "a7c5676fcbca043edd4d161f0ac740ec37344c6d16223431b1471c655f7b61a0",
+      "base": null,
+      "added": [
+        "__imp_VirtualFree",
+        "?mainQuit@bhkMemorySystem_10a16e0@@UEAAHUFlagSet@1@@Z",
+        "?Function10e0820@SolverAllocator_10a16e0@@QEAAXPEAXH@Z"
+      ]
+    }
+  ]
+}

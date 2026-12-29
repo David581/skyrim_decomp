@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9e4f9ef0dd4a1ef2575e64772468b6c59398e2b50c3e5125080adcc756bd9011.json",
+  "versions": [
+    {
+      "sha256": "9e4f9ef0dd4a1ef2575e64772468b6c59398e2b50c3e5125080adcc756bd9011",
+      "base": null,
+      "added": [
+        "?stbi__zexpand@StbImageC@@YAHPEAUstbi__zbuf@@PEADH@Z",
+        "?stbi__text_output_buffer_limit@StbImageC@@3QBDB",
+        "?stbi__g_failure_reason@StbImageC@@3PEBDEB",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Reallocate@MemoryManager_eafb80@@QEAAPEAXPEAX_KI_N@Z",
+        "?stbi__text_outofmem@StbImageC@@3QBDB"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "be005bca6d8606d6a3941de355267ee67a88423608c395c7fa330dce76dd47a3",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim/interface/RemapHandler_c31d0.cpp",
+          "reconstruction/skyrim/interface/RemapHandler_c31d0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "22ed52f15b86f49958b7824580f9218c8cb40067",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "613e493338b76bf5a4147544e5c74413f3c40f68",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "eecaf40f6a30e81cd788e6ab406a790d5f214c6daae1bc423192b875587c6da1",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "5225ac63f6715a75ad60abbf58fd31122e704e5c5f7025a864cc2e51a588e47a",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52414233975,
+    "rva": "0xc31d0",
+    "schema": 2,
+    "source_sha256": "6add0b5189811dc3378f367b981647f79b133e0e1f2c712fa2e12b9851f0b3fb",
+    "status": "pass",
+    "symbols": [
+      "??__Eg_remapHandler20bc728@JournalInputMapping@@YAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "eecaf40f6a30e81cd788e6ab406a790d5f214c6daae1bc423192b875587c6da1",
+      "normalized_sha256": "5225ac63f6715a75ad60abbf58fd31122e704e5c5f7025a864cc2e51a588e47a",
+      "rva": 799184,
+      "size": 12
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/interface/RemapHandler_c31d0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0xc31d0",
+  "match_record_schema": 3,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "b7af0508cb93841e74e235910cbd32c7f269dc39cae3c3c8e6b5f6cec813a9fc",
+          "code_sections": 1,
+          "object_sha256": "be005bca6d8606d6a3941de355267ee67a88423608c395c7fa330dce76dd47a3"
+        },
+        "comparator": {
+          "source_sha256": "cf7e68c444f92558792952b6032ed3f9aeb48a6264d881ef2946a025bd1ca643",
+          "version": "0.7.1-internal"
+        },
+        "contract_version": 3,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 8,
+          "code_bytes_exact": 4,
+          "code_bytes_total": 12,
+          "eh": {
+            "bytes": 0,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 2
+          },
+          "self_rva_fields": 0,
+          "unwind": "none-in-range",
+          "unwind_bytes_exact": 0,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 0
+        },
+        "detail": "all contract v3 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "internal_identity": {
+            "entry_offset": 0,
+            "identity_schema": 1,
+            "map_key": "local-qbrnfx32-jfha5p54-dgckd2u7-4rjq6p35-p3axcbwx-ejte2mlx-iumq",
+            "object_sha256": "be005bca6d8606d6a3941de355267ee67a88423608c395c7fa330dce76dd47a3",
+            "section_name": ".text$di",
+            "section_number": 10,
+            "source_digest_method": "tu-sha256-v1",
+            "source_path": "reconstruction/skyrim/interface/RemapHandler_c31d0.cpp",
+            "source_revision": "6add0b5189811dc3378f367b981647f79b133e0e1f2c712fa2e12b9851f0b3fb",
+            "storage_class": 3,
+            "symbol_type": 32
+          },
+          "rva": 799184,
+          "size": 12,
+          "symbol": "??__Eg_remapHandler20bc728@JournalInputMapping@@YAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 2,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/interface/RemapHandler_c31d0.cpp",
+          "source_revision": "6add0b5189811dc3378f367b981647f79b133e0e1f2c712fa2e12b9851f0b3fb"
+        },
+        "symbol_map_sha256": "d6205ebd66163fed8c9de932a222d0f3e8f293813875953f1f7afe026cb2e7ad",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xc31d0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/interface/RemapHandler_c31d0.cpp",
+    "digest": "6add0b5189811dc3378f367b981647f79b133e0e1f2c712fa2e12b9851f0b3fb",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim/interface/RemapHandler_c31d0.cpp",
+      "reconstruction/skyrim/interface/RemapHandler_c31d0.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/d6205ebd66163fed8c9de932a222d0f3e8f293813875953f1f7afe026cb2e7ad.json",
+    "sha256": "d6205ebd66163fed8c9de932a222d0f3e8f293813875953f1f7afe026cb2e7ad"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

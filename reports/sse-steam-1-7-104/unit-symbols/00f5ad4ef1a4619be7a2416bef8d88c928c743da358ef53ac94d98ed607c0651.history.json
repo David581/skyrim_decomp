@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/00f5ad4ef1a4619be7a2416bef8d88c928c743da358ef53ac94d98ed607c0651.json",
+  "versions": [
+    {
+      "sha256": "00f5ad4ef1a4619be7a2416bef8d88c928c743da358ef53ac94d98ed607c0651",
+      "base": null,
+      "added": [
+        "??0ImageSpaceEffectNoise@@QEAA@XZ",
+        "??0ImageSpaceEffect@@QEAA@XZ",
+        "??_7ImageSpaceEffectNoise@@6B@",
+        "?kPermutation@@3QBEB",
+        "?g_noiseEffect@@3PEAVImageSpaceEffectNoise@@EA",
+        "?g_noisePoint0@@3VNiPoint3@@A",
+        "?g_noisePoint1@@3VNiPoint3@@A",
+        "?g_noisePoint2@@3VNiPoint3@@A",
+        "?g_noisePoint3@@3VNiPoint3@@A",
+        "?g_noisePoint4@@3VNiPoint3@@A"
+      ]
+    }
+  ]
+}

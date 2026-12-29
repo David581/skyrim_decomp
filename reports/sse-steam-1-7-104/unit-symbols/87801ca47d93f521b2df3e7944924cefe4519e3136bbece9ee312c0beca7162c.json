@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?MoveTo@TextBlock160ba90@@QEAAXMM@Z": {
+      "rva": 23116432,
+      "size": 365
+    },
+    "?SetBounds@TextBlock160ba90@@QEAAXAEBUUIRect@@@Z": {
+      "rva": 23116816,
+      "size": 349
+    },
+    "?g_textManager369ade0@@3PEAVTextManager1620ba0@@EA": {
+      "rva": 57257440,
+      "size": null
+    },
+    "?GetTextExtent@TextManager1620ba0@@QEAA?AUTextSize1620ba0@@PEBDMPEBUUIColor@@@Z": {
+      "rva": 18360688,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?MoveTo@TextBlock160ba90@@QEAAXMM@Z",
+        "rva": "0x160ba90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetBounds@TextBlock160ba90@@QEAAXAEBUUIRect@@@Z",
+        "rva": "0x160bc10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_textManager369ade0@@3PEAVTextManager1620ba0@@EA",
+        "rva": "0x369ade0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTextExtent@TextManager1620ba0@@QEAA?AUTextSize1620ba0@@PEBDMPEBUUIColor@@@Z",
+        "rva": "0x1182970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

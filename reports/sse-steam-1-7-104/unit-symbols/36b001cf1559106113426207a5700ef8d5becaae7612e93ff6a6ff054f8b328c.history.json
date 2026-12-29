@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/36b001cf1559106113426207a5700ef8d5becaae7612e93ff6a6ff054f8b328c.json",
+  "versions": [
+    {
+      "sha256": "36b001cf1559106113426207a5700ef8d5becaae7612e93ff6a6ff054f8b328c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1DerivedTriShapeef24d0@@UEAA@XZ",
+        "??_7BSTriShape@@6B@",
+        "?g_geometryRenderer331d7c0@@3PEAVGeometryRenderer331d7c0@@EA",
+        "??1BSGeometry@@UEAA@XZ"
+      ]
+    }
+  ]
+}

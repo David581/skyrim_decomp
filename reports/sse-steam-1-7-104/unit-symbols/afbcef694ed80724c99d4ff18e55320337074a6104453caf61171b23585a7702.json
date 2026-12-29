@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?UpdateCurrentInstanceGlobal@TESQuest_3d3000@@QEAA_NPEAVTESGlobal@@@Z": {
+      "rva": 4009984,
+      "size": 246
+    },
+    "?UpdateValueForGlobal@BGSQuestInstanceText@@QEAA_NPEAVTESGlobal@@@Z": {
+      "rva": 3775120,
+      "size": null
+    },
+    "?AddGlobal@BGSQuestInstanceText@@QEAAXPEAVTESGlobal@@@Z": {
+      "rva": 3774272,
+      "size": null
+    },
+    "?ForEachAlias_3db930@@YAXAEBU?$BSTArray@PEAVBGSBaseAlias@@@@AEBUClearCachedText@@@Z": {
+      "rva": 4045104,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?UpdateCurrentInstanceGlobal@TESQuest_3d3000@@QEAA_NPEAVTESGlobal@@@Z",
+        "rva": "0x3d3000",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateValueForGlobal@BGSQuestInstanceText@@QEAA_NPEAVTESGlobal@@@Z",
+        "rva": "0x399a90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddGlobal@BGSQuestInstanceText@@QEAAXPEAVTESGlobal@@@Z",
+        "rva": "0x399740",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ForEachAlias_3db930@@YAXAEBU?$BSTArray@PEAVBGSBaseAlias@@@@AEBUClearCachedText@@@Z",
+        "rva": "0x3db930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

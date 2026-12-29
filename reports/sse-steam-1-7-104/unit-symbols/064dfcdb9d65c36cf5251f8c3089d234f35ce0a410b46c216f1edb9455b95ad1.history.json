@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/064dfcdb9d65c36cf5251f8c3089d234f35ce0a410b46c216f1edb9455b95ad1.json",
+  "versions": [
+    {
+      "sha256": "064dfcdb9d65c36cf5251f8c3089d234f35ce0a410b46c216f1edb9455b95ad1",
+      "base": null,
+      "added": [
+        "local-uw2hcxf6-h27n2u3y-pnhjkqjo-krkl37oo-yprmcxbq-2f3j222q-zg7a",
+        "?Function5c7720@@YA_NPEAVObject5c7720@@PEAX1PEAH@Z",
+        "?Allocate@GrabActorEffect@@SAPEAV1@PEAVMagicTarget@@PEAVMagicItem@@PEAVEffect@@@Z",
+        "?g_GrabActorEffectRegistration@@3VAutoAERegistrar@ActiveEffectFactory@@A",
+        "??0AutoAERegistrar@ActiveEffectFactory@@QEAA@HPEAX00@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c96663295d0cae96a49d11c1e74ca9b16f3d2926305fe80e3636b034bc404d50.json",
+  "versions": [
+    {
+      "sha256": "c96663295d0cae96a49d11c1e74ca9b16f3d2926305fe80e3636b034bc404d50",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?MountActor@Actor@@QEAA_NPEAV1@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?IsBeingRidden@Actor@@QEBA_NXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MountInteraction@@QEAA@PEAVActor@@0@Z",
+        "?GetMountInteraction@Actor@@QEAA_NAEAV?$BSTSmartPointer@VRefrInteraction@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "?StartInteraction78ca60@@YA_NPEAVActor@@AEBV?$BSTSmartPointer@VRefrInteraction@@UBSTSmartPointerIntrusiveRefCount@@@@_N@Z",
+        "?Function686420@Actor@@QEAAX_N@Z",
+        "??1?$BSTSmartPointer@VRefrInteraction@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

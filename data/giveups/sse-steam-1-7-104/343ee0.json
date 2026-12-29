@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x343ee0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the shared list and a list of its own",
+        "the test declared only, inline in several forms and specialized",
+        "the destructor outside the class",
+        "loops over a pointer to the list"
+      ],
+      "still_differs": "3 bytes short; the target calls the test and still keeps the values of the list across it, as if its body were visible",
+      "suspected_cause": "the inlining limit at the test for an empty list",
+      "best_similarity": 75.9,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

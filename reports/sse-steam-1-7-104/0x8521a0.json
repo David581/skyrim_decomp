@@ -28,10 +28,11 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "bbd32cabcf7e45ded1798cdab36e91d63adc577d863c3693d6de8145d3e8f8a2",
+        "object_sha256": "0b055b07e8a71b8fe05148c9d52656c5e51874a33fa520ffc3f071fe8f781fe7",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSReadWriteLock.h",
           "reconstruction/bscore/BSTArray_ce0a20.h",
           "reconstruction/bscore/MemoryManager.h",
           "reconstruction/gamebryo/nimain/NiPointer.h",
@@ -45,7 +46,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e0ffefecdf122b2a51adc4c64b20b35a33f5a310",
+    "base_sha": "833fb7fab67f9415c54d160151db63cf1696ed82",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -56,7 +57,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "a10d010b25f4e8edad1d8160746d8b53267b188e",
+    "head_sha": "e30dab355b523abdcc412be250df25f92ebf5bd6",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -69,10 +70,10 @@
     "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52304883120,
+    "run_id": 52452435953,
     "rva": "0x8521a0",
     "schema": 2,
-    "source_sha256": "3d983c81d520b5fdfd8aa8e2e6d8c91e620dcd4997a91bdca6ea02b1fcc403da",
+    "source_sha256": "f596037c21657157ab27def27051bde541e91553b9182580773cbc7b25689d73",
     "status": "pass",
     "symbols": [
       "?Function8521a0@CombatManager@@QEAAPEAVCombatController@@PEAVActor@@PEAVCombatGroup@@@Z"
@@ -108,7 +109,7 @@
         "candidate": {
           "code_section_sha256": "3a5e9420f801cab37ce99712953019732abaa147a4403c3d7d51a1dde869e5a0",
           "code_sections": 3,
-          "object_sha256": "bbd32cabcf7e45ded1798cdab36e91d63adc577d863c3693d6de8145d3e8f8a2"
+          "object_sha256": "0b055b07e8a71b8fe05148c9d52656c5e51874a33fa520ffc3f071fe8f781fe7"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -193,7 +194,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/CombatManager_8521a0.cpp",
-          "source_revision": "3d983c81d520b5fdfd8aa8e2e6d8c91e620dcd4997a91bdca6ea02b1fcc403da"
+          "source_revision": "f596037c21657157ab27def27051bde541e91553b9182580773cbc7b25689d73"
         },
         "symbol_map_sha256": "bd223fbce22807482a190d0d2ed19fbe3006c57bf952f4b953e102528e0f40ef",
         "target": {
@@ -206,10 +207,11 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/CombatManager_8521a0.cpp",
-    "digest": "3d983c81d520b5fdfd8aa8e2e6d8c91e620dcd4997a91bdca6ea02b1fcc403da",
+    "digest": "f596037c21657157ab27def27051bde541e91553b9182580773cbc7b25689d73",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSReadWriteLock.h",
       "reconstruction/bscore/BSTArray_ce0a20.h",
       "reconstruction/bscore/MemoryManager.h",
       "reconstruction/gamebryo/nimain/NiPointer.h",

@@ -1,33 +1,31 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; the fields and the entry type are those of the merged unit unmapped/support/Function_2d11b0.h, whose table class has a base and cannot be written as constant data.
+// Source exposure: mixed (the pinned image listing; through the included headers, the sources named there).
+// Code origin: original reconstruction from the pinned image listing; the table, its entries and its storage are the shared templates of bscore/BSTScatterTable.h and bscore/BSTHashMap_1200650.h. Changed after the first version: the table is that shared type with its constructor, no longer a separate structure filled as plain data.
 // SPDX-License-Identifier: CC0-1.0
-// ValueTable_1a8e0, ValueTable_1a8e0::~ValueTable_1a8e0, unk00, capacity, freeCount, lastFree, sentinel, unk18, entries: GUESS(low)
-// g_table207bb10: GUESS(low); named after its address
-// g_chainEnd207b9a8: GUESS(low)
+// ValueTable_1a8e0, ValueTable_1a8e0::ValueTable_1a8e0, ValueTable_1a8e0::~ValueTable_1a8e0: GUESS(low)
+// g_table207bb10, g_chainEnd207b9a8: GUESS(low); named after their addresses
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-#include "Function_2d11b0.h"
+#include "../../bscore/BSTHashMap_1200650.h"
 
-// A chained hash table.
-struct ValueTable_1a8e0
+// The place that ends every chain of this table type; only its address is used.
+extern ScatterTableEntry<std::uint32_t, std::uint32_t> g_chainEnd207b9a8;  // data at 0x207b9a8
+
+// guess: the chained hash table from a four-byte key to a four-byte value. The shared template declares neither its
+// constructor nor its destructor, so both are added here.
+class ValueTable_1a8e0 : public BSTScatterTable<ScatterTableMapTraits<std::uint32_t, std::uint32_t>>
 {
-    ~ValueTable_1a8e0();  // callee at 0x2d11b0, declared only
-
-    std::uint32_t unk00;      // 00
-    std::uint32_t capacity;   // 04
-    std::uint32_t freeCount;  // 08
-    std::uint32_t lastFree;   // 0C
-    Entry_2d11b0* sentinel;   // 10
-    std::uint64_t unk18;      // 18
-    Entry_2d11b0* entries;    // 20
+public:
+    // An empty table without storage.
+    constexpr ValueTable_1a8e0() : BSTScatterTable<ScatterTableMapTraits<std::uint32_t, std::uint32_t>>()
+    {
+        pSentinel = &g_chainEnd207b9a8;
+    }
+    ~ValueTable_1a8e0();  // callee at 0x2d11b0
 };
-static_assert(offsetof(ValueTable_1a8e0, entries) == 0x20, "ValueTable_1a8e0::entries offset");
+static_assert(offsetof(ValueTable_1a8e0, pSentinel) == 0x10, "ValueTable_1a8e0::pSentinel offset");
+static_assert(sizeof(ValueTable_1a8e0) == 0x28, "ValueTable_1a8e0 size");
 
-// The marker that ends every chain of this table type; its address is 0x207b9a8.
-extern std::uint8_t g_chainEnd207b9a8[4];
-
-// guess: a table from a four-byte key to a four-byte value.
-extern ValueTable_1a8e0 g_table207bb10;  // address 0x207bb10
+extern ValueTable_1a8e0 g_table207bb10;  // data at 0x207bb10

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6f49c40825228c8116cc97eaf19212611af062eacb973dcc8b36ea892031e5bc.json",
+  "versions": [
+    {
+      "sha256": "6f49c40825228c8116cc97eaf19212611af062eacb973dcc8b36ea892031e5bc",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GProjectDBData@BShkbHkxDB@@UEAAPEAXI@Z",
+        "??_7ProjectDBData@BShkbHkxDB@@6B@",
+        "?RemoveReference@ProjectObject@@QEAAXXZ",
+        "??1ProjectName@@QEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$ProjectIndex@$00@@QEAA@XZ",
+        "??1?$ProjectList@$03@@QEAA@XZ",
+        "??1?$ProjectList@$02@@QEAA@XZ",
+        "??1?$ProjectIndex@$0A@@@QEAA@XZ",
+        "??1?$ProjectList@$01@@QEAA@XZ",
+        "??1?$ProjectList@$00@@QEAA@XZ",
+        "??1?$ProjectList@$0A@@@QEAA@XZ",
+        "??_7ProjectReferences@@6B@",
+        "??1ProjectBase@@UEAA@XZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "?__global_delete@@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0TitleStorageBuffers127b3a0@@QEAA@PEAX@Z": {
+      "rva": 19379104,
+      "size": 288
+    },
+    "?uUploadBufferSize@@3VSetting@@A": {
+      "rva": 34426792,
+      "size": null
+    },
+    "?uDownloadBufferSize@@3VSetting@@A": {
+      "rva": 34426816,
+      "size": null
+    },
+    "??0BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ": {
+      "rva": 13503664,
+      "size": null
+    },
+    "??0BSTArrayBase_ce0970@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "??_7?$_Func_impl_no_alloc@UBufferCapture0953dfb8@@XW4BNetResult@BSPlatform@@V?$shared_ptr@E@std@@@std@@6B@": {
+      "rva": 28121624,
+      "size": null
+    },
+    "?RequestBuffer@TitleStorageBuffers127b3a0@@QEAAXI_K0V?$function@$$A6AXW4BNetResult@BSPlatform@@V?$shared_ptr@E@std@@@Z@std@@@Z": {
+      "rva": 19381168,
+      "size": null
+    },
+    "?g_settings_31e0138@@3PEAUContentSettings_605370@@EA": {
+      "rva": 52298040,
+      "size": null
+    },
+    "??_7?$_Func_impl_no_alloc@UBufferCapture34224247@@XW4BNetResult@BSPlatform@@V?$shared_ptr@E@std@@@std@@6B@": {
+      "rva": 28121680,
+      "size": null
+    },
+    "??1String125ac80@@QEAA@XZ": {
+      "rva": 1103520,
+      "size": null
+    },
+    "??1?$function@$$A6AXXZ@std@@QEAA@XZ": {
+      "rva": 19240736,
+      "size": null
+    },
+    "??1?$BSTArray_ce0cb0@PEAX@@QEAA@XZ": {
+      "rva": 1328784,
+      "size": null
+    },
+    "??1BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0TitleStorageBuffers127b3a0@@QEAA@PEAX@Z",
+        "rva": "0x127b3a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?uUploadBufferSize@@3VSetting@@A",
+        "rva": "0x20d4fa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?uDownloadBufferSize@@3VSetting@@A",
+        "rva": "0x20d4fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ",
+        "rva": "0xce0cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase_ce0970@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$_Func_impl_no_alloc@UBufferCapture0953dfb8@@XW4BNetResult@BSPlatform@@V?$shared_ptr@E@std@@@std@@6B@",
+        "rva": "0x1ad1a18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RequestBuffer@TitleStorageBuffers127b3a0@@QEAAXI_K0V?$function@$$A6AXW4BNetResult@BSPlatform@@V?$shared_ptr@E@std@@@Z@std@@@Z",
+        "rva": "0x127bbb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_settings_31e0138@@3PEAUContentSettings_605370@@EA",
+        "rva": "0x31e0138",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$_Func_impl_no_alloc@UBufferCapture34224247@@XW4BNetResult@BSPlatform@@V?$shared_ptr@E@std@@@std@@6B@",
+        "rva": "0x1ad1a50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1String125ac80@@QEAA@XZ",
+        "rva": "0x10d6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$function@$$A6AXXZ@std@@QEAA@XZ",
+        "rva": "0x1259720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTArray_ce0cb0@PEAX@@QEAA@XZ",
+        "rva": "0x144690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

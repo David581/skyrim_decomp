@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/72b398801f1c422479348c1dd1f3c0f50016e374d1ae7be6057218c633ecbb07.json",
+  "versions": [
+    {
+      "sha256": "72b398801f1c422479348c1dd1f3c0f50016e374d1ae7be6057218c633ecbb07",
+      "base": null,
+      "added": [
+        "?CreatePosition@Paragraph@Text@Render@Scaleform@@QEAAPEA_SPEAUContexte3df90@@_K1@Z",
+        "?Functione3df90@@YAPEA_SPEAUBuffere3df90@@PEAUContexte3df90@@_K2@Z",
+        "?ExpandRange@Text@Render@Scaleform@@YAXPEAUFormatRuns@123@_K1@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac7babcbd6a334553ddd48a0493d83e8474272bbb964030f4b4243c424b9a2b0.json",
+  "versions": [
+    {
+      "sha256": "ac7babcbd6a334553ddd48a0493d83e8474272bbb964030f4b4243c424b9a2b0",
+      "base": null,
+      "added": [
+        "??$FindFirstGreaterEqualSorted@U?$BSTTuple@MPEAVCombatInventoryItem@@@@U?$FirstObjectSortingFunctor@MPEAVCombatInventoryItem@@@TupleUtils@@V?$BSTSmallArrayHeapAllocator@$0IAA@@@U1@@@YAIAEBV?$BSTArray@U?$BSTTuple@MPEAVCombatInventoryItem@@@@V?$BSTSmallArrayHeapAllocator@$0IAA@@@@@AEBU?$BSTTuple@MPEAVCombatInventoryItem@@@@AEBU?$FirstObjectSortingFunctor@MPEAVCombatInventoryItem@@@TupleUtils@@AEA_N@Z"
+      ]
+    }
+  ]
+}

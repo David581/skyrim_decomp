@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7e85a478b1e992d215549126d695837f86bef1e137023a0526b3b1754b566905.json",
+  "versions": [
+    {
+      "sha256": "7e85a478b1e992d215549126d695837f86bef1e137023a0526b3b1754b566905",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0?$SynchronizedQueue_19a310@PEAUcreateTask@TextureCreator@@@@QEAA@II@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7?$SynchronizedQueue_19a310@PEAUcreateTask@TextureCreator@@@@6B@",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ThreadTable_59d9a0@@QEAA@I@Z",
+        "??1InterfacedClass@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

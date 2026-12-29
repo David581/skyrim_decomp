@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetCollisionLayerFromIndex@BGSCollisionLayer@@SAPEAV1@I@Z": {
+      "rva": 3254928,
+      "size": 125
+    },
+    "??0BSCRC32@@QEAA@I@Z": {
+      "rva": 13510000,
+      "size": null
+    },
+    "?collisionLayerTable@@3UCollisionLayerTable@@A": {
+      "rva": 34062088,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetCollisionLayerFromIndex@BGSCollisionLayer@@SAPEAV1@I@Z",
+        "rva": "0x31aa90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSCRC32@@QEAA@I@Z",
+        "rva": "0xce2570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?collisionLayerTable@@3UCollisionLayerTable@@A",
+        "rva": "0x207bf08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

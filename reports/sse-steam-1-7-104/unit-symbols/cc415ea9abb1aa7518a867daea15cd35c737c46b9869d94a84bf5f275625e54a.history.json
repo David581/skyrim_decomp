@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cc415ea9abb1aa7518a867daea15cd35c737c46b9869d94a84bf5f275625e54a.json",
+  "versions": [
+    {
+      "sha256": "cc415ea9abb1aa7518a867daea15cd35c737c46b9869d94a84bf5f275625e54a",
+      "base": null,
+      "added": [
+        "?Update@NiPSysColliderManager@@UEAA_NMPEAVNiPSysData@@PEAUNiPoint3@@1PEAVNiColorA@@@Z"
+      ]
+    }
+  ]
+}

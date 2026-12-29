@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?FindPort@PortTable_141b6c0@@QEAA?AUOptionalPort_141b6c0@@PEBD@Z": {
+      "rva": 21083840,
+      "size": 199
+    },
+    "?Acquire@Lock_141b6c0@@QEAAXXZ": {
+      "rva": 20455936,
+      "size": null
+    },
+    "?Find@PortMap_141b6c0@@QEAAPEAUEntry_141b6c0@@AEBQEBD@Z": {
+      "rva": 21072448,
+      "size": null
+    },
+    "?Release@Lock_141b6c0@@QEAAXXZ": {
+      "rva": 20456032,
+      "size": null
+    },
+    "??1LockGuard_141b6c0@@QEAA@XZ": {
+      "rva": 19897136,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindPort@PortTable_141b6c0@@QEAA?AUOptionalPort_141b6c0@@PEBD@Z",
+        "rva": "0x141b6c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Acquire@Lock_141b6c0@@QEAAXXZ",
+        "rva": "0x1382200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find@PortMap_141b6c0@@QEAAPEAUEntry_141b6c0@@AEBQEBD@Z",
+        "rva": "0x1418a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@Lock_141b6c0@@QEAAXXZ",
+        "rva": "0x1382260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1LockGuard_141b6c0@@QEAA@XZ",
+        "rva": "0x12f9b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

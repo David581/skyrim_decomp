@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x364a10 GameFunctions::SetVATSTarget
+// CI hash: 0x364a10 ?SetVATSTarget@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z
 // Adapted bodies: none
 #include "GameFunctions_364a10.h"
 
@@ -18,6 +19,7 @@ bool GameFunctions::SetVATSTarget(const SCRIPT_PARAMETER* a_paramInfo, ScriptDat
                                  a_locals, &targetable)) {
         return false;
     }
+    // NOTE: original reads the calling reference without a null test
     if (TestBit(a_thisObj->formFlags, TESObjectREFR::kHasDestructibleBit)) {
         const bool wanted = targetable != 0;
         bool       current = false;
@@ -25,7 +27,6 @@ bool GameFunctions::SetVATSTarget(const SCRIPT_PARAMETER* a_paramInfo, ScriptDat
         if (form && form->data) {
             current = (form->data->flags & static_cast<std::uint8_t>(DestructibleObjectData::Flag::kVatsTargetable)) != 0;
         }
-        // Two separate calls with a constant each, the shape the compiled code keeps.
         if (current == wanted) {
             a_thisObj->Function1e6590(false);
         } else {

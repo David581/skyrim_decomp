@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcd7630",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the top bit of the slot array as an unsigned shift",
+        "a running pointer to the sends",
+        "helpers for the requests",
+        "several forms of the slot lookup"
+      ],
+      "still_differs": "the two level arrays have each other's places on the stack; the exception data was not looked into",
+      "suspected_cause": "the declarations of the level arrays and the type of the slot array",
+      "best_similarity": 75.38,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

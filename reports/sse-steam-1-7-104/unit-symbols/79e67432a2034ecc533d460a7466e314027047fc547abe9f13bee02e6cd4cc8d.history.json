@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/79e67432a2034ecc533d460a7466e314027047fc547abe9f13bee02e6cd4cc8d.json",
+  "versions": [
+    {
+      "sha256": "79e67432a2034ecc533d460a7466e314027047fc547abe9f13bee02e6cd4cc8d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@TESPackage@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?IsTemporaryFormID@TESDataHandler@@QEAA_NI@Z",
+        "?LoadDataEndian@BGSLoadFormBuffer@@QEAAXPEAXII@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0PackageLocation@@QEAA@XZ",
+        "?LoadGame@PackageLocation@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "??0PackageTarget@@QEAA@XZ",
+        "?LoadGame@PackageTarget@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/533e897e8ee76a725b01ac3bac732941473356e30fd127db0e9a623fed99a20d.json",
+  "versions": [
+    {
+      "sha256": "533e897e8ee76a725b01ac3bac732941473356e30fd127db0e9a623fed99a20d",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?VisitGraphs_5dac30@@YAXPEBVBSAnimationGraphManager@@AEAUHasRagdollFunctor@RagdollSystemUtils@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??RHasRagdollFunctor@RagdollSystemUtils@@QEAA?AW4ForEachResult@BSContainer@@AEBV?$BSTSmartPointer@VBShkbAnimationGraph@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 // Code origin: written from the pinned image listing as a sibling of this project's unit unmapped/support/Md5TextDigest_133df30 (0x133df30).
 // Adapted bodies: the constructor, from Md5TextDigest::Md5TextDigest in unmapped/support/Md5TextDigest_133df30 (CC0-1.0).
 // SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x13db3f0 Sha256TextDigest::Sha256TextDigest
 // CI hash: 0x13db3f0 ??0Sha256TextDigest@@QEAA@XZ
 #include "Sha256TextDigest_13db3f0.h"

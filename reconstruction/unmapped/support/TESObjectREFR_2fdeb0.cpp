@@ -1,31 +1,31 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
-// 0x2fdeb0 TESObjectREFR::Update3DData
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; through bscore/AutoMemContext.h, FO4 PDB hints and sibling sources).
+// Code origin: original reconstruction from the pinned image listing; the loop over the worn objects follows the merged unit skyrim_shared/actors/PlayerCharacter_2fd480
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// 0x2fdeb0 TESObjectREFR::UpdateAnimation2fdeb0
+// CI hash: 0x2fdeb0 ?UpdateAnimation2fdeb0@TESObjectREFR@@QEAAXM@Z
 // Adapted bodies: none
 #include "TESObjectREFR_2fdeb0.h"
 
-// Updates reference 3D animation, extra data, and attached entry items under a TLS scope.
-void TESObjectREFR::Update3DData(float a_delta)
+// Advances the reference's animation and the animations of the objects it wears.
+void TESObjectREFR::UpdateAnimation2fdeb0(float a_delta)
 {
-    RefrTlsScopeGuard tlsGuard(0x3Au);
+    AutoMemContext        context(0x3A);
+    BSAnimationUpdateData data(a_delta);
+    data.unk2A = QueryUpdateFlag();
+    ModifyAnimationUpdateData(data);
+    UpdateAnimationGraphManager(data);
 
-    RefrUpdateData data(a_delta);
-    data.flag2A = CheckRefrFlag(this);
+    data.updateFunctor = nullptr;
+    data.unkFunctionPtr = nullptr;
 
-    vtable00->update3D3C8(this, &data);
-    extraList38.UpdateExtra(&data);
-
-    data.functor20 = nullptr;
-    data.funcPtr08 = nullptr;
-
-    RefrEntryHolder* holder = vtable00->getEntryHolder3F8(this);
-    if (holder->container00 != nullptr) {
-        RefrUpdateVisitor visitor(&data);
-        RefrEntryContainer* container = holder->container00;
-        bool keepGoing = true;
-        for (std::uint32_t i = 0u; i < 0x2Au && keepGoing; ++i) {
-            keepGoing = visitor.Visit(&container->items10[i]);
+    const BSTSmartPointer<BipedAnim>& biped = GetBiped2();
+    if (biped.pointee) {
+        UpdateAnimationBIPObjectVisitor visitor(&data);
+        BipedAnim*                      worn = biped.pointee;
+        bool                            keepGoing = true;
+        for (std::uint32_t i = 0; i < BipedAnim::kObjectCount && keepGoing; ++i) {
+            keepGoing = visitor(&worn->objects[i]);
         }
     }
 }

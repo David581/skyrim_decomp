@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RecycleChildren@BGSProcedureSandboxExecState@@UEAAXXZ": {
+      "rva": 4710608,
+      "size": 190
+    },
+    "?Function482320@BGSProcedureSandboxExecState@@QEAAXXZ": {
+      "rva": 4727584,
+      "size": null
+    },
+    "?Free@BSTArrayHeapAllocator@@QEAAXXZ": {
+      "rva": 13504208,
+      "size": null
+    },
+    "?Get45adc0@StatePools45d070@@SAPEAV1@XZ": {
+      "rva": 4566464,
+      "size": null
+    },
+    "?Find45d070@StatePools45d070@@QEAAPEAVStatePool45d070@@AEBQEBX@Z": {
+      "rva": 4575344,
+      "size": null
+    },
+    "?Get449860@StatePools@@SAPEAV1@XZ": {
+      "rva": 4495456,
+      "size": null
+    },
+    "?Find461a70@StatePools@@QEAAPEAVStatePool@@AEBQEBX@Z": {
+      "rva": 4594288,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RecycleChildren@BGSProcedureSandboxExecState@@UEAAXXZ",
+        "rva": "0x47e0d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function482320@BGSProcedureSandboxExecState@@QEAAXXZ",
+        "rva": "0x482320",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "rva": "0xce0ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get45adc0@StatePools45d070@@SAPEAV1@XZ",
+        "rva": "0x45adc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find45d070@StatePools45d070@@QEAAPEAVStatePool45d070@@AEBQEBX@Z",
+        "rva": "0x45d070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Get449860@StatePools@@SAPEAV1@XZ",
+        "rva": "0x449860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find461a70@StatePools@@QEAAPEAVStatePool@@AEBQEBX@Z",
+        "rva": "0x461a70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

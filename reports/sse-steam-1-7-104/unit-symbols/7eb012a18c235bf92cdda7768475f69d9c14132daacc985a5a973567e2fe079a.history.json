@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7eb012a18c235bf92cdda7768475f69d9c14132daacc985a5a973567e2fe079a.json",
+  "versions": [
+    {
+      "sha256": "7eb012a18c235bf92cdda7768475f69d9c14132daacc985a5a973567e2fe079a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1TESObjectMISC@@UEAA@XZ",
+        "??_7TESObjectMISC@@6BTESObjectMISCBound@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCName@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCModel@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCIcon@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCValue@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCWeight@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCDamage@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCMessage@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCSounds@@@",
+        "??_7TESObjectMISC@@6BTESObjectMISCKeywords@@@",
+        "?clear@TESObjectMISCBound@@QEAAXXZ",
+        "??1TESObjectMISCKeywords@@UEAA@XZ",
+        "??1TESObjectMISCSounds@@UEAA@XZ",
+        "??1TESObjectMISCMessage@@UEAA@XZ",
+        "??1TESObjectMISCDamage@@UEAA@XZ",
+        "??1TESObjectMISCWeight@@UEAA@XZ",
+        "??1TESObjectMISCValue@@UEAA@XZ",
+        "??1TESObjectMISCIcon@@UEAA@XZ",
+        "??1TESObjectMISCModel@@UEAA@XZ",
+        "??_7TESObjectMISCName@@6B@",
+        "??1TESObjectMISCString@@QEAA@XZ",
+        "??_7TESObjectMISCComponent@@6B@",
+        "??1TESObjectMISCBound@@UEAA@XZ"
+      ]
+    }
+  ]
+}

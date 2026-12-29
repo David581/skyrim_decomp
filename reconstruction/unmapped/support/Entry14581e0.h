@@ -31,6 +31,15 @@ struct Entry14581e0
         value(a_other.value.Get()->Copy())
     {}
 
+    // The range copy at 0x1457f40 assigns entries with this.
+    Entry14581e0& operator=(const Entry14581e0& a_other)
+    {
+        text.Clear();
+        text.Append(a_other.text);
+        value = a_other.value.Get()->Copy();
+        return *this;
+    }
+
     ~Entry14581e0();  // callee at 0x1458850
 
     HookedText<0x20> text;  // 00, Append at 0x12ae090

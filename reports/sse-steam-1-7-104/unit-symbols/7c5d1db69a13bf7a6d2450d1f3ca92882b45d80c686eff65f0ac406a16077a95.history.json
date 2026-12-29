@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7c5d1db69a13bf7a6d2450d1f3ca92882b45d80c686eff65f0ac406a16077a95.json",
+  "versions": [
+    {
+      "sha256": "7c5d1db69a13bf7a6d2450d1f3ca92882b45d80c686eff65f0ac406a16077a95",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function96be70@RaceSexMenu@@QEAAXXZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetActorBase@PlayerCharacter@@QEAAPEAVTESNPC@@XZ",
+        "?GenerateFlattenedHeadPartArray@TESNPC@@QEAAXAEAV?$BSScrapArray@PEAVBGSHeadPart@@@@@Z",
+        "?GetBoneFromName@NiAVObject@@QEAAPEAV1@AEBVBSFixedString@@_N@Z",
+        "?g_lightingShaderRtti33d49d8@@3VNiRTTI@@B",
+        "?Function73f650@TintMaskLists@@QEAAPEAVTintMaskArray@@XZ",
+        "?Function43c530@TintMaskArray@@QEAA_N_N@Z",
+        "?g_playerFaceTint197f028@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?CreateSourceTexture@@YAPEAVNiSourceTexture@@AEBVBSFixedString@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_renderer3331f40@@3VRenderer_100dd60@BSGraphics@@A",
+        "?CreateTextureFromTarget@Renderer_100dd60@BSGraphics@@QEAAPEAXI@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@PEAVBGSHeadPart@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

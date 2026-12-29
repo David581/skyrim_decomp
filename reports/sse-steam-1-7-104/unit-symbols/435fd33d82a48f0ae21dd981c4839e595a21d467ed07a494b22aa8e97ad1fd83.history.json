@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/435fd33d82a48f0ae21dd981c4839e595a21d467ed07a494b22aa8e97ad1fd83.json",
+  "versions": [
+    {
+      "sha256": "435fd33d82a48f0ae21dd981c4839e595a21d467ed07a494b22aa8e97ad1fd83",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetCollection@?$BSAutoQueuedResourceCollection@VTESQueuedHandles@TESModelDB@@@@QEAAAEAV?$CollectionPtr152160@VTESQueuedHandles@TESModelDB@@@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CollectionBase1b3120@@QEAA@IPEAVQueuedFile@@@Z",
+        "??_7ResourceCollection1b3120@@6BQueuedFile@@@",
+        "??_7ResourceCollection1b3120@@6BPostFlushNotify152160@@@",
+        "??0HandleCount1b3120@@QEAA@XZ",
+        "??_7TESQueuedHandles@TESModelDB@@6BQueuedFile@@@",
+        "??_7TESQueuedHandles@TESModelDB@@6BPostFlushNotify152160@@@",
+        "??3@YAXPEAX_K@Z",
+        "??1CollectionBase1b3120@@UEAA@XZ"
+      ]
+    }
+  ]
+}

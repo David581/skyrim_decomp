@@ -3,7 +3,9 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GFxActionLogger, GFxLogBase, LogScriptError, LogScriptWarning, IsVerboseActionErrors: SYMBOLS(tesv-2013-map)
 // LogScriptMessage: GUESS(low); the 2013 map has this name on GFxLogBase, and the type it passes is the third of the group
-// LogScriptMessageVarg and the members: GUESS(low); offsets from the image. The format types, the message kinds and the callee come from the merged GASEnvironment_d2b910.h, whose ScriptLog_d2b910 is a partial view of this class.
+// GFxASCharacter: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// a_target, a_scriptName: GUESS(low)
+// LogScriptMessageVarg, GFxActionLogger::log, GFxActionLogger::verboseAction, GFxActionLogger::verboseActionErrors, GFxActionLogger::addScriptName, GFxActionLogger::scriptName: GUESS(low); offsets from the image. The format types, the message kinds and the callee come from the merged GASEnvironment_d2b910.h, whose ScriptLog_d2b910 is a partial view of this class.
 #pragma once
 
 #include <cstdarg>
@@ -13,10 +15,15 @@
 
 #include "GASEnvironment_d2b910.h"
 
+class GFxASCharacter;
+
 // Passes the messages of a running script to the movie's log.
 class GFxActionLogger : public GFxLogBase<GFxActionLogger>
 {
 public:
+    // Takes the options and the log of the movie of a_target; a_scriptName names the file the script came from.
+    GFxActionLogger(GFxASCharacter* a_target, const char* a_scriptName);  // compared: 0xd1c500
+
     virtual bool IsVerboseActionErrors() const;  // 08
 
     void LogScriptError(const char* a_format, ...);    // compared: 0xd2ba50

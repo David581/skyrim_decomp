@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; ConcreteFormFactory.h and TESForm_264530.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; InitializeData follows the merged unit for 0x2955d0; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_264530.h and ConcreteFormFactory.h, labelled there
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// FormType, LightingMaster, TESForm: from skyrim_shared/forms/TESForm_264530.h, labelled there
 // BGSLightingTemplate, data, directionalAmbientLightingColors, InitializeData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSLightingTemplate::BGSLightingTemplate: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger calls it BGSLightingTemplate::ctor
 // INTERIOR_DATA, ambient, directional, fogColorNear, fogNear, fogFar, directionalXY, directionalZ, directionalFade, clipDist, fogPower, fogColorFar, fogClamp, lightFadeStart, lightFadeEnd, lightingTemplateInheritanceFlags, unk5C: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the colours are kept as plain 32-bit words
@@ -11,6 +12,7 @@
 // kDefaultInheritance, T: GUESS(low)
 #pragma once
 
+#include <cstddef>
 #include <cstring>
 
 #include "ConcreteFormFactory.h"

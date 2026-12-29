@@ -8,11 +8,11 @@
 #include "LaunchData_5d0030.h"
 
 // Sets a new object to its starting values.
-Projectile::LaunchData::LaunchData() :
+Projectile::LaunchData::LaunchData() noexcept :
     unk08(g_point331c458),
     unk14(g_point331c458),
-    unk20(nullptr),
-    unk28(nullptr),
+    projectileBase(nullptr),
+    shooter(nullptr),
     unk30(nullptr),
     unk38(nullptr),
     unk40(nullptr),
@@ -22,7 +22,7 @@ Projectile::LaunchData::LaunchData() :
     unk60(nullptr),
     unk68(nullptr),
     unk70(nullptr),
-    unk78(4),
+    castingSource(4),
     unk80(nullptr),
     unk88(nullptr),
     unk90(0),

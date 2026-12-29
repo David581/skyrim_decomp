@@ -1,21 +1,25 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; community headers; sibling names through the included merged header; the pinned image listing).
 // Code origin: original, from the pinned image listing; class and method names from the CrashLogger PDB.
-// SPDX-License-Identifier: CC0-1.0
+// Adapted bodies: none
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x662f00 INISettingCollection::ReadFromFile_140326510
 // CI hash: 0x662f00 ?ReadFromFile_140326510@INISettingCollection@@QEAA_NPEBD@Z
-// Adapted bodies: none
 #include "INISettingCollection_662f00.h"
 
-// Copies the target filename if given, opens the INI handle, reads all settings, and closes the handle.
+#include <cstring>
+
+#include "../../bscore/AutoMemContext.h"
+
+// Remembers the name of the INI file, or clears it when none is given, and reads all settings from that file.
 bool INISettingCollection::ReadFromFile_140326510(const char* a_fileName)
 {
-    AutoMemContext memCtx(0x66u);
+    AutoMemContext context(kSettingMemory);
     if (a_fileName != nullptr) {
         if (a_fileName != subKey) {
             strcpy_s(subKey, sizeof(subKey), a_fileName);
         }
     } else {
-        subKey[0] = '\0';
+        subKey[0] = 0;
     }
 
     const bool opened = OpenHandle(false);

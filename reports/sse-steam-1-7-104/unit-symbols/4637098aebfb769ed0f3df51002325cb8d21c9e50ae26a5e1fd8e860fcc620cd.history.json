@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4637098aebfb769ed0f3df51002325cb8d21c9e50ae26a5e1fd8e860fcc620cd.json",
+  "versions": [
+    {
+      "sha256": "4637098aebfb769ed0f3df51002325cb8d21c9e50ae26a5e1fd8e860fcc620cd",
+      "base": null,
+      "added": [
+        "?Add@GTextureCache@@QEAAXPEAUGCacheOwner@@PEAVGTextureData@@@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "?GetSize@GTextureData@@QEAAHXZ"
+      ]
+    }
+  ]
+}

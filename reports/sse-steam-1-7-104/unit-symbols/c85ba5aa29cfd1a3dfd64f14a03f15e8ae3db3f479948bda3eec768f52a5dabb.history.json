@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c85ba5aa29cfd1a3dfd64f14a03f15e8ae3db3f479948bda3eec768f52a5dabb.json",
+  "versions": [
+    {
+      "sha256": "c85ba5aa29cfd1a3dfd64f14a03f15e8ae3db3f479948bda3eec768f52a5dabb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetText399b70@BGSQuestInstanceText@@QEBAXPEAVTESQuest@@PEAVBSString@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Function3d8d30@TESQuest@@QEAAXPEAVBSString@@GE@Z",
+        "?Function3d8b10@TESQuest@@QEBAPEBVBGSQuestInstanceText@@I@Z",
+        "?Function399d40@@YAXPEAVBSString@@AEAUTextContext399b70@@@Z",
+        "??1BSString@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1TextContext399b70@@QEAA@XZ",
+        "?UpdateValueForAlias@BGSQuestInstanceText@@QEAAXPEBVBGSBaseAlias@@PEBVTESQuest@@@Z",
+        "?GetFullNameFormIDForAlias@BGSQuestInstanceText@@SAIPEBVBGSBaseAlias@@PEBVTESQuest@@@Z",
+        "?AddAlias@BGSQuestInstanceText@@QEAAXPEBVBGSBaseAlias@@PEBVTESQuest@@@Z"
+      ]
+    }
+  ]
+}

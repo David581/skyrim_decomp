@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/369dce577b265940e98e5288039ef7d3fbedaedabea753f9965a43bf93264632.json",
+  "versions": [
+    {
+      "sha256": "369dce577b265940e98e5288039ef7d3fbedaedabea753f9965a43bf93264632",
+      "base": null,
+      "added": [
+        "?LoadBinary@NiSkinData@@UEAAXAEAVNiStream@@@Z",
+        "?LoadBinary@NiObject@@UEAAXAEAVNiStream@@@Z",
+        "?LoadBinary@NiTransform@@QEAAXAEAVNiStream@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?kIdentityMatrix@NiMatrix3@@2V1@B",
+        "?g_exemptFile1a4c518@@3QBDB",
+        "?CompareNoCase@@YAHPEBD0@Z",
+        "?SetError@NiStream@@QEAAXI@Z",
+        "?g_oldSkinNamed1a4c538@@3QBDB",
+        "sprintf_s",
+        "?g_oldSkin1a4c578@@3QBDB",
+        "?g_messageHandler20d91c0@@3P6AHPEBD0I@ZEA",
+        "?g_oldVersion1a4c5b0@@3QBDB",
+        "?LoadBinary@NiBound@@QEAAXAEAVNiStream@@@Z"
+      ]
+    }
+  ]
+}

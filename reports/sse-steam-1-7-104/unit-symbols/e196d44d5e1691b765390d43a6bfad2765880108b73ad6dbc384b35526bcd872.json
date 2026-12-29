@@ -1,0 +1,409 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?CreateHandlers@PlayerControls@@QEAAXXZ": {
+      "rva": 8063264,
+      "size": 1741
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??_7MovementHandler@@6B@": {
+      "rva": 26431944,
+      "size": null
+    },
+    "??_7LookHandler@@6B@": {
+      "rva": 26431824,
+      "size": null
+    },
+    "??0SixaxisEvent@@QEAA@XZ": {
+      "rva": 8065920,
+      "size": null
+    },
+    "??_7SprintHandler@@6B@": {
+      "rva": 26432008,
+      "size": null
+    },
+    "??_7ReadyWeaponHandler@@6B@": {
+      "rva": 26432328,
+      "size": null
+    },
+    "??_7AutoMoveHandler@@6B@": {
+      "rva": 26432472,
+      "size": null
+    },
+    "??_7ToggleRunHandler@@6B@": {
+      "rva": 26432536,
+      "size": null
+    },
+    "??_7ActivateHandler@@6B@": {
+      "rva": 26432392,
+      "size": null
+    },
+    "??_7JumpHandler@@6B@": {
+      "rva": 26432680,
+      "size": null
+    },
+    "??_7ShoutHandler@@6B@": {
+      "rva": 26432808,
+      "size": null
+    },
+    "??_7AttackBlockHandler@@6B@": {
+      "rva": 26432088,
+      "size": null
+    },
+    "?g_string19352a0@@3QBDB": {
+      "rva": 26432160,
+      "size": null
+    },
+    "??0BSFixedString@@QEAA@PEBD@Z": {
+      "rva": 15404944,
+      "size": null
+    },
+    "?g_string19352b0@@3QBDB": {
+      "rva": 26432176,
+      "size": null
+    },
+    "?g_string19352c0@@3QBDB": {
+      "rva": 26432192,
+      "size": null
+    },
+    "?g_string19352d0@@3QBDB": {
+      "rva": 26432208,
+      "size": null
+    },
+    "?g_string19352e0@@3QBDB": {
+      "rva": 26432224,
+      "size": null
+    },
+    "?g_string19352f8@@3QBDB": {
+      "rva": 26432248,
+      "size": null
+    },
+    "?g_string1935310@@3QBDB": {
+      "rva": 26432272,
+      "size": null
+    },
+    "?g_string1935328@@3QBDB": {
+      "rva": 26432296,
+      "size": null
+    },
+    "??_7RunHandler@@6B@": {
+      "rva": 26432600,
+      "size": null
+    },
+    "??_7SneakHandler@@6B@": {
+      "rva": 26432744,
+      "size": null
+    },
+    "??_7TogglePOVHandler@@6B@": {
+      "rva": 26432872,
+      "size": null
+    },
+    "?RegisterHandler@PlayerControls@@QEAAXPEAVPlayerInputHandler@@_N@Z": {
+      "rva": 8057408,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??1PlayerInputHandler@@UEAA@XZ": {
+      "rva": 5624768,
+      "size": null
+    },
+    "??1HeldStateHandler@@UEAA@XZ": {
+      "rva": 8066752,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateHandlers@PlayerControls@@QEAAXXZ",
+        "rva": "0x7b0920",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementHandler@@6B@",
+        "rva": "0x19351c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7LookHandler@@6B@",
+        "rva": "0x1935150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SixaxisEvent@@QEAA@XZ",
+        "rva": "0x7b1380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SprintHandler@@6B@",
+        "rva": "0x1935208",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ReadyWeaponHandler@@6B@",
+        "rva": "0x1935348",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7AutoMoveHandler@@6B@",
+        "rva": "0x19353d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ToggleRunHandler@@6B@",
+        "rva": "0x1935418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ActivateHandler@@6B@",
+        "rva": "0x1935388",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7JumpHandler@@6B@",
+        "rva": "0x19354a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ShoutHandler@@6B@",
+        "rva": "0x1935528",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7AttackBlockHandler@@6B@",
+        "rva": "0x1935258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string19352a0@@3QBDB",
+        "rva": "0x19352a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFixedString@@QEAA@PEBD@Z",
+        "rva": "0xeb0f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string19352b0@@3QBDB",
+        "rva": "0x19352b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string19352c0@@3QBDB",
+        "rva": "0x19352c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string19352d0@@3QBDB",
+        "rva": "0x19352d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string19352e0@@3QBDB",
+        "rva": "0x19352e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string19352f8@@3QBDB",
+        "rva": "0x19352f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string1935310@@3QBDB",
+        "rva": "0x1935310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_string1935328@@3QBDB",
+        "rva": "0x1935328",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7RunHandler@@6B@",
+        "rva": "0x1935458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SneakHandler@@6B@",
+        "rva": "0x19354e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TogglePOVHandler@@6B@",
+        "rva": "0x1935568",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterHandler@PlayerControls@@QEAAXPEAVPlayerInputHandler@@_N@Z",
+        "rva": "0x7af240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PlayerInputHandler@@UEAA@XZ",
+        "rva": "0x55d3c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1HeldStateHandler@@UEAA@XZ",
+        "rva": "0x7b16c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

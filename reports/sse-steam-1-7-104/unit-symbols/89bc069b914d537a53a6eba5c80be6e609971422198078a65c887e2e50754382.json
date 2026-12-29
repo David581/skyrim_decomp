@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??_G?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@UEAAPEAXI@Z": {
+      "rva": 4372096,
+      "size": 393
+    },
+    "??_7?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@6B@": {
+      "rva": 25946520,
+      "size": null
+    },
+    "?Flush@?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@QEAAX_N@Z": {
+      "rva": 4379808,
+      "size": null
+    },
+    "?singleton@?$BSTSingletonSDM@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAV?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@EA": {
+      "rva": 52302208,
+      "size": null
+    },
+    "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ": {
+      "rva": 4369840,
+      "size": null
+    },
+    "??1IEntryDB@BSResource@@UEAA@XZ": {
+      "rva": 15520960,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "?Release@?$OpaqueLoadArgsPool@UDBTraits@TRI@BSFaceGenDB@@$0CAA@U?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@2@@Z": {
+      "rva": 4376800,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_G?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@UEAAPEAXI@Z",
+        "rva": "0x42b680",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@6B@",
+        "rva": "0x18be998",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Flush@?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@QEAAX_N@Z",
+        "rva": "0x42d4a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?singleton@?$BSTSingletonSDM@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@UBSTSingletonSDMOpStaticBuffer@@@@2PEAV?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@EA",
+        "rva": "0x31e1180",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@TRI@BSFaceGenDB@@V?$EntryDB@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ",
+        "rva": "0x42adb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IEntryDB@BSResource@@UEAA@XZ",
+        "rva": "0xecd4c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@?$OpaqueLoadArgsPool@UDBTraits@TRI@BSFaceGenDB@@$0CAA@U?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@BSResource@@@BSResource@@QEAAXPEAU?$OpaqueLoadArgs@UDBTraits@TRI@BSFaceGenDB@@@2@@Z",
+        "rva": "0x42c8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

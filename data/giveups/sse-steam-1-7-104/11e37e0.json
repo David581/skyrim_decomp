@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11e37e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "raw floats, point class, limit as local"
+      ],
+      "still_differs": "place of the constant load",
+      "suspected_cause": "guess: vector difference and length come from inline functions",
+      "best_similarity": 0.81,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "other",
+      "tried": [
+        "several source forms in a local variant checker"
+      ],
+      "still_differs": "about a fifth of the instructions; the cause was not narrowed down",
+      "suspected_cause": "unknown",
+      "best_similarity": 0.81,
+      "similarity_basis": "share of equal instructions in a local variant checker, from 0 to 1",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

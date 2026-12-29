@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ca569fd5f90d58b18f70f3453c571d85c2f1fa477fc7aa8e8e24e7646c40301c.json",
+  "versions": [
+    {
+      "sha256": "ca569fd5f90d58b18f70f3453c571d85c2f1fa477fc7aa8e8e24e7646c40301c",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?Function3755d0@@YA_NPEBUSCRIPT_PARAMETER@@PEAUScriptData@SCRIPT_FUNCTION@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAUScriptData@SCRIPT_FUNCTION@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?g_name0_18410ac@@3QBDB",
+        "?g_name1_18410b4@@3QBDB",
+        "?g_name2_1803ff0@@3QBDB",
+        "?g_name3_1818d48@@3QBDB",
+        "?g_name4_18410c0@@3QBDB",
+        "?g_name5_18410c8@@3QBDB",
+        "?g_name6_18401e4@@3QBDB",
+        "?g_mask_31def28@@3IA",
+        "?g_tes_32303b8@@3PEAVTES_3755d0@@EA",
+        "?Function1a4cc0@TES_3755d0@@QEAAXH_N0@Z",
+        "?g_water_21a05e8@@3PEAVTESWaterSystem_3755d0@@EA",
+        "?Function52c460@TESWaterSystem_3755d0@@QEAAX_N00@Z",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_on_183f280@@3QBDB",
+        "?g_off_18410d4@@3QBDB",
+        "?g_report_18410e0@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?g_invalid_18410f8@@3QBDB"
+      ]
+    }
+  ]
+}

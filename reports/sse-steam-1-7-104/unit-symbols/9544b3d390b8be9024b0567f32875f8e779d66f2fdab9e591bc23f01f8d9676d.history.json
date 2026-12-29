@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9544b3d390b8be9024b0567f32875f8e779d66f2fdab9e591bc23f01f8d9676d.json",
+  "versions": [
+    {
+      "sha256": "9544b3d390b8be9024b0567f32875f8e779d66f2fdab9e591bc23f01f8d9676d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??RZeroArguments@Internal@BSScript@@UEBA_NAEAV?$BSScrapArray@VVariable@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "?Free@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

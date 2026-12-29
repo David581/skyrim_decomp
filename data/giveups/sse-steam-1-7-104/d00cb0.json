@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd00cb0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed Scaleform 3D matrix rectangle-corner enclosing transform under the VS 2017 no-exception recipe",
+        "Reached 706 versus 710 bytes with 76.34 percent aligned shape across the four-corner projection"
+      ],
+      "still_differs": "Candidate is 4 bytes shorter than the 710-byte target with unwind mismatch, seven general register renames, and divergent perspective divide ordering",
+      "suspected_cause": "Four-corner transform helper factoring and min-max bounding updates differ from the Scaleform source",
+      "best_similarity": 27.18,
+      "similarity_basis": "exact byte match (76.34 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/d00cb0.cpp"
+      }
+    }
+  ]
+}

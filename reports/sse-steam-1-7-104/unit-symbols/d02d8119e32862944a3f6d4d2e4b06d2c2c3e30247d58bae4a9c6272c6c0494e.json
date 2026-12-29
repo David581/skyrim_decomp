@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0DetectionChecker@DisguiseEffect@@QEAA@PEAV1@@Z": {
+      "rva": 6054224,
+      "size": 137
+    },
+    "??0DetectionCollector@@QEAA@I@Z": {
+      "rva": 8146192,
+      "size": null
+    },
+    "??_7DetectionChecker@DisguiseEffect@@6B@": {
+      "rva": 26177888,
+      "size": null
+    },
+    "?GetOwnerActor@MagicTarget@@QEBAPEAVActor@@XZ": {
+      "rva": 6104800,
+      "size": null
+    },
+    "?kNullHandle@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?CreateRefHandle@@YAPEAUActorHandle@@PEAU1@PEAVActor@@@Z": {
+      "rva": 1565872,
+      "size": null
+    },
+    "??1DetectionCollector@@UEAA@XZ": {
+      "rva": 8146336,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0DetectionChecker@DisguiseEffect@@QEAA@PEAV1@@Z",
+        "rva": "0x5c6150",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0DetectionCollector@@QEAA@I@Z",
+        "rva": "0x7c4d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7DetectionChecker@DisguiseEffect@@6B@",
+        "rva": "0x18f7160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetOwnerActor@MagicTarget@@QEBAPEAVActor@@XZ",
+        "rva": "0x5d26e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNullHandle@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateRefHandle@@YAPEAUActorHandle@@PEAU1@PEAVActor@@@Z",
+        "rva": "0x17e4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1DetectionCollector@@UEAA@XZ",
+        "rva": "0x7c4da0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1f44baa6042ab90b9edb3c3f8b14dd8390baed17096cdeb7881a83f4c8535496.json",
+  "versions": [
+    {
+      "sha256": "1f44baa6042ab90b9edb3c3f8b14dd8390baed17096cdeb7881a83f4c8535496",
+      "base": null,
+      "added": [
+        "?Function10208c0@@YA_NIPEAUKey1020870@@@Z",
+        "?g_table1020870@@3QBUEntry1020870@@B",
+        "g_nullPixelFormat_10208c0",
+        "g_pixelFormat32bppBGR_10208c0",
+        "g_pixelFormat32bppBGRA_10208c0",
+        "g_pixelFormat16bppGray_10208c0",
+        "g_pixelFormat32bppGrayFloat_10208c0",
+        "g_pixelFormat32bppRGBA_10208c0"
+      ]
+    }
+  ]
+}

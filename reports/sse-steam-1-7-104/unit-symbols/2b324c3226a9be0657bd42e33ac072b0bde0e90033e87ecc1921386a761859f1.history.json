@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2b324c3226a9be0657bd42e33ac072b0bde0e90033e87ecc1921386a761859f1.json",
+  "versions": [
+    {
+      "sha256": "2b324c3226a9be0657bd42e33ac072b0bde0e90033e87ecc1921386a761859f1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0Clouds@@QEAA@XZ",
+        "??0SkyObject@@QEAA@XZ",
+        "??_7Clouds@@6B@",
+        "??1?$NiPointer@VBSGeometry@@@@QEAA@XZ",
+        "??0?$NiPointer@VBSGeometry@@@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "??1CloudTexture@@QEAA@XZ",
+        "??0CloudTexture@@QEAA@XZ",
+        "??1TransTexture@@QEAA@XZ",
+        "??0TransTexture@@QEAA@XZ",
+        "?Function40cce0@Clouds@@QEAAXXZ",
+        "??1SkyObject@@UEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z"
+      ]
+    }
+  ]
+}

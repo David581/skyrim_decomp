@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c789369f1abfa4871eaa6f7c255bf22137f17ae2728b94346603ffe8ab3dd51d.json",
+  "versions": [
+    {
+      "sha256": "c789369f1abfa4871eaa6f7c255bf22137f17ae2728b94346603ffe8ab3dd51d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RefreshPlatform@LevelUpMenu_94acb0@@UEAAXXZ",
+        "?RefreshPlatform@IMenu@@UEAAXXZ",
+        "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager_94acb0@@EA",
+        "?Functioncf97b0@BSInputDeviceManager_94acb0@@QEAA_NXZ",
+        "?g_setFocusName19789a0@@3QBDB",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_captureFocusName1978988@@3QBDB",
+        "?Functiond00200@GFxMovieView_94acb0@@QEAA_NPEBD0ZZ",
+        "??1GFxValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

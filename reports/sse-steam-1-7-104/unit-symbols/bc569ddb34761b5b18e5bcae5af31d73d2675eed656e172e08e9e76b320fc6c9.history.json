@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bc569ddb34761b5b18e5bcae5af31d73d2675eed656e172e08e9e76b320fc6c9.json",
+  "versions": [
+    {
+      "sha256": "bc569ddb34761b5b18e5bcae5af31d73d2675eed656e172e08e9e76b320fc6c9",
+      "base": null,
+      "added": [
+        "?ConvertLocalToModelPoseca7300@@YAXPEAUQsTransformca7300@@PEBU1@PEBFH1@Z",
+        "?g_negHalf19ba520@@3T__m128@@B"
+      ]
+    }
+  ]
+}

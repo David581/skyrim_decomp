@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6050544b59c71cb1c065def7fc4b7fe401e38bdac5e0bcb8be95889bc68de0ff.json",
+  "versions": [
+    {
+      "sha256": "6050544b59c71cb1c065def7fc4b7fe401e38bdac5e0bcb8be95889bc68de0ff",
+      "base": null,
+      "added": [
+        "?Slot05@hkpProjectileGun_ba8ce0@@UEAAXMPEAX00_N1@Z"
+      ]
+    }
+  ]
+}

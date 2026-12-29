@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_VirtualAlloc": {
+      "rva": 24937728,
+      "size": null
+    },
+    "??0ScrapHeap@@QEAA@_K0@Z": {
+      "rva": 13497568,
+      "size": 314
+    },
+    "??0IMemoryStore@@QEAA@XZ": {
+      "rva": 13548896,
+      "size": null
+    },
+    "??_7ScrapHeap@@6B@": {
+      "rva": 27400496,
+      "size": null
+    },
+    "?InsertFreeBlock@ScrapHeap@@QEAAXPEAUScrapBlock@@@Z": {
+      "rva": 13500224,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_VirtualAlloc",
+        "rva": "0x17c8500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ScrapHeap@@QEAA@_K0@Z",
+        "rva": "0xcdf4e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0IMemoryStore@@QEAA@XZ",
+        "rva": "0xcebd60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ScrapHeap@@6B@",
+        "rva": "0x1a21930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InsertFreeBlock@ScrapHeap@@QEAAXPEAUScrapBlock@@@Z",
+        "rva": "0xcdff40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

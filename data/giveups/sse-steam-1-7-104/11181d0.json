@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11181d0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed half-edge pairing, vertex agreement, and three-edge face-loop topology validator",
+        "Reached 361 bytes versus the 356-byte target with two general register renames"
+      ],
+      "still_differs": "Candidate is 5 bytes larger than the 356-byte target with unwind mismatch and different early-return branch ordering in the half-edge checks",
+      "suspected_cause": "Early-exit validation conditions and loop-counter register allocation differ from the target validator",
+      "best_similarity": 62.36,
+      "similarity_basis": "exact byte match (78.37 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/11181d0.cpp"
+      }
+    }
+  ]
+}

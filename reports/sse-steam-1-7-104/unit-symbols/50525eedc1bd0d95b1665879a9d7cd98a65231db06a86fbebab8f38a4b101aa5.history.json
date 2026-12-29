@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/50525eedc1bd0d95b1665879a9d7cd98a65231db06a86fbebab8f38a4b101aa5.json",
+  "versions": [
+    {
+      "sha256": "50525eedc1bd0d95b1665879a9d7cd98a65231db06a86fbebab8f38a4b101aa5",
+      "base": null,
+      "added": [
+        "?LoadFromDDSMemory@DirectX@@YAHPEBX_KIPEAUTexMetadata@1@AEAVScratchImage@1@@Z",
+        "?Release@ScratchImage@DirectX@@QEAAXXZ",
+        "?_DecodeDDSHeader@DirectX@@YAHPEBX_KIAEAUTexMetadata@1@PEAI@Z",
+        "?Initialize@ScratchImage@DirectX@@QEAAHAEBUTexMetadata@2@@Z",
+        "?_CopyImage@DirectX@@YAHPEBX_KAEBUTexMetadata@1@IIPEBIAEBVScratchImage@1@@Z"
+      ]
+    }
+  ]
+}

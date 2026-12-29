@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5d75e4e970cf87efccf2560b2344d4afaa559836972d4bf36dfba27c695b98c0.json",
+  "versions": [
+    {
+      "sha256": "5d75e4e970cf87efccf2560b2344d4afaa559836972d4bf36dfba27c695b98c0",
+      "base": null,
+      "added": [
+        "__real@3c23d70a",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function2f59b0@TESObjectREFR@@QEAAXAEAV?$BSScrapArray@PEAVTESObjectCELL@@@@@Z",
+        "?g_tls_0x5d8@@3_NA",
+        "?GetScale@TESNPC@@QEBAMXZ",
+        "?Function277a80@TESBoundObject@@QEBAMXZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?Functionce0c10@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@III@Z",
+        "?g_cellLock31df4d0@@3VBSReadWriteLock@@A",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?Function140ce2570@@YAXPEAII@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ",
+        "??1CellReadGuard1aa880@@QEAA@XZ"
+      ]
+    }
+  ]
+}

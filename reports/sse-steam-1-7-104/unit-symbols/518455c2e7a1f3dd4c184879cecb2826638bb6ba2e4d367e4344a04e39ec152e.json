@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@40490fdb": {
+      "rva": 28687972,
+      "size": null
+    },
+    "__real@c0c90fdb": {
+      "rva": 25249168,
+      "size": null
+    },
+    "__real@c0490fdb": {
+      "rva": 25089712,
+      "size": null
+    },
+    "__real@40c90fdb": {
+      "rva": 25089696,
+      "size": null
+    },
+    "?ExtractMotion@MotionExtractor@@QEBAXAEBUMotionPose@@AEBUhkVector4@@AEAU3@@Z": {
+      "rva": 12917696,
+      "size": 387
+    },
+    "?DecomposeRestAxis@MotionRotation@@QEBAXAEBUhkVector4@@AEAU1@AEAM@Z": {
+      "rva": 11160912,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@40490fdb",
+        "rva": "0x1b5be64",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@c0c90fdb",
+        "rva": "0x1814590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@c0490fdb",
+        "rva": "0x17ed6b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@40c90fdb",
+        "rva": "0x17ed6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ExtractMotion@MotionExtractor@@QEBAXAEBUMotionPose@@AEBUhkVector4@@AEAU3@@Z",
+        "rva": "0xc51bc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DecomposeRestAxis@MotionRotation@@QEBAXAEBUhkVector4@@AEAU1@AEAM@Z",
+        "rva": "0xaa4d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

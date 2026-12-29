@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/79db406b913d18b7d553508cdf90284a29f8cfdbedd421d14f76b22c79774d00.json",
+  "versions": [
+    {
+      "sha256": "79db406b913d18b7d553508cdf90284a29f8cfdbedd421d14f76b22c79774d00",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function16ff90@ExtraDataList@@QEAAXAEAPEAX@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?RemoveByType@ExtraDataList@@QEAA_NW4ExtraDataType@@@Z",
+        "?GetByType@ExtraDataList@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "?g_message17eaa10@@3QBDB",
+        "?LogLoadGameError@@YAXPEBD@Z",
+        "?ReleaseData185100@ExtraSavedHavokData@@QEAAXXZ",
+        "?g_memoryManagerState369ac98@@3HA",
+        "?g_memoryManager369a810@@3VMemoryManager@@A",
+        "?EnsureInit@MemoryManager@@QEAAXPEAH@Z",
+        "?Allocate@MemoryManager@@QEAAPEAXII_N@Z",
+        "??_7ExtraSavedHavokData@@6B@",
+        "?Add@ExtraDataList@@QEAAPEAVBSExtraData@@PEAV2@@Z",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

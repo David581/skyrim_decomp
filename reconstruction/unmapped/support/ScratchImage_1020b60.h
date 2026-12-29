@@ -1,8 +1,13 @@
-// Source exposure: mixed (names and declarations from the sibling decompilation; the pinned image listing).
-// Code origin: adapted from the sibling decompilation; adapted bodies are named in the .cpp.
-// SPDX-License-Identifier: CC0-1.0
-// DirectX::ScratchImage_1020b60::Initialize, TexMetadata, Image, TEX_DIMENSION, TEX_DIMENSION_TEXTURE1D, TEX_DIMENSION_TEXTURE2D, TEX_DIMENSION_TEXTURE3D, TEX_MISC_TEXTURECUBE, CP_FLAGS_NONE, _CalculateMipLevels, _CalculateMipLevels3D, _DetermineImageArray, _SetupImageArray, Release, width, height, depth, arraySize, mipLevels, miscFlags, format, dimension, rowPitch, slicePitch, pixels, _nimages, _size, _metadata, _image, _memory: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); body and declarations adapted from the file named in the .cpp; where the sibling only has an address, the name is chosen here
-// DirectX, ScratchImage_1020b60, DXGI_FORMAT_1020b60, AllocAligned_1020b60: GUESS(low); initializes a ScratchImage from TexMetadata
+// Source exposure: mixed (DirectXTex, the sibling decompilation and the pinned image).
+// Code origin: DirectXTex declarations via the sibling unit below, with local type suffixes and fixed enum ranges.
+// SPDX-License-Identifier: MIT (DirectXTex, Copyright (c) Microsoft Corporation; full text: licenses/DirectXTex.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141d30000_e_o2.cpp:779
+// ScratchImage::Initialize, ScratchImage::Release, ScratchImage::_nimages, ScratchImage::_size, ScratchImage::_metadata, ScratchImage::_image, ScratchImage::_memory: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// TexMetadata::width, TexMetadata::height, TexMetadata::depth, TexMetadata::arraySize, TexMetadata::mipLevels, TexMetadata::miscFlags, TexMetadata::format, TexMetadata::dimension: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// Image::width, Image::height, Image::format, Image::rowPitch, Image::slicePitch, Image::pixels: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// TEX_DIMENSION::TEX_DIMENSION_TEXTURE1D, TEX_DIMENSION::TEX_DIMENSION_TEXTURE2D, TEX_DIMENSION::TEX_DIMENSION_TEXTURE3D, TEX_MISC_FLAG::TEX_MISC_TEXTURECUBE, CP_FLAGS::CP_FLAGS_NONE: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// DirectX, ScratchImage, TexMetadata, Image, TEX_DIMENSION, _CalculateMipLevels, _CalculateMipLevels3D, _DetermineImageArray, _SetupImageArray: COMMUNITY(microsoft/DirectXTex@8fe9c87, MIT)
+// ScratchImage_1020b60, TexMetadata_1020b60, Image_1020b60, DXGI_FORMAT_1020b60, TEX_DIMENSION_1020b60, TEX_MISC_FLAG_1020b60, CP_FLAGS_1020b60, IsValidFormat, AllocAligned_1021e50: GUESS(low) STANDIN; local names for this variant
 #pragma once
 
 #include <cstddef>
@@ -10,12 +15,13 @@
 
 namespace DirectX
 {
-enum DXGI_FORMAT_1020b60
+// Only the sentinel is named here. The metadata also carries numeric formats 1 through 99.
+enum DXGI_FORMAT_1020b60 : std::uint32_t
 {
     DXGI_FORMAT_UNKNOWN = 0
 };
 
-enum TEX_DIMENSION_1020b60
+enum TEX_DIMENSION_1020b60 : std::uint32_t
 {
     TEX_DIMENSION_TEXTURE1D = 2,
     TEX_DIMENSION_TEXTURE2D = 3,
@@ -68,6 +74,7 @@ private:
     std::uint8_t* _memory;
 };
 
+// This variant accepts formats through the last DXGI 1.1 format.
 inline bool IsValidFormat(DXGI_FORMAT_1020b60 fmt)
 {
     return (static_cast<std::size_t>(fmt) >= 1 && static_cast<std::size_t>(fmt) <= 99);
@@ -75,9 +82,11 @@ inline bool IsValidFormat(DXGI_FORMAT_1020b60 fmt)
 
 bool _CalculateMipLevels(std::size_t width, std::size_t height, std::size_t& mipLevels);  // external: 0x10321a0
 bool _CalculateMipLevels3D(std::size_t width, std::size_t height, std::size_t depth, std::size_t& mipLevels);  // external: 0x1032230
-__declspec(noalias) void _DetermineImageArray(const TexMetadata_1020b60& metadata, unsigned long cpFlags, std::size_t& nImages, std::size_t& pixelSize);  // external: 0x10219c0
-bool _SetupImageArray(std::uint8_t* pMemory, std::size_t pixelSize, const TexMetadata_1020b60& metadata, unsigned long cpFlags, Image_1020b60* images, std::size_t nImages);  // external: 0x1021b90
+// The accepted counter at 0x10219c0 reads only metadata and writes its two
+// outputs. Its pitch calculation at 0x10203a0 uses only its arguments.
+__declspec(noalias) void _DetermineImageArray(const TexMetadata_1020b60& metadata, std::uint32_t cpFlags, std::size_t& nImages, std::size_t& pixelSize);  // external: 0x10219c0
+bool _SetupImageArray(std::uint8_t* pMemory, std::size_t pixelSize, const TexMetadata_1020b60& metadata, std::uint32_t cpFlags, Image_1020b60* images, std::size_t nImages);  // external: 0x1021b90
 }
 
-void* AllocAligned_1020b60(unsigned int auiAlignment, std::size_t asSize);  // external: 0x1021e50
+void* AllocAligned_1021e50(unsigned int auiAlignment, std::size_t asSize);  // external: 0x1021e50
 void* __cdecl memset(void* dst, int val, std::size_t size);  // external: 0x15a97f8

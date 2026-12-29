@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a4ded4c2ae1a12477b34feb644f50f916a8cfc5bb427c12fb7782bb3f7f74bf7.json",
+  "versions": [
+    {
+      "sha256": "a4ded4c2ae1a12477b34feb644f50f916a8cfc5bb427c12fb7782bb3f7f74bf7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@BGSRelationship@@UEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LoadGameData_1e5770@@YAXPEAVTESForm@@PEAVBGSLoadFormBuffer@@@Z",
+        "?IsCreatedForm_1e6010@@YA_NPEBVTESForm@@@Z",
+        "?LoadFormID_637ab0@@YAXPEAVBGSLoadFormBuffer@@AEAI@Z",
+        "?LookupByID_1e5860@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVBGSAssociationType@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?g_209a578@@3URelationshipMap@@A",
+        "?Insert_3a53e0@RelationshipMap@@QEAA_NAEB_KAEBQEAVBGSRelationship@@AEA_N@Z",
+        "?ReadSaved_637e70@@YAXPEAVBGSLoadFormBuffer@@PEAXII@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

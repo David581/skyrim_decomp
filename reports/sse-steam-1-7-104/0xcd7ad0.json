@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "ac57ecfc433f1148fb755a64dde4623d9db13fb4c5b4f64ef34e5158eb78dc52",
+        "object_sha256": "edf8f0afd0d1c8dda4a00ed737254fe349d84751713f1652861f1b59924ab36f",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsaudio/BSAudio_cd7470.h",
@@ -39,7 +39,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "5ed4c642f76b7eca0bbe615486ed588af733951c",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -50,7 +50,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "9732f2cd6109073aeca0290577cdbb9077d6d70a",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -63,10 +63,10 @@
     "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52451260127,
     "rva": "0xcd7ad0",
     "schema": 2,
-    "source_sha256": "3e2fe550c188e6e0b667dcc43b248c28639f2439fb4f4f29b764f0b826a615b9",
+    "source_sha256": "4b5dbbc7af2099ed32ca1a0afd330c1d08315927837159e4fde2830d2df2ad26",
     "status": "pass",
     "symbols": [
       "?SetMonitorMix@MonitorMixer_cd7ad0@@QEAAXPEAVMonitorSource_cd7ad0@@AEBUMonitorMix_cd7ad0@@@Z"
@@ -102,7 +102,7 @@
         "candidate": {
           "code_section_sha256": "2916cda6094ea4d97de10591ed3c3f9f543de4396a14cb49ff92a051aca6a5e3",
           "code_sections": 1,
-          "object_sha256": "ac57ecfc433f1148fb755a64dde4623d9db13fb4c5b4f64ef34e5158eb78dc52"
+          "object_sha256": "edf8f0afd0d1c8dda4a00ed737254fe349d84751713f1652861f1b59924ab36f"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -166,7 +166,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/MonitorMixer_cd7ad0.cpp",
-          "source_revision": "3e2fe550c188e6e0b667dcc43b248c28639f2439fb4f4f29b764f0b826a615b9"
+          "source_revision": "4b5dbbc7af2099ed32ca1a0afd330c1d08315927837159e4fde2830d2df2ad26"
         },
         "symbol_map_sha256": "fd6c2c80e55c9c603d964f10df1a4ba155be47f612d141ffc268516cf2bd9f69",
         "target": {
@@ -179,7 +179,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/MonitorMixer_cd7ad0.cpp",
-    "digest": "3e2fe550c188e6e0b667dcc43b248c28639f2439fb4f4f29b764f0b826a615b9",
+    "digest": "4b5dbbc7af2099ed32ca1a0afd330c1d08315927837159e4fde2830d2df2ad26",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsaudio/BSAudio_cd7470.h",

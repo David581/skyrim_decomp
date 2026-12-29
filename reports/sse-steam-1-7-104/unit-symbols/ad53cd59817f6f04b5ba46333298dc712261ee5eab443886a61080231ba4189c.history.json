@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ad53cd59817f6f04b5ba46333298dc712261ee5eab443886a61080231ba4189c.json",
+  "versions": [
+    {
+      "sha256": "ad53cd59817f6f04b5ba46333298dc712261ee5eab443886a61080231ba4189c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function147bb00@Socket147b8a0@@QEAA?AVAsyncOperationProxy@bnet@@USocketBytes147b8a0@@AEBQEAXAEBV?$ReplyCallback@UReplyData145e230@bnet@@V?$InlineReplyText@$0CAA@@2@@3@AEBV?$UniquePtr@VHeapCallback@@@3@@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??0SocketSend147b8a0@@QEAA@PEAVSocketJob147b8a0@@_KUSocketBytes147b8a0@@AEBQEAXAEBV?$ReplyCallback@UReplyData145e230@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@AEBV?$UniquePtr@VHeapCallback@@@4@@Z",
+        "?Delete@SocketSend147b8a0@@SAXPEAV1@@Z",
+        "??0AsyncOperationProxy@bnet@@QEAA@PEAVAsyncOperation@impl@1@@Z",
+        "??1?$UniquePtr@VSocketSend147b8a0@@@bnet@@QEAA@XZ",
+        "??1AsyncOperationProxy@bnet@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,48 +1,74 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (community declarations; names and body from the Fallout 4 sibling f4_decomp; the pinned image listing).
+// Code origin: reworked from the unit of the same file in pull request #3553 of this project, which was reconstructed from the pinned image listing; names and the split into methods adapted from the Fallout 4 decompilation
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
-// 0x798980 MovementControllerNPC::sub_1406F0660
-// CI hash: 0x798980 ?sub_1406F0660@MovementControllerNPC@@QEAAXH@Z
-// Adapted bodies: none.
+// 0x798980 MovementControllerNPC::ForceCurrentMovementType
+// CI hash: 0x798980 ?ForceCurrentMovementType@MovementControllerNPC@@QEAAXW4MOVEMENT_TYPE@@@Z
+// Adapted bodies: MovementControllerNPC::ForceCurrentMovementType, from momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f20000_a_o2.cpp:1085 (CC0-1.0)
 #include "MovementControllerNPC_798980.h"
 
-// Clear pending state, update the control interface and dispatch the requested action.
-void MovementControllerNPC::sub_1406F0660(int action)
+// Forgets the loaded animation sets, switches the motion-driven control for the new movement type
+// and then sets that type up.
+void MovementControllerNPC::ForceCurrentMovementType(MOVEMENT_TYPE a_type)
 {
-    pending = false;
-    active = false;
-    switch (action) {
-    case 0:
-    case 1:
-    case 2:
-    case 3:
-    case 4:
-    case 5:
-    case 6:
-    case 12:
-    case 13:
-    case 14:
-        control.methods->begin(&control);
+    bSetLoaded = false;
+    bFullSetLoaded = false;
+
+    switch (a_type) {
+    case kType0:
+    case kType1:
+    case kType2:
+    case kType3:
+    case kType4:
+    case kType5:
+    case kType6:
+    case kType12:
+    case kType13:
+    case kType14:
+        Unk_01();
         break;
-    case 10:
-    case 11:
-        control.methods->end(&control);
+    case kType10:
+    case kType11:
+        Unk_02();
         break;
     }
 
-    switch (action) {
-    case 0: MovementControllerNPCAction0(this); break;
-    case 1: MovementControllerNPCAction1(this); break;
-    case 2: MovementControllerNPCAction2(this); break;
-    case 3: MovementControllerNPCAction3(this); break;
-    case 4: MovementControllerNPCAction4(this); break;
-    case 5: MovementControllerNPCAction5(this); break;
-    case 6: MovementControllerNPCAction6(this); break;
-    case 10: MovementControllerNPCAction10(this); break;
-    case 11: MovementControllerNPCAction11(this); break;
-    case 12: MovementControllerNPCAction12(this); break;
-    case 13: MovementControllerNPCAction13(this); break;
-    case 14: MovementControllerNPCAction14(this); break;
+    switch (a_type) {
+    case kType0:
+        DoSetAnimationDriven798500();
+        break;
+    case kType1:
+        DoSetMotionDrivenControls798570();
+        break;
+    case kType2:
+        Function798450();
+        break;
+    case kType3:
+        Function7984d0();
+        break;
+    case kType4:
+        DoSetAnimationDrivenAllowPlannerRotation7986b0();
+        break;
+    case kType5:
+        DoSetAnimationDrivenAllowControlsRotation7986e0();
+        break;
+    case kType6:
+        Function798710();
+        break;
+    case kType10:
+        Function798820();
+        break;
+    case kType11:
+        Function798850();
+        break;
+    case kType12:
+        DoSetStaticPathing798880();
+        break;
+    case kType13:
+        Function798900();
+        break;
+    case kType14:
+        Function7985d0();
+        break;
     }
 }

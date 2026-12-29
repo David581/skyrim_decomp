@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/62a27ccf2b10769379f16537a6f99ba291e15fa32685e86de8704eddaa06c90f.json",
+  "versions": [
+    {
+      "sha256": "62a27ccf2b10769379f16537a6f99ba291e15fa32685e86de8704eddaa06c90f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Remove@TESFileArray@@QEBAPEBV1@PEAVTESFile@@@Z",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?GetOrCreate@TESFileArray@@SAPEBV1@PEBQEAVTESFile@@I@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?g_fileArrays21a37e8@@3V?$BSTArray@PEBVTESFileArray@@VBSTArrayHeapAllocator@@@@A",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?AllocateElements@?$BSStaticArray@PEAVTESFile@@@@QEAAXXZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1FileScratch@@QEAA@XZ",
+        "??1?$BSStaticArray@PEAVTESFile@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

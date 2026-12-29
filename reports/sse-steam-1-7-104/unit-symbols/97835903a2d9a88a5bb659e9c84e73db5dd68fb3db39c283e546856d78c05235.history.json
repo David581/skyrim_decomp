@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/97835903a2d9a88a5bb659e9c84e73db5dd68fb3db39c283e546856d78c05235.json",
+  "versions": [
+    {
+      "sha256": "97835903a2d9a88a5bb659e9c84e73db5dd68fb3db39c283e546856d78c05235",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Function13d9b80@@YA?AVAsyncOperationProxy@@PEBDAEBV?$Callback@V?$UniquePtr@VPayload143cb30@@@bnet@@VHttpResponseInfo@2@@bnet@@@Z",
+        "__security_cookie",
+        "?IsReady_12fce70@@YA_NXZ",
+        "?Fail_13d83f0@@YA?AVAsyncOperationProxy@@_K$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VPayload143cb30@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "gLogChannel_20d5024",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "Text_1acd328",
+        "Text_1acd380",
+        "?Function12586a0@Obj12586a0@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function12586e0@Obj12586e0@@SAXIPEBDZZ",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?Append@?$InlineText@D$0FA@@@QEAAXPEBD_K@Z",
+        "?gGlobalAllocFn@@3P6APEAX_K@ZEA",
+        "??0Request13d9b80@@QEAA@AEBV?$InlineText@D$0FA@@@$$QEAV?$UniquePtr@V?$Callback@V?$UniquePtr@VPayload143cb30@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@@Z",
+        "?DeleteRequest_13d7f70@@YAXPEAVRequest13d9b80@@@Z",
+        "?GetContext_12fc5f0@@YAPEAUContext12f1960@@XZ",
+        "?Submit@Client12f1960@@QEAA?AVAsyncOperationProxy@@$$QEAV?$UniquePtr@VServiceRequestBase@@@bnet@@@Z",
+        "?gGlobalFreeFn@@3P6AXPEAX@ZEA",
+        "__security_check_cookie",
+        "??1?$UniquePtr@V?$Callback@V?$UniquePtr@VPayload143cb30@@@bnet@@VHttpResponseInfo@2@@bnet@@@bnet@@QEAA@XZ",
+        "??1?$InlineText@D$0FA@@@QEAA@XZ",
+        "??1?$UniquePtr@VRequest13d9b80@@@bnet@@QEAA@XZ",
+        "??1?$UniquePtr@VServiceRequestBase@@@bnet@@QEAA@XZ",
+        "??1?$HeapBlock@D@@QEAA@XZ"
+      ]
+    }
+  ]
+}

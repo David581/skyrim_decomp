@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/edd1b0d7ebb6e48239873dfc770749518db390209aae5f7714a917dce68e5dae.json",
+  "versions": [
+    {
+      "sha256": "edd1b0d7ebb6e48239873dfc770749518db390209aae5f7714a917dce68e5dae",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSPortalGraph@@QEAA@XZ",
+        "??_7NiRefObject@@6B@",
+        "?g_refObjectCount331c620@@3JA",
+        "??_7BSPortalGraph@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@UBSTArrayHeapAllocator@@@@6B@",
+        "?SetAllocSize@BSTArrayBase@@QEAAXAEBUIAllocatorFunctor@1@III@Z",
+        "??1NiRefObject@@UEAA@XZ",
+        "??1?$PortalList@PEAUBSOcclusionShape@@@@QEAA@XZ",
+        "??1?$PortalList@PEAUBSPortal@@@@QEAA@XZ",
+        "??1?$BSTArray@U?$NiPointer@UBSMultiBoundRoom@@@@@@QEAA@XZ",
+        "??1?$BSTArray@U?$NiPointer@UNiAVObject@@@@@@QEAA@XZ",
+        "??1?$NiPointer@UBSPortalSharedNode@@@@QEAA@XZ",
+        "??1?$BSTArray@U?$NiPointer@UNiNode@@@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@UBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

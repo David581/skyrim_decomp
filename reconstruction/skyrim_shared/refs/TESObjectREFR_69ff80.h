@@ -34,8 +34,9 @@
 // Actor::ActivatedReference, Actor::IsFollowing, Actor::PreloadPermanentMagic, Actor::InitiateClearMountPosition, Actor::HasMountState, MountStateShift, state, reference, object, count, crime, interaction, pTarget: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // kIsAMount, kMountPointClear: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); flags of BOOL_FLAGS there, bit numbers here
 // Actor::Function6abe40, Actor::Function6be200, Actor::Function6d87a0, a_mountActor, a_commander, a_command, a_left: GUESS(low); the Function names as in the merged units for these addresses, where there is one
-// PlayerCharacter::Function748cf0, PlayerCharacter::Function755000, PlayerCharacter::Function941130, a_anim, a_changes: GUESS(low); as in the merged units for these addresses; CrashLogger names 0x748cf0 Is1stPersonBiped
+// PlayerCharacter::Function748cf0, PlayerCharacter::Function755000, a_anim: GUESS(low); as in the merged units for these addresses; CrashLogger names 0x748cf0 Is1stPersonBiped
 // PlayerCharacter::Function75dc90, PlayerCharacter::Function75d8a0: GUESS(low)
+// Actor::Function941130, a_changes: GUESS(low); the merged unit of 0x941130 declares it on PlayerCharacter, but callers pass any actor, and its visitor (0x942830) hands the actor on to Character::Function6d9400
 // ActorProcess, ActorProcess::GetPackageThatIsRunning: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); as in the merged unit skyrim/ai/ActorProcess_6e84a0.h; the community headers call the class AIProcess
 // AIProcess::GetCharController, AIProcess::middleHigh, AIProcess::high, AIProcess::currentPackage, AIProcess::unk048, AIProcess::processLevel (all six in ActorProcess here), ActorPackage, ActorPackage::package: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ActorProcess::GetTarget, ActorProcess::GetFollowTarget, ActorProcess::SetPlantedExplosiveFlag, a_set: GUESS(low); as in the merged units for these addresses
@@ -331,6 +332,7 @@ public:
     bool           Function6abe40(Actor* a_mountActor);              // callee at 0x6abe40, guess: goes to the mount and gets on
     bool           Function6be200();                                 // callee at 0x6be200
     void           Function6d87a0(Actor* a_commander, ActiveEffect* a_command);  // callee at 0x6d87a0
+    void           Function941130(InventoryChanges* a_changes);                  // callee at 0x941130
 
     bool IsFollowing(Actor* pTarget);                        // 0x69ff80
     void ActivatedReference(TESObjectREFR* reference, TESBoundObject* object, int count, bool crime);  // 0x6a77c0
@@ -386,7 +388,6 @@ public:
     void Function755000(BSLight* a_light, bool a_firstPerson);       // callee at 0x755000
     void Function75dc90();                                           // callee at 0x75dc90; a free function in the merged unit, which does not use its parameter
     bool Function75d8a0(TESObjectREFR* a_ref, NiPoint3 a_point);     // callee at 0x75d8a0, guess: whether the player sees the point
-    void Function941130(InventoryChanges* a_changes);                // callee at 0x941130
 };
 
 extern Actor*           g_actor31df300;   // rva: 0x31df300

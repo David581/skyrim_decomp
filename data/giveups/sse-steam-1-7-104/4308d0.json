@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4308d0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "both appends through the Add of the array: both are expanded",
+        "testing the stored kind comparison, and joining the two blocks"
+      ],
+      "still_differs": "the target calls the first append of the list out of line and expands the second; a match needs a separate function for the first",
+      "suspected_cause": "the array template of the original takes the item by value, as the merged bscore/BSTArray_3aa130.h has it for this very address",
+      "best_similarity": 72.57,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

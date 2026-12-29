@@ -18,8 +18,7 @@ void InventoryMenu::Function9457b0()
         const ReferencePtr    owner(ownerHandle);
         Actor* const          actor = owner ? owner->AsActor() : nullptr;
         if (actor) {
-            // guess: the owner of the player's items is the player itself, whose class has this function.
-            static_cast<PlayerCharacter*>(actor)->Function941130(changes);
+            actor->Function941130(changes);
         }
 
         std::int32_t index = 0;

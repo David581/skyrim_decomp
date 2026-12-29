@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x26bb70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the texture parameters assigned again",
+        "helpers for the packed colours",
+        "several setters for the blend bits"
+      ],
+      "still_differs": "1 byte short",
+      "suspected_cause": "one more local or parameter in the argument area",
+      "best_similarity": 80.55,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

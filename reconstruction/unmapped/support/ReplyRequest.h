@@ -9,6 +9,7 @@
 // kNullTextLevel, LogNullText, SetText, ServiceText, ServiceText::Append, ServiceText::MoveFrom, ServiceText::Set, ServiceText::Clear, ServiceText::Get, ServiceText::Length, Kind, heap, length, local, count: GUESS(low) STANDIN; original names are unknown
 // Function134ae70, Function1351b60, Function135abf0, Function13b8d30, Function13b9d00, Function143e530, Function133fbb0, Function13401a0, Function13406c0, Function1309e30, FindBool_13e6660: GUESS(low) STANDIN; named by address
 // Text_1af2d60, Text_1af2d78, Text_1afcd38: GUESS(low) STANDIN; named by address, not defined in this repository yet
+// Function128c1a0, Owner128c340, Function128c340, Function128c360, Function128c380, Obj12586a0, Function12586a0, Obj12586e0, Function12586e0: from the included headers of unmapped/support and bssystem, labelled there
 // Adapted bodies: LogNullText and ServiceText's Append of a text, from NullCheckedLogForwarders::Wrap1270950 (reconstruction/unmapped/wrappers/NullCheckedLogForwarders.cpp:78); LogError, from JsonFieldExtractors1::Wrap13ed8a0 (reconstruction/unmapped/wrappers/JsonFieldExtractors1.cpp); ServiceText's move, Clear, Get and Length, from FixedString (reconstruction/unmapped/support/FixedString_1349f30.h); ObjectOwner's constructors, destructor and Detach, from OwningPointer13528f0 (reconstruction/unmapped/support/Request13528f0.h).
 #pragma once
 
@@ -18,10 +19,16 @@
 #include <utility>
 #include <vector>
 
+#include "../../bssystem/Owner128c340.h"
 #include "../wrappers/JsonFieldExtractors1.h"
 #include "Callback.h"
+#include "FreeFunction_128c1a0.h"
+#include "FreeFunction_128c360.h"
+#include "FreeFunction_128c380.h"
 #include "FreeFunction_13e05f0.h"
 #include "JsonText.h"
+#include "Obj12586a0.h"
+#include "Obj12586e0.h"
 #include "Obj13e0e90.h"
 #include "ServiceRequest.h"
 #include "StdAllocator.h"
@@ -30,15 +37,15 @@
 constexpr int kNullTextLevel = 3;
 
 // Writes the warning that a text is null, unless the channel filters it out.
-// __forceinline: guess; a logging macro in the original, since every function that logs repeats these calls.
-__forceinline void LogNullText()
+// guess: a logging macro in the original, since every function that logs repeats these calls.
+inline void LogNullText()
 {
-    if (!LogFilter_128c360(gLogChannel_20d5024, kNullTextLevel)) {
-        if (LogConsoleEn_128c380() && LogVerbosity_128c340(gLogChannel_20d5024) <= kNullTextLevel) {
-            LogConsole_12586a0(kNullTextLevel, Text_1acd380, Text_1acd328);
+    if (!Function128c360(gLogChannel_20d5024, kNullTextLevel)) {
+        if (Function128c380() && static_cast<std::int32_t>(Owner128c340::Function128c340(gLogChannel_20d5024)) <= kNullTextLevel) {
+            Obj12586a0::Function12586a0(kNullTextLevel, Text_1acd380, Text_1acd328);
         }
-        if (LogSinkEn_128c1a0(kNullTextLevel, gLogChannel_20d5024)) {
-            LogSink_12586e0(kNullTextLevel, Text_1acd380, Text_1acd328);
+        if (Function128c1a0(kNullTextLevel, gLogChannel_20d5024)) {
+            Obj12586e0::Function12586e0(kNullTextLevel, Text_1acd380, Text_1acd328);
         }
     }
 }

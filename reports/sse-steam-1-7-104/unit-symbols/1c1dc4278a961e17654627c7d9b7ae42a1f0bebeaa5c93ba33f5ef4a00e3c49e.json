@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@7f7fffff": {
+      "rva": 25089704,
+      "size": null
+    },
+    "__real@41800000": {
+      "rva": 25300520,
+      "size": null
+    },
+    "?CheckCover@CombatCoverUtilities@@SA_NAEBUCombatCoverEdge@@AEBUNiPoint3@@1@Z": {
+      "rva": 8467072,
+      "size": 190
+    },
+    "?LineSegmentToLine2DIntersection@BSNavmeshMath@@SA_NAEBUNiPoint3@@000PEAU2@@Z": {
+      "rva": 18854688,
+      "size": null
+    },
+    "?fCombatCoverCheckCoverHeightMin@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34219280,
+      "size": null
+    },
+    "?fCombatCoverCheckCoverHeightOffset@@3V?$SettingT@VGameSettingCollection@@@@A": {
+      "rva": 34219256,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@7f7fffff",
+        "rva": "0x17ed6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@41800000",
+        "rva": "0x1820e28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckCover@CombatCoverUtilities@@SA_NAEBUCombatCoverEdge@@AEBUNiPoint3@@1@Z",
+        "rva": "0x813280",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LineSegmentToLine2DIntersection@BSNavmeshMath@@SA_NAEBUNiPoint3@@000PEAU2@@Z",
+        "rva": "0x11fb320",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fCombatCoverCheckCoverHeightMin@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a2510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fCombatCoverCheckCoverHeightOffset@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "rva": "0x20a24f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

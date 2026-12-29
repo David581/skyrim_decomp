@@ -26,15 +26,22 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "e6b2fbe59d2bb4dd4dc47f95a16c605391bd15ca56619eed4749f2cebd1d7f7f",
+        "object_sha256": "81662271af2fc86205773fbaff27e629521f296ca60b78340cbc0a32d5ca9d44",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bssystem/Owner128c340.h",
+          "reconstruction/bssystem/Win32FileType_6141c0.h",
           "reconstruction/leaves/RecordUpdates.h",
           "reconstruction/unmapped/support/Callback.h",
           "reconstruction/unmapped/support/FixedBuffer13a06d0.h",
+          "reconstruction/unmapped/support/FreeFunction_128c1a0.h",
+          "reconstruction/unmapped/support/FreeFunction_128c360.h",
+          "reconstruction/unmapped/support/FreeFunction_128c380.h",
           "reconstruction/unmapped/support/FreeFunction_13e05f0.h",
           "reconstruction/unmapped/support/FreeFunction_14261c0.h",
           "reconstruction/unmapped/support/JsonText.h",
+          "reconstruction/unmapped/support/Obj12586a0.h",
+          "reconstruction/unmapped/support/Obj12586e0.h",
           "reconstruction/unmapped/support/Obj13e0e90.h",
           "reconstruction/unmapped/support/ReplyRequest.h",
           "reconstruction/unmapped/support/ServiceRequest.h",
@@ -49,7 +56,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "c44fdc00be55325ae90aa716dce37f93e51a3ba8",
+    "base_sha": "5069d0f6d090ba69f077289d25cfe04db6336d7e",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -60,7 +67,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "528a5275246aa175d830e1e386b9aa23f78f8d51",
+    "head_sha": "ab2db5e114674e84d0a0c1195a35c0b64913c936",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -73,10 +80,10 @@
     "recipe_sha256": "0d6aa0c72602e066978398b5b7842a3b8c398c4aa5b8c0ebe18d3692b3c6927f",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52117162499,
+    "run_id": 52420077962,
     "rva": "0x1415180",
     "schema": 2,
-    "source_sha256": "98ae8dc27a41d01a04252fdea482e2589b608988ed12592158f6dee331cd4a61",
+    "source_sha256": "799bcf4631372ccc28121a98b1113c6cf10259dc75f9a954c5af020694d6667d",
     "status": "pass",
     "symbols": [
       "?Read@SessionUpgradeRequest_1415180@@UEAA?AV?$ObjectOwner@VBaseCallback@bnet@@@@AEAVServiceReply@@@Z"
@@ -112,7 +119,7 @@
         "candidate": {
           "code_section_sha256": "a4768c3f3419757945fdceded7866720046dc75e7390a6fdf53245e46ae56b7b",
           "code_sections": 2,
-          "object_sha256": "e6b2fbe59d2bb4dd4dc47f95a16c605391bd15ca56619eed4749f2cebd1d7f7f"
+          "object_sha256": "81662271af2fc86205773fbaff27e629521f296ca60b78340cbc0a32d5ca9d44"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -200,7 +207,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/SessionUpgradeRequest_1415180.cpp",
-          "source_revision": "98ae8dc27a41d01a04252fdea482e2589b608988ed12592158f6dee331cd4a61"
+          "source_revision": "799bcf4631372ccc28121a98b1113c6cf10259dc75f9a954c5af020694d6667d"
         },
         "symbol_map_sha256": "cc2b18cd1e83d5338385e600dc6e8744f255fd1148246ad211b1805203843e6e",
         "target": {
@@ -213,15 +220,22 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/SessionUpgradeRequest_1415180.cpp",
-    "digest": "98ae8dc27a41d01a04252fdea482e2589b608988ed12592158f6dee331cd4a61",
+    "digest": "799bcf4631372ccc28121a98b1113c6cf10259dc75f9a954c5af020694d6667d",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bssystem/Owner128c340.h",
+      "reconstruction/bssystem/Win32FileType_6141c0.h",
       "reconstruction/leaves/RecordUpdates.h",
       "reconstruction/unmapped/support/Callback.h",
       "reconstruction/unmapped/support/FixedBuffer13a06d0.h",
+      "reconstruction/unmapped/support/FreeFunction_128c1a0.h",
+      "reconstruction/unmapped/support/FreeFunction_128c360.h",
+      "reconstruction/unmapped/support/FreeFunction_128c380.h",
       "reconstruction/unmapped/support/FreeFunction_13e05f0.h",
       "reconstruction/unmapped/support/FreeFunction_14261c0.h",
       "reconstruction/unmapped/support/JsonText.h",
+      "reconstruction/unmapped/support/Obj12586a0.h",
+      "reconstruction/unmapped/support/Obj12586e0.h",
       "reconstruction/unmapped/support/Obj13e0e90.h",
       "reconstruction/unmapped/support/ReplyRequest.h",
       "reconstruction/unmapped/support/ServiceRequest.h",

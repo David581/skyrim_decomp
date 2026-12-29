@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f2b9ebb7be30e8a0232bb95cc50138e14fafd87f9aeeed096983b01ac82114a4.json",
+  "versions": [
+    {
+      "sha256": "f2b9ebb7be30e8a0232bb95cc50138e14fafd87f9aeeed096983b01ac82114a4",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?SendEvent@?$BSTEventSource@UEvent_1b4e50@@@@QEAAXPEBUEvent_1b4e50@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_1b50a0@@@@QEAAXPEBUEvent_1b50a0@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_2d4c90@@@@QEAAXPEBUEvent_2d4c90@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_2d4ee0@@@@QEAAXPEBUEvent_2d4ee0@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_2d5130@@@@QEAAXPEBUEvent_2d5130@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_2d5380@@@@QEAAXPEBUEvent_2d5380@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_53d510@@@@QEAAXPEBUEvent_53d510@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_53d760@@@@QEAAXPEBUEvent_53d760@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_736230@@@@QEAAXPEBUEvent_736230@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_736480@@@@QEAAXPEBUEvent_736480@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_9f1940@@@@QEAAXPEBUEvent_9f1940@@@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_14ca970@@@@QEAAXPEBUEvent_14ca970@@@Z",
+        "?BSSpinLockLock_1b4d80@@YAXPEAVBSSpinLock@@I@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_1b4e50@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_1b4e50@@@@@Z",
+        "?MoveItems@BSTArrayBase@event_source_send@@QEAAXPEAXIIII@Z",
+        "??1?$BSAutoLock@VBSSpinLock@@@event_source_send@@QEAA@XZ",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_1b50a0@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_1b50a0@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d4c90@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d4c90@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d4ee0@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d4ee0@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d5130@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d5130@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d5380@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d5380@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_53d510@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_53d510@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_53d760@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_53d760@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_736230@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_736230@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_736480@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_736480@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_9f1940@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_9f1940@@@@@Z",
+        "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_14ca970@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_14ca970@@@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cc77000370b6a4cdced7cdaf3be8268743656263079483b22be7fff0ff3beadd.json",
+  "versions": [
+    {
+      "sha256": "cc77000370b6a4cdced7cdaf3be8268743656263079483b22be7fff0ff3beadd",
+      "base": null,
+      "added": [
+        "?RemoveFast@?$BSTArray@USuspendedStack@Internal@BSScript@@VBSTArrayHeapAllocator@@@@QEAA?AV?$BSTArrayIterator@USuspendedStack@Internal@BSScript@@@@V2@@Z",
+        "??1SuspendedStack@Internal@BSScript@@QEAA@XZ",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z"
+      ]
+    }
+  ]
+}

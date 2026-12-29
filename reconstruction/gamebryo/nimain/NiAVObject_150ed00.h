@@ -20,6 +20,8 @@
 // CollisionVisitorData, VisitCallback, a_visitorData: GUESS(low); the names of the merged unit gamebryo/nimain/NiAVObject_104d720.h
 // a_size, a_index: GUESS(low)
 // BSFixedString, MemoryManager, NiBound, NiObject, NiTObjectArray, NiTransform: from the included headers, labelled there
+// NiAVObject::GetBoneFromName: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
+// a_root: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -95,6 +97,9 @@ public:
     bool HasFlag(Flag a_flag) const { return (flags & a_flag) != 0; }
 
     void Update(NiUpdateData& a_data);  // callee at 0xee0930
+
+    // The part of a_root's tree that has the name, or null.
+    static NiAVObject* GetBoneFromName(NiAVObject* a_root, const BSFixedString& a_name, bool a_flag);  // callee at 0xfddac0
 
     static void VisitCollisionObjectTree(NiAVObject* object, CollisionVisitorData* a_visitorData, VisitCallback callback);  // callee at 0x104d720
 

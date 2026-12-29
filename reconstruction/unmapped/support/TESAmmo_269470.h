@@ -1,123 +1,62 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (the executable's run-time type information; community declarations; CrashLogger PDB names and layouts; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
-// TESAmmo, TESAmmo::dtor_deleting: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESAmmoForm, TESAmmoName, TESAmmoModel, TESAmmoIcon, TESAmmoMessage, TESAmmoValue, TESAmmoWeight, TESAmmoDestruction, TESAmmoSounds, TESAmmoDescription, TESAmmoKeywords, form, name, model, icon, message, value, weight, destruction, sounds, description, keywords, g_TESAmmoFormTable, g_TESAmmoNameTable, g_TESAmmoModelTable, g_TESAmmoIconTable, g_TESAmmoMessageTable, g_TESAmmoValueTable, g_TESAmmoWeightTable, g_TESAmmoDestructionTable, g_TESAmmoSoundsTable, g_TESAmmoDescriptionTable, g_TESAmmoKeywordsTable, g_TESAmmoComponentTable, g_TESAmmoNameBaseTable, TESAmmoText, TESAmmoTable, table, text, data, release, destroy, componentStorage, ammoData, label: GUESS(low)
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// TESAmmo, TESTexture: EXE_RTTI
+// TESAmmo::~TESAmmo, TESAmmo::data, TESAmmo::shortDesc, TESTexture::~TESTexture, BGSProjectile: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the CrashLogger PDB (59818@2026.10.24) has 0x269470 as the deleting destructor of TESAmmo
+// AMMO_DATA, AMMO_DATA::projectile, AMMO_DATA::flags, AMMO_DATA::damage: CRASHLOGGER_PDB(59818@2026.10.24)
+// TESIcon_269470: STANDIN EXE_RTTI; there TESIcon
+// TESBoundObject, TESFullName, TESModelTextureSwap, BGSMessageIcon, TESValueForm, TESWeightForm, BGSDestructibleObjectForm, BGSPickupPutdownSounds, TESDescription, BGSKeywordForm, BSFixedString: from the included header, labelled there
+// TESTexture::unk08: GUESS(low); not used here, the types are guesses
 #pragma once
 
-struct TESAmmoTable;
-extern const TESAmmoTable g_TESAmmoFormTable;
-extern const TESAmmoTable g_TESAmmoNameTable;
-extern const TESAmmoTable g_TESAmmoModelTable;
-extern const TESAmmoTable g_TESAmmoIconTable;
-extern const TESAmmoTable g_TESAmmoMessageTable;
-extern const TESAmmoTable g_TESAmmoValueTable;
-extern const TESAmmoTable g_TESAmmoWeightTable;
-extern const TESAmmoTable g_TESAmmoDestructionTable;
-extern const TESAmmoTable g_TESAmmoSoundsTable;
-extern const TESAmmoTable g_TESAmmoDescriptionTable;
-extern const TESAmmoTable g_TESAmmoKeywordsTable;
-extern const TESAmmoTable g_TESAmmoComponentTable;
-extern const TESAmmoTable g_TESAmmoNameBaseTable;
+#include <cstddef>
+#include <cstdint>
 
-struct TESAmmoText
-{
-    const char* data;
-    void release();
-};
+#include "skyrim_shared/forms/BGSApparatus_25c550.h"
 
-struct TESAmmoForm
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[40];
-    void destroy();
-};
+class BGSProjectile;
 
-struct TESAmmoName
-{
-    const TESAmmoTable* table;
-    TESAmmoText text;
-};
-
-struct TESAmmoModel
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[48];
-    void destroy();
-};
-
-struct TESAmmoIcon
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[8];
-    void destroy();
-};
-
-struct TESAmmoMessage
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[16];
-    void destroy();
-};
-
-struct TESAmmoValue
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[8];
-    void destroy();
-};
-
-struct TESAmmoWeight
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[8];
-    void destroy();
-};
-
-struct TESAmmoDestruction
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[8];
-    void destroy();
-};
-
-struct TESAmmoSounds
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[16];
-    void destroy();
-};
-
-struct TESAmmoDescription
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[8];
-};
-
-struct TESAmmoKeywords
-{
-    const TESAmmoTable* table;
-    unsigned char componentStorage[16];
-    void destroy();
-};
-
-class TESAmmo
+class TESTexture
 {
 public:
-    TESAmmo* dtor_deleting(unsigned flags);
+    virtual ~TESTexture();  // callee at 0x1f2a20
 
-    TESAmmoForm form;
-    TESAmmoName name;
-    TESAmmoModel model;
-    TESAmmoIcon icon;
-    TESAmmoMessage message;
-    TESAmmoValue value;
-    TESAmmoWeight weight;
-    TESAmmoDestruction destruction;
-    TESAmmoSounds sounds;
-    TESAmmoDescription description;
-    TESAmmoKeywords keywords;
-    unsigned char ammoData[0x10];
-    TESAmmoText label;
+    std::uint64_t unk08;  // 08
 };
-static_assert(sizeof(TESAmmo) == 0x128, "Ammo storage size");
+
+// TESIcon with its base class, which the TESIcon of the included header lacks; the ammunition destroys its icon
+// through that base.
+class TESIcon_269470 : public TESTexture
+{
+};
+
+struct AMMO_DATA
+{
+    BGSProjectile* projectile;  // 00
+    std::uint8_t   flags;       // 08
+    float          damage;      // 0C
+};
+static_assert(sizeof(AMMO_DATA) == 0x10, "AMMO_DATA size");
+
+class TESAmmo :
+    public TESBoundObject,             // 000
+    public TESFullName,                // 030
+    public TESModelTextureSwap,        // 040
+    public TESIcon_269470,             // 078
+    public BGSMessageIcon,             // 088
+    public TESValueForm,               // 0A0
+    public TESWeightForm,              // 0B0
+    public BGSDestructibleObjectForm,  // 0C0
+    public BGSPickupPutdownSounds,     // 0D0
+    public TESDescription,             // 0E8
+    public BGSKeywordForm              // 0F8
+{
+public:
+    TESAmmo();
+    ~TESAmmo() override {}  // compared: 0x269470 (scalar deleting destructor)
+
+    AMMO_DATA     data;       // 110 - DATA
+    BSFixedString shortDesc;  // 120 - ONAM
+};
+static_assert(offsetof(TESAmmo, data) == 0x110, "data offset");
+static_assert(sizeof(TESAmmo) == 0x128, "TESAmmo size");

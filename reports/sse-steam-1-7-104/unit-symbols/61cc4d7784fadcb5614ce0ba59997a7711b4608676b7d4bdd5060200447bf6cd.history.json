@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/61cc4d7784fadcb5614ce0ba59997a7711b4608676b7d4bdd5060200447bf6cd.json",
+  "versions": [
+    {
+      "sha256": "61cc4d7784fadcb5614ce0ba59997a7711b4608676b7d4bdd5060200447bf6cd",
+      "base": null,
+      "added": [
+        "?SolveChain@@YAXAEBUhkpSolverInfo@@AEAUStepProgress@@PEAUSolverAccumulator@@AEAUChainSolverData@@PEAM@Z"
+      ]
+    }
+  ]
+}

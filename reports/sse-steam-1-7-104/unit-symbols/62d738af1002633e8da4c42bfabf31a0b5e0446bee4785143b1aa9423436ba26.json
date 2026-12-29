@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GlobalMemoryStatusEx": {
+      "rva": 24937736,
+      "size": null
+    },
+    "__imp_exit": {
+      "rva": 24940272,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0MemoryManager@@QEAA@XZ": {
+      "rva": 13492384,
+      "size": 324
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?kMemoryError_1a218e0@@3QBDB": {
+      "rva": 27400416,
+      "size": null
+    },
+    "?kNotEnoughMemory_1a218f0@@3QBDB": {
+      "rva": 27400432,
+      "size": null
+    },
+    "ShowMessage_cdec50": {
+      "rva": 13495376,
+      "size": null
+    },
+    "?SpecifyMemoryLayout@MemoryManager@@QEAAXXZ": {
+      "rva": 6535504,
+      "size": null
+    },
+    "?SpecifyPools@MemoryManager@@QEAAXXZ": {
+      "rva": 6534288,
+      "size": null
+    },
+    "?g_storeBuffer_3273b88@@3PAEA": {
+      "rva": 52902792,
+      "size": null
+    },
+    "?g_store_3273b78@@3PEAXEA": {
+      "rva": 52902776,
+      "size": null
+    },
+    "?RegisterMemoryManager@MemoryManager@@QEAAXXZ": {
+      "rva": 6534096,
+      "size": null
+    },
+    "?InitSDM@BSThreadEvent@@SAXXZ": {
+      "rva": 13546192,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GlobalMemoryStatusEx",
+        "rva": "0x17c8508",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_exit",
+        "rva": "0x17c8ef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MemoryManager@@QEAA@XZ",
+        "rva": "0xcde0a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kMemoryError_1a218e0@@3QBDB",
+        "rva": "0x1a218e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNotEnoughMemory_1a218f0@@3QBDB",
+        "rva": "0x1a218f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "ShowMessage_cdec50",
+        "rva": "0xcdec50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SpecifyMemoryLayout@MemoryManager@@QEAAXXZ",
+        "rva": "0x63b950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SpecifyPools@MemoryManager@@QEAAXXZ",
+        "rva": "0x63b490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_storeBuffer_3273b88@@3PAEA",
+        "rva": "0x3273b88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_store_3273b78@@3PEAXEA",
+        "rva": "0x3273b78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterMemoryManager@MemoryManager@@QEAAXXZ",
+        "rva": "0x63b3d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitSDM@BSThreadEvent@@SAXXZ",
+        "rva": "0xceb2d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

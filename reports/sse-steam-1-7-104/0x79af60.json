@@ -1,0 +1,202 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "cb69204c0bd606fd41173f6fc1b312b8c7ccbd482cbe94e23f79661b713e2be7",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSTArray_ce0980.h",
+          "reconstruction/bscore/BSTSmartPointer.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_331c458.h",
+          "reconstruction/skyrim/ai/movement/OptWarpArrayLoader_79af60.cpp",
+          "reconstruction/skyrim/ai/movement/OptWarpArrayLoader_79af60.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a4c9ed8c4c9f0c1d7610287e7cd2ba69abf78918",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b52e8b5c36fd59d9f512fd9f3179510078064c19",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "1b5fac4e44f5320210b97afd4f8f36cb49b9b75c47a67e745031a0675280bfba",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "5991ed2af159111d8388e03f0cbe07c737a359977533f59462580a5309ae3b97",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52423687335,
+    "rva": "0x79af60",
+    "schema": 2,
+    "source_sha256": "5d9af916fcbb35e1111afb066d0b6a270d0b2e1dbabd83ac154feedb2ce8a329",
+    "status": "pass",
+    "symbols": [
+      "?Load@OptWarpArrayLoader@@SA_NAEAVBSPathingStreamRead@@AEAV?$BSTArray@UOptWarpToMessage@@VBSTArrayHeapAllocator@@@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "1b5fac4e44f5320210b97afd4f8f36cb49b9b75c47a67e745031a0675280bfba",
+      "normalized_sha256": "5991ed2af159111d8388e03f0cbe07c737a359977533f59462580a5309ae3b97",
+      "rva": 7974752,
+      "size": 343
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/movement/OptWarpArrayLoader_79af60.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x79af60",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "64c2df8d83bbffb36a8c9ce2827510f177a41373a29c40802aeea8345ad6ea04",
+          "code_sections": 1,
+          "object_sha256": "cb69204c0bd606fd41173f6fc1b312b8c7ccbd482cbe94e23f79661b713e2be7"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 319,
+          "code_bytes_total": 343,
+          "eh": {
+            "bytes": 76,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 9,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 6
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 40,
+          "unwind_chained_entries": 3,
+          "unwind_entries": 4
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 7974752,
+          "size": 343,
+          "symbol": "?Load@OptWarpArrayLoader@@SA_NAEAVBSPathingStreamRead@@AEAV?$BSTArray@UOptWarpToMessage@@VBSTArrayHeapAllocator@@@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/movement/OptWarpArrayLoader_79af60.cpp",
+          "source_revision": "5d9af916fcbb35e1111afb066d0b6a270d0b2e1dbabd83ac154feedb2ce8a329"
+        },
+        "symbol_map_sha256": "af358c2026d2436ab9c598634f02bf8e836619df6c876603d99303b3c5344fdd",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x79af60"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/movement/OptWarpArrayLoader_79af60.cpp",
+    "digest": "5d9af916fcbb35e1111afb066d0b6a270d0b2e1dbabd83ac154feedb2ce8a329",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSTArray_ce0980.h",
+      "reconstruction/bscore/BSTSmartPointer.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_331c458.h",
+      "reconstruction/skyrim/ai/movement/OptWarpArrayLoader_79af60.cpp",
+      "reconstruction/skyrim/ai/movement/OptWarpArrayLoader_79af60.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/af358c2026d2436ab9c598634f02bf8e836619df6c876603d99303b3c5344fdd.json",
+    "sha256": "af358c2026d2436ab9c598634f02bf8e836619df6c876603d99303b3c5344fdd"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

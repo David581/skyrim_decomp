@@ -16,6 +16,7 @@
 // Adapted bodies: CharmedBaryon/CommonLibSSE-NG@b93280e: NiPoint3::Length (src/RE/N/NiPoint3.cpp:129, MIT)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/shadowscenelight.cpp:477 (similar body: NiPoint3::Length; this body follows CommonLibSSE-NG)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:29576 (similar body: NiPoint3::Length; this body follows CommonLibSSE-NG)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:59 holds the same helper as NiPoint3::Length (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cmath>

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/89f6f8527c2cc7c6bedfc099d3af225e7d9f1912bc24759919e96da14bf97027.json",
+  "versions": [
+    {
+      "sha256": "89f6f8527c2cc7c6bedfc099d3af225e7d9f1912bc24759919e96da14bf97027",
+      "base": null,
+      "added": [
+        "?Function1bfa00@@YA_NPEAUOwner_1bfa00@@_N@Z",
+        "?g_playerCharacterSingleton@@3PEAVPlayerCharacter@@EA",
+        "?ForEach@FileArray1bfa00@@QEAA?AW4ForEachResult@BSContainer@@AEAUFileVisitor1bfa00@@@Z"
+      ]
+    }
+  ]
+}

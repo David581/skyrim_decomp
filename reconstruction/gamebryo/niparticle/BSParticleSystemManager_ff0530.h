@@ -9,6 +9,7 @@
 // IsKindOf: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00560000_o2.cpp:19104 (similar body: IsKindOf)
 // Partial declarations for this unit: other units of these classes still keep their own (open R1 work).
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141db0000_6_o2.cpp:351 holds the same helper as IsKindOf (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

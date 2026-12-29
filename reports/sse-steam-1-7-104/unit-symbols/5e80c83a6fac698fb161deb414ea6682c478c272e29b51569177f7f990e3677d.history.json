@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5e80c83a6fac698fb161deb414ea6682c478c272e29b51569177f7f990e3677d.json",
+  "versions": [
+    {
+      "sha256": "5e80c83a6fac698fb161deb414ea6682c478c272e29b51569177f7f990e3677d",
+      "base": null,
+      "added": [
+        "__imp_WaitForSingleObjectEx",
+        "__CxxFrameHandler3",
+        "?Unk_01@SaveLoadThread@@UEAAIXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?g_heapName190ad78@@3QBDB",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@PEBD@Z",
+        "?Function62a300@SaveLoadThread@@QEAAXPEAV?$BSTSmartPointer@VRequest@saveload@bgs@@@@@Z",
+        "??1?$BSTSmartPointer@VRequest@saveload@bgs@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

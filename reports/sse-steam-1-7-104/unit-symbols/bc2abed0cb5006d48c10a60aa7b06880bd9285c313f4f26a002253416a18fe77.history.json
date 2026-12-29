@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bc2abed0cb5006d48c10a60aa7b06880bd9285c313f4f26a002253416a18fe77.json",
+  "versions": [
+    {
+      "sha256": "bc2abed0cb5006d48c10a60aa7b06880bd9285c313f4f26a002253416a18fe77",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function12ec9a0@@YAXPEBD0@Z",
+        "?FindEntry_12ed340@@YAPEAUEntry_12ec9a0@@PEBD@Z",
+        "?Set@BSString_12ec9a0@@QEAA_NPEBDI@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?g_entries_12ec9a0@@3V?$BSTArray@PEAUEntry_12ec9a0@@VBSTArrayHeapAllocator@@@@A",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1BSString_12ec9a0@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

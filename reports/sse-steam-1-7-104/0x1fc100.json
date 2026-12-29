@@ -1,0 +1,243 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "1b85065ac8f5905e4fa9d510e63ee547490273b30daa70c4540de2c4e241b32b",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/BSReadWriteLock.h",
+          "reconstruction/bscore/BSSimpleList_3033e0.h",
+          "reconstruction/bscore/BSSpinLock.h",
+          "reconstruction/bscore/BSTArray_3c39c0.h",
+          "reconstruction/bscore/BSTEventSink.h",
+          "reconstruction/bscore/BSTSmartPointer_73cb60.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/declarations/BaseFormComponent.h",
+          "reconstruction/gamebryo/nimain/NiAVObject_fd90b0.h",
+          "reconstruction/gamebryo/nimain/NiMatrix3_ede280.h",
+          "reconstruction/gamebryo/nimain/NiPoint3_7fe600.h",
+          "reconstruction/gamebryo/nimain/NiPointer.h",
+          "reconstruction/skyrim_shared/actors/TESActorBase_3c2940.h",
+          "reconstruction/skyrim_shared/forms/BGSDestructibleObjectForm_1d5820.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandle_7ec1f0.h",
+          "reconstruction/skyrim_shared/refs/TESObjectREFR_6b2000.h",
+          "reconstruction/skyrim_shared/saveload/BGSConstructFormsInAllFilesMap_1fc100.cpp",
+          "reconstruction/skyrim_shared/saveload/BGSConstructFormsInAllFilesMap_1fc100.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "5ed4c642f76b7eca0bbe615486ed588af733951c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "9732f2cd6109073aeca0290577cdbb9077d6d70a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "c2d2278a60b8f4d3c7bb90d0a1e562562a354af54b19348008c7e6753eadc0e6",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "2b6effa4446f7b4548b7b61f4344bfa2edbdd4174cf30b1f596b84a4a39fcc07",
+    "os": "windows",
+    "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52451260127,
+    "rva": "0x1fc100",
+    "schema": 2,
+    "source_sha256": "23a2724b2a8ffae73353fd3832dd4bec4c234d27c1cce417224c5307856ecc10",
+    "status": "pass",
+    "symbols": [
+      "?InitConstructedForm@BGSConstructFormsInAllFilesMap@@SAXAEBUConstructedForm@@_N@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "c2d2278a60b8f4d3c7bb90d0a1e562562a354af54b19348008c7e6753eadc0e6",
+      "normalized_sha256": "2b6effa4446f7b4548b7b61f4344bfa2edbdd4174cf30b1f596b84a4a39fcc07",
+      "rva": 2081024,
+      "size": 510
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/saveload/BGSConstructFormsInAllFilesMap_1fc100.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6 and muse-ember-1.1",
+  "function_id": "sse-steam-1-7-104-0x1fc100",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-root-includes.json",
+    "sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "329678bf7afce9ccb49c2bc14e099a6472e1eea1d2b609c89494541aa30f46cd",
+          "code_sections": 2,
+          "object_sha256": "1b85065ac8f5905e4fa9d510e63ee547490273b30daa70c4540de2c4e241b32b"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 60,
+          "code_bytes_exact": 450,
+          "code_bytes_total": 510,
+          "eh": {
+            "bytes": 112,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 25,
+          "funclet_bytes_total": 29,
+          "funclet_end_evidence": {
+            "pdata-end": 1
+          },
+          "funclet_ranges": [
+            [
+              23288092,
+              29
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 16
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 2081024,
+          "size": 510,
+          "symbol": "?InitConstructedForm@BGSConstructFormsInAllFilesMap@@SAXAEBUConstructedForm@@_N@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/saveload/BGSConstructFormsInAllFilesMap_1fc100.cpp",
+          "source_revision": "23a2724b2a8ffae73353fd3832dd4bec4c234d27c1cce417224c5307856ecc10"
+        },
+        "symbol_map_sha256": "3b45700879033550b0137993d7c834b2aafd7920dcc6aa988a14215af23ce7f0",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x1fc100"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/saveload/BGSConstructFormsInAllFilesMap_1fc100.cpp",
+    "digest": "23a2724b2a8ffae73353fd3832dd4bec4c234d27c1cce417224c5307856ecc10",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/BSReadWriteLock.h",
+      "reconstruction/bscore/BSSimpleList_3033e0.h",
+      "reconstruction/bscore/BSSpinLock.h",
+      "reconstruction/bscore/BSTArray_3c39c0.h",
+      "reconstruction/bscore/BSTEventSink.h",
+      "reconstruction/bscore/BSTSmartPointer_73cb60.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/declarations/BaseFormComponent.h",
+      "reconstruction/gamebryo/nimain/NiAVObject_fd90b0.h",
+      "reconstruction/gamebryo/nimain/NiMatrix3_ede280.h",
+      "reconstruction/gamebryo/nimain/NiPoint3_7fe600.h",
+      "reconstruction/gamebryo/nimain/NiPointer.h",
+      "reconstruction/skyrim_shared/actors/TESActorBase_3c2940.h",
+      "reconstruction/skyrim_shared/forms/BGSDestructibleObjectForm_1d5820.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandle_7ec1f0.h",
+      "reconstruction/skyrim_shared/refs/TESObjectREFR_6b2000.h",
+      "reconstruction/skyrim_shared/saveload/BGSConstructFormsInAllFilesMap_1fc100.cpp",
+      "reconstruction/skyrim_shared/saveload/BGSConstructFormsInAllFilesMap_1fc100.h"
+    ]
+  },
+  "submitter": "redwatchwanderer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/3b45700879033550b0137993d7c834b2aafd7920dcc6aa988a14215af23ce7f0.json",
+    "sha256": "3b45700879033550b0137993d7c834b2aafd7920dcc6aa988a14215af23ce7f0"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

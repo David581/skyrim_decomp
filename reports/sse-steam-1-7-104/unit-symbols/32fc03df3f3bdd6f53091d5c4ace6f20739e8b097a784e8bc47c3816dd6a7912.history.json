@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/32fc03df3f3bdd6f53091d5c4ace6f20739e8b097a784e8bc47c3816dd6a7912.json",
+  "versions": [
+    {
+      "sha256": "32fc03df3f3bdd6f53091d5c4ace6f20739e8b097a784e8bc47c3816dd6a7912",
+      "base": null,
+      "added": [
+        "?Register@?$GeometryClassSetup@VGASRectangleCtorFunction@@VGASRectangleProto@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "?Functionda9060@@YAXXZ",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASRectangleCtorFunction@@6BCollectedBase@@@",
+        "??_7GASRectangleCtorFunction@@6BGASObjectInterface@@@",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASRectangleProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z",
+        "??1GASValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

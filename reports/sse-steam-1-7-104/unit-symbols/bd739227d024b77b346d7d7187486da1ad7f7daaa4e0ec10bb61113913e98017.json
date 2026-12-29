@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__GSHandlerCheck_EH": {
+      "rva": 22710608,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?MakeStreamJob138d6f0@@YAPEAVStreamJob138d6f0@@AEBV?$shared_ptr@VPeer1421d00@@@std@@AEBQEAX$$QEAUStreamReplyHandler138d6f0@@@Z": {
+      "rva": 20502256,
+      "size": 327
+    },
+    "__security_cookie": {
+      "rva": 34448520,
+      "size": null
+    },
+    "?g_allocator3356368@@3UAllocator3356368@@A": {
+      "rva": 53830504,
+      "size": null
+    },
+    "??_7?$MovedCallable138d6f0@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z@detail@bnet_std@@U?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@UStreamReplyHandler138d6f0@@@@6B@": {
+      "rva": 28314808,
+      "size": null
+    },
+    "?Destroy@?$MovedCallable138d6f0@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z@detail@bnet_std@@U?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@UStreamReplyHandler138d6f0@@@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z@detail@bnet_std@@@Z": {
+      "rva": 20547360,
+      "size": null
+    },
+    "??_7?$MovedCallback138d6f0@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@@6B@": {
+      "rva": 28312600,
+      "size": null
+    },
+    "??0StreamJob138d6f0@@QEAA@AEBV?$shared_ptr@VPeer1421d00@@@std@@AEBQEAXAEBV?$MovedCallback138d6f0@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@@@Z": {
+      "rva": 21110016,
+      "size": null
+    },
+    "??1?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@QEAA@XZ": {
+      "rva": 20515488,
+      "size": null
+    },
+    "__security_check_cookie": {
+      "rva": 22710752,
+      "size": null
+    },
+    "??1?$MovedCallback138d6f0@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@@UEAA@XZ": {
+      "rva": 20515040,
+      "size": null
+    },
+    "??1StreamReplyHandler138d6f0@@QEAA@XZ": {
+      "rva": 20514736,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__GSHandlerCheck_EH",
+        "rva": "0x15a8950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MakeStreamJob138d6f0@@YAPEAVStreamJob138d6f0@@AEBV?$shared_ptr@VPeer1421d00@@@std@@AEBQEAX$$QEAUStreamReplyHandler138d6f0@@@Z",
+        "rva": "0x138d6f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_cookie",
+        "rva": "0x20da488",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_allocator3356368@@3UAllocator3356368@@A",
+        "rva": "0x3356368",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$MovedCallable138d6f0@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z@detail@bnet_std@@U?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@UStreamReplyHandler138d6f0@@@@6B@",
+        "rva": "0x1b00cb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Destroy@?$MovedCallable138d6f0@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z@detail@bnet_std@@U?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@UStreamReplyHandler138d6f0@@@@SAXPEAVICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAU?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@@Z@detail@bnet_std@@@Z",
+        "rva": "0x1398720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$MovedCallback138d6f0@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@@6B@",
+        "rva": "0x1b00418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0StreamJob138d6f0@@QEAA@AEBV?$shared_ptr@VPeer1421d00@@@std@@AEBQEAXAEBV?$MovedCallback138d6f0@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@@@Z",
+        "rva": "0x1421d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$CallbackParams@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@bnet@@QEAA@XZ",
+        "rva": "0x1390aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__security_check_cookie",
+        "rva": "0x15a89e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$MovedCallback138d6f0@UNumberReply138af90@bnet@@V?$InlineReplyText@$0CAA@@2@@@UEAA@XZ",
+        "rva": "0x13908e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1StreamReplyHandler138d6f0@@QEAA@XZ",
+        "rva": "0x13907b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

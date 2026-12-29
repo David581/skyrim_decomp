@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1609e40",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "rectangle as a local with member-wise copy",
+        "inline draw methods on the picture object (much better)",
+        "named colour local",
+        "whole-quad draw as an inline method"
+      ],
+      "still_differs": "the target uses a frame pointer and ours addresses from the stack pointer, so ours is longer; the instruction order lines up",
+      "suspected_cause": "the layout of locals or temporaries that makes the compiler choose a frame pointer",
+      "best_similarity": 70.41,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

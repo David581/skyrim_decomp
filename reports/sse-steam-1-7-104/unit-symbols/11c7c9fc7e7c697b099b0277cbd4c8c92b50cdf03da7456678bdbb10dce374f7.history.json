@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/11c7c9fc7e7c697b099b0277cbd4c8c92b50cdf03da7456678bdbb10dce374f7.json",
+  "versions": [
+    {
+      "sha256": "11c7c9fc7e7c697b099b0277cbd4c8c92b50cdf03da7456678bdbb10dce374f7",
+      "base": null,
+      "added": [
+        "?swapEndianType@hkpSaveContactPointsEndianUtil@@SAXPEAUhkpGskManifold@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x47ccc0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling InitExecState",
+        "declaration order",
+        "early return",
+        "declaration inside the condition"
+      ],
+      "still_differs": "the registers of the actor and of the decrement constant are swapped",
+      "suspected_cause": "an allocation tie, the same as in 0x46ead0 and 0x46f1f0; one form would probably fix all three",
+      "best_similarity": 93.56,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

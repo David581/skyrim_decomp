@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@7f7fffff7f7fffff7f7fffff00000000": {
+      "rva": 26331120,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?UpdateMovementSpeed@Character@@QEAAXXZ": {
+      "rva": 7004720,
+      "size": 325
+    },
+    "?Function701250@ActorProcess@@QEBA_NAEAUTypeData@Movement@@@Z": {
+      "rva": 7344720,
+      "size": null
+    },
+    "?Function6ae5c0@Character@@QEAAXAEAUTypeData@Movement@@@Z": {
+      "rva": 7005632,
+      "size": null
+    },
+    "?Function702560@ActorProcess@@QEAAXAEBUTypeData@Movement@@@Z": {
+      "rva": 7349600,
+      "size": null
+    },
+    "?GetTypeID@MovementMessageMovementTypeChange@@SAIXZ": {
+      "rva": 8025072,
+      "size": null
+    },
+    "?Function797c60@MovementControllerNPC@@QEAA_NI@Z": {
+      "rva": 7961696,
+      "size": null
+    },
+    "??0MovementMessageMovementTypeChange@@QEAA@AEBUTypeData@Movement@@0@Z": {
+      "rva": 8024896,
+      "size": null
+    },
+    "?Function120eb60@MaxSpeeds@Movement@@QEBA_NXZ": {
+      "rva": 18934624,
+      "size": null
+    },
+    "?Function798400@MovementControllerNPC@@QEAAX_N@Z": {
+      "rva": 7963648,
+      "size": null
+    },
+    "??1MovementMessageMovementTypeChange@@UEAA@XZ": {
+      "rva": 8024992,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "??1TypeData@Movement@@QEAA@XZ": {
+      "rva": 7057328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@7f7fffff7f7fffff7f7fffff00000000",
+        "rva": "0x191c7f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateMovementSpeed@Character@@QEAAXXZ",
+        "rva": "0x6ae230",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function701250@ActorProcess@@QEBA_NAEAUTypeData@Movement@@@Z",
+        "rva": "0x701250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6ae5c0@Character@@QEAAXAEAUTypeData@Movement@@@Z",
+        "rva": "0x6ae5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function702560@ActorProcess@@QEAAXAEBUTypeData@Movement@@@Z",
+        "rva": "0x702560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTypeID@MovementMessageMovementTypeChange@@SAIXZ",
+        "rva": "0x7a73f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function797c60@MovementControllerNPC@@QEAA_NI@Z",
+        "rva": "0x797c60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementMessageMovementTypeChange@@QEAA@AEBUTypeData@Movement@@0@Z",
+        "rva": "0x7a7340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function120eb60@MaxSpeeds@Movement@@QEBA_NXZ",
+        "rva": "0x120eb60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function798400@MovementControllerNPC@@QEAAX_N@Z",
+        "rva": "0x798400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementMessageMovementTypeChange@@UEAA@XZ",
+        "rva": "0x7a73a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TypeData@Movement@@QEAA@XZ",
+        "rva": "0x6bafb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

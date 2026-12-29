@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6dd03f220584d4b742c6c4138befef4d1b062f7efd749e0ce09e4c966a702b84.json",
+  "versions": [
+    {
+      "sha256": "6dd03f220584d4b742c6c4138befef4d1b062f7efd749e0ce09e4c966a702b84",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?GetTotalBuoyancy404540@@YAMPEBVbhkWorldObject_404540@@@Z",
+        "?GetMaterialType_3226f0@@YAPEAVBGSMaterialType@@I@Z",
+        "?kDefaultMultiplier1b5be28@@3MB",
+        "?g_buoyancyMultExtremity20a93b0@@3MA",
+        "?g_buoyancyMultBody20a9398@@3MA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3fe0000000000000": {
+      "rva": 26701472,
+      "size": null
+    },
+    "?GetGeometryd9e080@GFxEditTextCharacter@@QEAAAEAUGeometryRecord@@AEAU2@_N@Z": {
+      "rva": 14278784,
+      "size": 257
+    },
+    "?GetGeomData@GFxEditTextCharacter@@QEBAAEAUGeometryRecord@@AEAU2@@Z": {
+      "rva": 13843120,
+      "size": null
+    },
+    "?GetViewRect@DocView@Text@Render@Scaleform@@QEAAPEBURectF@@XZ": {
+      "rva": 14999312,
+      "size": null
+    },
+    "?StoreGeometry@GFxEditTextCharacter@@QEAAXAEBUGeometryRecord@@@Z": {
+      "rva": 13858240,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3fe0000000000000",
+        "rva": "0x1976ea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetGeometryd9e080@GFxEditTextCharacter@@QEAAAEAUGeometryRecord@@AEAU2@_N@Z",
+        "rva": "0xd9e080",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetGeomData@GFxEditTextCharacter@@QEBAAEAUGeometryRecord@@AEAU2@@Z",
+        "rva": "0xd33ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetViewRect@DocView@Text@Render@Scaleform@@QEAAPEBURectF@@XZ",
+        "rva": "0xe4df10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StoreGeometry@GFxEditTextCharacter@@QEAAXAEBUGeometryRecord@@@Z",
+        "rva": "0xd375c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7deb9388f62bb93c7d9cd0fdf014329de0262c4909a7fe88b41c1b5017363c45.json",
+  "versions": [
+    {
+      "sha256": "7deb9388f62bb93c7d9cd0fdf014329de0262c4909a7fe88b41c1b5017363c45",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSImagespaceShader@@QEAA@PEBD@Z",
+        "??0BSShader@@QEAA@PEBD@Z",
+        "??0ImageSpaceEffect@@QEAA@XZ",
+        "??_7BSImagespaceShader@@6BNiRefObject@@@",
+        "??_7BSImagespaceShader@@6BNiBoneMatrixSetterI@@@",
+        "??_7BSImagespaceShader@@6BBSReloadShaderI@@@",
+        "??_7BSImagespaceShader@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7AllocatorFunctor@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?kGeometryOffsetName@@3QBDB",
+        "?kDefaultShaderText@@3QBDB",
+        "??1BSShader@@UEAA@XZ",
+        "??1ImageSpaceEffect@@UEAA@XZ",
+        "??1?$BSTArray@PEBD@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1AllocatorFunctor@@UEAA@XZ"
+      ]
+    }
+  ]
+}

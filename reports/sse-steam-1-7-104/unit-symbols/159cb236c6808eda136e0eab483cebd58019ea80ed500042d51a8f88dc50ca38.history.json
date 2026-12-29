@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/159cb236c6808eda136e0eab483cebd58019ea80ed500042d51a8f88dc50ca38.json",
+  "versions": [
+    {
+      "sha256": "159cb236c6808eda136e0eab483cebd58019ea80ed500042d51a8f88dc50ca38",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?PlayByFormID@BSAudioManager@@QEAAXII@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Play@BSAudioManager@@QEAAXPEAVBSISoundDescriptor@@I@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

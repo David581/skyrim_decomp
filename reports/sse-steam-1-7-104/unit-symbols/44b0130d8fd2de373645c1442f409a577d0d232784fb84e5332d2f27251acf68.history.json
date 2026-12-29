@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/44b0130d8fd2de373645c1442f409a577d0d232784fb84e5332d2f27251acf68.json",
+  "versions": [
+    {
+      "sha256": "44b0130d8fd2de373645c1442f409a577d0d232784fb84e5332d2f27251acf68",
+      "base": null,
+      "added": [
+        "?Read@DoActiond2d340@@QEAAXPEAVGFxLoadProcess@@@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "??_7GRefCountImplCore@@6B@",
+        "??_7ActionDatad2d340@@6B@",
+        "?Release@GRefCountImpl@@QEAAXXZ",
+        "?GetTagEndPosition@ActionStreamd2d340@@QEBAIXZ",
+        "?Functiond798a0@GFxStream@@QEAAHPEAXH@Z",
+        "?Functiond782b0@ActionStreamd2d340@@QEBAEXZ",
+        "?g_text1a2935c@@3QBDB",
+        "?LogActiond2b8f0@ActionStreamd2d340@@QEAAXPEBDZZ",
+        "?Readd78110@ActionStreamd2d340@@QEAAPEAVSinkd2b7d0@@XZ",
+        "?g_text1a29650@@3QBDB",
+        "?Functiond2b7d0@@YAXPEAULoggerd2b7d0@@PEBDZZ"
+      ]
+    }
+  ]
+}

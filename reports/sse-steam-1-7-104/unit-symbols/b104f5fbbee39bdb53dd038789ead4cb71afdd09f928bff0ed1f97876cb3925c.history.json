@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b104f5fbbee39bdb53dd038789ead4cb71afdd09f928bff0ed1f97876cb3925c.json",
+  "versions": [
+    {
+      "sha256": "b104f5fbbee39bdb53dd038789ead4cb71afdd09f928bff0ed1f97876cb3925c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessMessage@FavoritesMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z",
+        "?ProcessMessage@IMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z",
+        "?g_playerHandle3230774@@3VActorHandle@@A",
+        "?Function92d920@FavoritesMenu@@QEAA_NXZ",
+        "??_7?$FxResponseArgs@$0A@@@6B@",
+        "??1GFxValue@@QEAA@XZ",
+        "??0GFxValue@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "?kText1975248@@3QBDB",
+        "?Invoke2@FxDelegate@@SAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "?g_userEvents32048d0@@3PEAUUserEventStrings@@EA",
+        "?Function92df60@FavoritesMenu@@QEAAXPEBX@Z",
+        "?Function38fa30@@YAPEBXPEBVUserEventData@@@Z",
+        "?Function38fa40@@YAPEBXPEBVUserEventData@@@Z",
+        "?g_owner3223e50@@3PEAVOwner3223e50@@EA",
+        "?Function9513d0@Owner3223e50@@QEAAXXZ",
+        "?g_unk3256400@@3PEAXEA",
+        "?Function92dc10@FavoritesMenu@@QEAAXXZ",
+        "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "??1?$FxResponseArgs@$0A@@@UEAA@XZ",
+        "??1FxResponseArgsBase@@UEAA@XZ"
+      ]
+    }
+  ]
+}

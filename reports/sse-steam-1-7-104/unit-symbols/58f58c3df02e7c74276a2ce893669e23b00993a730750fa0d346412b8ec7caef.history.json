@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/58f58c3df02e7c74276a2ce893669e23b00993a730750fa0d346412b8ec7caef.json",
+  "versions": [
+    {
+      "sha256": "58f58c3df02e7c74276a2ce893669e23b00993a730750fa0d346412b8ec7caef",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "?Functione708c0@@YA_NPEAUFontCache_e708c0@@PEAUTextRef_e708c0@@PEAUContext_e708c0@@M@Z",
+        "?SetRenderer@GFxFontCache@@QEAAXPEAVRenderer_e73970@@@Z",
+        "?g_fontSizes_e708c0@@3QBIB"
+      ]
+    }
+  ]
+}

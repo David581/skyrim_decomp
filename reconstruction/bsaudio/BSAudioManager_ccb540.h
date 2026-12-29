@@ -17,6 +17,7 @@
 // a_block, a_position, a_front, a_top, a_timeout, a_type, a_target, a_number, a_payload, a_object, a_vector, a_source, a_soundID, a_delay, a_fadeTimeMS, a_mode, a_fadeFlags, a_outputModel, a_volume, a_frequency, a_attenuation, a_value, a_first, a_second, a_callback, a_node, a_extra: GUESS(low)
 // SOUND_MSG::Unk5, SOUND_MSG::Unk6, SOUND_MSG::Unk7, SOUND_MSG::Unk26, SOUND_MSG::Unk30, SOUND_MSG::Unk48, BSAudioManager::Functionccb7e0, BSAudioManager::Functionccb8b0, BSAudioManager::Functionccb900, BSAudioManager::Functionccb950, BSAudioManager::Functionccc670, BSAudioManager::Functionccc830, BSAudioManager::Functionccca50: GUESS(low)
 // BSAudioManager::StopAudioThread, SOUND_MSG::Unk39, unk100: GUESS(low)
+// SOUND_MSG::Unk15, SOUND_MSG::Unk43, BSAudioManager::Functionccbf80, BSAudioManager::Functionccc6c0: GUESS(low); the two messages are named by number, the two functions by address; the value of message 15 is presumably a flag
 // BSAudioManager::ownerThread, BSAudioManagerThread: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 
@@ -51,6 +52,7 @@ enum class SOUND_MSG
     FadeIn = 10,
     SetVolume = 13,
     SetFrequency = 14,
+    Unk15 = 15,
     VolumeChanged = 16,
     SetPosition = 19,
     SetStaticAttenuation = 21,
@@ -68,6 +70,7 @@ enum class SOUND_MSG
     SetListenerPosition = 40,
     SetListenerFrontOrientation = 41,
     SetListenerTopOrientation = 42,
+    Unk43 = 43,
     Unk44 = 44,
     Unk45 = 45,
     Unk46 = 46,
@@ -216,6 +219,12 @@ public:
 
     // Sends message 23 with two values in thousandths. The second has to be positive and differ from the first.
     void Functionccc330(std::uint32_t a_soundID, float a_first, float a_second);  // compared: 0xccc330
+
+    // Sends message 15 with a value of one byte, presumably a flag.
+    void Functionccbf80(std::uint32_t a_soundID, bool a_value);  // compared: 0xccbf80
+
+    // Sends message 43 with a callback and its value.
+    void Functionccc6c0(std::uint32_t a_soundID, void* a_callback, std::int32_t a_value);  // compared: 0xccc6c0
 
     // Sends message 44 with a callback and its value.
     void Functionccc710(std::uint32_t a_soundID, void* a_callback, std::int32_t a_value);  // compared: 0xccc710

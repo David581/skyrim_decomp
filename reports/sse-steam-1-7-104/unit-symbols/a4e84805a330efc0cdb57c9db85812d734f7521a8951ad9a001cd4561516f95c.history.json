@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a4e84805a330efc0cdb57c9db85812d734f7521a8951ad9a001cd4561516f95c.json",
+  "versions": [
+    {
+      "sha256": "a4e84805a330efc0cdb57c9db85812d734f7521a8951ad9a001cd4561516f95c",
+      "base": null,
+      "added": [
+        "__imp_rand",
+        "__real@3b480190",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CreateClone@NiPSysEmitterCtlr_f9a270@@UEAAPEAVNiObject@@AEAVNiCloningProcess@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiPSysModifierCtlr_f9a270@@QEAA@XZ",
+        "??_7NiPSysEmitterCtlr_f9a270@@6B@",
+        "?CopyMembers@NiPSysModifierCtlr_f9a270@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NiPSysModifierCtlr_f9a270@@UEAA@XZ",
+        "??1?$NiPointer_f9a270@VNiObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x234560",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "forms of the count accumulation: in place, by value, helper functions, references and locals",
+        "loop order",
+        "forms of the wanted-object test, the actor cast and the filter temporary"
+      ],
+      "still_differs": "the sizes are equal and four instructions differ: the container count is held in another scratch register",
+      "suspected_cause": "register choice; no source form that was tried moves it",
+      "best_similarity": 98.62,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

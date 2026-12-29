@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7545b2a488cc660b6ad31e8dc52bc26987b81fc058814463f7ec95653a0ea70d.json",
+  "versions": [
+    {
+      "sha256": "7545b2a488cc660b6ad31e8dc52bc26987b81fc058814463f7ec95653a0ea70d",
+      "base": null,
+      "added": [
+        "?Function1222190@MovementTweenerAgentFixedDelta_1222190@@QEAAXXZ",
+        "?MovementTweenerAgentFixedDeltaOrigin@@3UMovementTweenerAgentFixedDeltaVector@@A"
+      ]
+    }
+  ]
+}

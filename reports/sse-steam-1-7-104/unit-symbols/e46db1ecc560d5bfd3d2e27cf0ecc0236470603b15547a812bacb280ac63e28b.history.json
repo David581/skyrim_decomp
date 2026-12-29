@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e46db1ecc560d5bfd3d2e27cf0ecc0236470603b15547a812bacb280ac63e28b.json",
+  "versions": [
+    {
+      "sha256": "e46db1ecc560d5bfd3d2e27cf0ecc0236470603b15547a812bacb280ac63e28b",
+      "base": null,
+      "added": [
+        "?Function122ee40@@YAXAEAV?$BSTSmallArray122ee40@VSmallArrayHolder1247d70@@$03@@II@Z",
+        "??1SmallArrayHolder1247d70@@QEAA@XZ"
+      ]
+    }
+  ]
+}

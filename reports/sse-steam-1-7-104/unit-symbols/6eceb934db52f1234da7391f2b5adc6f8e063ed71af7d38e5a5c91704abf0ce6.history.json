@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6eceb934db52f1234da7391f2b5adc6f8e063ed71af7d38e5a5c91704abf0ce6.json",
+  "versions": [
+    {
+      "sha256": "6eceb934db52f1234da7391f2b5adc6f8e063ed71af7d38e5a5c91704abf0ce6",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?GetCannotCastString@MagicSystem@@SAPEBDH@Z",
+        "?g_cannotCastReason1@@3PEBDEB",
+        "?g_cannotCastReason2@@3PEBDEB",
+        "?g_cannotCastReason3@@3PEBDEB",
+        "?g_cannotCastReason4@@3PEBDEB",
+        "?g_cannotCastReason5@@3PEBDEB",
+        "?g_cannotCastReason7@@3PEBDEB",
+        "?g_cannotCastReason6@@3PEBDEB",
+        "?g_customCannotCastCount@@3IA",
+        "?g_customCannotCastHandlers@@3PEAP6APEBDXZEA",
+        "?g_cannotCastDefault@@3PEBDEB"
+      ]
+    }
+  ]
+}

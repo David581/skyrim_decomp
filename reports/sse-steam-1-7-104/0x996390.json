@@ -1,0 +1,214 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "04fba4ed25c8e2fd2f962cd7b87774981c8e66048a8f5b0d3d8a06a4c4b02590",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim/camera/MapCamera_996390.cpp",
+          "reconstruction/skyrim/camera/MapCamera_996390.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "f6dbc28cad23f56919b671fd28cf139ee891d462",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "fe28bccb823ed66c83cdb7016e9266a00fa6ece3",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "14a81b8d43d8b10da09f6c6348868606d9105d1e04d65e914ddfe95212f88ba5",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "da0a2926073c9cb2ac2f6733edc00076aa2c10f9d2af816e2433218196371e48",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52416698296,
+    "rva": "0x996390",
+    "schema": 2,
+    "source_sha256": "b6486da34b3f58d6cbbca66fee61d809f282d13356c701a825dc18bd2496da36",
+    "status": "pass",
+    "symbols": [
+      "?CreateStates@MapCamera@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "14a81b8d43d8b10da09f6c6348868606d9105d1e04d65e914ddfe95212f88ba5",
+      "normalized_sha256": "da0a2926073c9cb2ac2f6733edc00076aa2c10f9d2af816e2433218196371e48",
+      "rva": 10052496,
+      "size": 766
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/camera/MapCamera_996390.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x996390",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "704adf8ab82c049ef14a51c198ccac24e6c3bc2b7be5bca31fb5d317998b0481",
+          "code_sections": 3,
+          "object_sha256": "04fba4ed25c8e2fd2f962cd7b87774981c8e66048a8f5b0d3d8a06a4c4b02590"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 164,
+          "code_bytes_exact": 602,
+          "code_bytes_total": 766,
+          "eh": {
+            "bytes": 136,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 13,
+            "ref_fields": 13,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 5,
+              "unwind_map_entry": 2
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 50,
+          "funclet_bytes_total": 58,
+          "funclet_end_evidence": {
+            "pdata-end": 2
+          },
+          "funclet_ranges": [
+            [
+              23880026,
+              29
+            ],
+            [
+              23880055,
+              29
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 39,
+            "REL32_1": 4
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 32,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10052496,
+          "size": 766,
+          "symbol": "?CreateStates@MapCamera@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/camera/MapCamera_996390.cpp",
+          "source_revision": "b6486da34b3f58d6cbbca66fee61d809f282d13356c701a825dc18bd2496da36"
+        },
+        "symbol_map_sha256": "67a9b54e028433741648174265f045eae01a05b74bb0ff50c0bfb95235b58331",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x996390"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/camera/MapCamera_996390.cpp",
+    "digest": "b6486da34b3f58d6cbbca66fee61d809f282d13356c701a825dc18bd2496da36",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim/camera/MapCamera_996390.cpp",
+      "reconstruction/skyrim/camera/MapCamera_996390.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/67a9b54e028433741648174265f045eae01a05b74bb0ff50c0bfb95235b58331.json",
+    "sha256": "67a9b54e028433741648174265f045eae01a05b74bb0ff50c0bfb95235b58331"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

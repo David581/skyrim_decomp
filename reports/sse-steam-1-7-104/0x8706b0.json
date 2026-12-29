@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "dde154e8fb4b5d725580a2c03ca41cda7b100044fb1da6bdbb17ea5a18f602f4",
+        "object_sha256": "b23d9c21e1c100ccb4726dcc40b9ea3d9ecd6c690fef3f92c7f63668d9083859",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/skyrim/ai/combat/CombatBehaviorSpawnParallel_8709c0.h",
@@ -39,7 +39,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "60f6de8299f00987675018e88a8a65185b673ef6",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -50,7 +50,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "d8d5059115f85266653964b43d80928b2a544d3b",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -63,10 +63,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52432752382,
     "rva": "0x8706b0",
     "schema": 2,
-    "source_sha256": "7f008ee26b7944f938d469035f9b865505809cee8ffe1ff359a84ddb9f093410",
+    "source_sha256": "a0b66308dd57abf89298aab5f4b3cd10a6f8d3a609a93ef0d970e7cfb4fc2bb5",
     "status": "pass",
     "symbols": [
       "?SaveGame@ThreadList8706b0@@QEAAXPEAVBGSSaveGameBuffer@@@Z"
@@ -102,7 +102,7 @@
         "candidate": {
           "code_section_sha256": "8d0d41af8636bed04121f52638e4b231e996679553f2b3e21e83b5a9c929d7aa",
           "code_sections": 1,
-          "object_sha256": "dde154e8fb4b5d725580a2c03ca41cda7b100044fb1da6bdbb17ea5a18f602f4"
+          "object_sha256": "b23d9c21e1c100ccb4726dcc40b9ea3d9ecd6c690fef3f92c7f63668d9083859"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -166,7 +166,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/ThreadList8706b0_8706b0.cpp",
-          "source_revision": "7f008ee26b7944f938d469035f9b865505809cee8ffe1ff359a84ddb9f093410"
+          "source_revision": "a0b66308dd57abf89298aab5f4b3cd10a6f8d3a609a93ef0d970e7cfb4fc2bb5"
         },
         "symbol_map_sha256": "204074417e5829373a218174a2b555db5e64a737c176df48df78dcd4bc5ff523",
         "target": {
@@ -179,7 +179,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/ThreadList8706b0_8706b0.cpp",
-    "digest": "7f008ee26b7944f938d469035f9b865505809cee8ffe1ff359a84ddb9f093410",
+    "digest": "a0b66308dd57abf89298aab5f4b3cd10a6f8d3a609a93ef0d970e7cfb4fc2bb5",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/skyrim/ai/combat/CombatBehaviorSpawnParallel_8709c0.h",

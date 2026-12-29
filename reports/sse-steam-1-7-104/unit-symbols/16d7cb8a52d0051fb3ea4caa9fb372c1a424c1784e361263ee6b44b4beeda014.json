@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?destroyAgedProjectiles@hkpProjectileGun_ba8e10@@QEAAXM@Z": {
+      "rva": 12226064,
+      "size": 96
+    },
+    "?destroy@hknpGunProjectile@@QEAAXXZ": {
+      "rva": 12224432,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?destroyAgedProjectiles@hkpProjectileGun_ba8e10@@QEAAXM@Z",
+        "rva": "0xba8e10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?destroy@hknpGunProjectile@@QEAAXXZ",
+        "rva": "0xba87b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

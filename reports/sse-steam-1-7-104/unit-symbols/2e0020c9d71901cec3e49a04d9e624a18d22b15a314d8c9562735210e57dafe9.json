@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@ff7fffff": {
+      "rva": 25117256,
+      "size": null
+    },
+    "?Update@BSPSysMultiTargetEmitterCtlr@@UEAAXAEAUNiUpdateData@@@Z": {
+      "rva": 16733088,
+      "size": 700
+    },
+    "fmodf": {
+      "rva": 22714510,
+      "size": null
+    },
+    "?ms_RTTI@NiFloatInterpolator@@2VNiRTTI@@B": {
+      "rva": 53603256,
+      "size": null
+    },
+    "?ms_RTTI@NiBlendFloatInterpolator@@2VNiRTTI@@B": {
+      "rva": 53603384,
+      "size": null
+    },
+    "?GetHighestWeightedIndex@NiBlendInterpolator@@QEBAEXZ": {
+      "rva": 16107936,
+      "size": null
+    },
+    "?g_invalidIndex@@3EB": {
+      "rva": 27601248,
+      "size": null
+    },
+    "?EmitParticles@BSPSysMultiTargetEmitterCtlr@@QEAAXMMMMMM@Z": {
+      "rva": 16733872,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@ff7fffff",
+        "rva": "0x17f4248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Update@BSPSysMultiTargetEmitterCtlr@@UEAAXAEAUNiUpdateData@@@Z",
+        "rva": "0xff53a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "fmodf",
+        "rva": "0x15a988e",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ms_RTTI@NiFloatInterpolator@@2VNiRTTI@@B",
+        "rva": "0x331ebb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ms_RTTI@NiBlendFloatInterpolator@@2VNiRTTI@@B",
+        "rva": "0x331ec38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHighestWeightedIndex@NiBlendInterpolator@@QEBAEXZ",
+        "rva": "0xf5c9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_invalidIndex@@3EB",
+        "rva": "0x1a52960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EmitParticles@BSPSysMultiTargetEmitterCtlr@@QEAAXMMMMMM@Z",
+        "rva": "0xff56b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

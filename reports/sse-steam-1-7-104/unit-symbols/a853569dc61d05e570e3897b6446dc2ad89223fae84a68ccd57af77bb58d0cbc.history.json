@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a853569dc61d05e570e3897b6446dc2ad89223fae84a68ccd57af77bb58d0cbc.json",
+  "versions": [
+    {
+      "sha256": "a853569dc61d05e570e3897b6446dc2ad89223fae84a68ccd57af77bb58d0cbc",
+      "base": null,
+      "added": [
+        "__real@44800000",
+        "__real@358637bd",
+        "__real@3f800000",
+        "__real@45000000",
+        "__real@3c6a161e",
+        "?DoWeaponKillForce@Actor@@QEAAXPEAV1@MMAEBVNiPoint3@@1_NPEBUHitData@@@Z",
+        "?Get3D2@Actor@@QEBAPEAVNiAVObject@@XZ",
+        "__xmm@80000000800000008000000080000000",
+        "?Function2b6540@NiPoint3@@QEAAMXZ",
+        "?fDeathForceMassBase@@3USetting@@A",
+        "?fDeathForceMassMult@@3USetting@@A",
+        "?GetDeathForce@Projectile@@SAMM_N@Z",
+        "?UpdateObjectUpwards@NiAVObject@@QEAAXAEAUUpdateData@@@Z",
+        "?AddExplosionImpulse@TESHavokUtilities@@YAXPEAVNiAVObject@@AEBUhkVector4@@MPEBUHitData@@@Z"
+      ]
+    }
+  ]
+}

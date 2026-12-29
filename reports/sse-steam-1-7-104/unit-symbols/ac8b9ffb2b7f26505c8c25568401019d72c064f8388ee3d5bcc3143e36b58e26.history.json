@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac8b9ffb2b7f26505c8c25568401019d72c064f8388ee3d5bcc3143e36b58e26.json",
+  "versions": [
+    {
+      "sha256": "ac8b9ffb2b7f26505c8c25568401019d72c064f8388ee3d5bcc3143e36b58e26",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function1562450@@YA_NPEAXPEBDAEAPEADAEAI@Z",
+        "?g_memoryContext_1562450_tls_0x768@@3IA",
+        "_Init_thread_epoch",
+        "?g_format_1b4a108@@3QBDB",
+        "sprintf_s",
+        "?$TSS0@?1??GetLocation_1562450@@YAPEAVLocation_1562450@@XZ@4HA",
+        "?s_location@?1??GetLocation_1562450@@YAPEAVLocation_1562450@@XZ@4V2@A",
+        "??0InputStream_1562450@@QEAA@PEBDPEAVLocation_1562450@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap_1562450@@YAPEAVScrapHeap_1562450@@PEAVMemoryManager@@I@Z",
+        "?Allocate@ScrapHeap_1562450@@QEAAPEAX_K0@Z",
+        "?Read@BSIOStreamTraits@@QEAA_KPEAXI@Z",
+        "?g_format_1b4a118@@3QBDB",
+        "??1InputStream_1562450@@UEAA@XZ",
+        "_Init_thread_header",
+        "??_7Location_1562450@@6B@",
+        "?g_prefix_17ff758@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__Fs_location@?1??GetLocation_1562450@@YAPEAVLocation_1562450@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1ContextScope_1562450@@QEAA@XZ",
+        "_Init_thread_abort",
+        "??1LocationBase_1562450@@UEAA@XZ"
+      ]
+    }
+  ]
+}

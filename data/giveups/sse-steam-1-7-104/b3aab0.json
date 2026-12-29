@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb3aab0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed four-ray structure-of-arrays sphere bundle ray cast under the Havok no-exception recipe",
+        "Matched core quadratic discriminant math with two general register renames at 928 versus 893 bytes"
+      ],
+      "still_differs": "Candidate is 35 bytes larger than the 893-byte target with unwind mismatch and extra spills in the four-lane hit-mask and normal writeback",
+      "suspected_cause": "Structure-of-arrays transpose helper boundaries and early-miss mask check layout differ from target",
+      "best_similarity": 56.55,
+      "similarity_basis": "exact byte match (77.16 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b3aab0.cpp"
+      }
+    }
+  ]
+}

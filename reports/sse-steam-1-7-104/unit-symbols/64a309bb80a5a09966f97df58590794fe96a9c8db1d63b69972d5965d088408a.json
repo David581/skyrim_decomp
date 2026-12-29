@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@ff7fffff": {
+      "rva": 25117256,
+      "size": null
+    },
+    "?Do_UpdateSystem@NiParticleSystem@@UEAAXM@Z": {
+      "rva": 16356624,
+      "size": 630
+    },
+    "?ZERO@NiPoint3@@2U1@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?g_psysCtlrRTTI@@3VNiRTTI@@B": {
+      "rva": 53604784,
+      "size": null
+    },
+    "?AdjustParticleTotal@NiParticles@@SAXH@Z": {
+      "rva": 15750704,
+      "size": null
+    },
+    "?g_particleUpdateCallback331f118@@3P6AXPEAVNiParticleSystem@@@ZEA": {
+      "rva": 53604632,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@ff7fffff",
+        "rva": "0x17f4248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Do_UpdateSystem@NiParticleSystem@@UEAAXM@Z",
+        "rva": "0xf99510",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ZERO@NiPoint3@@2U1@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_psysCtlrRTTI@@3VNiRTTI@@B",
+        "rva": "0x331f1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AdjustParticleTotal@NiParticles@@SAXH@Z",
+        "rva": "0xf05630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_particleUpdateCallback331f118@@3P6AXPEAVNiParticleSystem@@@ZEA",
+        "rva": "0x331f118",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

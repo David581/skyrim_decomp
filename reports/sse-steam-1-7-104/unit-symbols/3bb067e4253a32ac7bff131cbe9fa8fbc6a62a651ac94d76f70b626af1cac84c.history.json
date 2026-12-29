@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3bb067e4253a32ac7bff131cbe9fa8fbc6a62a651ac94d76f70b626af1cac84c.json",
+  "versions": [
+    {
+      "sha256": "3bb067e4253a32ac7bff131cbe9fa8fbc6a62a651ac94d76f70b626af1cac84c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateClone@bhkLimitedHingeConstraint_108f950@@UEAAPEAVNiObject@@AEAVNiCloningProcess@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0bhkRefObject_1082510@@QEAA@XZ",
+        "??_7bhkConstraint_1091ca0@@6B@",
+        "?g_bhkConstraintCount_3337a68@@3IA",
+        "??_7bhkLimitedHingeConstraint_108f950@@6B@",
+        "?g_bhkLimitedHingeConstraintCount_3337a20@@3IA",
+        "?CloneCritLock@bhkSerializable_1082510@@SAXXZ",
+        "?CopyMembers_1091ca0@bhkConstraint_1091ca0@@QEAAXPEAVbhkSerializable_1082510@@AEAVNiCloningProcess@@@Z",
+        "?CloneCritUnlock@bhkSerializable_1082510@@SAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetEffectPassMacros@@YAPEAUShaderMacro@@IPEAU1@@Z": {
+      "rva": 22584224,
+      "size": 58
+    },
+    "?kEmptyMacroValue@@3QBDB": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?kSecondPassMacro@@3QBDB": {
+      "rva": 28638020,
+      "size": null
+    },
+    "?kFirstPassMacro@@3QBDB": {
+      "rva": 28638008,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetEffectPassMacros@@YAPEAUShaderMacro@@IPEAU1@@Z",
+        "rva": "0x1589ba0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kEmptyMacroValue@@3QBDB",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSecondPassMacro@@3QBDB",
+        "rva": "0x1b4fb44",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFirstPassMacro@@3QBDB",
+        "rva": "0x1b4fb38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5f017a01cf1d494ae7fc2891eba21c1ac31486d6ca407d4f6c7a221ceb92ec8e.json",
+  "versions": [
+    {
+      "sha256": "5f017a01cf1d494ae7fc2891eba21c1ac31486d6ca407d4f6c7a221ceb92ec8e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Unk_0E@BSWin32SaveDataSystemUtility@@UEAAXPEAVBSSaveDataSystemUtilityFile@@@Z",
+        "?g_unknownText159c380@@3QBDB",
+        "??0BSFile_159c380@@QEAA@PEBDII_N@Z",
+        "?Open@BSFile_159c380@@QEAA_NI_N@Z",
+        "?UpdateFileSize@BSFile_159c380@@QEAAIXZ",
+        "??1BSFile_159c380@@UEAA@XZ"
+      ]
+    }
+  ]
+}

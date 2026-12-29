@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?PlayImpactDataSounds@BGSImpactManager@@QEAA_NAEAUImpactSoundData@1@@Z": {
+      "rva": 6563344,
+      "size": 304
+    },
+    "?PlaySound@BGSImpactManager@@SA_NPEAVBSSoundHandle@@PEAVBGSSoundDescriptorForm@@AEBVNiPoint3@@PEAVNiAVObject@@_N@Z": {
+      "rva": 6570608,
+      "size": null
+    },
+    "?PlayFromPool@SoundHandlePool@BGSImpactManager@@QEAA_NPEAVBGSSoundDescriptorForm@@AEBVNiPoint3@@PEAVNiAVObject@@@Z": {
+      "rva": 6560032,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?PlayImpactDataSounds@BGSImpactManager@@QEAA_NAEAUImpactSoundData@1@@Z",
+        "rva": "0x642610",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlaySound@BGSImpactManager@@SA_NPEAVBSSoundHandle@@PEAVBGSSoundDescriptorForm@@AEBVNiPoint3@@PEAVNiAVObject@@_N@Z",
+        "rva": "0x644270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlayFromPool@SoundHandlePool@BGSImpactManager@@QEAA_NPEAVBGSSoundDescriptorForm@@AEBVNiPoint3@@PEAVNiAVObject@@@Z",
+        "rva": "0x641920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

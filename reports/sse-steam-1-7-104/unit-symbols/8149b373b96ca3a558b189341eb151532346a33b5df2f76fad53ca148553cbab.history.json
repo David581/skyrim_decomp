@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8149b373b96ca3a558b189341eb151532346a33b5df2f76fad53ca148553cbab.json",
+  "versions": [
+    {
+      "sha256": "8149b373b96ca3a558b189341eb151532346a33b5df2f76fad53ca148553cbab",
+      "base": null,
+      "added": [
+        "?Function965490@MistMenu@@SAXPEBVTESModel@@MUNiPoint3@@1PEBDMM@Z",
+        "?g_tls_0x5d4_965490@@3IA",
+        "?g_mistMenu3258430@@3PEAVMistMenu@@EA",
+        "?g_unk3258448@Obj17a8980@@2VBSFixedString@@A",
+        "?g_unk3258450@Obj17a8970@@2VBSFixedString@@A",
+        "?QClassType@ClassTypeLeaf17eed0@@SAAEBVBSFixedString@@XZ",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "?g_uiSceneManager3230a00@@3PEAVUI3DSceneManager@@EA",
+        "?DetachChild@UI3DSceneManager@@QEAAXPEAVNiAVObject@@@Z",
+        "?ReleaseModelEntry20c650@@YAXPEAUModelEntry965490@@@Z",
+        "?QClassType@ClassTypeLeaf545380@@SAAEBVBSFixedString@@XZ",
+        "?QueueChildData@TESModel@@QEBAXPEAVQueuedReference@@I@Z",
+        "?RequestModel2@@YAHPEBDPEAPEAUModelEntry965490@@AEBUModelLoadArgs@@@Z",
+        "?g_defaultText20bb730@@3PEBDEB",
+        "?Function965e80@MistMenu@@QEAAXMUNiPoint3@@0PEBD@Z"
+      ]
+    }
+  ]
+}

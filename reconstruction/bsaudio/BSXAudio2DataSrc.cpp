@@ -2,6 +2,7 @@
 // Code origin: existing unit plus original reconstruction of format and rate helpers.
 // Declarations derived from powerof3/CommonLibSSE are GPL-3.0 (its licence).
 // Adapted bodies: none
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0xcdc8e0 BSXAudio2DataSrc::~BSXAudio2DataSrc
 // 0xcdc210 BSXAudio2DataSrc::Functioncdc210
 // 0xcdc240 BSXAudio2DataSrc::Functioncdc240
@@ -73,23 +74,7 @@ void BSXAudio2DataSrc::Functioncdc0f0(std::uint32_t* a_outStart, std::uint32_t* 
             return;
         }
         *a_outStart = 0u;
-        {
-            std::uint32_t end = 0u;
-            switch (formatTag) {
-            case 0x0001:
-                end = field64 / blockAlign;
-                break;
-            case 0x0161:
-                end = (packetSizes[field6C - 1] << 3) / (bitsPerSample * channels);
-                break;
-            case 0x0166:
-                end = field38;
-                break;
-            default:
-                break;
-            }
-            *a_outEnd = end;
-        }
+        *a_outEnd = GetEndSample();
         return;
     case 0x0166:
         *a_outStart = field48;

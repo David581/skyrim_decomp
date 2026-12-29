@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6e3617a226f04838112ff4275ef88705482b34b435c1d21c2977a6c532585775.json",
+  "versions": [
+    {
+      "sha256": "6e3617a226f04838112ff4275ef88705482b34b435c1d21c2977a6c532585775",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function4d1ce0@@YAXPEAUTable_4d1ce0@@UFunctor_4d1ce0@@_N@Z",
+        "?ResolveNavMesh_4d1ce0@@YA_NPEAUSubEntry_4d1ce0@@AEAUNavMeshPtr_4d1ce0@@@Z",
+        "?ProcessNavMesh_4d1ce0@@YAXPEAVNavMesh_4d1ce0@@@Z",
+        "?g_memMgrInitState_4d1ce0@@3IA",
+        "?g_memMgr_4d1ce0@@3UMemMgr_4d1ce0@@A",
+        "?EnsureInit_4d1ce0@@YAXPEAUMemMgr_4d1ce0@@PEAI@Z",
+        "?Deallocate_4d1ce0@@YAXPEAUMemMgr_4d1ce0@@PEAX_N@Z",
+        "??1NavMeshPtr_4d1ce0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

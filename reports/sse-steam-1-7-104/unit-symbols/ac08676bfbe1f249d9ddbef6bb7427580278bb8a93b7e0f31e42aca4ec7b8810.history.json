@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ac08676bfbe1f249d9ddbef6bb7427580278bb8a93b7e0f31e42aca4ec7b8810.json",
+  "versions": [
+    {
+      "sha256": "ac08676bfbe1f249d9ddbef6bb7427580278bb8a93b7e0f31e42aca4ec7b8810",
+      "base": null,
+      "added": [
+        "?SayCrimeDialogue@Actor@@QEAAXW4CRIME_TYPE@@PEAV1@PEAVTESObjectREFR@@I@Z",
+        "?g_dialogueSpeaker_tls_0x658@@3PEAVTESForm@@EA",
+        "?GetCrimeFaction67ea40@Actor@@QEBAPEAVTESFaction@@XZ",
+        "?g_invalidHandle219e55c@@3IB",
+        "?CreateRefHandle17e4b0@@YAXPEAIPEAVTESObjectREFR@@@Z",
+        "?GetOwner@TESObjectREFR@@QEBAPEAVTESForm@@XZ",
+        "?ProcessGreet@AIProcess@@QEAA_NPEAVActor@@IIPEAVTESObjectREFR@@PEAVBGSDialogueBranch@@_N333@Z"
+      ]
+    }
+  ]
+}

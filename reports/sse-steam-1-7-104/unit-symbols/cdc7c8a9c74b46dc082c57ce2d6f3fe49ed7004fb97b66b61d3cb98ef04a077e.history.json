@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cdc7c8a9c74b46dc082c57ce2d6f3fe49ed7004fb97b66b61d3cb98ef04a077e.json",
+  "versions": [
+    {
+      "sha256": "cdc7c8a9c74b46dc082c57ce2d6f3fe49ed7004fb97b66b61d3cb98ef04a077e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Functiona686f0@Objecta69f30@@QEAAXXZ",
+        "?Function604cb0@@YAXXZ",
+        "??_C@_00CNPNBAHC@@",
+        "?Function6041b0@@YA?AVBSContentId@BSPlatform@@PEBD@Z",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??4BSContentId@BSPlatform@@QEAAAEAV01@AEBV01@@Z",
+        "??1BSContentId@BSPlatform@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?Functiona6d490@Storea6cb10@@QEAAIAEAVContentIds_a686f0@@@Z",
+        "??0ContentIds_a686f0@@QEAA@AEBV0@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7?$_Func_impl_no_alloc@ULambda03d3a8b1@@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@std@@6B@",
+        "??1?$BSTArray@VBSContentId@BSPlatform@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "?g_platform31e0138@@3PEAVBSBethesdaPlatform@BSPlatform@@EA",
+        "?Function12561d0@BSBethesdaPlatform@BSPlatform@@QEAA_KAEBVContentIds_a686f0@@V?$function@$$A6AXW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@Z@std@@@Z",
+        "?Functiona6b590@Objecta69f30@@QEAAXXZ",
+        "?Functiona6b9c0@Objecta69f30@@QEAAXXZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "?g_installedContentSingleton@@3PEAVInstalledContent@@EA",
+        "?Function607f40@@YAXPEAVInstalledContent@@@Z",
+        "??1ContentIds_a686f0@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ",
+        "??1Lambda03d3a8b1@@QEAA@XZ",
+        "??1?$_Func_class@XW4BNetResult@BSPlatform@@_KAEBV?$BSTArray@VBSUserContent@BSPlatform@@VBSTArrayHeapAllocator@@@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

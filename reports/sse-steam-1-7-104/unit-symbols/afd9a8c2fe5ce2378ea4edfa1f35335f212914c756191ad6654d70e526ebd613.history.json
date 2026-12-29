@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/afd9a8c2fe5ce2378ea4edfa1f35335f212914c756191ad6654d70e526ebd613.json",
+  "versions": [
+    {
+      "sha256": "afd9a8c2fe5ce2378ea4edfa1f35335f212914c756191ad6654d70e526ebd613",
+      "base": null,
+      "added": [
+        "?HasMemoryToFree@MemoryLevelManager@@QEBA_N_N@Z",
+        "?GetPendingCount_eec890@@YAIXZ",
+        "?HasNonePending_eec870@@YA_NXZ",
+        "?g_garbageCollector219e5d0@@3PEAVGarbageCollector@@EA",
+        "?HasWork_64f140@GarbageCollector@@QEAA_NXZ",
+        "?g_tes32303b8@@3PEAVTES@@EA",
+        "?HasWork_1a1c90@TES@@QEAA_NXZ",
+        "?g_ioManager219e5e8@@3PEAVIOManager_664d10@@EA"
+      ]
+    }
+  ]
+}

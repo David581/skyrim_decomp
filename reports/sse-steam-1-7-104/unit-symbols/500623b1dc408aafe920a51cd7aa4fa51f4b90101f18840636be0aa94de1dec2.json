@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?CreateMagicItem@CombatMagicItemData_832ed0@@QEBAPEAVCombatInventoryItemMagic@@W4TYPE@CombatInventoryItem@@PEAVTESForm@@M@Z": {
+      "rva": 8597200,
+      "size": 128
+    },
+    "?GetDuration@Effect@@QEBAHXZ": {
+      "rva": 1345888,
+      "size": null
+    },
+    "?GetMagnitude@Effect@@QEBAMXZ": {
+      "rva": 1345696,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateMagicItem@CombatMagicItemData_832ed0@@QEBAPEAVCombatInventoryItemMagic@@W4TYPE@CombatInventoryItem@@PEAVTESForm@@M@Z",
+        "rva": "0x832ed0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDuration@Effect@@QEBAHXZ",
+        "rva": "0x148960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMagnitude@Effect@@QEBAMXZ",
+        "rva": "0x1488a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

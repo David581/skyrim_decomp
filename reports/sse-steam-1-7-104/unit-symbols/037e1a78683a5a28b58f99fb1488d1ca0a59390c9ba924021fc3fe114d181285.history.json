@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/037e1a78683a5a28b58f99fb1488d1ca0a59390c9ba924021fc3fe114d181285.json",
+  "versions": [
+    {
+      "sha256": "037e1a78683a5a28b58f99fb1488d1ca0a59390c9ba924021fc3fe114d181285",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0NiControllerManager@@QEAA@PEAVNiObjectNET@@_N@Z",
+        "??0NiTimeController@@QEAA@XZ",
+        "??_7NiControllerManager@@6B@",
+        "??_7SequenceArray@@6B@",
+        "?g_sequenceSentinel20cf20c@@3USequenceEntry@@A",
+        "?SetTarget@NiTimeController@@UEAAXPEAVNiObjectNET@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiObject@@QEAA@XZ",
+        "??_7NiDefaultAVObjectPalette@@6B@",
+        "?g_paletteSentinel20cf08c@@3UPaletteEntry@@A",
+        "?ResetAndFillFromScenegraph@NiDefaultAVObjectPalette@@UEAAXXZ",
+        "??0BSAnimNoteListener@@QEAA@XZ",
+        "??1NiTimeController@@UEAA@XZ",
+        "??1SequenceArray@@UEAA@XZ",
+        "??1SequenceSet@@QEAA@XZ",
+        "??1SequenceMap@@QEAA@XZ",
+        "??1BlendSequenceSet@@QEAA@XZ",
+        "??1?$NiPointer@VNiAVObjectPalette@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1NiAVObjectPalette@@UEAA@XZ",
+        "??1PaletteMap@@QEAA@XZ"
+      ]
+    }
+  ]
+}

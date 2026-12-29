@@ -1,18 +1,17 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (community declarations; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x122ee40 Function122ee40
-// Adapted bodies: none.
+// CI hash: 0x122ee40 ?Function122ee40@@YAXAEAV?$BSTSmallArray122ee40@VSmallArrayHolder1247d70@@$03@@II@Z
+// Adapted bodies: none
 #include "FreeFunction_122ee40.h"
 
-// Process consecutive items in inline or external storage.
-void Function122ee40(Buffer_122ee40* buffer, unsigned start, unsigned count)
+// Destroys a_count elements of the array, from index a_start on.
+void Function122ee40(SmallArray122ee40& a_array, std::uint32_t a_start, std::uint32_t a_count)
 {
-    auto* item = (buffer->mode < 0 ? buffer->local : buffer->items) + start;
-    if (count) {
-        unsigned long long remaining = count;
-        do {
-            Process_122ee40(item++);
-        } while (--remaining);
+    SmallArrayHolder1247d70* element = a_array.GetData() + a_start;
+    for (std::uint32_t i = 0; i < a_count; ++i) {
+        element->~SmallArrayHolder1247d70();
+        ++element;
     }
 }

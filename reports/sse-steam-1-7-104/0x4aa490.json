@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "mac-wine": {
+      "homelab-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -27,10 +27,11 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "6ad9d1501908946a6e8944fecb62602a027e2377af68456a2aa7f90e05aa0e43",
+        "object_sha256": "ef3a90ff892742128d61a7792b5ee59edcb546292147fc28462b2bed1ac99bb1",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSList_874e0.h",
+          "reconstruction/bscore/MemoryManager.h",
           "reconstruction/gamebryo/nimain/BSTempEffect_4a98e0.h",
           "reconstruction/gamebryo/nimain/NiPointer_f15600.h",
           "reconstruction/skyrim_shared/tempeffects/BSTempEffectDebris_4aa490.cpp",
@@ -40,18 +41,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a8616cea1aaadcabd8ed200690711c4963fce238",
+    "base_sha": "cd9f47fa7f24b7914dd60f0f0a5fea831bbbddb6",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "mac-wine",
+      "host_id": "homelab-wine",
       "loader": "wine",
-      "machine": "maintainer-mac",
-      "os": "macos"
+      "machine": "homelab-podman",
+      "os": "linux"
     },
-    "head_sha": "3d068453f09dd56dd3f8bb45a133108313ab7497",
+    "head_sha": "b3f91d2f4d01d1eba8931ff4aeede349bd5b11a9",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -64,10 +65,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52318014156,
+    "run_id": 52466567606,
     "rva": "0x4aa490",
     "schema": 2,
-    "source_sha256": "f97ffc794bfc8d62b1b11fdde42dbc5474a3bf6aff073ea22f08f6439a67448a",
+    "source_sha256": "c375498ffecc5f85f138461548ec8e6a357281755b936ce6bd0d6ec8f4f341fd",
     "status": "pass",
     "symbols": [
       "??1BSTempEffectDebris@@UEAA@XZ"
@@ -96,14 +97,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "mac-wine",
-      "compiled_on": "mac-wine",
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "803b4b0b02991cbe7222fad4824c60f43005a37fb64d2316b34edd79cb8eeca1",
           "code_sections": 1,
-          "object_sha256": "6ad9d1501908946a6e8944fecb62602a027e2377af68456a2aa7f90e05aa0e43"
+          "object_sha256": "ef3a90ff892742128d61a7792b5ee59edcb546292147fc28462b2bed1ac99bb1"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -183,7 +184,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/tempeffects/BSTempEffectDebris_4aa490.cpp",
-          "source_revision": "f97ffc794bfc8d62b1b11fdde42dbc5474a3bf6aff073ea22f08f6439a67448a"
+          "source_revision": "c375498ffecc5f85f138461548ec8e6a357281755b936ce6bd0d6ec8f4f341fd"
         },
         "symbol_map_sha256": "1c79e6196aa267012194b6d44080689fd07ba8eb78fb0070ec916d1b001a76a3",
         "target": {
@@ -196,10 +197,11 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/tempeffects/BSTempEffectDebris_4aa490.cpp",
-    "digest": "f97ffc794bfc8d62b1b11fdde42dbc5474a3bf6aff073ea22f08f6439a67448a",
+    "digest": "c375498ffecc5f85f138461548ec8e6a357281755b936ce6bd0d6ec8f4f341fd",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSList_874e0.h",
+      "reconstruction/bscore/MemoryManager.h",
       "reconstruction/gamebryo/nimain/BSTempEffect_4a98e0.h",
       "reconstruction/gamebryo/nimain/NiPointer_f15600.h",
       "reconstruction/skyrim_shared/tempeffects/BSTempEffectDebris_4aa490.cpp",

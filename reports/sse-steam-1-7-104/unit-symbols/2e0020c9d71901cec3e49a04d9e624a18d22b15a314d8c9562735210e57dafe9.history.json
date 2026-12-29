@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2e0020c9d71901cec3e49a04d9e624a18d22b15a314d8c9562735210e57dafe9.json",
+  "versions": [
+    {
+      "sha256": "2e0020c9d71901cec3e49a04d9e624a18d22b15a314d8c9562735210e57dafe9",
+      "base": null,
+      "added": [
+        "__real@ff7fffff",
+        "?Update@BSPSysMultiTargetEmitterCtlr@@UEAAXAEAUNiUpdateData@@@Z",
+        "fmodf",
+        "?ms_RTTI@NiFloatInterpolator@@2VNiRTTI@@B",
+        "?ms_RTTI@NiBlendFloatInterpolator@@2VNiRTTI@@B",
+        "?GetHighestWeightedIndex@NiBlendInterpolator@@QEBAEXZ",
+        "?g_invalidIndex@@3EB",
+        "?EmitParticles@BSPSysMultiTargetEmitterCtlr@@QEAAXMMMMMM@Z"
+      ]
+    }
+  ]
+}

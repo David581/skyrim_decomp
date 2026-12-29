@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x154b770",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "standalone free function from the SetupDirectionalLight helper: 238/252 B, 191/252 aligned matching bytes",
+        "member form, minimal type declarations, direct data access and NiColor assignment: 238-239/252 B, same instruction shape",
+        "slower recipes and helper wrappers: 233-239/252 B, no byte improvement"
+      ],
+      "still_differs": "candidate is 14 bytes shorter; target saves RDI for the space argument and reloads ConstantGroup::data after the color stores, while the candidate keeps the data pointer and uses volatile registers",
+      "suspected_cause": "MSVC register allocation across the two inlined GetConstant calls and the color stores",
+      "best_similarity": 75.8,
+      "similarity_basis": "aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "internal",
+      "best_code": {
+        "kind": "local",
+        "ref": ".local/giveups/sse-steam-1-7-104/154b770/1"
+      }
+    }
+  ]
+}

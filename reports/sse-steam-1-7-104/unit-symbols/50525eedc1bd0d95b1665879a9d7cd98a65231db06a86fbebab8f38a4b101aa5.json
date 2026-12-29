@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LoadFromDDSMemory@DirectX@@YAHPEBX_KIPEAUTexMetadata@1@AEAVScratchImage@1@@Z": {
+      "rva": 16916528,
+      "size": 374
+    },
+    "?Release@ScratchImage@DirectX@@QEAAXXZ": {
+      "rva": 16914528,
+      "size": null
+    },
+    "?_DecodeDDSHeader@DirectX@@YAHPEBX_KIAEAUTexMetadata@1@PEAI@Z": {
+      "rva": 16923136,
+      "size": null
+    },
+    "?Initialize@ScratchImage@DirectX@@QEAAHAEBUTexMetadata@2@@Z": {
+      "rva": 16911200,
+      "size": null
+    },
+    "?_CopyImage@DirectX@@YAHPEBX_KAEBUTexMetadata@1@IIPEBIAEBVScratchImage@1@@Z": {
+      "rva": 16921568,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LoadFromDDSMemory@DirectX@@YAHPEBX_KIPEAUTexMetadata@1@AEAVScratchImage@1@@Z",
+        "rva": "0x1022030",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Release@ScratchImage@DirectX@@QEAAXXZ",
+        "rva": "0x1021860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_DecodeDDSHeader@DirectX@@YAHPEBX_KIAEAUTexMetadata@1@PEAI@Z",
+        "rva": "0x1023a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Initialize@ScratchImage@DirectX@@QEAAHAEBUTexMetadata@2@@Z",
+        "rva": "0x1020b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_CopyImage@DirectX@@YAHPEBX_KAEBUTexMetadata@1@IIPEBIAEBVScratchImage@1@@Z",
+        "rva": "0x10233e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

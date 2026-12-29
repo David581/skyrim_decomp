@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/87dcb10f6b5929d3cb93fe2d32e620f98abfd4b8889162f3cc2e1d6a3cf2708f.json",
+  "versions": [
+    {
+      "sha256": "87dcb10f6b5929d3cb93fe2d32e620f98abfd4b8889162f3cc2e1d6a3cf2708f",
+      "base": null,
+      "added": [
+        "local-r5j263wa-kah33tpf-qvdhjwyj-jyz6dbfr-7e27fa3q-2xsggpdm-hfba",
+        "_Init_thread_epoch",
+        "?QClassType@ClassTypeLeaf12340c0@@SAAEBVBSFixedString@@XZ",
+        "??_7?$AutoRegisterFactory@U?$BSTDerivedCreator@VMovementStateFollowPath@@VMovementAgent@@@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@6B@",
+        "local-hryfusla-h6bbwe2e-lppiq32s-s4ijavot-ciipq7pe-bqzmuuuh-qw7a",
+        "?$TSS0@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@4HA",
+        "?instance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@4V1@A",
+        "?SetAtImpl@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementAgent@@@@$0CA@@@QEAA_NAEBVBSFixedString@@AEBQEAU?$IBSTCreator@VMovementAgent@@@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "??_7?$AutoRegisterMovementAgentCreator@VMovementStateFollowPath@@@@6B@",
+        "?Function1220170@MovementAgent@@SAX_NPEAX@Z",
+        "local-arbws5ax-ljwdxc4j-hxkwxkxb-ijdmqsqp-zqhcjpmq-yzcwjckv-cg6a",
+        "atexit",
+        "_Init_thread_header",
+        "memset",
+        "?sentinel@?$CreatorTable_a46f0@VBSFixedString@@U?$IBSTCreator@VMovementAgent@@@@$0CA@@@2IA",
+        "??__Finstance@?1???$GetFactoryManager@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@YAAEAV?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@XZ@YAXXZ",
+        "_Init_thread_footer",
+        "??1?$AutoRegisterCreator@VMovementStateFollowPath@@V?$BSTCreateFactoryManager@VBSFixedString@@VMovementAgent@@$0CA@@@@@UEAA@XZ",
+        "??1?$BSTDerivedCreator@VMovementStateFollowPath@@VMovementAgent@@@@UEAA@XZ",
+        "__CxxFrameHandler3"
+      ]
+    }
+  ]
+}

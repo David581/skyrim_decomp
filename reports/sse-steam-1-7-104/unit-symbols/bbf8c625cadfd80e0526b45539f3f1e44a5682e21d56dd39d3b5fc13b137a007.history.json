@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bbf8c625cadfd80e0526b45539f3f1e44a5682e21d56dd39d3b5fc13b137a007.json",
+  "versions": [
+    {
+      "sha256": "bbf8c625cadfd80e0526b45539f3f1e44a5682e21d56dd39d3b5fc13b137a007",
+      "base": null,
+      "added": [
+        "?GetFarthestVertex@ConvexHull10f3f10@@QEBAXW4HullSource10f3f10@@AEBUhkVector4@@AEAU3@@Z"
+      ]
+    }
+  ]
+}

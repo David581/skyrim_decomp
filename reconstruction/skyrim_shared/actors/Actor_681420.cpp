@@ -6,10 +6,10 @@
 // Adapted bodies: none
 #include "Actor_681420.h"
 
-// Allocates and installs a procedure package (type 0x12) on this actor under memory context 0x70.
+// Creates and installs a procedure package (type 0x12) on this actor under memory context 0x70.
 void Actor_681420::Function681420(void* a_arg1, void* a_arg2)
 {
-    MemoryContextScope_681420 context(0x70u);
+    const AutoMemContext context(0x70u);
 
     AIProcess_681420* process = currentProcess;
     TESPackage_681420* prevPackage = process ? process->currentPackage : nullptr;

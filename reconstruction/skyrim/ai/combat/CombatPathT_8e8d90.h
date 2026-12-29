@@ -1,10 +1,14 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations through the included headers).
+// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations through BSTDerivedCreator.h; community declarations; the public Fallout 4 sibling only as similar bodies the origin check reports, not opened; MemoryManager.h and NiObject.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14089c630.cpp:420 resembles CombatObject::operator new (operatornew) (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140fe7e10.cpp:153 resembles BSPathingRequest::operator new (operatornew) (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Allocate, Instance, MemoryManager: from bscore/MemoryManager.h, labelled there
+// NiRefObject: from gamebryo/nimain/NiObject.h, labelled there
 // CombatPath, CombatPathT, CombatPathRequest, CombatPathRequestStandard, CombatPathRequestGeneric, CombatPathDestination, CombatPathDestinationNone, CombatPathDestinationRef: EXE_RTTI; the names, the bases and the offsets of the bases are those of the image's type descriptors
 // CombatPathingRequest, CombatPathingRequestStandard, CombatPathingRequestGeneric, CombatPathingSearchPolicyStandard: EXE_RTTI; same source
 // BSPathingRequest, PathingRequest: EXE_RTTI STANDIN; the base BSIntrusiveRefCounted is left out and its counter declared here
-// CombatObject: EXE_RTTI STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a partial view without the slots past the destructor
+// CombatObject: EXE_RTTI STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declares only the slots up to the destructor
 // AITimer, aiTimer, timer, STATE, actorhandle, last_state, PathRetryTimer, speedcontroller: CRASHLOGGER_PDB(59818@2026.10.24); the CrashLogger layout of the combat path and its timer
 // pathState, pathSpeed, pathTimer: GUESS(low); the CrashLogger layout calls them state, speed and timer
 // BSTSmartPointer, BSTSmartPointerIntrusiveRefCount, _ptr, BSPointerHandle, _handle: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only what the creators construct is declared

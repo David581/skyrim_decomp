@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing and its RTTI; CrashLogger PDB names).
+// Source exposure: mixed (the pinned image listing and its RTTI; CrashLogger PDB names; sibling source).
 // Code origin: original reconstruction from the pinned image listing; the form of the destructor follows the matched 0xfe4280 (reconstruction/unmapped/support/BSMultiStreamInstanceTriShape_fe4280.cpp).
 // SPDX-License-Identifier: CC0-1.0
 // BSMultiStreamInstanceTriShape, BSInstanceTriShape: EXE_RTTI
@@ -7,6 +7,8 @@
 // type: GUESS(low); the shape type byte of the base class
 // ShapeRenderer, ReleaseStream, g_shapeRenderer331d7c0, GroupStorage, GroupCount, GroupArray, Free, Clear, Data, a_index, data, size, stream, unk04, unk08, unk10, unk48, unk151, unk184, kMultiStreamInstanceType, a_stream; Slot00 to Slot1E: GUESS(low)
 // Partial declarations for this unit: other units of these classes still keep their own (open R1 work).
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141cc0000_2_o2.cpp:1282 holds the same helper as BSMultiStreamInstanceTriShape::BSMultiStreamInstanceTriShape (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140180000_3_f4.cpp:49 holds the same helper as NiRefObject::~NiRefObject (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0SpecificItemCollector@@QEAA@HPEAVActor690be0@@@Z": {
+      "rva": 4211248,
+      "size": 181
+    },
+    "??_7SpecificItemCollector@@6B@": {
+      "rva": 25589328,
+      "size": null
+    },
+    "?GetCollisionFilterInfo@Actor690be0@@QEAA?AUFilterInfo690be0@@XZ": {
+      "rva": 6884320,
+      "size": null
+    },
+    "?g_instance21a3e00@@3PEAXEA": {
+      "rva": 35274240,
+      "size": null
+    },
+    "??1hkpClosestRayHitCollector@@UEAA@XZ": {
+      "rva": 4211600,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SpecificItemCollector@@QEAA@HPEAVActor690be0@@@Z",
+        "rva": "0x404230",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SpecificItemCollector@@6B@",
+        "rva": "0x1867650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCollisionFilterInfo@Actor690be0@@QEAA?AUFilterInfo690be0@@XZ",
+        "rva": "0x690be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_instance21a3e00@@3PEAXEA",
+        "rva": "0x21a3e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkpClosestRayHitCollector@@UEAA@XZ",
+        "rva": "0x404390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,8 +1,10 @@
-// Source exposure: mixed (community declarations; the pinned image listing).
+// Source exposure: mixed (community declarations; the pinned image listing; sibling source).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ImageSpaceEffect, ImageSpaceEffect::~ImageSpaceEffect, ImageSpaceEffect::Render, ImageSpaceEffect::Setup, ImageSpaceEffect::ShutDown, ImageSpaceEffect::BorrowTextures, ImageSpaceEffect::ReturnTextures, ImageSpaceEffect::IsActive, ImageSpaceEffect::UpdateParams, ImageSpaceEffect::SetRenderStates, ImageSpaceEffect::RestoreRenderStates, NiTPrimitiveArray, NiTPrimitiveArray::data, NiTPrimitiveArray::capacity, NiTPrimitiveArray::size, NiTPrimitiveArray::freeIdx, NiTPrimitiveArray::growthSize: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ImageSpaceEffect::Function1554150, NiTPrimitiveArray::SetAt, NiTPrimitiveArray::~NiTPrimitiveArray, ImageSpaceEffect::unknown08, ImageSpaceEffect::unknown40, ImageSpaceEffect::unknown88, ImageSpaceEffect::array10, ImageSpaceEffect::array28, ImageSpaceEffect::array70: GUESS(low)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/gamebryo2.2/corelibs/nimain/niintegersextradata_o2_variant.cpp:205 holds the same helper as NiTPrimitiveArray::SetAt (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1428c0000_f_o2.cpp:422 holds the same helper as NiTPrimitiveArray::SetAt (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstdint>

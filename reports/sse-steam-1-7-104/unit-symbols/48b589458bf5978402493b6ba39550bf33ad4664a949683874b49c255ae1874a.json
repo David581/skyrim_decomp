@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetString@BSEffectShaderPixelConstants@@SAPEBDI@Z": {
+      "rva": 22599104,
+      "size": 256
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?kBaseColorName@@3QBDB": {
+      "rva": 28640552,
+      "size": null
+    },
+    "?kBaseColorScaleName@@3QBDB": {
+      "rva": 28640568,
+      "size": null
+    },
+    "?kPropertyColorName@@3QBDB": {
+      "rva": 28640584,
+      "size": null
+    },
+    "?kAlphaTestRefName@@3QBDB": {
+      "rva": 28636336,
+      "size": null
+    },
+    "?kMembraneRimColorName@@3QBDB": {
+      "rva": 28640600,
+      "size": null
+    },
+    "?kMembraneVarsName@@3QBDB": {
+      "rva": 28640624,
+      "size": null
+    },
+    "?kPLightPositionXName@@3QBDB": {
+      "rva": 28640640,
+      "size": null
+    },
+    "?kPLightPositionYName@@3QBDB": {
+      "rva": 28640656,
+      "size": null
+    },
+    "?kPLightPositionZName@@3QBDB": {
+      "rva": 28640672,
+      "size": null
+    },
+    "?kPLightingRadiusInverseSquaredName@@3QBDB": {
+      "rva": 28640688,
+      "size": null
+    },
+    "?kPLightColorRName@@3QBDB": {
+      "rva": 28640720,
+      "size": null
+    },
+    "?kPLightColorGName@@3QBDB": {
+      "rva": 28640736,
+      "size": null
+    },
+    "?kPLightColorBName@@3QBDB": {
+      "rva": 28640752,
+      "size": null
+    },
+    "?kDLightColorName@@3QBDB": {
+      "rva": 28640768,
+      "size": null
+    },
+    "?kCameraDataName@@3QBDB": {
+      "rva": 28639160,
+      "size": null
+    },
+    "?kLightingInfluenceName@@3QBDB": {
+      "rva": 28640784,
+      "size": null
+    },
+    "?kVPOSOffsetName@@3QBDB": {
+      "rva": 28636552,
+      "size": null
+    },
+    "?kFilteringParamName@@3QBDB": {
+      "rva": 28640808,
+      "size": null
+    },
+    "?kNoEffectPixelConstantName@@3QBDB": {
+      "rva": 28640824,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetString@BSEffectShaderPixelConstants@@SAPEBDI@Z",
+        "rva": "0x158d5c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBaseColorName@@3QBDB",
+        "rva": "0x1b50528",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBaseColorScaleName@@3QBDB",
+        "rva": "0x1b50538",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPropertyColorName@@3QBDB",
+        "rva": "0x1b50548",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAlphaTestRefName@@3QBDB",
+        "rva": "0x1b4f4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kMembraneRimColorName@@3QBDB",
+        "rva": "0x1b50558",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kMembraneVarsName@@3QBDB",
+        "rva": "0x1b50570",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPLightPositionXName@@3QBDB",
+        "rva": "0x1b50580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPLightPositionYName@@3QBDB",
+        "rva": "0x1b50590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPLightPositionZName@@3QBDB",
+        "rva": "0x1b505a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPLightingRadiusInverseSquaredName@@3QBDB",
+        "rva": "0x1b505b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPLightColorRName@@3QBDB",
+        "rva": "0x1b505d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPLightColorGName@@3QBDB",
+        "rva": "0x1b505e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPLightColorBName@@3QBDB",
+        "rva": "0x1b505f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDLightColorName@@3QBDB",
+        "rva": "0x1b50600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCameraDataName@@3QBDB",
+        "rva": "0x1b4ffb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kLightingInfluenceName@@3QBDB",
+        "rva": "0x1b50610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVPOSOffsetName@@3QBDB",
+        "rva": "0x1b4f588",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFilteringParamName@@3QBDB",
+        "rva": "0x1b50628",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoEffectPixelConstantName@@3QBDB",
+        "rva": "0x1b50638",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

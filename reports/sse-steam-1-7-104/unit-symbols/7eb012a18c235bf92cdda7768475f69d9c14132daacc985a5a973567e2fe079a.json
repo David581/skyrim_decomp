@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??1TESObjectMISC@@UEAA@XZ": {
+      "rva": 2648112,
+      "size": 353
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCBound@@@": {
+      "rva": 25266272,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCName@@@": {
+      "rva": 25266968,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCModel@@@": {
+      "rva": 25267024,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCIcon@@@": {
+      "rva": 25267088,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCValue@@@": {
+      "rva": 25267152,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCWeight@@@": {
+      "rva": 25267192,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCDamage@@@": {
+      "rva": 25267232,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCMessage@@@": {
+      "rva": 25267272,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCSounds@@@": {
+      "rva": 25267312,
+      "size": null
+    },
+    "??_7TESObjectMISC@@6BTESObjectMISCKeywords@@@": {
+      "rva": 25267352,
+      "size": null
+    },
+    "?clear@TESObjectMISCBound@@QEAAXXZ": {
+      "rva": 1980080,
+      "size": null
+    },
+    "??1TESObjectMISCKeywords@@UEAA@XZ": {
+      "rva": 1934848,
+      "size": null
+    },
+    "??1TESObjectMISCSounds@@UEAA@XZ": {
+      "rva": 1947344,
+      "size": null
+    },
+    "??1TESObjectMISCMessage@@UEAA@XZ": {
+      "rva": 1937824,
+      "size": null
+    },
+    "??1TESObjectMISCDamage@@UEAA@XZ": {
+      "rva": 1910512,
+      "size": null
+    },
+    "??1TESObjectMISCWeight@@UEAA@XZ": {
+      "rva": 2045728,
+      "size": null
+    },
+    "??1TESObjectMISCValue@@UEAA@XZ": {
+      "rva": 2045088,
+      "size": null
+    },
+    "??1TESObjectMISCIcon@@UEAA@XZ": {
+      "rva": 2042400,
+      "size": null
+    },
+    "??1TESObjectMISCModel@@UEAA@XZ": {
+      "rva": 2018608,
+      "size": null
+    },
+    "??_7TESObjectMISCName@@6B@": {
+      "rva": 25039920,
+      "size": null
+    },
+    "??1TESObjectMISCString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "??_7TESObjectMISCComponent@@6B@": {
+      "rva": 25032008,
+      "size": null
+    },
+    "??1TESObjectMISCBound@@UEAA@XZ": {
+      "rva": 2582912,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISC@@UEAA@XZ",
+        "rva": "0x286830",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCBound@@@",
+        "rva": "0x1818860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCName@@@",
+        "rva": "0x1818b18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCModel@@@",
+        "rva": "0x1818b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCIcon@@@",
+        "rva": "0x1818b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCValue@@@",
+        "rva": "0x1818bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCWeight@@@",
+        "rva": "0x1818bf8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCDamage@@@",
+        "rva": "0x1818c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCMessage@@@",
+        "rva": "0x1818c48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCSounds@@@",
+        "rva": "0x1818c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISC@@6BTESObjectMISCKeywords@@@",
+        "rva": "0x1818c98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@TESObjectMISCBound@@QEAAXXZ",
+        "rva": "0x1e36b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCKeywords@@UEAA@XZ",
+        "rva": "0x1d8600",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCSounds@@UEAA@XZ",
+        "rva": "0x1db6d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCMessage@@UEAA@XZ",
+        "rva": "0x1d91a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCDamage@@UEAA@XZ",
+        "rva": "0x1d26f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCWeight@@UEAA@XZ",
+        "rva": "0x1f3720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCValue@@UEAA@XZ",
+        "rva": "0x1f34a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCIcon@@UEAA@XZ",
+        "rva": "0x1f2a20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCModel@@UEAA@XZ",
+        "rva": "0x1ecd30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISCName@@6B@",
+        "rva": "0x17e1430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7TESObjectMISCComponent@@6B@",
+        "rva": "0x17df548",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESObjectMISCBound@@UEAA@XZ",
+        "rva": "0x276980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

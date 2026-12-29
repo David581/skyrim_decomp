@@ -1,9 +1,12 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Source exposure: mixed (binary-analysis of the pinned image, community-headers).
+// Source exposure: mixed (f3 sibling resemblance; binary-analysis of the pinned image, community-headers).
 // BGSStoryManagerEventNode, ::InitializeData, ::GetFormEditorID, ::event: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BGSStoryManagerEventNode::eventFormID: GUESS(low); the loaded event form id shares the 0x60 storage with the resolved event pointer
 // BGSRegisteredStoryEvent: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); NG's struct is 0x28 bytes, only the name accessor is declared
 // BGSRegisteredStoryEvent::GetName: GUESS(low); the target tail-jumps (0x532f30) with the event pointer as this; NG reads event->name.c_str() inline
-// TestBit: GUESS(low); a flag-word bit test by bit index, taking the word by value (the listing loads, shifts and tests the low byte)
+// TestBit: GUESS(low); a flag-word bit test by bit index, taking the word by value.
+// Adapted bodies: none known. The origin check reports TestBit as similar to momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 (CC0-1.0); that file was not opened while drafting and nothing was adapted from it.
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 resembles TestBit (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // BGSStoryManagerBranchNode, ::QChildCount, ::GetChild, ::children: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSStoryManagerNodeBase, ::Flags, ::parent, ::previousSibling, ::maxQuests, ::flags, ::conditions, ::QConditions, ::InitializeData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSStoryManagerNodeBase::Flags::nodeFlags, ::questFags: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); plain 16-bit integers here
@@ -56,6 +59,7 @@ public:
     static_assert(sizeof(Flags) == 0x4, "layout");
 
     void          InitializeData() override;  // 04
+    void          InitItemImpl() override;    // 13
     TESCondition* QConditions() override;     // 3D
 
     // members
@@ -113,7 +117,10 @@ public:
     const char* GetFormEditorID() const override;  // 32
 
     // members
-    const BGSRegisteredStoryEvent* event;  // 60
+    union {
+        const BGSRegisteredStoryEvent* event;  // 60
+        std::uint32_t                  eventFormID;  // 60
+    };
 };
 static_assert(sizeof(BGSStoryManagerEventNode) == 0x68, "layout");
 

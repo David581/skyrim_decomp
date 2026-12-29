@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/893d014a6b868ee4b8d167151d0c2599aa0a717845346204991346cc6bbf41da.json",
+  "versions": [
+    {
+      "sha256": "893d014a6b868ee4b8d167151d0c2599aa0a717845346204991346cc6bbf41da",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??RUnpackInstructionsFunctor@UnlinkedTypes@BSScript@@UEAA?AW4ForEachResult@BSContainer@@AEBVArgument@ByteCode@2@@Z",
+        "?GetIntLiteral@Argument@ByteCode@BSScript@@QEBAXPEAH@Z",
+        "?HashOffset@@YAXPEAII@Z",
+        "??0Argument@ByteCode@BSScript@@QEAA@H@Z",
+        "?AddArgument@InstructionBuilder@UnlinkedTypes@BSScript@@QEAAXAEBVArgument@ByteCode@3@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1Argument@ByteCode@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

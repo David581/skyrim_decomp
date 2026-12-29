@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e4dec0bf52ff5ebea795f0c47bea62b2f5c887cd635d3649e907631bcb42ae39.json",
+  "versions": [
+    {
+      "sha256": "e4dec0bf52ff5ebea795f0c47bea62b2f5c887cd635d3649e907631bcb42ae39",
+      "base": null,
+      "added": [
+        "?IsActive@ImageSpaceEffect@@UEAA_NXZ",
+        "??_EBSImagespaceShader@@WJA@EAAPEAXI@Z",
+        "??_EBSImagespaceShader@@UEAAPEAXI@Z"
+      ]
+    }
+  ]
+}

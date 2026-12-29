@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/558683ab91c35fab1b4907dd5c35c24943d2e1bbf5ecfc8ef308222949e814ed.json",
+  "versions": [
+    {
+      "sha256": "558683ab91c35fab1b4907dd5c35c24943d2e1bbf5ecfc8ef308222949e814ed",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Run@NeedToUpdateCreationClubCallback@@UEAAXE@Z",
+        "?Function1598ef0@BSWin32SystemUtility@@SAPEAV1@XZ",
+        "?Function15993d0@BSWin32SystemUtility@@QEAA_NXZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_owner3223e00@@3PEAVOwner6116f0@@EA",
+        "?Function6116f0@Owner6116f0@@QEAA_NPEAV?$BSTArray@UItem95e1a0@@@@@Z",
+        "?g_owner3220818@@3PEAVOwner6057e0@@EA",
+        "?Function6057e0@Owner6057e0@@QEAAXPEAV?$BSTArray@UItem95e1a0@@@@@Z",
+        "??1Owner125ad10@@QEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArray@UItem95e1a0@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

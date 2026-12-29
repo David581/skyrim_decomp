@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bfaeff4876db793ea63862efd3ea2d1a550cd6ee2cf7360857ba1ea8a257436f.json",
+  "versions": [
+    {
+      "sha256": "bfaeff4876db793ea63862efd3ea2d1a550cd6ee2cf7360857ba1ea8a257436f",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?SetupStates@GFxDisplayContext@@QEAAXPEAVGFxStateBag@@PEAVGFxResourceWeakLib@@PEAVGFxMovieDef@@MPEBVGMatrix2D@@@Z",
+        "__security_cookie",
+        "?g_drawStateTypes1a3bc58@@3QBW4StateType@GFxState@@B",
+        "?Release@GRefCountImpl@@QEAAXXZ",
+        "?AddRef@GRefCountImpl@@QEAAHXZ",
+        "?g_identityMatrix20cce50@@3VGMatrix2D@@B",
+        "?g_identityCxform20cd868@@3VCxform@@B",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

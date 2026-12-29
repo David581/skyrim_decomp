@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fdbc7ccfacf0f9cd634461990fd41a688bdd8cedb8762cf01b816d61d46c4e4b.json",
+  "versions": [
+    {
+      "sha256": "fdbc7ccfacf0f9cd634461990fd41a688bdd8cedb8762cf01b816d61d46c4e4b",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?FindOrCreate@HandlerCache7c8800@@QEAA_NAEBQEBXAEAV?$BSTSmartPointer@VCountedObject@@@@@Z",
+        "_Init_thread_epoch",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "?Find@Map7c83c0@@QEBA_NAEBQEBXAEAV?$BSTSmartPointer@VCountedObject@@@@@Z",
+        "?$TSS0@?1??GetSingleton@?$BSTCreateFactoryManager@VBSFixedStringCI@@V?$IHandlerFunctor@VActor@@VBSFixedStringCI@@@@$0BAA@@@SAAEAV2@XZ@4HA",
+        "?HashKeyce25f0@@YAXPEAIPEBX@Z",
+        "?instance@?1??GetSingleton@?$BSTCreateFactoryManager@VBSFixedStringCI@@V?$IHandlerFunctor@VActor@@VBSFixedStringCI@@@@$0BAA@@@SAAEAV2@XZ@4V2@A",
+        "?SetAtImpl@?$BSTScatterTableBase@PEBXV?$BSTSmartPointer@VCountedObject@@@@@@QEAA_NAEBQEBXAEBV?$BSTSmartPointer@VCountedObject@@@@AEAU?$NoOpPreviousValueFunctor@V?$BSTSmartPointer@VCountedObject@@@@@@@Z",
+        "_Init_thread_header",
+        "memset",
+        "?Sentinel_20b8ae8@@3PAPEAXA",
+        "??__Finstance@?1??GetSingleton@?$BSTCreateFactoryManager@VBSFixedStringCI@@V?$IHandlerFunctor@VActor@@VBSFixedStringCI@@@@$0BAA@@@SAAEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

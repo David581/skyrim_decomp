@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0MovementControllerNPC@@QEAA@I@Z": {
+      "rva": 7949600,
+      "size": 324
+    },
+    "??0MovementControllerAI@@QEAA@I@Z": {
+      "rva": 18952016,
+      "size": null
+    },
+    "??_7MovementControllerNPC@@6BMovementControllerAI@@@": {
+      "rva": 26407144,
+      "size": null
+    },
+    "??_7MovementControllerNPC@@6BIMovementMessageInterface@@@": {
+      "rva": 26407320,
+      "size": null
+    },
+    "??_7MovementControllerNPC@@6BIMovementMotionDrivenControl@@@": {
+      "rva": 26407360,
+      "size": null
+    },
+    "??_7MovementControllerNPC@@6BIMovementSelectIdle@@@": {
+      "rva": 26407440,
+      "size": null
+    },
+    "??_7MovementControllerNPC@@6BIMovementDirectControl@@@": {
+      "rva": 26407496,
+      "size": null
+    },
+    "??_7MovementControllerNPC@@6BIMovementPlannerDirectControl@@@": {
+      "rva": 26407576,
+      "size": null
+    },
+    "??_7MovementControllerNPC@@6BIAnimationSetCallbackFunctor@@@": {
+      "rva": 26407632,
+      "size": null
+    },
+    "??0BSTArrayAllocator@@QEAA@XZ": {
+      "rva": 13503664,
+      "size": null
+    },
+    "??0BSTArraySize@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "?LookupByID@TESForm@@SAPEAV1@I@Z": {
+      "rva": 1988704,
+      "size": null
+    },
+    "??1MovementControllerAI@@UEAA@XZ": {
+      "rva": 18952304,
+      "size": null
+    },
+    "??1IMovementMessageInterface@@UEAA@XZ": {
+      "rva": 7972160,
+      "size": null
+    },
+    "??1IMovementMotionDrivenControl@@UEAA@XZ": {
+      "rva": 7972176,
+      "size": null
+    },
+    "??1IMovementSelectIdle@@UEAA@XZ": {
+      "rva": 18663104,
+      "size": null
+    },
+    "??1IMovementDirectControl@@UEAA@XZ": {
+      "rva": 7972144,
+      "size": null
+    },
+    "??1IMovementPlannerDirectControl@@UEAA@XZ": {
+      "rva": 7972192,
+      "size": null
+    },
+    "??1IAnimationSetCallbackFunctor@@UEAA@XZ": {
+      "rva": 7056752,
+      "size": null
+    },
+    "??1?$TypedArray794d20@UUnk158@@@@QEAA@XZ": {
+      "rva": 7971344,
+      "size": null
+    },
+    "??1?$TypedArray794d20@UUnk170@@@@QEAA@XZ": {
+      "rva": 7971072,
+      "size": null
+    },
+    "??1?$TypedArray794d20@UUnk188@@@@QEAA@XZ": {
+      "rva": 7454704,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@UUnk1B0@@@@QEAA@XZ": {
+      "rva": 7972096,
+      "size": null
+    },
+    "??1BSTArrayAllocator@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementControllerNPC@@QEAA@I@Z",
+        "rva": "0x794d20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementControllerAI@@QEAA@I@Z",
+        "rva": "0x1212f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementControllerNPC@@6BMovementControllerAI@@@",
+        "rva": "0x192f0e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementControllerNPC@@6BIMovementMessageInterface@@@",
+        "rva": "0x192f198",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementControllerNPC@@6BIMovementMotionDrivenControl@@@",
+        "rva": "0x192f1c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementControllerNPC@@6BIMovementSelectIdle@@@",
+        "rva": "0x192f210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementControllerNPC@@6BIMovementDirectControl@@@",
+        "rva": "0x192f248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementControllerNPC@@6BIMovementPlannerDirectControl@@@",
+        "rva": "0x192f298",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementControllerNPC@@6BIAnimationSetCallbackFunctor@@@",
+        "rva": "0x192f2d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayAllocator@@QEAA@XZ",
+        "rva": "0xce0cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArraySize@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "rva": "0x1e5860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementControllerAI@@UEAA@XZ",
+        "rva": "0x1213070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementMessageInterface@@UEAA@XZ",
+        "rva": "0x79a540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementMotionDrivenControl@@UEAA@XZ",
+        "rva": "0x79a550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementSelectIdle@@UEAA@XZ",
+        "rva": "0x11cc6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementDirectControl@@UEAA@XZ",
+        "rva": "0x79a530",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementPlannerDirectControl@@UEAA@XZ",
+        "rva": "0x79a560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IAnimationSetCallbackFunctor@@UEAA@XZ",
+        "rva": "0x6bad70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$TypedArray794d20@UUnk158@@@@QEAA@XZ",
+        "rva": "0x79a210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$TypedArray794d20@UUnk170@@@@QEAA@XZ",
+        "rva": "0x79a100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$TypedArray794d20@UUnk188@@@@QEAA@XZ",
+        "rva": "0x71bff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@UUnk1B0@@@@QEAA@XZ",
+        "rva": "0x79a500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayAllocator@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

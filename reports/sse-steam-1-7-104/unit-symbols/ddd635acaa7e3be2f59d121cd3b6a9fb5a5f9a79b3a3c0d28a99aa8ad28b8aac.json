@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?UpdateAnimation2fdeb0@TESObjectREFR@@QEAAXM@Z": {
+      "rva": 3137200,
+      "size": 270
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?QueryUpdateFlag@TESObjectREFR@@QEAA_NXZ": {
+      "rva": 3074816,
+      "size": null
+    },
+    "?UpdateAnimationGraphManager@IAnimationGraphManagerHolder@@QEAA_NAEBUBSAnimationUpdateData@@@Z": {
+      "rva": 5586880,
+      "size": null
+    },
+    "??0UpdateAnimationBIPObjectVisitor@@QEAA@PEAUBSAnimationUpdateData@@@Z": {
+      "rva": 2194384,
+      "size": null
+    },
+    "??RUpdateAnimationBIPObjectVisitor@@QEAA_NPEAUBIPOBJECT@@@Z": {
+      "rva": 2194400,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateAnimation2fdeb0@TESObjectREFR@@QEAAXM@Z",
+        "rva": "0x2fdeb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QueryUpdateFlag@TESObjectREFR@@QEAA_NXZ",
+        "rva": "0x2eeb00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateAnimationGraphManager@IAnimationGraphManagerHolder@@QEAA_NAEBUBSAnimationUpdateData@@@Z",
+        "rva": "0x553fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0UpdateAnimationBIPObjectVisitor@@QEAA@PEAUBSAnimationUpdateData@@@Z",
+        "rva": "0x217bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??RUpdateAnimationBIPObjectVisitor@@QEAA_NPEAUBIPOBJECT@@@Z",
+        "rva": "0x217be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

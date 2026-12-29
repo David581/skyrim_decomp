@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a52fdb545ac0a016ba24b8dc1b035637a34ba7d11893c97d66c573caad8bb02d.json",
+  "versions": [
+    {
+      "sha256": "a52fdb545ac0a016ba24b8dc1b035637a34ba7d11893c97d66c573caad8bb02d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?IsOverWaterTriangle@TESObjectREFR@@QEAA_NXZ",
+        "?GetWaterHeight@TESObjectREFR@@QEBAMXZ",
+        "?g_pathing@@3PEAVPathing@@EA",
+        "?Function4d71a0@Pathing@@QEAA?AVBSPathingLocation@@PEAVTESObjectREFR@@@Z",
+        "??0FindTriangleForLocationWaterFilter@@QEAA@M@Z",
+        "?Function11b70d0@BSPathingLocation@@QEAA_NAEBVFindTriangleForLocationFilter@@@Z",
+        "?GetTrianglePoint11b6fc0@BSPathingLocation@@QEBA_NAEAUNavMeshTrianglePoint@@@Z",
+        "??_7FindTriangleForLocationFilter@@6B@",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "??1FindTriangleForLocationWaterFilter@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf6bf60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "plain and sized class array delete",
+        "loop index of four widths",
+        "source and destination references",
+        "post-increment"
+      ],
+      "still_differs": "the order of the two operands in one address computation of the element copy loop",
+      "suspected_cause": "compiler operand ordering; a sized class array delete was needed to keep the element count local",
+      "best_similarity": 58.17,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1205880",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "reserve as a free function, a member and a derived constructor",
+        "several forms of the choice",
+        "a member that adds without construction"
+      ],
+      "still_differs": "25 bytes short",
+      "suspected_cause": "the reserve functor may be another instantiation",
+      "best_similarity": 52.05,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

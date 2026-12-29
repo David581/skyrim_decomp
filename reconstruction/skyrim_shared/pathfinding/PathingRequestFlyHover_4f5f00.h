@@ -1,7 +1,7 @@
-// Source exposure: mixed (the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; CrashLogger PDB names and layout; community declarations; sibling-build symbol names).
+// Source exposure: mixed (the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; CrashLogger PDB names and layout; community declarations; sibling-build symbol names; names drawn from the included bscore/BSTArray_73c7e0.h, bssystem/BSTDerivedCreator.h, skyrim_shared/pathfinding/PathingRequestFlyLand_4f6b60.h, skyrim_shared/pathfinding/PathingRequest_4e3100.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// PathingRequestFlyHover: EXE_RTTI STANDIN CRASHLOGGER_PDB(59818@2026.10.24); the class named by the type descriptor of the creator whose vftable holds 0x4f5f00. The CrashLogger PDB names the function after a CombatBehaviorTreeConditionalNode instance, which that descriptor contradicts
+// PathingRequestFlyHover: EXE_RTTI STANDIN; the class named by the type descriptor of the creator whose vftable holds 0x4f5f00
 // unk128, unk138: GUESS(low); the members are named by offset
 // FlyHoverGoal: GUESS(low); the element name the merged unit FlyHoverGoals_4f6700.h uses
 // BSPathingRequest, PathingRequestFly: from PathingRequest_4e3100.h, labelled there

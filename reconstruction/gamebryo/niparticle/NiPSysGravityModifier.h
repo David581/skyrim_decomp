@@ -1,4 +1,4 @@
-// Source exposure: mixed (names and declarations from community headers; base classes and sizes from the pinned image listing; sibling decompilation code and sibling symbol-file names through Unlockedc070.h).
+// Source exposure: mixed (names and declarations from community headers; base classes and sizes from the pinned image listing; sibling decompilation code and sibling symbol-file names through Unlockedc070.h; Fallout 4 sibling bodies named by the origin check only, not opened).
 // Code origin: original; the listing and community declarations only
 // NiPSysGravityModifier::~NiPSysGravityModifier: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiPSysGravityModifier::NiPSysGravityModifier: GUESS(low); not compared, defined so the unit emits the vftable and the deleting destructor; NG declares no constructor
@@ -13,6 +13,8 @@
 // MemoryManager, Allocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Instance: SYMBOLS(fo4-pdb)
 // NiPSysGravityModifier::Update: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the override of the base pure virtual, declared so the class is concrete; declared only, its definition is not reconstructed yet
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141bd0000_9_o2.cpp:700 resembles NiStreamSaveBinary (named by the origin check only; not opened for this change, nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140540000_1_o2.cpp:136 resembles NiStreamLoadBinary (named by the origin check only; not opened for this change, nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>

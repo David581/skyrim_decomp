@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6f8a8a34dea37e3a8eb76b14a67f3123259667aa9690c0bb4d22daea4e4bd6ca.json",
+  "versions": [
+    {
+      "sha256": "6f8a8a34dea37e3a8eb76b14a67f3123259667aa9690c0bb4d22daea4e4bd6ca",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1CombatBehaviorContextBlock_8b7cd0@@QEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

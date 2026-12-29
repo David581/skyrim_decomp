@@ -1,7 +1,8 @@
-// Source exposure: binary-analysis (reconstruction from the pinned image listing).
+// Source exposure: mixed (the pinned image listing; sibling sources that the origin check named after drafting, none opened).
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header.
 // SPDX-License-Identifier: CC0-1.0
 // 0xf05de0 Functionf05de0
+// CI hash: 0xf05de0 ?Functionf05de0@@YAXPEAUVec3_f05de0@@MPEBU1@I@Z
 // Adapted bodies: none.
 #include "FreeFunction_f05de0.h"
 

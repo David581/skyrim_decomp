@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9a558303cec9b55180ac91e0b06b2d7b20fbe650d0592faa7e565eabb6fb01ec.json",
+  "versions": [
+    {
+      "sha256": "9a558303cec9b55180ac91e0b06b2d7b20fbe650d0592faa7e565eabb6fb01ec",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?PoisonWeapon@PlayerCharacter@@SAXD@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetCurrentlyEquippedWeapon@AIProcess@@QEAAPEAVInventoryEntryData@@_N@Z",
+        "??_R0?AVTESObjectWEAP@@@8",
+        "??_R0?AVTESBoundObject@@@8",
+        "__RTDynamicCast",
+        "?HandleEntryPoint@BGSEntryPoint@@SAXIPEAVPlayerCharacter@@PEAVTESObjectWEAP@@PEAVAlchemyItem@@PEAM@Z",
+        "?PoisonObject@InventoryEntryData@@QEAAXPEAVAlchemyItem@@I@Z",
+        "?SendInventoryUpdateMessage@@YAXPEAVPlayerCharacter@@PEAVTESBoundObject@@@Z",
+        "?QEventSource@PoisonedWeapon@@SAPEAV?$BSTEventSource@UEvent@PoisonedWeapon@@@@XZ",
+        "?SendEvent@?$BSTEventSource@UEvent@PoisonedWeapon@@@@QEAAXPEBUEvent@PoisonedWeapon@@@Z",
+        "?g_poisonUseSound@@3QBDB",
+        "?PlaySound@@YAXPEBD@Z",
+        "?IsCreated@TESForm@@QEBA_NXZ",
+        "?g_createdObjectManager@@3PEAVBGSCreatedObjectManager@@EA",
+        "?DecrementRef@BGSCreatedObjectManager@@QEAAXPEAVAlchemyItem@@@Z"
+      ]
+    }
+  ]
+}

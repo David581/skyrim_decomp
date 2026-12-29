@@ -1,37 +1,45 @@
-// Source exposure: mixed (the pinned image listing; type names in the pinned image and CrashLogger PDB function boundaries through the headers QueryRequest13560f0.h, UrlText_13e5980.h and WebRequest_1353b50.h, which state their own sources).
-// Code origin: both constructors follow Request137f980 in unmapped/support/Request137f980.h and .cpp of pull request 4713 at 492003c5b8 (same contributor, CC0-1.0); checked against the pinned image listing.
+// Source exposure: mixed (pinned image listing and project headers with their own source labels).
+// Code origin: revised Little7om's Request1359b30.h (#4730, 597aefc2a1, CC0-1.0), based on Request137f980 (#4713, 492003c5b8).
 // SPDX-License-Identifier: CC0-1.0
-// Adapted bodies: both constructors, after Request137f980 in unmapped/support/Request137f980.cpp of pull request 4713 at 492003c5b8 (same contributor, CC0-1.0)
-// Request1359b30, Request137f8a0, Input13599a0, Input137f980, a_number, a_input, a_callback: GUESS(low) STANDIN; web requests, named by address
-// MakePath135a930, MakePath1380320: GUESS(low); they return a path, what they read from the input is not declared here
-// SetHeader13d4160, a_request, a_value: GUESS(low); the merged Obj13d4160 knows 0x13d4160 only on an owner of its own
-// kMethod18: GUESS(low); what the number stands for is unknown
-// UrlText_13e5980, text, TextOf13560f0, PrepareRequest13d4000, kMethod10, kPriority0, WebRequest, WebRequestBase, RequestCallback, Reply13598f0, Reply137f7f0: from unmapped/support/QueryRequest13560f0.h, unmapped/support/UrlText_13e5980.h and bssystem/WebRequest_1353b50.h, labelled there
+// Adapted bodies: none.
+// Request1359b30, Request137f8a0, a_input, a_callback: GUESS(low) STANDIN; web requests, named by address
+// Input137f980: GUESS(low) STANDIN; as in Request137f980.h
+// BuildUrl1380320: GUESS(low); the path access and cleanup suggest a URL result
+// bnet::Url: STANDIN CRASHLOGGER_PDB(59818@2026.10.24)
+// SetHeader13d4160, a_request, a_language: GUESS(low); the conversion in Obj13d4160 and the declaration in PreferenceRequest_136eb50.h suggest a language header
+// kServiceMods, kMethodGet, SetDefaultHeaders, Function135a930, Params_135a930: GUESS(low); as labelled in WebRequest_1353b50.h and FreeFunction_135a930.h
+// kService18: GUESS(low); by its argument position, the service name is unknown
+// WebRequest, WebRequestBase, RequestCallback, Reply13598f0, Reply137f7f0: GUESS(low) STANDIN; as labelled in WebRequest_1353b50.h
 #pragma once
 
 #include <cstdint>
 
-#include "QueryRequest13560f0.h"
+#include "../../bssystem/WebRequest_1353b50.h"
+#include "FreeFunction_135a930.h"
+#include "Url_13e6020.h"
 
-// What the requests ask for.
-struct Input13599a0;
 struct Input137f980;
 
-// Presumably these build the path of a request from a_input.
-UrlText_13e5980 MakePath135a930(const Input13599a0& a_input);  // callee at 0x135a930
-UrlText_13e5980 MakePath1380320(const Input137f980& a_input);  // callee at 0x1380320
+// This is the same callee as MakePath1380320 in Request137f980.h. That
+// declaration models a custom heap block. Cleanup here uses the vector in bnet::Url.
+bnet::Url BuildUrl1380320(const Input137f980& a_input);  // callee at 0x1380320
 
-// guess: sets one more header, with a text that stands for a_value.
-void SetHeader13d4160(WebRequestBase* a_request, std::uint32_t a_value);  // callee at 0x13d4160
+// PreferenceRequest_136eb50 declares this on its request base. WebRequestBase has a language helper only for sessions.
+void SetHeader13d4160(WebRequestBase* a_request, std::uint32_t a_language);  // callee at 0x13d4160
 
-// The method that the second request passes on.
-constexpr std::uint32_t kMethod18 = 18;
+template <>
+WebRequest<Reply13598f0>::WebRequest(std::uint32_t, const char*, std::uint32_t, RequestCallback<Reply13598f0>&&, bool, bool);  // callee at 0x13598f0
 
-// A web request without a body whose path comes from a function of its own. It passes a number on.
+template <>
+WebRequest<Reply137f7f0>::WebRequest(std::uint32_t, const char*, std::uint32_t, RequestCallback<Reply137f7f0>&&, bool, bool);  // callee at 0x137f7f0
+
+constexpr std::uint32_t kService18 = 18;
+
+// A request with a platform query and a separate numeric argument.
 class Request1359b30 : public WebRequest<Reply13598f0>
 {
 public:
-    Request1359b30(std::uint32_t a_number, const Input13599a0& a_input, RequestCallback<Reply13598f0>&& a_callback);  // compared: 0x1359b30
+    Request1359b30(std::uint32_t a_language, const Params_135a930& a_input, RequestCallback<Reply13598f0>&& a_callback);  // compared: 0x1359b30
     ~Request1359b30() override;
 };
 static_assert(sizeof(Request1359b30) == 0x23040, "Request1359b30 size");

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b6efc7db79d2b6676b7017c7b257b94f8468b5dc501a3613f8450eaf471a7843.json",
+  "versions": [
+    {
+      "sha256": "b6efc7db79d2b6676b7017c7b257b94f8468b5dc501a3613f8450eaf471a7843",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Unk_2E@bhkAvoidBox_108eaa0@@UEAAXPEAUbhkCinfo@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_zeroVector@@3UhkVector4@@B",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkpAabbPhantom_108eaa0@@QEAA@AEBUhkAabb_108eaa0@@I@Z",
+        "??_7hkAvoidBox_108eaa0@@6B@",
+        "?InitAvoidBox@hkAvoidBox_108eaa0@@QEAAXXZ",
+        "?removeReference@hkpPhantom@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3hkpAabbPhantom_108eaa0@@SAXPEAX_K@Z",
+        "??1hkpAabbPhantom_108eaa0@@UEAA@XZ",
+        "??1AvoidBoxArray_108eaa0@@QEAA@XZ",
+        "??1?$NiPointer@VbhkRefObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

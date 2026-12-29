@@ -1,20 +1,9 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// Function1275e80, Input_1275e80, Context_1275e80, unknown, destination, Dispatch_1275e80: GUESS(low)
+// Code origin: original reconstruction from the pinned image listing; the class is in the included KeyedTextLists1275e80.h.
+// AddSecond1275e80, a_lists, a_key, a_value, a_text: GUESS(low)
 #pragma once
 
-struct Input_1275e80 {
-    unsigned char unknown[0x28];
-    Input_1275e80(const Input_1275e80&);
-    ~Input_1275e80();
-};
+#include "unmapped/support/KeyedTextLists1275e80.h"
 
-struct Context_1275e80 {
-    unsigned char unknown[0x150];
-    unsigned char destination;
-};
-
-extern void Dispatch_1275e80(Context_1275e80*, Input_1275e80, void*, void*, void*);
-
-void Function1275e80(Context_1275e80* context, Input_1275e80 input, void* first, void* second);
+void AddSecond1275e80(KeyedTextLists1275e80& a_lists, Capture584b00 a_key, std::uint64_t a_value, const char* a_text);  // compared: 0x1275e80

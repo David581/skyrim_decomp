@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?CheckSupport@hkpCharacterRigidBody@@UEAAXAEBUhkStepInfo_b98af0@@AEAUhkpSurfaceInfo@@@Z": {
+      "rva": 12159264,
+      "size": 452
+    },
+    "?g_monitorStreamSlot_b98af0@@3IA": {
+      "rva": 52799712,
+      "size": null
+    },
+    "?g_timerCheckSupport19f6a60@@3QBDB": {
+      "rva": 27224672,
+      "size": null
+    },
+    "?g_memoryRouterSlot_b98af0@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "?AllocateFromNewSlab@hkLifoAllocator_b98af0@@QEAAPEAXH@Z": {
+      "rva": 11153824,
+      "size": null
+    },
+    "?g_timerEnd_b98af0@@3QBDB": {
+      "rva": 27003328,
+      "size": null
+    },
+    "?FreeSlow@hkLifoAllocator_b98af0@@QEAAXPEAXH@Z": {
+      "rva": 11154480,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckSupport@hkpCharacterRigidBody@@UEAAXAEBUhkStepInfo_b98af0@@AEAUhkpSurfaceInfo@@@Z",
+        "rva": "0xb98920",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_monitorStreamSlot_b98af0@@3IA",
+        "rva": "0x325a8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerCheckSupport19f6a60@@3QBDB",
+        "rva": "0x19f6a60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryRouterSlot_b98af0@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AllocateFromNewSlab@hkLifoAllocator_b98af0@@QEAAPEAXH@Z",
+        "rva": "0xaa31a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_timerEnd_b98af0@@3QBDB",
+        "rva": "0x19c09c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FreeSlow@hkLifoAllocator_b98af0@@QEAAXPEAXH@Z",
+        "rva": "0xaa3430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

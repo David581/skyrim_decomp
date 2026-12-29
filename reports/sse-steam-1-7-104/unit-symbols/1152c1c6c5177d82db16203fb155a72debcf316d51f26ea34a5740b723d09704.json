@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Load@MovementPlannerAgentKeepOffset_7a8c90@@QEAAXPEAVLoadStream_7a8c90@@@Z": {
+      "rva": 8031376,
+      "size": 203
+    },
+    "?LookupFormByID@@YAPEAVTESForm@@I@Z": {
+      "rva": 1988704,
+      "size": null
+    },
+    "?Function687400@BSPointerHandleManagerInterface@@SAPEAIPEAUBSHandleSource@@PEAI@Z": {
+      "rva": 6845440,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Load@MovementPlannerAgentKeepOffset_7a8c90@@QEAAXPEAVLoadStream_7a8c90@@@Z",
+        "rva": "0x7a8c90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LookupFormByID@@YAPEAVTESForm@@I@Z",
+        "rva": "0x1e5860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function687400@BSPointerHandleManagerInterface@@SAPEAIPEAUBSHandleSource@@PEAI@Z",
+        "rva": "0x687400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc2d7a0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed simplex solver single-plane velocity projection with static and sliding friction modes",
+        "Matched near-exact 752 versus 751 bytes with two general register renames and 73.77 percent aligned shape"
+      ],
+      "still_differs": "Candidate is 1 byte larger than the 751-byte target with unwind mismatch and divergent static versus sliding friction branch layout",
+      "suspected_cause": "Friction threshold comparison and normal-component clamping branches schedule differently from the target solver",
+      "best_similarity": 54.33,
+      "similarity_basis": "exact byte match (73.77 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c2d7a0.cpp"
+      }
+    }
+  ]
+}

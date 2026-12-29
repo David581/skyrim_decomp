@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?stbi__zexpand@StbImageC@@YAHPEAUstbi__zbuf@@PEADH@Z": {
+      "rva": 5747072,
+      "size": 235
+    },
+    "?stbi__text_output_buffer_limit@StbImageC@@3QBDB": {
+      "rva": 28675040,
+      "size": null
+    },
+    "?stbi__g_failure_reason@StbImageC@@3PEBDEB": {
+      "rva": 52447712,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Reallocate@MemoryManager_eafb80@@QEAAPEAXPEAX_KI_N@Z": {
+      "rva": 13493408,
+      "size": null
+    },
+    "?stbi__text_outofmem@StbImageC@@3QBDB": {
+      "rva": 28674544,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?stbi__zexpand@StbImageC@@YAHPEAUstbi__zbuf@@PEADH@Z",
+        "rva": "0x57b180",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?stbi__text_output_buffer_limit@StbImageC@@3QBDB",
+        "rva": "0x1b58be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?stbi__g_failure_reason@StbImageC@@3PEBDEB",
+        "rva": "0x32049e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reallocate@MemoryManager_eafb80@@QEAAPEAXPEAX_KI_N@Z",
+        "rva": "0xcde4a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?stbi__text_outofmem@StbImageC@@3QBDB",
+        "rva": "0x1b589f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

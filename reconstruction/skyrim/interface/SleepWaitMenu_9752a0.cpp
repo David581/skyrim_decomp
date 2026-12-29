@@ -1,30 +1,28 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; placeholder names.
+// Code origin: project PR #4698 revised with menu fields and a mutable fade parameter from the pinned build.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x9752a0 SleepWaitMenu_9752a0::OnConfirm
 // Adapted bodies: none.
 #include "SleepWaitMenu_9752a0.h"
 
-// Unless the named menu is shown, play a sound and pass the first argument, as a whole number,
-// to one of two calls chosen by the menu's flag; then set the menu's done flag and clear its count.
-// guess: the chosen hours start a sleep or a wait.
+// Confirm the selected hours unless a matching menu message is already queued.
 void SleepWaitMenu_9752a0::OnConfirm(const Args_9752a0& a_args)
 {
-    if (g_unk_21a05c0->IsShown_116e0d0(&g_unk_21a05c8->unk138, 3)) {
+    if (g_messageQueue_21a05c0->HasMessage_116e0d0(&g_strings_21a05c8->unk138, 3)) {
         return;
     }
     SleepWaitMenu_9752a0* menu = a_args.menu;
     if (!menu) {
         return;
     }
-    PlaySound_9920a0(g_unk_21a05c8->unk1f8.data);
-    if (menu->unk50) {
-        Helper_98dd00(true, true, 0.7f, true, 0.0f);
-        g_unk_3230778->Begin_741370(static_cast<std::uint32_t>(a_args.values[0].number));
+    PlaySound(g_strings_21a05c8->unk1f8.data);
+    if (menu->isSleeping) {
+        SendFade_98dd00(true, true, g_fadeDuration_20bb900, true, 0.0f);
+        g_player_3230778->StartSleeping_741370(static_cast<std::uint32_t>(a_args.values[0].number));
     } else {
-        g_unk_3230778->Begin_7414c0(static_cast<std::uint32_t>(a_args.values[0].number));
+        g_player_3230778->StartWaiting(static_cast<std::uint32_t>(a_args.values[0].number));
     }
-    menu->unk51 = true;
-    menu->unk30 = 0;
+    menu->isActive = true;
+    menu->timer = 0.0f;
 }

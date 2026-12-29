@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?Function824f90@@YAMAEBUCombatScoreContext_824f90@@PEAVTESForm@@1@Z": {
+      "rva": 8540048,
+      "size": 430
+    },
+    "?Function82d3c0@CombatController_82d3c0@@QEBAMPEAX@Z": {
+      "rva": 8573888,
+      "size": null
+    },
+    "?Function82e9f0@CombatInventoryItemMagic_82e9f0@@SAMPEAVCombatController_82e9f0@@PEAVMagicItem_82e9f0@@H@Z": {
+      "rva": 8579568,
+      "size": null
+    },
+    "?CalculateScore@CombatInventoryItemRanged@@SAMPEAVCombatController@@PEAVTESForm@@1@Z": {
+      "rva": 8574896,
+      "size": null
+    },
+    "?CalculateShieldScore82ddd0@@YAMPEAVCombatController@@PEBVTESObjectARMO@@@Z": {
+      "rva": 8576464,
+      "size": null
+    },
+    "?Function82e420@@YAMPEAVCombatController@@@Z": {
+      "rva": 8578080,
+      "size": null
+    },
+    "?Function387e20@TESShout@@QEBAIXZ": {
+      "rva": 3702304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function824f90@@YAMAEBUCombatScoreContext_824f90@@PEAVTESForm@@1@Z",
+        "rva": "0x824f90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function82d3c0@CombatController_82d3c0@@QEBAMPEAX@Z",
+        "rva": "0x82d3c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function82e9f0@CombatInventoryItemMagic_82e9f0@@SAMPEAVCombatController_82e9f0@@PEAVMagicItem_82e9f0@@H@Z",
+        "rva": "0x82e9f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateScore@CombatInventoryItemRanged@@SAMPEAVCombatController@@PEAVTESForm@@1@Z",
+        "rva": "0x82d7b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateShieldScore82ddd0@@YAMPEAVCombatController@@PEBVTESObjectARMO@@@Z",
+        "rva": "0x82ddd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function82e420@@YAMPEAVCombatController@@@Z",
+        "rva": "0x82e420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function387e20@TESShout@@QEBAIXZ",
+        "rva": "0x387e20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$Add@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAXAEBU?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@_K@Z": {
+      "rva": 15154672,
+      "size": 423
+    },
+    "?Set@?$GHash@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@U?$AutoHashAllocator@$01@@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXAEBVLocalHeapString@@AEBUValue@HashTypes_e73df0@@@Z": {
+      "rva": 15157488,
+      "size": 337
+    },
+    "?CheckExpand@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAX@Z": {
+      "rva": 15156208,
+      "size": null
+    },
+    "??0LocalHeapString@@QEAA@AEBV0@@Z": {
+      "rva": 13624496,
+      "size": null
+    },
+    "??0HeapString@@QEAA@AEBV0@@Z": {
+      "rva": 13616704,
+      "size": null
+    },
+    "??0?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@QEAA@AEBV0@@Z": {
+      "rva": 15155600,
+      "size": null
+    },
+    "??4HeapString@@QEAAXAEBV0@@Z": {
+      "rva": 13619696,
+      "size": null
+    },
+    "?BernsteinHashFunctionCIS@GString@@SA_KPEBX_K1@Z": {
+      "rva": 13623872,
+      "size": null
+    },
+    "??$Add@UNodeRef@?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAXAEBUNodeRef@?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@_K@Z": {
+      "rva": 15155104,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$Add@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAXAEBU?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@_K@Z",
+        "rva": "0xe73df0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Set@?$GHash@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@U?$AutoHashAllocator@$01@@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXAEBVLocalHeapString@@AEBUValue@HashTypes_e73df0@@@Z",
+        "rva": "0xe748f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckExpand@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAX@Z",
+        "rva": "0xe743f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0LocalHeapString@@QEAA@AEBV0@@Z",
+        "rva": "0xcfe4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0HeapString@@QEAA@AEBV0@@Z",
+        "rva": "0xcfc640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@QEAA@AEBV0@@Z",
+        "rva": "0xe74190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4HeapString@@QEAAXAEBV0@@Z",
+        "rva": "0xcfd1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BernsteinHashFunctionCIS@GString@@SA_KPEBX_K1@Z",
+        "rva": "0xcfe240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$Add@UNodeRef@?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAXAEBUNodeRef@?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@_K@Z",
+        "rva": "0xe73fa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

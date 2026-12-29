@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/263c2829d35e6c1f3ae9db0b536d717c99dbb585aa5c9b8bf26c77773dd0791a.json",
+  "versions": [
+    {
+      "sha256": "263c2829d35e6c1f3ae9db0b536d717c99dbb585aa5c9b8bf26c77773dd0791a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function9be250@ObjectBindPolicy@SkyrimScript@@QEAAXIAEAVBSStorage@@AEAV?$BSScrapArray@V?$BSTSmartPointer@UBlock630200@@@@@@@Z",
+        "?g_skyrimVM21a36e0@@3PEAVSkyrimVM@@EA",
+        "?QClassType@BSFixedStringCS@@SAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?ReadText148b450@@YA_NPEAVBSStorage@@AEAVBSFixedString@@@Z",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?QClassType@ClassTypeLeaf545380@@SAAEBVBSFixedString@@XZ",
+        "??$ReleaseBlock14cc9e0@UBlock630200@@@@YAXPEAUBlock630200@@@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?Function9b3140@Owner9b5c20@@QEAAXIAEAV?$BSTSmartPointer@UBlock630200@@@@AEAVBSFixedString@@1@Z",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "??1BSFixedStringCS@@QEAA@XZ",
+        "??1?$BSTSmartPointer@UBlock630200@@@@QEAA@XZ",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

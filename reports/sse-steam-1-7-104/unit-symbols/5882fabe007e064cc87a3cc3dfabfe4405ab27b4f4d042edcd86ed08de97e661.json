@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Process@RemoveCallbackVisitor@@UEAAXAEBVMethodName@@P6AXAEBVFxDelegateArgs@@@Z@Z": {
+      "rva": 18330896,
+      "size": 321
+    },
+    "?BernsteinHashFunction@GString117b440@@SA_KPEBX_K1@Z": {
+      "rva": 13623824,
+      "size": null
+    },
+    "?Clear@CallbackSlot117ae60@@QEAAXXZ": {
+      "rva": 18330592,
+      "size": null
+    },
+    "??0CallbackSlot117ae60@@QEAA@AEBU0@@Z": {
+      "rva": 18329648,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Process@RemoveCallbackVisitor@@UEAAXAEBVMethodName@@P6AXAEBVFxDelegateArgs@@@Z@Z",
+        "rva": "0x117b510",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BernsteinHashFunction@GString117b440@@SA_KPEBX_K1@Z",
+        "rva": "0xcfe210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@CallbackSlot117ae60@@QEAAXXZ",
+        "rva": "0x117b3e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CallbackSlot117ae60@@QEAA@AEBU0@@Z",
+        "rva": "0x117b030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

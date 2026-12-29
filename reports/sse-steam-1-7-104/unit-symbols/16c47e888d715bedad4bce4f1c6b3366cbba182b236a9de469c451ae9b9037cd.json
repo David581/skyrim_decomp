@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function_e48020@CharIterator_e48020@@QEAAAEAUCharInfo_e48020@@XZ": {
+      "rva": 14975008,
+      "size": 508
+    },
+    "?Functione3b880@@YAPEAUIter_e3b880@@PEAU1@@Z": {
+      "rva": 14923904,
+      "size": null
+    },
+    "?Functione40870@@YA_KPEBUWideBuffer_e40870@@@Z": {
+      "rva": 14944368,
+      "size": null
+    },
+    "?GetFormat_e42450@Paragraph_e48020@@QEBAPEBUTextFormat_e48020@@_K@Z": {
+      "rva": 14951504,
+      "size": null
+    },
+    "?Merge_dffb60@TextFormat_e48020@@QEBA?AU1@AEBU1@@Z": {
+      "rva": 14678880,
+      "size": null
+    },
+    "?MakeFormat_dfe290@FormatAllocator_e48020@@QEAAPEAUFormat_e3b880@@AEBUTextFormat_e48020@@@Z": {
+      "rva": 14672528,
+      "size": null
+    },
+    "??1Format_e3b880@@QEAA@XZ": {
+      "rva": 13894576,
+      "size": null
+    },
+    "?g_globalHeap_3275ae0@@3PEAUHeap_e3b880@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??1TextFormatd403b0@@QEAA@XZ": {
+      "rva": 13894576,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "??1Format_e3b880@@QEAA@XZ",
+      "??1TextFormatd403b0@@QEAA@XZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function_e48020@CharIterator_e48020@@QEAAAEAUCharInfo_e48020@@XZ",
+        "rva": "0xe48020",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functione3b880@@YAPEAUIter_e3b880@@PEAU1@@Z",
+        "rva": "0xe3b880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functione40870@@YA_KPEBUWideBuffer_e40870@@@Z",
+        "rva": "0xe40870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFormat_e42450@Paragraph_e48020@@QEBAPEBUTextFormat_e48020@@_K@Z",
+        "rva": "0xe42450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Merge_dffb60@TextFormat_e48020@@QEBA?AU1@AEBU1@@Z",
+        "rva": "0xdffb60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MakeFormat_dfe290@FormatAllocator_e48020@@QEAAPEAUFormat_e3b880@@AEBUTextFormat_e48020@@@Z",
+        "rva": "0xdfe290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1Format_e3b880@@QEAA@XZ",
+        "rva": "0xd403b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap_3275ae0@@3PEAUHeap_e3b880@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TextFormatd403b0@@QEAA@XZ",
+        "rva": "0xd403b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

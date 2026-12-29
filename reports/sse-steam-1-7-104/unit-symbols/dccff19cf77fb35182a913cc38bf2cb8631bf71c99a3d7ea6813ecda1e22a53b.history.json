@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dccff19cf77fb35182a913cc38bf2cb8631bf71c99a3d7ea6813ecda1e22a53b.json",
+  "versions": [
+    {
+      "sha256": "dccff19cf77fb35182a913cc38bf2cb8631bf71c99a3d7ea6813ecda1e22a53b",
+      "base": null,
+      "added": [
+        "?GetBodyPartData@Actor@@QEBAPEAVBGSBodyPartData@@XZ",
+        "?OnAddCellPerformQueueReference@Actor@@UEBA_NAEAVTESObjectCELL@@@Z",
+        "?CheckForCurrentAliasPackage@Actor@@UEAAPEAVTESPackage@@XZ",
+        "?IsAlarmed@Actor@@QEAA_NXZ",
+        "?UpdateFadeSettings@Actor@@QEAAXPEAVbhkCharacterController@@@Z",
+        "?GetCombatState@Actor@@QEBA?AW4ACTOR_COMBAT_STATE@@XZ",
+        "?bodyPartOverride@@3PEAVBGSBodyPartData@@EA",
+        "?bodyPartOverrideActor@@3PEAVActor@@EA",
+        "?GetBodyPartData@TESRace@@QEAAPEAVBGSBodyPartData@@XZ",
+        "?defaultBodyPartData@@3PEAVBGSBodyPartData@@EA",
+        "?singleton@PlayerCharacter@@2PEAV1@EA",
+        "?Function741350@PlayerCharacter@@QEBA_NXZ",
+        "?GetAliasPackage@ExtraDataList@@QEAAPEAVTESPackage@@PEAVActor@@@Z"
+      ]
+    }
+  ]
+}

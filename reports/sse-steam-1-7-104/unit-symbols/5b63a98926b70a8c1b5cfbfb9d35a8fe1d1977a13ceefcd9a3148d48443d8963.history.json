@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5b63a98926b70a8c1b5cfbfb9d35a8fe1d1977a13ceefcd9a3148d48443d8963.json",
+  "versions": [
+    {
+      "sha256": "5b63a98926b70a8c1b5cfbfb9d35a8fe1d1977a13ceefcd9a3148d48443d8963",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$ConcreteTempEffectFactory@VReferenceEffect@@$07@@UEAAPEAVBSTempEffect@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSTempEffect@@QEAA@PEAVTESObjectCELL@@M@Z",
+        "??_7ReferenceEffect@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

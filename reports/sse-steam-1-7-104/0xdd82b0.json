@@ -28,10 +28,11 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "43af1021cc7e92a2c2ecd267b1519d59b963fcce67dae4cb61d639ac43a85f38",
+        "object_sha256": "209e2c94a9134c85e3ae7cec12d3476ffbcc96131dbd6773bb588a43975102a8",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/thirdparty/scaleform/GASFnCall_d0c840.h",
+          "reconstruction/thirdparty/scaleform/PagedStackcf69d0.h",
           "reconstruction/unmapped/support/ButtonCharacter_dd82b0.cpp",
           "reconstruction/unmapped/support/ButtonCharacter_dd82b0.h"
         ]
@@ -39,7 +40,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "f95f7b21547a73f596b3ecb2135715175e234a38",
+    "base_sha": "bfa78acf99123e808a336a1f862929184bdce3c4",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -50,7 +51,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "90d927f316d656468c0338dbb2dc06d184d4158d",
+    "head_sha": "991cb2d2970f2cdd6a7e0a262e9e9e81c0055314",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -63,10 +64,10 @@
     "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52122490908,
+    "run_id": 52462049002,
     "rva": "0xdd82b0",
     "schema": 2,
-    "source_sha256": "2bfbad057bc258922f1a599a77fcc09cf257a7eae3130ebd096a5d80989b73e9",
+    "source_sha256": "40bf066110545241473e12c8134d3ea33f5f6eecbf032f682f2556eb64029bab",
     "status": "pass",
     "symbols": [
       "?GetMember@ButtonCharacter_dd82b0@@UEAA_NPEAUEnvironment_dd82b0@@AEBUName_dd82b0@@PEAUValue_dd82b0@@@Z"
@@ -102,7 +103,7 @@
         "candidate": {
           "code_section_sha256": "7d9c1e2adf3acd0f30e44ddd255532ff2d0def09fe1eccc823ee048f1195758b",
           "code_sections": 1,
-          "object_sha256": "43af1021cc7e92a2c2ecd267b1519d59b963fcce67dae4cb61d639ac43a85f38"
+          "object_sha256": "209e2c94a9134c85e3ae7cec12d3476ffbcc96131dbd6773bb588a43975102a8"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -167,7 +168,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/ButtonCharacter_dd82b0.cpp",
-          "source_revision": "2bfbad057bc258922f1a599a77fcc09cf257a7eae3130ebd096a5d80989b73e9"
+          "source_revision": "40bf066110545241473e12c8134d3ea33f5f6eecbf032f682f2556eb64029bab"
         },
         "symbol_map_sha256": "31d13984cfa8b93185e7bbb1b91e1028567a97888bda6715556a5cf9bdc593ad",
         "target": {
@@ -180,10 +181,11 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/ButtonCharacter_dd82b0.cpp",
-    "digest": "2bfbad057bc258922f1a599a77fcc09cf257a7eae3130ebd096a5d80989b73e9",
+    "digest": "40bf066110545241473e12c8134d3ea33f5f6eecbf032f682f2556eb64029bab",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/thirdparty/scaleform/GASFnCall_d0c840.h",
+      "reconstruction/thirdparty/scaleform/PagedStackcf69d0.h",
       "reconstruction/unmapped/support/ButtonCharacter_dd82b0.cpp",
       "reconstruction/unmapped/support/ButtonCharacter_dd82b0.h"
     ]

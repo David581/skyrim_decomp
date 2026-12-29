@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e9ba9e4c004d44441d9b1be0e347d4e536d84db29a0b7a43700eee1b5e76aec8.json",
+  "versions": [
+    {
+      "sha256": "e9ba9e4c004d44441d9b1be0e347d4e536d84db29a0b7a43700eee1b5e76aec8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@BSBethesdaPlatform@BSPlatform@@SAX_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?instance@BSBethesdaPlatform@BSPlatform@@2PEAV12@EA",
+        "?g_platformStorage3351210@@3PA_KA",
+        "??0BSBethesdaPlatform@BSPlatform@@QEAA@_N@Z",
+        "?Function12b42f0@@YAXXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

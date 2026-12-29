@@ -1,36 +1,13 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// 0x6eb8f0 Function6eb8f0
-// CI hash: 0x6eb8f0 ?Function6eb8f0@@YAXPEAUOwner6eb8f0@@@Z
-// Adapted bodies: none.
+// Source exposure: mixed (CommonLibSSE-NG declarations; the public Fallout 4 sibling decompilation; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; revised with the class layout of the community headers and after the Fallout 4 counterpart
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0x6eb8f0 AIProcess::SortObjects6eb8f0
+// CI hash: 0x6eb8f0 ?SortObjects6eb8f0@AIProcess@@QEAAXXZ
+// Adapted bodies: SortBySortKey, revised after the unnamed counterpart in momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140e20000_d_o2.cpp:375 (CC0-1.0)
 #include "FreeFunction_6eb8f0.h"
 
-// Order the linked values by key, stopping after a pass without exchanges.
-void Function6eb8f0(Owner6eb8f0* owner)
+// Orders the objects this process wants to acquire.
+void AIProcess::SortObjects6eb8f0()
 {
-    Node6eb8f0* head = &owner->head;
-    if (!head)
-        return;
-
-    int count = 0;
-    for (auto node = head; node; node = node->next) {
-        if (node->value)
-            ++count;
-    }
-
-    bool changed = true;
-// NOTE: A populated chain assumes every node holds a value.
-    for (; count && changed; head = head->next, --count) {
-        changed = false;
-        for (auto node = head; node; node = node->next) {
-            auto current = head->value;
-            auto candidate = node->value;
-            if (current->key > candidate->key) {
-                head->value = candidate;
-                node->value = current;
-                changed = true;
-            }
-        }
-    }
+    SortBySortKey(&objects);
 }

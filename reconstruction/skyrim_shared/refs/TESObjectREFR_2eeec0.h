@@ -19,6 +19,9 @@
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 include/NiPoint3.h:16, resembled by NiPoint3::operator+= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nicollision/nihalfspacebv.cpp:176, resembled by NiPoint3::operator-= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_005c0000_o2.cpp:25372, resembled by NiPoint3::operator-= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 holds the same helper as NiPoint3::operator= (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:112 holds the same helper as NiPoint3::operator+= (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:113 holds the same helper as NiPoint3::operator-= (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

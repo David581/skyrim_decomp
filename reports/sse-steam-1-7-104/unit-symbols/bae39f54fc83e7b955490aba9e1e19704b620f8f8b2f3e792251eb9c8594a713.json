@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?addRayHit@RotateNormalHitCollector@@UEAAXAEBUBody_b48430@@AEBURayHit_b48430@@@Z": {
+      "rva": 11830320,
+      "size": 86
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?addRayHit@RotateNormalHitCollector@@UEAAXAEBUBody_b48430@@AEBURayHit_b48430@@@Z",
+        "rva": "0xb48430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

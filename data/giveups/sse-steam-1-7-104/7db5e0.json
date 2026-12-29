@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7db5e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "both smart pointers built from their handles by the shared class (a large gain)",
+        "case 1 of the switch written first (the exception data then agrees)",
+        "the root and then the name of the bone as locals",
+        "nine forms of the copy of the handle",
+        "five forms of the flag test before it"
+      ],
+      "still_differs": "1022 of 1031 bytes agree, with size and exception data; only the register that carries the aim handle of the player into its local differs",
+      "suspected_cause": "something in how the player gives out the handle",
+      "best_similarity": 99.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the handle by value through a helper",
+        "the handle from its number",
+        "a holder made by a helper"
+      ],
+      "still_differs": "same size; the copy of the aim handle",
+      "suspected_cause": "the real type of the aim handle of the player",
+      "best_similarity": 99.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

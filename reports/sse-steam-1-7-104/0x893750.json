@@ -1,0 +1,211 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "6a3228fee0865bcb67704613fc51e8e424b84142356005c2d1ef53a6f20d58dc",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bssystem/BSTDerivedCreator.h",
+          "reconstruction/gamebryo/nimain/NiObject.h",
+          "reconstruction/skyrim/ai/combat/CombatPathT_8e8d90.h",
+          "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.h",
+          "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindTargetLocation_85e140.h",
+          "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFlank_893750.cpp",
+          "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFlank_893750.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "cc7acdb7f85f1ebc29dd3fb75dcc5f56b896b8dc",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "1f92359a0979c6f0f93ef2dc98316511b07302f0",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "57c1d071204909b90231639d267b663dedf912b5c01909b27979195fe76f3f2c",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "11a5e3528360405106495183ec456e3919c702b21a4d47f834efac4d586b1237",
+    "os": "windows",
+    "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52472076174,
+    "rva": "0x893750",
+    "schema": 2,
+    "source_sha256": "ece7bc47a1e563c2a021e07447a9535e60fc9a8bc45840439763a78adc873d32",
+    "status": "pass",
+    "symbols": [
+      "?Create@?$BSTDerivedCreator@V?$CombatPathT@V?$CombatPathRequestGeneric@VCombatPathingGoalPolicyFlank@@VCombatPathingSearchPolicyFlank@@@@VCombatPathDestinationRef@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "57c1d071204909b90231639d267b663dedf912b5c01909b27979195fe76f3f2c",
+      "normalized_sha256": "11a5e3528360405106495183ec456e3919c702b21a4d47f834efac4d586b1237",
+      "rva": 8992592,
+      "size": 312
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFlank_893750.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6",
+  "function_id": "sse-steam-1-7-104-0x893750",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json",
+    "sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "a521e64b863c0a9064daf26729e3076771813f512dc0e437957af73e414e8f40",
+          "code_sections": 1,
+          "object_sha256": "6a3228fee0865bcb67704613fc51e8e424b84142356005c2d1ef53a6f20d58dc"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 60,
+          "code_bytes_exact": 252,
+          "code_bytes_total": 312,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 14,
+            "REL32_1": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 8992592,
+          "size": 312,
+          "symbol": "?Create@?$BSTDerivedCreator@V?$CombatPathT@V?$CombatPathRequestGeneric@VCombatPathingGoalPolicyFlank@@VCombatPathingSearchPolicyFlank@@@@VCombatPathDestinationRef@@@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFlank_893750.cpp",
+          "source_revision": "ece7bc47a1e563c2a021e07447a9535e60fc9a8bc45840439763a78adc873d32"
+        },
+        "symbol_map_sha256": "f8ed731dffc26fe865a075ed050791bd156b4d9d0bfecf8c0a33544775ec96a6",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x893750"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFlank_893750.cpp",
+    "digest": "ece7bc47a1e563c2a021e07447a9535e60fc9a8bc45840439763a78adc873d32",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bssystem/BSTDerivedCreator.h",
+      "reconstruction/gamebryo/nimain/NiObject.h",
+      "reconstruction/skyrim/ai/combat/CombatPathT_8e8d90.h",
+      "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindAttackLocation_88f400.h",
+      "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFindTargetLocation_85e140.h",
+      "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFlank_893750.cpp",
+      "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicyFlank_893750.h"
+    ]
+  },
+  "submitter": "schmuck176",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f8ed731dffc26fe865a075ed050791bd156b4d9d0bfecf8c0a33544775ec96a6.json",
+    "sha256": "f8ed731dffc26fe865a075ed050791bd156b4d9d0bfecf8c0a33544775ec96a6"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

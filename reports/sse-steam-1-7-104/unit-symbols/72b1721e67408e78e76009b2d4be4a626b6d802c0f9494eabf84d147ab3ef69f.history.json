@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/72b1721e67408e78e76009b2d4be4a626b6d802c0f9494eabf84d147ab3ef69f.json",
+  "versions": [
+    {
+      "sha256": "72b1721e67408e78e76009b2d4be4a626b6d802c0f9494eabf84d147ab3ef69f",
+      "base": null,
+      "added": [
+        "__real@45800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function762b20@@YAXPEAUObj762ac0@@_N@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?IsOnFlyingMount@Actor@@QEBA_NXZ",
+        "?g_flag20b7508@@3_NA",
+        "?g_flag3244a82@@3_NA",
+        "?Function762ac0@Obj762ac0@@QEAAXXZ",
+        "?g_point3244c90@@3UNiPoint3@@A",
+        "?Function762a20@@YAXXZ",
+        "?GetMount@Actor@@QEAA_NAEAV?$NiPointer@VActor@@@@@Z",
+        "?Function75e250@PlayerCharacter@@QEAAXXZ",
+        "?Function762950@@YAXI@Z",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

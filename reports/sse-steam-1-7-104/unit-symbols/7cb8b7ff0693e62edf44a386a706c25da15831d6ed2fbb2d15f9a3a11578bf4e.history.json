@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7cb8b7ff0693e62edf44a386a706c25da15831d6ed2fbb2d15f9a3a11578bf4e.json",
+  "versions": [
+    {
+      "sha256": "7cb8b7ff0693e62edf44a386a706c25da15831d6ed2fbb2d15f9a3a11578bf4e",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?UnregisterLocation_ece570@@YAXPEAVLocation@BSResource@@@Z",
+        "?g_globalLocations331b558@@3PEAVGlobalLocations@BSResource@@EA",
+        "??0BSSpinLockGuard@@QEAA@AEAVBSSpinLock@@@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -10,7 +10,7 @@ struct Collector115ba30;
 
 using Callback115ba30 = void (*)(const Node115ba30* a_node, const Point115ba30* a_point, Collector115ba30* a_collector);
 
-void Function115ba30(const Node115ba30* a_node, const Point115ba30* a_point, Collector115ba30* a_collector);  // at 0x115ba30, declared only
+void Function115ba30(const Node115ba30* a_node, const Point115ba30* a_point, Collector115ba30* a_collector);  // at 0x115ba30, see FreeFunction_115ba30.h
 
 extern Callback115ba30 g_callback333ae70;  // the global at 0x333ae70
 

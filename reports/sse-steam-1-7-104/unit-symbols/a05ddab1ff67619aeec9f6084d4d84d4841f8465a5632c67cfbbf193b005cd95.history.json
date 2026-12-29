@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a05ddab1ff67619aeec9f6084d4d84d4841f8465a5632c67cfbbf193b005cd95.json",
+  "versions": [
+    {
+      "sha256": "a05ddab1ff67619aeec9f6084d4d84d4841f8465a5632c67cfbbf193b005cd95",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@BGSProcedureActivateExecState@@QEAAXPEAVBGSLoadFormBuffer@@PEAVCustomActorPackageData@@@Z",
+        "?LoadDataEndian@BGSLoadFormBuffer@@QEAAXPEAXII@Z",
+        "?GetByUID@BGSPackageDataList@@QEBAPEAVIPackageData@@E@Z",
+        "?LoadFormID@BGSLoadFormBuffer@@QEAAXAEAI@Z",
+        "?LookupFormById_1e5860@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVTESBoundObject@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?LoadString@BGSLoadFormBuffer@@QEAAXAEAVBSFixedString@@@Z",
+        "?GetLocationFactory_449860@@YAPEAVAIWorldLocationFactory@@XZ",
+        "?HashPointer_ce25f0@@YAXAEAIPEBD@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??0PathingStreamLoadGame@@QEAA@PEAVBGSLoadFormBuffer@@@Z",
+        "??1PathingStreamLoadGame@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

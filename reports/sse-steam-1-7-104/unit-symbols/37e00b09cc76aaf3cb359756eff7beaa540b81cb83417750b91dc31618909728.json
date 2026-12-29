@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__scrt_dllmain_after_initialize_c": {
+      "rva": 22705512,
+      "size": 52
+    },
+    "__scrt_is_ucrt_dll_in_use": {
+      "rva": 22710960,
+      "size": null
+    },
+    "__isa_available_init": {
+      "rva": 22708392,
+      "size": null
+    },
+    "?GetNarrowArgumentMode@@YA?AW4ArgumentMode@@XZ": {
+      "rva": 22710952,
+      "size": null
+    },
+    "_configure_narrow_argv": {
+      "rva": 22715374,
+      "size": null
+    },
+    "_initialize_narrow_environment": {
+      "rva": 22715380,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__scrt_dllmain_after_initialize_c",
+        "rva": "0x15a7568",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__scrt_is_ucrt_dll_in_use",
+        "rva": "0x15a8ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__isa_available_init",
+        "rva": "0x15a80a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNarrowArgumentMode@@YA?AW4ArgumentMode@@XZ",
+        "rva": "0x15a8aa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_configure_narrow_argv",
+        "rva": "0x15a9bee",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_initialize_narrow_environment",
+        "rva": "0x15a9bf4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

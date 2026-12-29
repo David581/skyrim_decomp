@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x46ead0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling InitExecState",
+        "reference holder with constructor",
+        "condition in place of early return",
+        "constructor of the target context",
+        "target parameter helper"
+      ],
+      "still_differs": "the size and the instructions are equal; the parameter array pointer and the constant for the reference count swap registers",
+      "suspected_cause": "register priority; the handle lookup needs the second null test that BSPointerHandleLookup.h lacks",
+      "best_similarity": 80.29,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

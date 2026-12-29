@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/29d2cb89c357ddd3a077c935185caed8362922247c21a09bba1b18aa3e5ab4e2.json",
+  "versions": [
+    {
+      "sha256": "29d2cb89c357ddd3a077c935185caed8362922247c21a09bba1b18aa3e5ab4e2",
+      "base": null,
+      "added": [
+        "?Function66cfa0@@YA?AW4EventControl_66cfa0@@PEAUResult_66cfa0@@AEBUEvent_66cfa0@@PEAUEventSource_66cfa0@@@Z",
+        "?wanted_66cfa0@@3UEventName_66cfa0@@A",
+        "?DefaultKeyword_66cfa0@@YAPEAUKeyword_66cfa0@@I@Z",
+        "?first_66cfa0@@3UEventName_66cfa0@@A",
+        "?second_66cfa0@@3UEventName_66cfa0@@A",
+        "?third_66cfa0@@3UEventName_66cfa0@@A",
+        "?fourth_66cfa0@@3UEventName_66cfa0@@A",
+        "?fifth_66cfa0@@3UEventName_66cfa0@@A",
+        "?Send_66cfa0@@YAXAEBUEventName_66cfa0@@PEAX@Z",
+        "?Apply_66cfa0@Result_66cfa0@@QEAAXPEAUKeyword_66cfa0@@@Z",
+        "?missing_66cfa0@@3UEventName_66cfa0@@A",
+        "?checked_66cfa0@@3UEventName_66cfa0@@A",
+        "?settings_66cfa0@@3PEAUSettings_66cfa0@@EA",
+        "?final_66cfa0@@3UEventName_66cfa0@@A"
+      ]
+    }
+  ]
+}

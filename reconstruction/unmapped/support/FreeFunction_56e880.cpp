@@ -2,18 +2,23 @@
 // SPDX-License-Identifier: CC0-1.0
 // Code origin: original reconstruction written from the pinned image listing.
 // 0x56e880 Function56e880
+// CI hash: 0x56e880 ?Function56e880@@YAXXZ
 // 0x56e930 Function56e930
+// CI hash: 0x56e930 ?Function56e930@@YAXXZ
 // 0x56e9e0 Function56e9e0
+// CI hash: 0x56e9e0 ?Function56e9e0@@YAXXZ
 // 0x56ea90 Function56ea90
+// CI hash: 0x56ea90 ?Function56ea90@@YAXXZ
 // 0x56eb40 Function56eb40
+// CI hash: 0x56eb40 ?Function56eb40@@YAXXZ
 // s_dispatch3204990: GUESS(low); placeholder name
 // Adapted bodies: none.
 #include "FreeFunction_56e880.h"
 
-// The handler table at 0x3204990: a row for each kind of the first object, an entry in the row for each kind of the second.
-// It is the table that FreeFunction_565570.h declares as g_dispatch3204990. It is static here because these functions read
-// it only once although they store through it, so the original presumably kept it private to one source file.
-// The function at 0x566ec0, not reconstructed here, allocates the table.
+// The handler table: a row for each kind of the first object, an entry in the row for each kind of the second. It is the table
+// that FreeFunction_565570.h declares as g_dispatch3204990. The function at 0x566ec0, not reconstructed here, allocates it.
+// RULE-EXCEPTION: R2, guess: the table is private to the source file of the functions that fill it; the merged
+// FreeFunction_56ebf0.cpp, which fills the sixth row, declares it in the same way.
 static Handler565570** s_dispatch3204990;
 
 // Sets the handlers for the pairs whose first object is of kind g_kind32049b4.

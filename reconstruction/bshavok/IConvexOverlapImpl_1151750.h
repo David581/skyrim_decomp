@@ -39,6 +39,7 @@ public:
         static void operator delete(void* ptr)
         {
             auto* router = static_cast<MemoryRouter*>(TlsGetValue(g_memoryRouterTlsSlot));
+            // NOTE: original gives back 8 bytes, although the other way to free the object counts 16.
             router->allocator58->BlockFree(ptr, 8);
         }
 

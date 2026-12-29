@@ -4,7 +4,9 @@
 // Function1d7580, primary_1d7580, secondary_1d7580: GUESS(low)
 #pragma once
 
-extern void* primary_1d7580[10];
-extern void* secondary_1d7580[13];
+// The short names of the ten weapon types.
+extern const char* primary_1d7580[10];  // 0x207b250
+// The names of the three kinds that follow them: spell, shield and torch.
+extern const char* secondary_1d7580[3];  // 0x2078018
 
-void* Function1d7580(int index);
+const char* Function1d7580(int index);  // compared: 0x1d7580

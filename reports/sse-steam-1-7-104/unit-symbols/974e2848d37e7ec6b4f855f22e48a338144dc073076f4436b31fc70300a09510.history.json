@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/974e2848d37e7ec6b4f855f22e48a338144dc073076f4436b31fc70300a09510.json",
+  "versions": [
+    {
+      "sha256": "974e2848d37e7ec6b4f855f22e48a338144dc073076f4436b31fc70300a09510",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "??0SteamAuthInfo_131a960@@QEAA@PEBX_K@Z",
+        "__security_cookie",
+        "?g_emptyText1b58020@@3QBDB",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?Append@?$InlineText130c6e0@$0DPP@UText131b000@@@@QEAAXPEBD_K@Z",
+        "?g_format1aea378@@3QBDB",
+        "?Functiona95650@Unlocka95650@@SAHPEAD_KPEBDZZ",
+        "??_7AuthInfo131a960@@6B@",
+        "??0?$InlineText130c6e0@$0DPP@UText131b000@@@@QEAA@$$QEAV0@@Z",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??_7SteamAuthInfo_131a960@@6B@",
+        "?GetPlatformState12fc810@@YAPEAUPlatformState12fc810@@XZ",
+        "?GetPlatform12fc9a0@@YAHPEBUPlatformState12fc810@@@Z",
+        "gLogChannel_20d5044",
+        "?Function128c360@@YA_NHH@Z",
+        "?Function128c380@@YA_NXZ",
+        "?Function128c340@Owner128c340@@SAIH@Z",
+        "?g_text1aea3a0@@3QBDB",
+        "?Function131a540@Obj131a540@@SAXIPEBDZZ",
+        "?Function128c1a0@@YA_NHH@Z",
+        "?Function131a580@Obj131a580@@SAXIPEBDZZ",
+        "__security_check_cookie",
+        "??1AuthInfo131a960@@UEAA@XZ",
+        "??1AuthText131a960@@QEAA@XZ",
+        "??1?$InlineText130c6e0@$0DPP@UText131b000@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

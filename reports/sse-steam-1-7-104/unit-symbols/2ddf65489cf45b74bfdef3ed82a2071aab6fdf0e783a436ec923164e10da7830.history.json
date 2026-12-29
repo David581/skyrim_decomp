@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2ddf65489cf45b74bfdef3ed82a2071aab6fdf0e783a436ec923164e10da7830.json",
+  "versions": [
+    {
+      "sha256": "2ddf65489cf45b74bfdef3ed82a2071aab6fdf0e783a436ec923164e10da7830",
+      "base": null,
+      "added": [
+        "?Function115ba30@@YAXPEBUNode115ba30@@PEBUPoint115ba30@@PEAUCollector115ba30@@@Z"
+      ]
+    }
+  ]
+}

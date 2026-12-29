@@ -116,6 +116,7 @@ public:
     explicit GASObject(GASRefCountCollector* a_collector);  // compared: 0xd10ed0
     GASObject();                                            // compared: 0xd11120
     explicit GASObject(GASEnvironment* a_environment);      // compared: 0xd10f50
+    explicit GASObject(GASStringContext* a_stringContext);  // its own copy is at 0xd10ff0; defined in GASObjectProto_d11220.h
     ~GASObject() override;
 
     MemberTable             unk38;     // 38

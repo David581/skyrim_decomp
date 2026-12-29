@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functionac1a70@Ownerac1a70@@QEAAPEAUTypeRecordabe3c0@@PEBX@Z": {
+      "rva": 11278960,
+      "size": 92
+    },
+    "?Functionabe3c0@TypeTableabe3c0@@QEAAPEAUTypeRecordabe3c0@@PEBX@Z": {
+      "rva": 11264960,
+      "size": null
+    },
+    "?Functionac2240@@YAPEAVTypeRegistryac2240@@XZ": {
+      "rva": 11280960,
+      "size": null
+    },
+    "?Functionac1010@@YAPEAUTypeRecordabe3c0@@PEBUhkMemoryEntry@@PEAVTypeTableabe3c0@@@Z": {
+      "rva": 11276304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functionac1a70@Ownerac1a70@@QEAAPEAUTypeRecordabe3c0@@PEBX@Z",
+        "rva": "0xac1a70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionabe3c0@TypeTableabe3c0@@QEAAPEAUTypeRecordabe3c0@@PEBX@Z",
+        "rva": "0xabe3c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionac2240@@YAPEAVTypeRegistryac2240@@XZ",
+        "rva": "0xac2240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionac1010@@YAPEAUTypeRecordabe3c0@@PEBUhkMemoryEntry@@PEAVTypeTableabe3c0@@@Z",
+        "rva": "0xac1010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

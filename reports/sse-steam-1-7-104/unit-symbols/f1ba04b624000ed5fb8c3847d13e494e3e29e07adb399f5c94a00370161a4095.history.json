@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f1ba04b624000ed5fb8c3847d13e494e3e29e07adb399f5c94a00370161a4095.json",
+  "versions": [
+    {
+      "sha256": "f1ba04b624000ed5fb8c3847d13e494e3e29e07adb399f5c94a00370161a4095",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$CheckIntersection@VCapsule@CombatMathUtilities@@V12@@CombatMathUtilities@@YA_NAEBVCapsule@0@0@Z",
+        "??$CheckIntersection@VCapsule@CombatMathUtilities@@VCone@2@@CombatMathUtilities@@YA_NAEBVCapsule@0@AEBVCone@0@@Z",
+        "??$CheckIntersection@VCone@CombatMathUtilities@@V12@@CombatMathUtilities@@YA_NAEBVCone@0@0@Z",
+        "??$CheckIntersection@VCone@CombatMathUtilities@@VCapsule@2@@CombatMathUtilities@@YA_NAEBVCone@0@AEBVCapsule@0@@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?UNIT_X@NiPoint3@@2V1@B",
+        "?CalculateSupport@CombatMathUtilities@@YA?AVNiPoint3@@AEBVCapsule@1@AEBV2@@Z",
+        "__xmm@80000000800000008000000080000000",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@IEAAIAEAVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?UpdateSimplex@CombatMathUtilities@@YA_NAEAV?$BSScrapArray@VNiPoint3@@@@AEAVNiPoint3@@@Z",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSScrapArray@VNiPoint3@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ",
+        "?CalculateSupport@CombatMathUtilities@@YA?AVNiPoint3@@AEBVCone@1@AEBV2@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?UpdatePath@BSPathBuilder@@QEAA?AW4UpdateResult@1@IAEBUNiPoint3@@@Z": {
+      "rva": 18893344,
+      "size": 561
+    },
+    "?GetLog@BSPathBuilder@@QEAAPEAVIPathBuilderTracker@@XZ": {
+      "rva": 18916800,
+      "size": null
+    },
+    "?g_updatePathText@@3QBDB": {
+      "rva": 28060528,
+      "size": null
+    },
+    "?Report@IPathBuilderTracker@@QEAAXPEBDZZ": {
+      "rva": 18891856,
+      "size": null
+    },
+    "?FindLoadedNodeIndices@BSPathBuilder@@QEAA_NIAEAH0@Z": {
+      "rva": 18895616,
+      "size": null
+    },
+    "?ClearCurrentDetailedPath@BSPathingSolution@@QEAAXXZ": {
+      "rva": 5253904,
+      "size": null
+    },
+    "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV0@@Z": {
+      "rva": 18573648,
+      "size": null
+    },
+    "?SetLocation@BSVirtualPathingNode@@QEAAXAEAVBSPathingLocation@@@Z": {
+      "rva": 18889552,
+      "size": null
+    },
+    "?RemoveItems@BSPathingNodeArray@@QEAAXII@Z": {
+      "rva": 18916944,
+      "size": null
+    },
+    "?BuildDetailedPathForLoadedVirtualNodes@BSPathBuilder@@QEAA_NXZ": {
+      "rva": 18896352,
+      "size": null
+    },
+    "??1BSPathingNode@@QEAA@XZ": {
+      "rva": 18890288,
+      "size": null
+    },
+    "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z": {
+      "rva": 13502848,
+      "size": null
+    },
+    "??1BSPathingLocation@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "?BuildDetailedPath@BSPathBuilder@@QEAA_NI@Z": {
+      "rva": 18896032,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdatePath@BSPathBuilder@@QEAA?AW4UpdateResult@1@IAEBUNiPoint3@@@Z",
+        "rva": "0x1204a20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLog@BSPathBuilder@@QEAAPEAVIPathBuilderTracker@@XZ",
+        "rva": "0x120a5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_updatePathText@@3QBDB",
+        "rva": "0x1ac2b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Report@IPathBuilderTracker@@QEAAXPEBDZZ",
+        "rva": "0x1204450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindLoadedNodeIndices@BSPathBuilder@@QEAA_NIAEAH0@Z",
+        "rva": "0x1205300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearCurrentDetailedPath@BSPathingSolution@@QEAAXXZ",
+        "rva": "0x502b10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathingLocation@@QEAA@AEBUNiPoint3@@AEBV0@@Z",
+        "rva": "0x11b6950",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetLocation@BSVirtualPathingNode@@QEAAXAEAVBSPathingLocation@@@Z",
+        "rva": "0x1203b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveItems@BSPathingNodeArray@@QEAAXII@Z",
+        "rva": "0x120a650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BuildDetailedPathForLoadedVirtualNodes@BSPathBuilder@@QEAA_NXZ",
+        "rva": "0x12055e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingNode@@QEAA@XZ",
+        "rva": "0x1203e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "rva": "0xce0980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BuildDetailedPath@BSPathBuilder@@QEAA_NI@Z",
+        "rva": "0x12054a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

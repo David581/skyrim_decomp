@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aeaebcd78b7496b60bb382ea0369de88385edd90503928697dec27a7cd3e2b40.json",
+  "versions": [
+    {
+      "sha256": "aeaebcd78b7496b60bb382ea0369de88385edd90503928697dec27a7cd3e2b40",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0FleePackage@@QEAA@PEAVTESObjectREFR@@PEAVTESObjectCELL@@0@Z",
+        "??0TESPackage@@QEAA@XZ",
+        "??_7FleePackage@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?SetProcedureType@TESPackage@@QEAAXI@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0PackageLocation@@QEAA@XZ",
+        "?SetLocReference@PackageLocation@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?Function4a3710@PackageLocation@@QEAAXPEAVTESObjectCELL@@@Z",
+        "?SetPackageLocation@TESPackage@@QEAAXPEAVPackageLocation@@@Z",
+        "??0PackageTarget@@QEAA@XZ",
+        "?SetPackageTarget@TESPackage@@QEAAXPEAVPackageTarget@@@Z",
+        "??1PackageTarget@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?SetTargetType@PackageTarget@@QEAAXE@Z",
+        "?SetTargReference@PackageTarget@@QEAAXPEAVTESObjectREFR@@@Z",
+        "?SetIsCreated@TESPackage@@QEAAX_N@Z",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??1TESPackage@@UEAA@XZ",
+        "??1?$BSTArray@PEAUFleeEntry@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

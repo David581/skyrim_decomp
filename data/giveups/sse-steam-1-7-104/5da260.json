@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5da260",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "inherited base condition refresh then flag logic with bit helpers",
+        "single bit write through a bool",
+        "nested and flat branches"
+      ],
+      "still_differs": "the target joins three exit paths in one flag-write block; honest shapes duplicate the tail or add a branch",
+      "suspected_cause": "an unusual boolean join in the original that the compiler does not tail-duplicate; the base call is the merged 0x5bb470",
+      "best_similarity": 77.27,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

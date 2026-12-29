@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f00dc29974ec713d3c224423c293117ff424298a6a189e88bddf990229b4917a.json",
+  "versions": [
+    {
+      "sha256": "f00dc29974ec713d3c224423c293117ff424298a6a189e88bddf990229b4917a",
+      "base": null,
+      "added": [
+        "__real@3fe0000000000000",
+        "?GetGeometryd9e080@GFxEditTextCharacter@@QEAAAEAUGeometryRecord@@AEAU2@_N@Z",
+        "?GetGeomData@GFxEditTextCharacter@@QEBAAEAUGeometryRecord@@AEAU2@@Z",
+        "?GetViewRect@DocView@Text@Render@Scaleform@@QEAAPEBURectF@@XZ",
+        "?StoreGeometry@GFxEditTextCharacter@@QEAAXAEBUGeometryRecord@@@Z"
+      ]
+    }
+  ]
+}

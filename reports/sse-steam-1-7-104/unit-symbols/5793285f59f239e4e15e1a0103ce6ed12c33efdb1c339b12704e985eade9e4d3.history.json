@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5793285f59f239e4e15e1a0103ce6ed12c33efdb1c339b12704e985eade9e4d3.json",
+  "versions": [
+    {
+      "sha256": "5793285f59f239e4e15e1a0103ce6ed12c33efdb1c339b12704e985eade9e4d3",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "?Find@FreeFunction_a76d00@@YAPEAUEntry_a76d00@@UKey_a76d00@@AEAV?$BSTArray@PEAUEntry_a76d00@@VBSTArrayHeapAllocator@@@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "??1Key_a76d00@@QEAA@XZ"
+      ]
+    }
+  ]
+}

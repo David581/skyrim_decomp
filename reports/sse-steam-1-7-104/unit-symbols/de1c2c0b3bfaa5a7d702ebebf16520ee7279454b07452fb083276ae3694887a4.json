@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@ff7fffff": {
+      "rva": 25117256,
+      "size": null
+    },
+    "__real@7f7fffff": {
+      "rva": 25089704,
+      "size": null
+    },
+    "?ComputeScaledTime@NiTimeController_ef86d0@@QEAAMM@Z": {
+      "rva": 15697616,
+      "size": 523
+    },
+    "?g_lastHiKeyTime_tls_0x9d0@@3MA": {
+      "kind": "thread-local",
+      "tls_offset": 2512,
+      "size": null
+    },
+    "?g_lastLoKeyTime_tls_0x9d4@@3MA": {
+      "kind": "thread-local",
+      "tls_offset": 2516,
+      "size": null
+    },
+    "?g_lastCycleType_tls_0x9cc@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 2508,
+      "size": null
+    },
+    "?g_lastTime_tls_0x9d8@@3MA": {
+      "kind": "thread-local",
+      "tls_offset": 2520,
+      "size": null
+    },
+    "?g_lastScaledTime_tls_0x9dc@@3MA": {
+      "kind": "thread-local",
+      "tls_offset": 2524,
+      "size": null
+    },
+    "fmodf": {
+      "rva": 22714510,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@ff7fffff",
+        "rva": "0x17f4248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@7f7fffff",
+        "rva": "0x17ed6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ComputeScaledTime@NiTimeController_ef86d0@@QEAAMM@Z",
+        "rva": "0xef86d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lastHiKeyTime_tls_0x9d0@@3MA",
+        "tls_offset": "0x9d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lastLoKeyTime_tls_0x9d4@@3MA",
+        "tls_offset": "0x9d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lastCycleType_tls_0x9cc@@3IA",
+        "tls_offset": "0x9cc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lastTime_tls_0x9d8@@3MA",
+        "tls_offset": "0x9d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lastScaledTime_tls_0x9dc@@3MA",
+        "tls_offset": "0x9dc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "fmodf",
+        "rva": "0x15a988e",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

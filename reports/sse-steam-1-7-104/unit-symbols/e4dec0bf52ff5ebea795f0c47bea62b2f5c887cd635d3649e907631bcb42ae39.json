@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?IsActive@ImageSpaceEffect@@UEAA_NXZ": {
+      "rva": 22066304,
+      "size": 5
+    },
+    "??_EBSImagespaceShader@@WJA@EAAPEAXI@Z": {
+      "rva": 22434560,
+      "size": 12
+    },
+    "??_EBSImagespaceShader@@UEAAPEAXI@Z": {
+      "rva": 22434576,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?IsActive@ImageSpaceEffect@@UEAA_NXZ",
+        "rva": "0x150b480",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_EBSImagespaceShader@@WJA@EAAPEAXI@Z",
+        "rva": "0x1565300",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_EBSImagespaceShader@@UEAAPEAXI@Z",
+        "rva": "0x1565310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

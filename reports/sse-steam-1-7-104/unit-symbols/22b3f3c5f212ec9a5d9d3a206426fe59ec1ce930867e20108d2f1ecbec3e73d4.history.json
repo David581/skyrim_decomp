@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/22b3f3c5f212ec9a5d9d3a206426fe59ec1ce930867e20108d2f1ecbec3e73d4.json",
+  "versions": [
+    {
+      "sha256": "22b3f3c5f212ec9a5d9d3a206426fe59ec1ce930867e20108d2f1ecbec3e73d4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0DebugText@@QEAA@XZ",
+        "??_7DebugText@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?pDebugTextList@@3PAUDebugTextData@@A",
+        "?Set@?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@QEAA_NPEBDI@Z",
+        "?g_initialized_1178b40@@3_NA",
+        "?g_scaleformMgr_1178b40@@3PEAXEA",
+        "?GetScaleformObj_1178b40@@YAXPEAXPEAURefPtr_1178b40@@@Z",
+        "?g_sampleText_1178b40@@3QBDB",
+        "?Measure_1178b40@@YAXPEAURefObj_1178b40@@PEAUMetrics_1178b40@@PEBDMPEAX@Z",
+        "?g_lineHeight_1178b40@@3MA",
+        "?Release@RefObj_1178b40@@QEAAXXZ",
+        "?g_flag_1178b40@@3_NA",
+        "?g_offsetA_1178b40@@3HA",
+        "?g_totalHeight_1178b40@@3HA",
+        "?g_margin_1178b40@@3HA",
+        "??1IDebugText@@UEAA@XZ",
+        "??1DebugTextLines11780d0@@QEAA@XZ",
+        "??1?$BSTArray@PEAUDrawnText11780d0@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1RefPtr_1178b40@@QEAA@XZ"
+      ]
+    }
+  ]
+}

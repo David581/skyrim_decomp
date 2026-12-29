@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/09272867eadde4bb6536fbad300a17d99a5d775a79ab8c9d2f1b933abdef78cd.json",
+  "versions": [
+    {
+      "sha256": "09272867eadde4bb6536fbad300a17d99a5d775a79ab8c9d2f1b933abdef78cd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GBSXAudio2GameSound@@UEAAPEAXI@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7BSXAudio2GameSound@@6BBSGameSound@@@",
+        "??_7BSXAudio2GameSound@@6BIXAudio2VoiceCallback@@@",
+        "?numSounds@BSXAudio2GameSound@@2IA",
+        "?g_xaudio2Audio_3273b28@@3PEAVBSXAudio2Audio@@EA",
+        "?ReleaseSourceVoice@BSXAudio2Audio@@QEAAXPEAVIXAudio2SourceVoice@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?ReleaseVoice_cdc470@@YAXPEAX@Z",
+        "??1BSGameSound@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

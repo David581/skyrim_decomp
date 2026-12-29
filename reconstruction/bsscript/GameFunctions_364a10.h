@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling source f3_decomp; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; sibling source f3_decomp; the pinned image listing; a Fallout 4 sibling body (f4_decomp) named by the origin check only, not opened for this revision).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GameFunctions: GUESS(low); a static container for script command handlers; the original owner is unverified
@@ -12,8 +12,13 @@
 // TESObjectREFR::Function1e6590: GUESS(low); the merged unit skyrim_shared/refs/Owner1e6590.h names the callee at 0x1e6590 Function1e6590 on a stand-in owner and shows it sets or clears record flag bit 26 of the reference; declared here on the reference it is called on
 // kHasDestructibleBit: GUESS(low); the record flag bit number, named as in the merged unit skyrim_shared/refs/TESObjectREFR_2e8f10.cpp
 // TestBit: GUESS(low); a flag-word bit test by bit index, taking the word by value (docs/matching-cookbook.md, rule 16); the merged unit skyrim_shared/quest/TESQuestTarget_3e2be0.h declares the same helper
-// TESObjectREFR::unk00, TESObjectREFR::unk14, BGSDestructibleObjectForm::unk00, DestructibleObjectData::unk00, a_flagOn, a_flags, a_bit, targetable, wanted, current, form: GUESS(low)
+// BGSDestructibleObjectForm::unk00, a_flagOn, a_flags, a_bit, targetable, wanted, current, form: GUESS(low)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 resembles TestBit (found by the origin check on the merged unit skyrim_shared/quest/TESQuestTarget_3e2be0.h; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 resembles TestBit (found by the origin check; not opened while this unit was revised, and nothing was adapted from it then; CC0-1.0)
+// DestructibleObjectData::unk00, DestructibleObjectData::unk04: GUESS(low); not used here, the types are guesses
+// TESObjectREFR::sourceFiles, TESObjectREFR::formID, TESObjectREFR::inGameFormFlags, TESObjectREFR::formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::unk00, TESObjectREFR::unk1B, TESObjectREFR::unk1C, TESObjectREFR::unk20, TESObjectREFR::unk30, TESObjectREFR::unk38: GUESS(low); not used here, the types are guesses
+// TESObjectREFR::refCount: GUESS(low); the count of the base BSHandleRefObject in CommonLibSSE-NG
 #pragma once
 
 #include <cstddef>
@@ -36,7 +41,8 @@ struct DestructibleObjectData
         kVatsTargetable = 1 << 0
     };
 
-    std::uint8_t unk00[0x5];  // 00
+    std::uint32_t unk00;  // 00
+    std::uint8_t unk04;  // 04
     std::uint8_t flags;       // 05
 };
 static_assert(offsetof(DestructibleObjectData, flags) == 0x5, "DestructibleObjectData::flags offset");
@@ -62,9 +68,18 @@ public:
 
     void Function1e6590(bool a_flagOn);  // compared callee: 0x1e6590
 
-    std::uint8_t    unk00[0x10];      // 00
+    void* unk00;  // 00
+    void* sourceFiles;  // 08
     std::uint32_t   formFlags;        // 10
-    std::uint8_t    unk14[0x2C];      // 14
+    std::uint32_t formID;  // 14
+    std::uint16_t inGameFormFlags;  // 18
+    std::uint8_t formType;  // 1A
+    std::uint8_t unk1B;  // 1B
+    std::uint32_t unk1C;  // 1C
+    void* unk20;  // 20
+    std::uint32_t refCount;  // 28
+    void* unk30;  // 30
+    void* unk38;  // 38
     TESBoundObject* objectReference;  // 40
 };
 static_assert(offsetof(TESObjectREFR, formFlags) == 0x10, "TESObjectREFR::formFlags offset");

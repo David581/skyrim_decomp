@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1c1dc4278a961e17654627c7d9b7ae42a1f0bebeaa5c93ba33f5ef4a00e3c49e.json",
+  "versions": [
+    {
+      "sha256": "1c1dc4278a961e17654627c7d9b7ae42a1f0bebeaa5c93ba33f5ef4a00e3c49e",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@41800000",
+        "?CheckCover@CombatCoverUtilities@@SA_NAEBUCombatCoverEdge@@AEBUNiPoint3@@1@Z",
+        "?LineSegmentToLine2DIntersection@BSNavmeshMath@@SA_NAEBUNiPoint3@@000PEAU2@@Z",
+        "?fCombatCoverCheckCoverHeightMin@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?fCombatCoverCheckCoverHeightOffset@@3V?$SettingT@VGameSettingCollection@@@@A"
+      ]
+    }
+  ]
+}

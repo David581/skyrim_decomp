@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5534a295a2e9da277aa9e3d5f8cd4f71f1cd5abf888bf4ec89875874fca6243e.json",
+  "versions": [
+    {
+      "sha256": "5534a295a2e9da277aa9e3d5f8cd4f71f1cd5abf888bf4ec89875874fca6243e",
+      "base": null,
+      "added": [
+        "?DoTruncate@LooseFileAsyncStream_ed6420@BSResource@@UEBA?AW4ErrorCode@2@_K@Z",
+        "?DoTruncate@BSSystemFile_ed6420@@QEBA?AW4FileError_ed5030@@_K@Z"
+      ]
+    }
+  ]
+}

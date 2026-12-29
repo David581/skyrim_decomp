@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x79b5f0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Used a separate unchanged size branch",
+        "Reused the equality result as the success flag"
+      ],
+      "still_differs": "Control flow around the unchanged size case still differs",
+      "suspected_cause": "The lifetime of the success flag may be different across the allocation paths",
+      "best_similarity": 88.39,
+      "similarity_basis": "best aligned matching bytes over the task compares",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9172ac46744f41a760274e3e64785d59a1738bcd05e8fb53fc87409502361d55.json",
+  "versions": [
+    {
+      "sha256": "9172ac46744f41a760274e3e64785d59a1738bcd05e8fb53fc87409502361d55",
+      "base": null,
+      "added": [
+        "?GetDefaultBounds@TESBoundObject@@SAAEBUObjectBounds@@XZ",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??GetDefaultBounds@TESBoundObject@@SAAEBUObjectBounds@@XZ@4HA",
+        "?bounds@?1??GetDefaultBounds@TESBoundObject@@SAAEBUObjectBounds@@XZ@4U3@B",
+        "_Init_thread_header",
+        "_Init_thread_footer"
+      ]
+    }
+  ]
+}

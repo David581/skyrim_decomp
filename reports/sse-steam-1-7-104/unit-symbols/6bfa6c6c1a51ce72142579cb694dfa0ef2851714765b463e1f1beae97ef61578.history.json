@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6bfa6c6c1a51ce72142579cb694dfa0ef2851714765b463e1f1beae97ef61578.json",
+  "versions": [
+    {
+      "sha256": "6bfa6c6c1a51ce72142579cb694dfa0ef2851714765b463e1f1beae97ef61578",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSMultiIndexTriShape@@QEAA@PEAVBSTriShape@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0BSTriShape@@QEAA@XZ",
+        "??_7BSMultiIndexTriShape@@6B@",
+        "?kCloneMapSentinel@@3EB",
+        "?kProcessMapSentinel@@3EB",
+        "?kDefaultCopyType@@3IB",
+        "?kDefaultAppendChar@@3DB",
+        "?CopyMembers@BSTriShape@@QEAAXPEAV1@AEAVNiCloningProcess@@@Z",
+        "?CleanupProcessMap@@YAXPEAI@Z",
+        "?CleanupCloneMap@@YAXPEAI@Z",
+        "??1BSTriShape@@QEAA@XZ",
+        "??1?$NiPointer@VBSShaderProperty@@@@QEAA@XZ",
+        "??1ScopedMemoryContext@@QEAA@XZ",
+        "??1NiCloningProcess@@QEAA@XZ"
+      ]
+    }
+  ]
+}

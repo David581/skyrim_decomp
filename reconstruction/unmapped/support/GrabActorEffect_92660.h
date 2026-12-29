@@ -1,23 +1,15 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; through the included headers, the sources named there).
+// Code origin: original reconstruction from the pinned image listing. Changed after the first version: the registrar is ActiveEffectFactory::AutoAERegistrar of skyrim/magic/ActiveEffectFactory_5d0880.h and the callbacks are those of merged units; the stand-ins are gone.
 // GrabActorEffect: CRASHLOGGER_PDB(59818@2026.10.24)
-// GrabActorEffectRegistrar, GrabActorEffectRegistrar::GrabActorEffectRegistrar, GrabActorEffect::Create, GrabActorEffect::CheckCast, archetype, create, checkCast, checkTarget, g_GrabActorEffectRegistration: GUESS(low)
+// g_GrabActorEffectRegistration, kGrabActorArchetype: GUESS(low)
 #pragma once
 
-// Callback roles are inferred from their slots in the effect registration.
-class GrabActorEffect
-{
-public:
-    static GrabActorEffect* Create(void*, void*, void*);
-    static bool CheckCast(void*);
-};
+#include "../../skyrim/magic/ActiveEffectFactory_5d0880.h"
+#include "../../skyrim/magic/GrabActorEffect_5c79d0.h"
+#include "FreeFunction_5c7720.h"
 
-struct GrabActorEffectRegistrar
-{
-    GrabActorEffectRegistrar(
-        int archetype, decltype(&GrabActorEffect::Create) create,
-        bool (*checkCast)(void*), bool (*checkTarget)(void*));
-};
+// The number of the grab actor archetype among the magic effects.
+constexpr std::int32_t kGrabActorArchetype = 45;
 
-extern GrabActorEffectRegistrar g_GrabActorEffectRegistration;
+extern ActiveEffectFactory::AutoAERegistrar g_GrabActorEffectRegistration;  // data at 0x3211437

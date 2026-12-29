@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c7c2b08ea49887bddb0315d6c998e5716ae888ece573b9fc9770dd124024f057.json",
+  "versions": [
+    {
+      "sha256": "c7c2b08ea49887bddb0315d6c998e5716ae888ece573b9fc9770dd124024f057",
+      "base": null,
+      "added": [
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "?Function117db0@@YAXPEAUVector117db0@@PEAV?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@_K2@Z",
+        "?Callee117ce0@@YAXPEAX0@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

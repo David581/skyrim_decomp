@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x688740",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "cases of the switch grouped and apart",
+        "a helper for the unload",
+        "the ends of the branches written twice",
+        "an accessor for the flag"
+      ],
+      "still_differs": "one byte short; control flow lines up",
+      "suspected_cause": "the order in which the locals are first used",
+      "best_similarity": 58.57,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

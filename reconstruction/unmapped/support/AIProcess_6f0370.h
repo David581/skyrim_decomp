@@ -1,8 +1,9 @@
-// Source exposure: mixed (the pinned image listing; community headers).
+// Source exposure: mixed (the pinned image listing; community headers; CrashLogger PDB names).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
 // AIProcess, MiddleLowProcessData, MiddleHighProcessData, HighProcessData, middleLow, middleHigh, high: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN
+// AIProcess::SetProcessLevelMiddleHigh, HighProcessData::~HighProcessData: CRASHLOGGER_PDB(59818@2026.10.24)
 // CreateData6f0370, ProcessPart738640, part50, level137, unk<offset>: GUESS(low)
 // MemoryManager: from bscore/MemoryManager.h, labelled there
 // ProcessArray6f0370, first, second, third, current, active, data, capacity, count: GUESS(low) STANDIN; layout from MiddleHighProcessData_732de0.h
@@ -54,6 +55,7 @@ static_assert(sizeof(MiddleHighProcessData) == 0x338, "MiddleHighProcessData siz
 struct HighProcessData
 {
     HighProcessData();  // callee at 0x71b5f0
+    ~HighProcessData();  // external
 
     static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
 
@@ -82,6 +84,9 @@ class AIProcess
 public:
     // Makes the data of every level that is not there yet.
     void CreateData6f0370();  // compared: 0x6f0370
+
+    // Drops the data of the high level and makes the data of the middle-high level and below that is not there yet.
+    void SetProcessLevelMiddleHigh();  // compared: 0x6f04f0
 
     MiddleLowProcessData*  middleLow;    // 000
     MiddleHighProcessData* middleHigh;   // 008

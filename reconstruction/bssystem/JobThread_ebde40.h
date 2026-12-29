@@ -54,7 +54,7 @@ namespace BSJobs
         JobEvent* waitEvent;          // A50
         JobSlot* slots;               // A58
         std::uint8_t unkA60[0x14];    // A60
-        volatile bool stopping;       // A74; volatile: ThreadProc tests it twice in each round without storing to it
+        volatile bool stopping;       // A74; volatile: another thread sets it to end ThreadProc, which reads it anew each time
     };
     static_assert(offsetof(JobThread, waitEvent) == 0xA50, "JobThread::waitEvent offset");
     static_assert(offsetof(JobThread, slots) == 0xA58, "JobThread::slots offset");

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/374baa1f89596a92b523b16b10861a3de7b70b729ccf439f9907e7e13c0fa53e.json",
+  "versions": [
+    {
+      "sha256": "374baa1f89596a92b523b16b10861a3de7b70b729ccf439f9907e7e13c0fa53e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetShownPerkCount@FreeFunction_97e710@@YAIPEBUStatsMenu_9794f0@@@Z",
+        "?g_player3230778@@3PEBUPlayer_97e710@@EB",
+        "?g_beastMode_3258650@@3_NA",
+        "?GetDefaultObject@BGSDefaultObjectManager@@SAPEAVTESForm@@I@Z",
+        "?LookupActorValue_4432f0@@YAPEAUActorValueInfo_9794f0@@H@Z",
+        "??0PerkVisitorBase_9794f0@@QEAA@XZ",
+        "?CountPerks@FreeFunction_97e710@@YAXPEAXAEAUPerkCounter_97e710@@@Z",
+        "??1VisitedNodes_9794f0@@QEAA@XZ",
+        "??1PerkCounter_97e710@@QEAA@XZ"
+      ]
+    }
+  ]
+}

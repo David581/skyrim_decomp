@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkpConvexVerticesShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z": {
+      "rva": 12823232,
+      "size": 60
+    },
+    "??_7hkpShape_b40090@@6B@": {
+      "rva": 25325160,
+      "size": null
+    },
+    "??_7hkpConvexVerticesShape@@6B@": {
+      "rva": 27336472,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkpConvexVerticesShape@@QEAA@UhkFinishLoadedObjectFlag@@@Z",
+        "rva": "0xc3aac0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpShape_b40090@@6B@",
+        "rva": "0x1826e68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpConvexVerticesShape@@6B@",
+        "rva": "0x1a11f18",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

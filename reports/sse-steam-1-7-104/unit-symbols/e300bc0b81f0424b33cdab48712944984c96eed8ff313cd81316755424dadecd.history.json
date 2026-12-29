@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e300bc0b81f0424b33cdab48712944984c96eed8ff313cd81316755424dadecd.json",
+  "versions": [
+    {
+      "sha256": "e300bc0b81f0424b33cdab48712944984c96eed8ff313cd81316755424dadecd",
+      "base": null,
+      "added": [
+        "__real@428bfb85",
+        "__real@358637bd",
+        "__real@3f800000",
+        "__real@3c6a161e",
+        "__real@2cea161e",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?PushBody@Explosion@@QEAAXPEAVbhkRigidBody@@@Z",
+        "?fExplosionForceClutterUpBias@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function3fca90@@YAPEAVNiObject@@PEAVhkReferencedObject@@@Z",
+        "?FindReferenceFor3D@TESObjectREFR@@SAPEAV1@PEAVNiAVObject@@@Z",
+        "?SetMotion_10586b0@bhkRigidBody@@QEAA_NW4BodyMotionType@@@Z",
+        "?fExplosionSourceRefMult@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?ScaleGameplayImpulseForce@TESHavokUtilities@@YAMMPEAVbhkRigidBody@@_N@Z",
+        "?fExplosionMaxImpulse@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?fExplosionForceMultLinear@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?SetLinearImpulse@bhkRigidBody@@QEAAXAEBUhkVector4@@@Z",
+        "?Op1ea850@StaticSingleton@@SAPEAVSingle_1ea850@@XZ",
+        "?GetRandomNumber@@YAIPEAVSingle_1ea850@@I@Z",
+        "?fExplosionForceMultAngular@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?SetAngularImpulse@bhkRigidBody@@QEAAXAEBUhkVector4@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

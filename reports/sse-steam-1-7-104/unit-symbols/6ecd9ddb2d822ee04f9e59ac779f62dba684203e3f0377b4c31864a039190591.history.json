@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6ecd9ddb2d822ee04f9e59ac779f62dba684203e3f0377b4c31864a039190591.json",
+  "versions": [
+    {
+      "sha256": "6ecd9ddb2d822ee04f9e59ac779f62dba684203e3f0377b4c31864a039190591",
+      "base": null,
+      "added": [
+        "??$ArrayPartitionRecursive@U?$BSTTuple@PEAVTESObjectWEAP@@I@@U?$SecondObjectSortingFunctor@PEAVTESObjectWEAP@@I@TupleUtils@@@@YAIAEAV?$BSTArray@U?$BSTTuple@PEAVTESObjectWEAP@@I@@@@AEBU?$SecondObjectSortingFunctor@PEAVTESObjectWEAP@@I@TupleUtils@@II@Z",
+        "?Functionce0f40@Unlockce0f40@@SAXPEAX00I@Z"
+      ]
+    }
+  ]
+}

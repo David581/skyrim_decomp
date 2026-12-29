@@ -18,6 +18,14 @@ struct InnerBuffer_137fad0
     void* end;    // 0x08
     void* cap;    // 0x10
 
+    // Starts without a block.
+    InnerBuffer_137fad0() :
+        begin(nullptr),
+        end(nullptr),
+        cap(nullptr)
+    {
+    }
+
     void Clear()
     {
         if (begin != end) {
@@ -42,6 +50,12 @@ struct Buffer137fad0
 {
     InnerBuffer_137fad0 inner;  // 0x00
     void* extra;                // 0x18
+
+    // Starts empty.
+    Buffer137fad0() :
+        extra(nullptr)
+    {
+    }
 
     ~Buffer137fad0();
 };

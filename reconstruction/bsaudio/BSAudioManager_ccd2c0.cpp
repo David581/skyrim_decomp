@@ -1,16 +1,19 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (the pinned image listing; community declarations).
 // Code origin: original; pinned-image observations, inferred ownership
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0xccd2c0 BSAudioManager::PlayByEditorID
+// CI hash: 0xccd2c0 ?PlayByEditorID@BSAudioManager@@QEAAXPEBDI@Z
 // Adapted bodies: none
-// BSAudioManager: GUESS(low) STANDIN; owner inferred from nearby named functions and body shape
-// Functionccd2c0: GUESS(low); provisional member name
-// 0xccd2c0 BSAudioManager::Functionccd2c0
-// CI hash: 0xccd2c0 ?Functionccd2c0@BSAudioManager@@QEAAXPEBDI@Z
 #include "BSAudioManager_ccd2c0.h"
 
-// Guess: Resolve an audio identity through the callback and apply its flags.
-void BSAudioManager::Functionccd2c0(const char* identity, unsigned flags)
+#include "../bscore/AutoMemContext.h"
+
+// Finds the descriptor of the sound with this editor ID and plays it.
+void BSAudioManager::PlayByEditorID(const char* a_editorID, std::uint32_t a_flags)
 {
-    Scopeccd2c0 scope(0x2c);
-    void* sound = nullptr;
-    if (resolve && resolve(identity, &sound) && sound) { Apply(sound, flags); }
+    AutoMemContext      context(0x2C);
+    BSISoundDescriptor* descriptor = nullptr;
+    if (editorIDCallback && editorIDCallback(a_editorID, &descriptor) && descriptor) {
+        Play(descriptor, a_flags);
+    }
 }

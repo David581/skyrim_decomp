@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??$_Sort_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YAXPEAUSortRecord12f3b70@@0_JUSortRecordOrder12f3b70@@@Z": {
+      "rva": 19872624,
+      "size": 781
+    },
+    "??$_Partition_by_median_guess_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YA?AU?$pair@PEAUSortRecord12f3b70@@PEAU1@@0@PEAUSortRecord12f3b70@@0USortRecordOrder12f3b70@@@Z": {
+      "rva": 19870832,
+      "size": null
+    },
+    "??$_Insertion_sort_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YAPEAUSortRecord12f3b70@@PEAU1@QEAU1@USortRecordOrder12f3b70@@@Z": {
+      "rva": 19869520,
+      "size": null
+    },
+    "??_C@_00CNPNBAHC@@": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?Set@BSString@@QEAA_NPEBDI@Z": {
+      "rva": 1103632,
+      "size": null
+    },
+    "??$_Pop_heap_hole_by_index@PEAUSortRecord12f3b70@@U1@USortRecordOrder12f3b70@@@std@@YAXPEAUSortRecord12f3b70@@_J1$$QEAU1@USortRecordOrder12f3b70@@@Z": {
+      "rva": 19872048,
+      "size": null
+    },
+    "??1BSString@@QEAA@XZ": {
+      "rva": 1103520,
+      "size": null
+    },
+    "??0SortRecord12f3b70@@QEAA@$$QEAU0@@Z": {
+      "rva": 19874144,
+      "size": null
+    },
+    "??4SortRecord12f3b70@@QEAAAEAU0@$$QEAU0@@Z": {
+      "rva": 19874544,
+      "size": null
+    },
+    "??1SortRecord12f3b70@@QEAA@XZ": {
+      "rva": 19874368,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Sort_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YAXPEAUSortRecord12f3b70@@0_JUSortRecordOrder12f3b70@@@Z",
+        "rva": "0x12f3b70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Partition_by_median_guess_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YA?AU?$pair@PEAUSortRecord12f3b70@@PEAU1@@0@PEAUSortRecord12f3b70@@0USortRecordOrder12f3b70@@@Z",
+        "rva": "0x12f3470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Insertion_sort_unchecked@PEAUSortRecord12f3b70@@USortRecordOrder12f3b70@@@std@@YAPEAUSortRecord12f3b70@@PEAU1@QEAU1@USortRecordOrder12f3b70@@@Z",
+        "rva": "0x12f2f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_C@_00CNPNBAHC@@",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Set@BSString@@QEAA_NPEBDI@Z",
+        "rva": "0x10d710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Pop_heap_hole_by_index@PEAUSortRecord12f3b70@@U1@USortRecordOrder12f3b70@@@std@@YAXPEAUSortRecord12f3b70@@_J1$$QEAU1@USortRecordOrder12f3b70@@@Z",
+        "rva": "0x12f3930",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSString@@QEAA@XZ",
+        "rva": "0x10d6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SortRecord12f3b70@@QEAA@$$QEAU0@@Z",
+        "rva": "0x12f4160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4SortRecord12f3b70@@QEAAAEAU0@$$QEAU0@@Z",
+        "rva": "0x12f42f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1SortRecord12f3b70@@QEAA@XZ",
+        "rva": "0x12f4240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

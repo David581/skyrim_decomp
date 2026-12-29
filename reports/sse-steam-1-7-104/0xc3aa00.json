@@ -1,0 +1,198 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "8148337a7cd43a68016a95bb9a8dfbd3a4c3b4e589cb2e9031675cd7f7a47a35",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bshavok/hkVector4_1081450.h",
+          "reconstruction/bshavok/hkpConvexVerticesShape_c3aa00.cpp",
+          "reconstruction/bshavok/hkpConvexVerticesShape_c3aa00.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "c3d5e177fb50d94a03a392b45312c4f256e244f2",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "42c724417db55e2696748b26623307658a9a73e9",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "6fd8dba75bf04be6cc278c674aa96c32c5810a4ff18b1add23a3fb1374a9607c",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "84f45673954b4bb43ca9a589b5beba38d5c77594286e5d5139d1fcb561401d7d",
+    "os": "windows",
+    "recipe_sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52421338486,
+    "rva": "0xc3aa00",
+    "schema": 2,
+    "source_sha256": "cee50403b7e5182236f5c59a1c8519369c10012c8f8ba50050494d48d5f0a174",
+    "status": "pass",
+    "symbols": [
+      "??0hkpConvexVerticesShape@@QEAA@PEBUhkVector4@@H0HAEBVhkAabb@@M@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "6fd8dba75bf04be6cc278c674aa96c32c5810a4ff18b1add23a3fb1374a9607c",
+      "normalized_sha256": "84f45673954b4bb43ca9a589b5beba38d5c77594286e5d5139d1fcb561401d7d",
+      "rva": 12823040,
+      "size": 184
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/hkpConvexVerticesShape_c3aa00.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Code",
+  "function_id": "sse-steam-1-7-104-0xc3aa00",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.00.23918-o2-root-includes.json",
+    "sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "23fb8ce747e121aafe652ca40890910789c53553049f53187a9e31e60cc8266e",
+          "code_sections": 1,
+          "object_sha256": "8148337a7cd43a68016a95bb9a8dfbd3a4c3b4e589cb2e9031675cd7f7a47a35"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 12,
+          "code_bytes_exact": 172,
+          "code_bytes_total": 184,
+          "eh": {
+            "bytes": 0,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 3
+          },
+          "self_rva_fields": 0,
+          "unwind": "none-in-range",
+          "unwind_bytes_exact": 0,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 0
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 12823040,
+          "size": 184,
+          "symbol": "??0hkpConvexVerticesShape@@QEAA@PEBUhkVector4@@H0HAEBVhkAabb@@M@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "6eb5a82907d122084c992c75c3f5700da764aebee8fa5371fb816a9bff770902",
+          "compiler_version": "19.00.23918 for x64 (toolset dir 14.00.23918, VS 2015 Update 2 packages of Microsoft's vs2015.2.com_enu image)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "e2f14ad5fe841c878971811f423c8c6d4544043335361031eff0ff8b04954d5c"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/hkpConvexVerticesShape_c3aa00.cpp",
+          "source_revision": "cee50403b7e5182236f5c59a1c8519369c10012c8f8ba50050494d48d5f0a174"
+        },
+        "symbol_map_sha256": "327e5eaebb392a5bfabffbe3c83471dca23824268f0add7948972ea822285ed0",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xc3aa00"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/hkpConvexVerticesShape_c3aa00.cpp",
+    "digest": "cee50403b7e5182236f5c59a1c8519369c10012c8f8ba50050494d48d5f0a174",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bshavok/hkVector4_1081450.h",
+      "reconstruction/bshavok/hkpConvexVerticesShape_c3aa00.cpp",
+      "reconstruction/bshavok/hkpConvexVerticesShape_c3aa00.h"
+    ]
+  },
+  "submitter": "dunwich",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/327e5eaebb392a5bfabffbe3c83471dca23824268f0add7948972ea822285ed0.json",
+    "sha256": "327e5eaebb392a5bfabffbe3c83471dca23824268f0add7948972ea822285ed0"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned/19.00.23918.sha256",
+    "sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84"
+  }
+}

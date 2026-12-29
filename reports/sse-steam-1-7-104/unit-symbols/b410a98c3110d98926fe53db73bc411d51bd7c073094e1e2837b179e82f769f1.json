@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?threadQuit@bhkMemorySystem_10a17f0@@UEAAXAEAUhkMemoryRouter_10a16e0@@UFlagSet@bhkMemorySystem_10a16e0@@@Z": {
+      "rva": 17438704,
+      "size": 95
+    },
+    "?Quit@hkLifoAllocator@@QEAAXXZ": {
+      "rva": 11153104,
+      "size": null
+    },
+    "?Functionaaaa30@MemoryFill_10a17f0@@SAXPEAXHI@Z": {
+      "rva": 11184688,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?threadQuit@bhkMemorySystem_10a17f0@@UEAAXAEAUhkMemoryRouter_10a16e0@@UFlagSet@bhkMemorySystem_10a16e0@@@Z",
+        "rva": "0x10a17f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Quit@hkLifoAllocator@@QEAAXXZ",
+        "rva": "0xaa2ed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionaaaa30@MemoryFill_10a17f0@@SAXPEAXHI@Z",
+        "rva": "0xaaaa30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

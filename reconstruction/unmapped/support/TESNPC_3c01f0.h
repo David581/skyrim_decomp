@@ -2,7 +2,8 @@
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // TESNPC, TESNPC::UpdateMorphs: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESNPCMorphData, TESNPCPreset, TESNPCSlider, TESNPCMorphName, ~TESNPCMorphName, TESNPCMorphManager, TESNPCMorphRace, weights, selections, name, count, first, second, entry, presetTail, beforeRace, beforeMorphs, race, morphs, TESNPCFormatMorph, TESNPCUseSpecialMorph, TESNPCApplyMorph, g_TESNPCDefaultMorph, g_TESNPCMorphFormat, g_TESNPCPresets, g_TESNPCSliders, g_TESNPCMorphManager: GUESS(low)
+// TESNPCMorphData, TESNPCPreset, TESNPCSlider, TESNPCMorphName, ~TESNPCMorphName, TESNPCMorphManager, TESNPCMorphRace, weights, selections, name, count, first, second, entry, presetTail, beforeRace, beforeMorphs, race, morphs, TESNPCFormatMorph, TESNPCUseSpecialMorph, TESNPCApplyMorph, g_TESNPCDefaultMorph, g_TESNPCMorphFormat, g_TESNPCPresets, g_TESNPCSliders, g_TESNPCMorphManager, model, face, buffer, size, format, manager, npc, weight: GUESS(low)
+// i: GUESS(low)
 #pragma once
 
 #include <cmath>

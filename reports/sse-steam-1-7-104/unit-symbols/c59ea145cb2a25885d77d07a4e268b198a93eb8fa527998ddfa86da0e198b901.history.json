@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c59ea145cb2a25885d77d07a4e268b198a93eb8fa527998ddfa86da0e198b901.json",
+  "versions": [
+    {
+      "sha256": "c59ea145cb2a25885d77d07a4e268b198a93eb8fa527998ddfa86da0e198b901",
+      "base": null,
+      "added": [
+        "?PauseSoundCategory@Obja1e4a0@@SAXPEAVIVirtualMachine@@IPEAVBGSSoundCategory@@@Z",
+        "??0SoundCategoryHandle@@QEAA@PEAVBSISoundCategory@@@Z",
+        "?Pause_cd48f0@SoundCategoryHandle@@QEAAXG@Z"
+      ]
+    }
+  ]
+}

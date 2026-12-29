@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f99c262e6816e6dd5c69e8d9453ed483e7d68768cba3896da83134bdac4fa015.json",
+  "versions": [
+    {
+      "sha256": "f99c262e6816e6dd5c69e8d9453ed483e7d68768cba3896da83134bdac4fa015",
+      "base": null,
+      "added": [
+        "?Register@?$GeometryClassSetup@VGASTransformCtorFunction@@VGASTransformProto@@@@SA?AUFunctionRef@@PEAVGASGlobalContext@@@Z",
+        "?Functiondab070@@YAXXZ",
+        "??0GASCFunctionObject@@QEAA@PEAVGASStringContext@@P6AXXZ@Z",
+        "??_7GASTransformCtorFunction@@6BCollectedBase@@@",
+        "??_7GASTransformCtorFunction@@6BGASObjectInterface@@@",
+        "?FindPrototyped27de0@GASGlobalContext@@QEAAPEAVGASObject@@H@Z",
+        "??0GASTransformProto@@QEAA@PEAVGASStringContext@@PEAVGASObject@@AEBUFunctionRef@@@Z",
+        "?Insertd1bc20@PrototypeTable@@AEAAXPEAXAEBUEntry@1@_K@Z",
+        "?ReleaseNodecf6c80@CollectedBase@@QEAAXXZ",
+        "??0GASValue@@QEAA@AEBUFunctionRef@@@Z",
+        "??1GASValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "9b1987ded1e2f69d7f5538982216f718dfae31a73ba10838ae74d2bd320a488a",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSString_10d710.h",
+          "reconstruction/bscore/BSTArray_ce0a20.h",
+          "reconstruction/skyrim_shared/quest/BGSQuestInstanceText_399b70.cpp",
+          "reconstruction/skyrim_shared/quest/BGSQuestInstanceText_399b70.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "6511a30f0e22cdf6d90bdbacfbed1af4c80b6b25",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "a4e5c893f0fcdba195be8ece13c058af9e271e7f",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "4fc3c8c2fe8c3d90464cf053811741da94d87ebf2aff1e9c54aeea59f809cc04",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "265e4e7cde4dccb4a5a5048287cbefb9bc860ea77bb503a671f61a0feeef28d5",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52402464914,
+    "rva": "0x399b70",
+    "schema": 2,
+    "source_sha256": "3a90d21a959095f63ce593fb71defe0fe7095234f4cbf92c70d21a3078391170",
+    "status": "pass",
+    "symbols": [
+      "?GetText399b70@BGSQuestInstanceText@@QEBAXPEAVTESQuest@@PEAVBSString@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "4fc3c8c2fe8c3d90464cf053811741da94d87ebf2aff1e9c54aeea59f809cc04",
+      "normalized_sha256": "265e4e7cde4dccb4a5a5048287cbefb9bc860ea77bb503a671f61a0feeef28d5",
+      "rva": 3775344,
+      "size": 191
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/quest/BGSQuestInstanceText_399b70.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x399b70",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "2cf267249378f9bb404be45c5875bad45916575624b80a55058cc2c0d2202fc2",
+          "code_sections": 4,
+          "object_sha256": "9b1987ded1e2f69d7f5538982216f718dfae31a73ba10838ae74d2bd320a488a"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 167,
+          "code_bytes_total": 191,
+          "eh": {
+            "bytes": 116,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 28,
+          "funclet_bytes_total": 40,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23371390,
+              12
+            ],
+            [
+              23371402,
+              16
+            ],
+            [
+              23371418,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 8,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 20,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 3775344,
+          "size": 191,
+          "symbol": "?GetText399b70@BGSQuestInstanceText@@QEBAXPEAVTESQuest@@PEAVBSString@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/quest/BGSQuestInstanceText_399b70.cpp",
+          "source_revision": "3a90d21a959095f63ce593fb71defe0fe7095234f4cbf92c70d21a3078391170"
+        },
+        "symbol_map_sha256": "c85ba5aa29cfd1a3dfd64f14a03f15e8ae3db3f479948bda3eec768f52a5dabb",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x399b70"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/quest/BGSQuestInstanceText_399b70.cpp",
+    "digest": "3a90d21a959095f63ce593fb71defe0fe7095234f4cbf92c70d21a3078391170",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSString_10d710.h",
+      "reconstruction/bscore/BSTArray_ce0a20.h",
+      "reconstruction/skyrim_shared/quest/BGSQuestInstanceText_399b70.cpp",
+      "reconstruction/skyrim_shared/quest/BGSQuestInstanceText_399b70.h"
+    ]
+  },
+  "submitter": "camerongbell",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/c85ba5aa29cfd1a3dfd64f14a03f15e8ae3db3f479948bda3eec768f52a5dabb.json",
+    "sha256": "c85ba5aa29cfd1a3dfd64f14a03f15e8ae3db3f479948bda3eec768f52a5dabb"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

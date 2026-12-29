@@ -1,0 +1,235 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "e1eb3fb057e586e05b98e02385532116a9de63f16c802363c828d0f43bc7b2af",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSString_60b4f0.h",
+          "reconstruction/bscore/BSTArray_ce0a20.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/skyrim/interface/CreationTexts15bcd20_15bcd20.cpp",
+          "reconstruction/skyrim/interface/CreationTexts15bcd20_15bcd20.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a4c9ed8c4c9f0c1d7610287e7cd2ba69abf78918",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "b52e8b5c36fd59d9f512fd9f3179510078064c19",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "3f88195f1159e0cab4c2bdabb581222da30a11af0d31b783624370fab6e4188a",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "8848b229b9f01aedaa713b969858f87dd9e70e369ab0376b8a425b650e163957",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52423687335,
+    "rva": "0x15bcd20",
+    "schema": 2,
+    "source_sha256": "f688c9d092776a62a0fed1737d595ba9590e8f1be44bdac91eafd7b7c112e86a",
+    "status": "pass",
+    "symbols": [
+      "?SetTexts@CreationTexts15bcd20@@QEAAXAEBV?$BSTArray@UNamedText15bcd20@@VBSTArrayHeapAllocator@@@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "3f88195f1159e0cab4c2bdabb581222da30a11af0d31b783624370fab6e4188a",
+      "normalized_sha256": "8848b229b9f01aedaa713b969858f87dd9e70e369ab0376b8a425b650e163957",
+      "rva": 22793504,
+      "size": 339
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/interface/CreationTexts15bcd20_15bcd20.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x15bcd20",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "c177bf33266dc69fd3ac8a5866be33ebeaa53db132ab4e4667ee1ae2b4bab5d3",
+          "code_sections": 4,
+          "object_sha256": "e1eb3fb057e586e05b98e02385532116a9de63f16c802363c828d0f43bc7b2af"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 56,
+          "code_bytes_exact": 283,
+          "code_bytes_total": 339,
+          "eh": {
+            "bytes": 156,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 16,
+            "ref_fields": 16,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 6,
+              "unwind_map_entry": 4
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 24,
+          "funclet_bytes_total": 36,
+          "funclet_end_evidence": {
+            "compared-code": 2,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              24340020,
+              12
+            ],
+            [
+              24340032,
+              12
+            ],
+            [
+              24340044,
+              12
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 16,
+            "REL32_1": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 22793504,
+          "size": 339,
+          "symbol": "?SetTexts@CreationTexts15bcd20@@QEAAXAEBV?$BSTArray@UNamedText15bcd20@@VBSTArrayHeapAllocator@@@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/interface/CreationTexts15bcd20_15bcd20.cpp",
+          "source_revision": "f688c9d092776a62a0fed1737d595ba9590e8f1be44bdac91eafd7b7c112e86a"
+        },
+        "symbol_map_sha256": "8534050ec01484b1acd2582679127d25bd02636210e47d4513779bd180501f2d",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x15bcd20"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/interface/CreationTexts15bcd20_15bcd20.cpp",
+    "digest": "f688c9d092776a62a0fed1737d595ba9590e8f1be44bdac91eafd7b7c112e86a",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSString_60b4f0.h",
+      "reconstruction/bscore/BSTArray_ce0a20.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/skyrim/interface/CreationTexts15bcd20_15bcd20.cpp",
+      "reconstruction/skyrim/interface/CreationTexts15bcd20_15bcd20.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/8534050ec01484b1acd2582679127d25bd02636210e47d4513779bd180501f2d.json",
+    "sha256": "8534050ec01484b1acd2582679127d25bd02636210e47d4513779bd180501f2d"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

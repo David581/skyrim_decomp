@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/211c3c6ee92b9511c7423a932b4c6a9c6e898fd96dfe87726af6788e2aff330d.json",
+  "versions": [
+    {
+      "sha256": "211c3c6ee92b9511c7423a932b4c6a9c6e898fd96dfe87726af6788e2aff330d",
+      "base": null,
+      "added": [
+        "?CopyFromTemplate@TESObjectARMO_27e620@@QEAAXXZ",
+        "?CopyComponent@TESRaceForm@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@TESWeightForm@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@BGSDestructibleObjectForm@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@BGSPickupPutdownSounds@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@TESBipedModelForm@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@BGSEquipType@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@BGSBipedObjectForm@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@BGSBlockBashData@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@BGSKeywordForm@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?CopyComponent@TESDescription@@UEAAXPEAVBaseFormComponent@@@Z",
+        "?Function27e540@TESObjectARMO_27e620@@QEAAXPEAVTESObjectARMO@@@Z"
+      ]
+    }
+  ]
+}

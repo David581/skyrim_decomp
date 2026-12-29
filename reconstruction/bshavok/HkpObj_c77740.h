@@ -1,16 +1,18 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; the included header bscore/BSCriticalSection_5eec80.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; placeholder names
 // SPDX-License-Identifier: CC0-1.0
-// HkpObj_c77740, InnerAllocator_c77740, AllocInfo_c77740, AllocSlot_c77740, AllocMap_c77740, CrossThreadList_c77740, GetCurrentThreadId_c77740, EnterCriticalSection, LeaveCriticalSection: GUESS(low)
+// HkpObj_c77740, InnerAllocator_c77740, AllocInfo_c77740, AllocSlot_c77740, AllocMap_c77740, CrossThreadList_c77740, GetCurrentThreadId_c77740: GUESS(low)
+// criticalSection, innerAllocator, allocMap, crossThreadList, unk38, BufAlloc, BufRealloc, Find, RemoveAt, Insert, Record, Slot00, Slot01, Slot02, Slot03, Slot04: GUESS(low)
+// RTL_CRITICAL_SECTION: from bscore/BSCriticalSection_5eec80.h, labelled there
+// EnterCriticalSection: from bscore/BSCriticalSection_5eec80.h, labelled there
+// LeaveCriticalSection: from bscore/BSCriticalSection_5eec80.h, labelled there
+// threadId, id, unk0c, key, info, slots, unk08, unk00, ptr, oldSize, reqSize, index, allocator, flags, result, idx: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
-extern "C" {
-__declspec(dllimport) void __stdcall EnterCriticalSection(void* cs);
-__declspec(dllimport) void __stdcall LeaveCriticalSection(void* cs);
-}
+#include "../bscore/BSCriticalSection_5eec80.h"
 
 struct InnerAllocator_c77740
 {
@@ -54,6 +56,8 @@ struct CrossThreadList_c77740
     std::uint64_t unk00;
 };
 
+static_assert(sizeof(RTL_CRITICAL_SECTION) == 0x28, "RTL_CRITICAL_SECTION size");
+
 struct HkpObj_c77740
 {
     virtual void Slot00();
@@ -61,10 +65,10 @@ struct HkpObj_c77740
     virtual void Slot02();
     virtual void* BufAlloc(std::int32_t& reqSize);
     virtual void Slot04();
-    // Reallocates a tracked buffer under the critical section and logs cross-thread reallocs.
+    // Reallocates a tracked buffer under the critical section and records a reallocation by another thread than the one noted for the buffer.
     virtual void* BufRealloc(void* ptr, std::int32_t oldSize, std::int32_t& reqSize);
 
-    std::uint8_t criticalSection[0x28];
+    RTL_CRITICAL_SECTION criticalSection;
     InnerAllocator_c77740* innerAllocator;
     std::uint8_t unk38[0x28];
     AllocMap_c77740 allocMap;

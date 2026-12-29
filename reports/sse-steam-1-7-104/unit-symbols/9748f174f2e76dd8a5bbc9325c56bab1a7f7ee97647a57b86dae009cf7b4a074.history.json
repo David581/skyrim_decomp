@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9748f174f2e76dd8a5bbc9325c56bab1a7f7ee97647a57b86dae009cf7b4a074.json",
+  "versions": [
+    {
+      "sha256": "9748f174f2e76dd8a5bbc9325c56bab1a7f7ee97647a57b86dae009cf7b4a074",
+      "base": null,
+      "added": [
+        "?GetGrassShaderMacros@@YAPEAUShaderMacro@@IPEAU1@@Z",
+        "?kEmptyMacroValue@@3QBDB",
+        "__ImageBase",
+        "?kVertexLitMacroName@@3QBDB",
+        "?kSlopeMacroName@@3QBDB",
+        "?kBillboardMacroName@@3QBDB",
+        "?kRenderDepthMacroName@@3QBDB",
+        "?kAlphaTestMacroName@@3QBDB"
+      ]
+    }
+  ]
+}

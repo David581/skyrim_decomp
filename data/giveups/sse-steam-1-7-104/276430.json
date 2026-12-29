@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x276430",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "a ternary, a guard and an inline getter for the base form",
+        "the block of the static nested under the reference and in a helper",
+        "the second test in other forms"
+      ],
+      "still_differs": "same size; one null test is skipped, all else follows from it",
+      "suspected_cause": "the wall of cookbook rule 40; an inline test that returns a and b for the static form gave the size",
+      "best_similarity": 86.25,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

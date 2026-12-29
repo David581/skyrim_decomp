@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x14d3470",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling HandleArrayCreate",
+        "nested and early-return forms",
+        "named and temporary integer type",
+        "the type test through a helper",
+        "the array part as an inline member (it stays a call)"
+      ],
+      "still_differs": "the temporary type of the check shares its place with a flag in ours and has its own in the target, which moves three locals",
+      "suspected_cause": "what keeps the temporary apart; it is CodeTasklet::HandleArrayCreate",
+      "best_similarity": 18.49,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

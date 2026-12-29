@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c8883b9602ae8860b35f44126ee1c5f76db956ca65ba8c3d7a4a660240ffebcd.json",
+  "versions": [
+    {
+      "sha256": "c8883b9602ae8860b35f44126ee1c5f76db956ca65ba8c3d7a4a660240ffebcd",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?swizzleObjectMember@ArrayOfTuplesImplementation@@UEBAPEAVhkDataArrayImpl@@PEBD@Z",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??_7ArrayOfTuplesImplementation@@6B@"
+      ]
+    }
+  ]
+}

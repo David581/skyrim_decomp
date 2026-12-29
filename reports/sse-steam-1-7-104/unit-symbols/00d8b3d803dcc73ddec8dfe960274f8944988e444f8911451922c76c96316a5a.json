@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?FindCorrespondingMorphFrame@NiControllerSequence@@QEAAMPEAV1@M@Z": {
+      "rva": 16091120,
+      "size": 642
+    },
+    "?ComputeScaledTime@NiControllerSequence@@QEAAMM_N@Z": {
+      "rva": 16091776,
+      "size": null
+    },
+    "?ms_iMorphTextKeyLength@@3IA": {
+      "rva": 34402840,
+      "size": null
+    },
+    "?ms_kMorphTextKey@@3PEBDEB": {
+      "rva": 34402832,
+      "size": null
+    },
+    "_strnicmp": {
+      "rva": 15388064,
+      "size": null
+    },
+    "_stricmp": {
+      "rva": 15388048,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?FindCorrespondingMorphFrame@NiControllerSequence@@QEAAMPEAV1@M@Z",
+        "rva": "0xf587f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ComputeScaledTime@NiControllerSequence@@QEAAMM_N@Z",
+        "rva": "0xf58a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ms_iMorphTextKeyLength@@3IA",
+        "rva": "0x20cf218",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ms_kMorphTextKey@@3PEBDEB",
+        "rva": "0x20cf210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_strnicmp",
+        "rva": "0xeacda0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "_stricmp",
+        "rva": "0xeacd90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

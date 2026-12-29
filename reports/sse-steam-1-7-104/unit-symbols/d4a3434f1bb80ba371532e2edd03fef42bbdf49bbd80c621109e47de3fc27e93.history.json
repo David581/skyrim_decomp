@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d4a3434f1bb80ba371532e2edd03fef42bbdf49bbd80c621109e47de3fc27e93.json",
+  "versions": [
+    {
+      "sha256": "d4a3434f1bb80ba371532e2edd03fef42bbdf49bbd80c621109e47de3fc27e93",
+      "base": null,
+      "added": [
+        "?SetOutputModel@BSGameSound@@QEAAXPEBVBSISoundOutputModel@@@Z"
+      ]
+    }
+  ]
+}

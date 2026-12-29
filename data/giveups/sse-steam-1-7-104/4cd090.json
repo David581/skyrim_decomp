@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4cd090",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "64-bit and 32-bit counters with a hoisted count",
+        "handle read first",
+        "member release"
+      ],
+      "still_differs": "the target keeps a zero constant and one more saved register",
+      "suspected_cause": "register allocation around the null constant and loop counter",
+      "best_similarity": 57.95,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

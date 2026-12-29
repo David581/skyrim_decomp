@@ -1,7 +1,9 @@
-// Source exposure: mixed (community headers and sibling declarations through bscore/MemoryManager.h and bscore/BSTArray_ce0a20.h; the pinned image listing).
+// Source exposure: mixed (the pinned image listing; through bscore/MemoryManager.h and bscore/BSTArray_ce0a20.h, what their exposure lines name; sibling decompilations, for a resemblance).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400872f0.cpp:10 resembles operator new (found by the origin check; not opened for this file; CC0-1.0)
 // 0x12ec9a0 Function12ec9a0
+// CI hash: 0x12ec9a0 ?Function12ec9a0@@YAXPEBD0@Z
 // Adapted bodies: none
 #include "FreeFunction_12ec9a0.h"
 

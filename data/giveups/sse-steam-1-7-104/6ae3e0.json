@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6ae3e0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "inline scale helper",
+        "open loops with unsigned and signed index",
+        "fast-float recipe"
+      ],
+      "still_differs": "the target keeps counted four-pass loops where the draft is unrolled and vectorised",
+      "suspected_cause": "unknown source form of the speed-scaling loop",
+      "best_similarity": 29.45,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

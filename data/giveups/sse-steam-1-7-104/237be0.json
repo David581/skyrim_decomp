@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x237be0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "nested entry and hand loops with restart",
+        "if-form owner cast",
+        "one shared wearer variable"
+      ],
+      "still_differs": "prologue shape, where the handled flag and the object are kept, and the owner selection",
+      "suspected_cause": "the two-hand pass is probably an inlined member with an out flag, like the merged 0x23f770",
+      "best_similarity": 42.96,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4847e6066e2bc1e575e757a72ae2b8c07a73724378dcb9516aa4e30acaee4f60.json",
+  "versions": [
+    {
+      "sha256": "4847e6066e2bc1e575e757a72ae2b8c07a73724378dcb9516aa4e30acaee4f60",
+      "base": null,
+      "added": [
+        "__real@42c80000",
+        "__real@3ffeb852",
+        "__real@43480000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function97fc80@StatsMenu@@QEAAX_N@Z",
+        "??0Matrixd02350@@QEAA@XZ",
+        "?GetDisplayInfo@DisplayInterface@@QEAA_NPEAXPEAUDisplayInfo@@@Z",
+        "?SetDisplayInfo@DisplayInterface@@QEAA_NPEAXAEBUDisplayInfo@@@Z",
+        "?GotoAndPlay@DisplayInterface@@QEAA_NPEAXI_N@Z",
+        "?kLabelPath1980700@@3QBDB",
+        "?kBarPath1980750@@3QBDB",
+        "?Function979680@StatsMenu@@QEBAHI@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetActorValueInfo@ActorValueList@@SAPEAUActorValueInfo@@H@Z",
+        "??0PerkTreeVisitor4469c0@@QEAA@XZ",
+        "?Visit981130@PerkTree981130@@QEAAXAEAVPerkCounter981130@@@Z",
+        "?Function97e710@StatsMenu@@QEAAIXZ",
+        "?GetActorValueName@ActorValueList@@SAPEBDH@Z",
+        "?SetText@DisplayInterface@@QEAA_NPEAXPEBD_N@Z",
+        "??1ScrapSet446b20@@QEAA@XZ",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "??1StatsValue97fc80@@QEAA@XZ",
+        "??1PerkCounter981130@@QEAA@XZ"
+      ]
+    }
+  ]
+}

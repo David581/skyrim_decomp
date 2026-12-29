@@ -26,12 +26,17 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "edae01e5e65d4a42ea93c08e73e22a2205acbc6c4848407297ee96a05e07d5db",
+        "object_sha256": "998a46465a43881ef7e80083547150ca1ca9516d24cce417d82813daec0003d1",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bssystem/Owner128c340.h",
+          "reconstruction/bssystem/Win32FileType_6141c0.h",
           "reconstruction/leaves/RecordUpdates.h",
           "reconstruction/unmapped/support/Callback.h",
           "reconstruction/unmapped/support/FixedBuffer13a06d0.h",
+          "reconstruction/unmapped/support/FreeFunction_128c1a0.h",
+          "reconstruction/unmapped/support/FreeFunction_128c360.h",
+          "reconstruction/unmapped/support/FreeFunction_128c380.h",
           "reconstruction/unmapped/support/FreeFunction_1309750.h",
           "reconstruction/unmapped/support/FreeFunction_13e05f0.h",
           "reconstruction/unmapped/support/FreeFunction_13ecab0.h",
@@ -43,6 +48,8 @@
           "reconstruction/unmapped/support/FreeFunction_142fb20.cpp",
           "reconstruction/unmapped/support/FreeFunction_142fb20.h",
           "reconstruction/unmapped/support/JsonText.h",
+          "reconstruction/unmapped/support/Obj12586a0.h",
+          "reconstruction/unmapped/support/Obj12586e0.h",
           "reconstruction/unmapped/support/Obj13e0e90.h",
           "reconstruction/unmapped/support/ReplyRequest.h",
           "reconstruction/unmapped/support/ServiceRequest.h",
@@ -55,7 +62,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "c44fdc00be55325ae90aa716dce37f93e51a3ba8",
+    "base_sha": "5069d0f6d090ba69f077289d25cfe04db6336d7e",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -66,7 +73,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "528a5275246aa175d830e1e386b9aa23f78f8d51",
+    "head_sha": "ab2db5e114674e84d0a0c1195a35c0b64913c936",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -79,10 +86,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52117162499,
+    "run_id": 52420077962,
     "rva": "0x142fb20",
     "schema": 2,
-    "source_sha256": "c7ba255bd01687161c41685663b7f6ce2675c631820f1f2baa54a67d9fb68fe8",
+    "source_sha256": "fc343c0b8e27c76e39658cebb34b52e770a1ae852cd79dedbc561ffcda8661e1",
     "status": "pass",
     "symbols": [
       "?ConvertInternalAuthResult_142fb20@@YAXPEAXPEAVInternalAuthResult_142fb20@@PEAUJsonFieldExtractors1JsonErrorState@@PEAUJsonFieldExtractors1JsonErrorBuf@@@Z"
@@ -118,7 +125,7 @@
         "candidate": {
           "code_section_sha256": "bc1d1ad2dc76d95225131e1830054856f8c0080ee492445192e2d9842ac17abb",
           "code_sections": 1,
-          "object_sha256": "edae01e5e65d4a42ea93c08e73e22a2205acbc6c4848407297ee96a05e07d5db"
+          "object_sha256": "998a46465a43881ef7e80083547150ca1ca9516d24cce417d82813daec0003d1"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -181,7 +188,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/FreeFunction_142fb20.cpp",
-          "source_revision": "c7ba255bd01687161c41685663b7f6ce2675c631820f1f2baa54a67d9fb68fe8"
+          "source_revision": "fc343c0b8e27c76e39658cebb34b52e770a1ae852cd79dedbc561ffcda8661e1"
         },
         "symbol_map_sha256": "f22cdcfd0984083fadb04859236df258a27c023d06ec9cd9ec923ca50f307cf9",
         "target": {
@@ -194,12 +201,17 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/FreeFunction_142fb20.cpp",
-    "digest": "c7ba255bd01687161c41685663b7f6ce2675c631820f1f2baa54a67d9fb68fe8",
+    "digest": "fc343c0b8e27c76e39658cebb34b52e770a1ae852cd79dedbc561ffcda8661e1",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bssystem/Owner128c340.h",
+      "reconstruction/bssystem/Win32FileType_6141c0.h",
       "reconstruction/leaves/RecordUpdates.h",
       "reconstruction/unmapped/support/Callback.h",
       "reconstruction/unmapped/support/FixedBuffer13a06d0.h",
+      "reconstruction/unmapped/support/FreeFunction_128c1a0.h",
+      "reconstruction/unmapped/support/FreeFunction_128c360.h",
+      "reconstruction/unmapped/support/FreeFunction_128c380.h",
       "reconstruction/unmapped/support/FreeFunction_1309750.h",
       "reconstruction/unmapped/support/FreeFunction_13e05f0.h",
       "reconstruction/unmapped/support/FreeFunction_13ecab0.h",
@@ -211,6 +223,8 @@
       "reconstruction/unmapped/support/FreeFunction_142fb20.cpp",
       "reconstruction/unmapped/support/FreeFunction_142fb20.h",
       "reconstruction/unmapped/support/JsonText.h",
+      "reconstruction/unmapped/support/Obj12586a0.h",
+      "reconstruction/unmapped/support/Obj12586e0.h",
       "reconstruction/unmapped/support/Obj13e0e90.h",
       "reconstruction/unmapped/support/ReplyRequest.h",
       "reconstruction/unmapped/support/ServiceRequest.h",

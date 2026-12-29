@@ -9,6 +9,7 @@
 // Create: GUESS(low); a second copy of the same factory
 // g_bsxFlagsName3327878, g_fixedString331d820, a_name, a_size: GUESS(low)
 // Partial declarations for this unit: other units of these classes still keep their own (open R1 work).
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1402f0000_e_f4_mbsfixedstring-bstarray.cpp:238 holds the same helper as BSXFlags::operatornew (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

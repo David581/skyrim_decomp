@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_fopen_s": {
+      "rva": 24940552,
+      "size": null
+    },
+    "__imp_fclose": {
+      "rva": 24940560,
+      "size": null
+    },
+    "?Open@BSFile@@QEAA_N_N0@Z": {
+      "rva": 15461600,
+      "size": 267
+    },
+    "?FreeBuffer@NiFile@@QEAAXXZ": {
+      "rva": 15461088,
+      "size": null
+    },
+    "?kAppendText_1a42c10@@3QBDB": {
+      "rva": 27536400,
+      "size": null
+    },
+    "?kAppendBinary_1a413c0@@3QBDB": {
+      "rva": 27530176,
+      "size": null
+    },
+    "?kWriteText_1a42c0c@@3QBDB": {
+      "rva": 27536396,
+      "size": null
+    },
+    "?kWriteBinary_1a413c4@@3QBDB": {
+      "rva": 27530180,
+      "size": null
+    },
+    "?kReadText_1a42c08@@3QBDB": {
+      "rva": 27536392,
+      "size": null
+    },
+    "?kReadBinary_1a30c84@@3QBDB": {
+      "rva": 27462788,
+      "size": null
+    },
+    "?kCreateText_1a42c14@@3QBDB": {
+      "rva": 27536404,
+      "size": null
+    },
+    "?kCreateBinary_1a413bc@@3QBDB": {
+      "rva": 27530172,
+      "size": null
+    },
+    "?CheckIsGood@BSFile@@QEAAXXZ": {
+      "rva": 15464944,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_fopen_s",
+        "rva": "0x17c9008",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_fclose",
+        "rva": "0x17c9010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Open@BSFile@@QEAA_N_N0@Z",
+        "rva": "0xebece0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FreeBuffer@NiFile@@QEAAXXZ",
+        "rva": "0xebeae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAppendText_1a42c10@@3QBDB",
+        "rva": "0x1a42c10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAppendBinary_1a413c0@@3QBDB",
+        "rva": "0x1a413c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWriteText_1a42c0c@@3QBDB",
+        "rva": "0x1a42c0c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWriteBinary_1a413c4@@3QBDB",
+        "rva": "0x1a413c4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReadText_1a42c08@@3QBDB",
+        "rva": "0x1a42c08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReadBinary_1a30c84@@3QBDB",
+        "rva": "0x1a30c84",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCreateText_1a42c14@@3QBDB",
+        "rva": "0x1a42c14",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCreateBinary_1a413bc@@3QBDB",
+        "rva": "0x1a413bc",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckIsGood@BSFile@@QEAAXXZ",
+        "rva": "0xebf9f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

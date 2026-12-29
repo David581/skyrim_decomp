@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db8b15601230bfab8d6d684c2cc354a30ff50b96dc9075a8d76c6d933db4f001.json",
+  "versions": [
+    {
+      "sha256": "db8b15601230bfab8d6d684c2cc354a30ff50b96dc9075a8d76c6d933db4f001",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?AddScriptEntry@TESLeveledList_1ea230@@QEAAXPEAVTESForm@@GG0@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?InsertEntry_1e8a60@TESLeveledList_1ea230@@QEAAPEAVLEVELED_OBJECT@@GGPEAVTESForm@@PEAVContainerItemExtra@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

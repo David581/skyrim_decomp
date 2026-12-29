@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0c2c5a3b40f77940550d219e99220b4e9eff59de5f436646e196b38179277550.json",
+  "versions": [
+    {
+      "sha256": "0c2c5a3b40f77940550d219e99220b4e9eff59de5f436646e196b38179277550",
+      "base": null,
+      "added": [
+        "?GetAt@?$BSTHashMap_9cb360@IV?$BSTSmartPointer@VWaitingOnQuestStartScripts@QuestMgrInternal@SkyrimScript@@@@@@QEBA_NAEBIAEAV?$BSTSmartPointer@VWaitingOnQuestStartScripts@QuestMgrInternal@SkyrimScript@@@@@Z",
+        "?SizeOf32@CRC32Calculator@@SAXAEAII@Z",
+        "??1Array9cac50@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/625f0382aec5475b3816a4c5a48f951fdbcea23870fb6964520ee165e61bee65.json",
+  "versions": [
+    {
+      "sha256": "625f0382aec5475b3816a4c5a48f951fdbcea23870fb6964520ee165e61bee65",
+      "base": null,
+      "added": [
+        "?TrackObject_aa94c0@@YAXPEBX0PEBVhkClass@@PEAVMemoryTrackeraa94c0@@@Z",
+        "?hasVtable@hkClass@@QEBAPEA_NPEA_N@Z"
+      ]
+    }
+  ]
+}

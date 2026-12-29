@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?CountLinesToBlockEnd_34b8d0@ScriptCompiler@@QEAAHPEAUScriptCompileData@@AEBI@Z": {
+      "rva": 3455184,
+      "size": 268
+    },
+    "?g_format183b9a8@@3QBDB": {
+      "rva": 25409960,
+      "size": null
+    },
+    "?g_format183b988@@3QBDB": {
+      "rva": 25409928,
+      "size": null
+    },
+    "?ScriptError_34a130@@YAXPEAUScriptCompileData@@PEBDZZ": {
+      "rva": 3449136,
+      "size": null
+    },
+    "?g_format183b9c8@@3QBDB": {
+      "rva": 25409992,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?CountLinesToBlockEnd_34b8d0@ScriptCompiler@@QEAAHPEAUScriptCompileData@@AEBI@Z",
+        "rva": "0x34b8d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format183b9a8@@3QBDB",
+        "rva": "0x183b9a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format183b988@@3QBDB",
+        "rva": "0x183b988",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ScriptError_34a130@@YAXPEAUScriptCompileData@@PEBDZZ",
+        "rva": "0x34a130",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_format183b9c8@@3QBDB",
+        "rva": "0x183b9c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/57da57c36818af6f90e9a972587fcac71cff8bd1fe56a2d44704ad67d4016ead.json",
+  "versions": [
+    {
+      "sha256": "57da57c36818af6f90e9a972587fcac71cff8bd1fe56a2d44704ad67d4016ead",
+      "base": null,
+      "added": [
+        "__real@3eaaaaab",
+        "?LocateIntersection@NiTriIntersect@@QEAAXXZ",
+        "?IntersectEdges@NiTriIntersect@@QEAAXAEBVNiPoint3@@000@Z",
+        "?IntersectSecondEdge@NiTriIntersect@@QEAAXAEBVNiPoint3@@0@Z",
+        "?IntersectFirstEdge@NiTriIntersect@@QEAAXAEBVNiPoint3@@0@Z",
+        "?PFaceQFaceIntersect@NiTriIntersect@@QEAAXXZ"
+      ]
+    }
+  ]
+}

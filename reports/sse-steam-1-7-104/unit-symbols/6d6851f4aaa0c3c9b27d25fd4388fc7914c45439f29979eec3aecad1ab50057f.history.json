@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6d6851f4aaa0c3c9b27d25fd4388fc7914c45439f29979eec3aecad1ab50057f.json",
+  "versions": [
+    {
+      "sha256": "6d6851f4aaa0c3c9b27d25fd4388fc7914c45439f29979eec3aecad1ab50057f",
+      "base": null,
+      "added": [
+        "?Load@EffectSettingData@EffectSetting@@QEAAXPEAVTESFile@@@Z",
+        "??0FormChunkReader29ec80@@QEAA@PEAVTESFile@@@Z",
+        "??1FormChunkReader29ec80@@QEAA@XZ"
+      ]
+    }
+  ]
+}

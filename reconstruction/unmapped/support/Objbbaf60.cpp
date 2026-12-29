@@ -10,11 +10,12 @@
 // Adapted bodies: none.
 #include "Objbbaf60.h"
 
+// Passes the argument on to slot 0B of both members that are there.
 void Objbbaf60::Functionbbaf60(std::uint64_t a_arg1)
 {
     if (unk50 != nullptr)
     {
-        unk50->Vfunc0B();
+        unk50->Vfunc0B(a_arg1);
     }
     if (unk60 != nullptr)
     {

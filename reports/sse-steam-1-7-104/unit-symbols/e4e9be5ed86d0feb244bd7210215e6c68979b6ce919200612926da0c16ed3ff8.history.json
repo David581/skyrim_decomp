@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e4e9be5ed86d0feb244bd7210215e6c68979b6ce919200612926da0c16ed3ff8.json",
+  "versions": [
+    {
+      "sha256": "e4e9be5ed86d0feb244bd7210215e6c68979b6ce919200612926da0c16ed3ff8",
+      "base": null,
+      "added": [
+        "?TraverseScenegraph@BSVisit@@YA?AW4BSVisitControl@1@PEAVNiNode@@AEAVBoneCollector@@@Z",
+        "?g_trunkText@@3QBDB",
+        "?FindText@@YAPEBDPEBD0@Z",
+        "?g_branchText@@3QBDB",
+        "?g_boneText@@3QBDB",
+        "?PushBack@?$BSTArray@PEAVNiNode@@@@QEAAXAEBQEAVNiNode@@@Z"
+      ]
+    }
+  ]
+}

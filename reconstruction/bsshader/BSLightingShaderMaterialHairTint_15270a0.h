@@ -1,7 +1,7 @@
 // Source exposure: mixed (pinned image and published community declarations).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSShaderMaterial, BSLightingShaderMaterialBase, BSLightingShaderMaterial, BSLightingShaderMaterialSnow, BSLightingShaderMaterialHairTint, BSLightingShaderMaterialFacegenTint, Create, CopyMembers, DoIsCopy, ComputeCRC32, GetDefault, GetFeature, GetType, OnLoadTextureSet, ClearTextures, ReceiveValuesFromRootMaterial, GetTextures, SaveBinary, LoadBinary, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ShaderMemoryManager, shaderMemoryManager, Initialize, Allocate, state, TintColor, tint, snow, defaults, fields: GUESS(low) STANDIN
+// TintColor, tint, snow, defaults, fields: GUESS(low) STANDIN
 // Creator entry, allocation size, base-constructor call and complete initialization: OBSERVED
 // Code origin: original creators and heap wrapper; declarations and constructor shapes adapted from existing reconstruction/bsshader material units. Adapted bodies: constructor initialization only.
 /*
@@ -33,7 +33,7 @@ SOFTWARE.
 class BSLightingShaderMaterialHairTint : public BSLightingShaderMaterialBase
 {
 public:
-    BSLightingShaderMaterialHairTint();
+    BSLightingShaderMaterialHairTint() : tint(hairTintDefaults) {}
     ~BSLightingShaderMaterialHairTint() override;
     BSShaderMaterial* Create() override;
     void CopyMembers(BSShaderMaterial*) override;

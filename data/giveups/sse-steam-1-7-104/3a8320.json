@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3a8320",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "callback class with a constructor taking the form id",
+        "event in its own scope",
+        "id read first",
+        "array member form"
+      ],
+      "still_differs": "code identical except one short read order; the target has two more unwind states before the callback holder",
+      "suspected_cause": "the callback construction or its bases add two states, or a nested scope not reproduced",
+      "best_similarity": 94.6,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "user-provided inline base constructor for the callback",
+        "smart pointer built from the new-expression",
+        "matching class operator delete",
+        "actor list as an array view"
+      ],
+      "still_differs": "the target has two more empty unwind states between the actor loop and the callback holder",
+      "suspected_cause": "the callback construction was seen as possibly throwing by the compiler",
+      "best_similarity": 94.6,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "opus",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "handle returned by value, shared handle pointer, operator new without noexcept: all 537 code bytes line up",
+        "all 32 mixes of visible constructors and destructors on the bases of the callback, with and without class delete",
+        "callback built from the scene, through a getter, in the constructor body, or in a helper that returns the pointer",
+        "callback as a temporary or in a scope of its own (longer code)"
+      ],
+      "still_differs": "only the number of unwind states: the target has two nested empty states before the one of the callback holder",
+      "suspected_cause": "two nested objects or bases with empty destructors while the callback is made; not the bases of the callback as declared here",
+      "best_similarity": 52.89,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

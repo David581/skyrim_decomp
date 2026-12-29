@@ -13,6 +13,7 @@
 // NiObject::Slot*, NiCollisionObject::Slot*, NiAVObject::Slot*, NiAVObject::unk*, NiNode::Slot*, a_culled, a_index: GUESS(low)
 // NiAVObject::GetExtraDataByName: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiAVObject::SetAppCulled, NiBound::radiusBits: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// NiObject::AsNode: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -47,7 +48,7 @@ class NiObject : public NiRefObject
 {
 public:
     virtual const NiRTTI* GetRTTI() const;  // 02
-    virtual void Slot03();  // 03
+    virtual NiNode* AsNode();  // 03
     virtual void Slot04();  // 04
     virtual void Slot05();  // 05
     virtual void Slot06();  // 06

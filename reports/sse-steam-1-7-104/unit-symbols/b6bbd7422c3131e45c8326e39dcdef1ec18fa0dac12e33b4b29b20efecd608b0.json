@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?OnContentChanged@CreationsEventListener_15cebc0@@SAXW4MARKETPLACE_EVENT_TYPE@MarketplaceEvent@@AEAV?$vector@TMarketplaceEventDetail@MarketplaceEvent@@V?$allocator@TMarketplaceEventDetail@MarketplaceEvent@@@std@@@std@@W4MARKETPLACE_REQUEST_RESULT@3@@Z": {
+      "rva": 22866880,
+      "size": 155
+    },
+    "?all@CreationsRequest@@2V?$BSTArray@PEAVCreationsRequest@@VBSTArrayHeapAllocator@@@@A": {
+      "rva": 57257392,
+      "size": null
+    },
+    "?AskForContent@@YAXHPEBDHI@Z": {
+      "rva": 22872016,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?OnContentChanged@CreationsEventListener_15cebc0@@SAXW4MARKETPLACE_EVENT_TYPE@MarketplaceEvent@@AEAV?$vector@TMarketplaceEventDetail@MarketplaceEvent@@V?$allocator@TMarketplaceEventDetail@MarketplaceEvent@@@std@@@std@@W4MARKETPLACE_REQUEST_RESULT@3@@Z",
+        "rva": "0x15cebc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?all@CreationsRequest@@2V?$BSTArray@PEAVCreationsRequest@@VBSTArrayHeapAllocator@@@@A",
+        "rva": "0x369adb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AskForContent@@YAXHPEBDHI@Z",
+        "rva": "0x15cffd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

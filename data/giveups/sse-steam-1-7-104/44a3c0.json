@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x44a3c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two shapes of begin",
+        "both increments",
+        "removal through a wrapper and directly",
+        "an own assignment of the iterator"
+      ],
+      "still_differs": "best draft 16 bytes long; the closest in size is one byte long with other stack places",
+      "suspected_cause": "which locals share a stack place; the Fallout 4 sibling InitItem has the same loops",
+      "best_similarity": 53.47,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

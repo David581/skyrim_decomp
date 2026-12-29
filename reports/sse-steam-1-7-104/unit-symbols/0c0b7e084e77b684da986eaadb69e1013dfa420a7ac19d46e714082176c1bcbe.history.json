@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0c0b7e084e77b684da986eaadb69e1013dfa420a7ac19d46e714082176c1bcbe.json",
+  "versions": [
+    {
+      "sha256": "0c0b7e084e77b684da986eaadb69e1013dfa420a7ac19d46e714082176c1bcbe",
+      "base": null,
+      "added": [
+        "?Set@FreeFunction_cde220@@YAXAEAUFlag_cde220@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA"
+      ]
+    }
+  ]
+}

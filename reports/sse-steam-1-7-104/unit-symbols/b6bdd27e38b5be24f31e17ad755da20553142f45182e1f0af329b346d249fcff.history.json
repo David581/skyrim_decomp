@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b6bdd27e38b5be24f31e17ad755da20553142f45182e1f0af329b346d249fcff.json",
+  "versions": [
+    {
+      "sha256": "b6bdd27e38b5be24f31e17ad755da20553142f45182e1f0af329b346d249fcff",
+      "base": null,
+      "added": [
+        "?Function1220970@MovementArbiter@@SAXEPEAX@Z",
+        "?GetNameTable1220d00@@YAPEAUNameTable1220970@@XZ",
+        "?Insert@NameMap1220970@@QEAA_NAEBEAEBVBSFixedString@@AEBUReplaceValue@1@@Z"
+      ]
+    }
+  ]
+}

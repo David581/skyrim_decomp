@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?activateClipGenerator@BSSynchronizedClipGenerator_bb1980@@QEAAXAEBVhkbContext@@AEAVhkbClipGenerator_bb1980@@@Z": {
+      "rva": 12261760,
+      "size": 120
+    },
+    "?setAnimationBinding@hkaAnimationControl_bfd590@@QEAAXPEBUhkaAnimationBinding@@@Z": {
+      "rva": 12572048,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?activateClipGenerator@BSSynchronizedClipGenerator_bb1980@@QEAAXAEBVhkbContext@@AEAVhkbClipGenerator_bb1980@@@Z",
+        "rva": "0xbb1980",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setAnimationBinding@hkaAnimationControl_bfd590@@QEAAXPEBUhkaAnimationBinding@@@Z",
+        "rva": "0xbfd590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

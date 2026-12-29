@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/22372c7d710c06cf01aa3f0f08e7a313003ec768d32ed8a7de0a7c117b5ae63f.json",
+  "versions": [
+    {
+      "sha256": "22372c7d710c06cf01aa3f0f08e7a313003ec768d32ed8a7de0a7c117b5ae63f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CheckRemoveCombatTarget@CombatGroup@@QEBA_NAEBUCombatTarget@@@Z",
+        "?GetSmartPointer@?$HandleManager18ff80@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_currentAITime@@3MB",
+        "?fCombatDetectionFleeingLostRemoveTime@@3VSetting@@A",
+        "?fCombatDetectionLostRemoveTime@@3VSetting@@A",
+        "?fCombatDetectionLostRemoveDistanceTime@@3VSetting@@A",
+        "?fCombatDetectionLostRemoveDistance@@3VSetting@@A",
+        "?GetReferencePositionInSpace@TESObjectREFR@@QEBA?AVBGSWorldLocation@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?IsInActiveCombat@Actor@@QEBA_NXZ",
+        "?GetDistanceSquared@BGSWorldLocation@@QEBAMAEBV1@@Z",
+        "?fCombatStealthPointMax@@3VSetting@@A",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager18ff80@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

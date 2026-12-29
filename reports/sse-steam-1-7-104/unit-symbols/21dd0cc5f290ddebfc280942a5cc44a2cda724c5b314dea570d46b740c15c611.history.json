@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/21dd0cc5f290ddebfc280942a5cc44a2cda724c5b314dea570d46b740c15c611.json",
+  "versions": [
+    {
+      "sha256": "21dd0cc5f290ddebfc280942a5cc44a2cda724c5b314dea570d46b740c15c611",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__CxxFrameHandler3",
+        "?Function40b740@Atmosphere@@QEAAXPEAVNiNode@@PEAVBSFogProperty@@@Z",
+        "?Init@SkyObject@@UEAAXPEAVNiNode@@@Z",
+        "?g_atmosphereModelPath@@3QBDB",
+        "?DemandModel40b740@@YAHPEBDAEAVModelEntryRef40b740@@AEAUModelArgs40b740@@@Z",
+        "?Function14ec020@@YAXHPEAVBSFogProperty@@@Z",
+        "?unk@Global219dee8@@2PEAXEA",
+        "?ms_BSTriShapeRTTI@@3VNiRTTI@@B",
+        "??1ModelEntryRef40b740@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7abc1227dd5216770b7815e8c0f6eff14a5546b91352d02e122a1eef8f80fb7a.json",
+  "versions": [
+    {
+      "sha256": "7abc1227dd5216770b7815e8c0f6eff14a5546b91352d02e122a1eef8f80fb7a",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "?FindLoadedModel428a80@@YA_NPEBDAEAPEAV?$Entry@UTraits42b810@@@BSResource@@@Z",
+        "?FindLoadedModelfc93d0@@YA_NPEBDAEAPEAV?$Entry@UTraits20b450@@@BSResource@@@Z",
+        "?g_pathPrefix_17f75e0@@3QBDB",
+        "?FormatPathecdeb0@@YAPEBDPEADIPEBD1@Z",
+        "?unk@Global31e1178@@2PEAXEA",
+        "??0ModelFileID428a80@@QEAA@PEBD@Z",
+        "?tombstone@?$REntryCache@UTraits42b810@@@BSResource@@2IA",
+        "?FindSlot@?$REntryCache@UTraits42b810@@@BSResource@@QEAAPEAPEAV?$Entry@UTraits42b810@@@2@AEBUID@2@PEAV32@@Z",
+        "?Function42f150@@YAXPEAVEntry42f150@@@Z",
+        "?unk@Global219dee8@@2PEAXEA",
+        "?tombstone@?$REntryCache@UTraits20b450@@@BSResource@@2IA",
+        "?FindSlot@?$REntryCache@UTraits20b450@@@BSResource@@QEAAPEAPEAV?$Entry@UTraits20b450@@@2@AEBUID@2@PEAV32@@Z",
+        "?Callee20c650@@YAXPEAX@Z"
+      ]
+    }
+  ]
+}

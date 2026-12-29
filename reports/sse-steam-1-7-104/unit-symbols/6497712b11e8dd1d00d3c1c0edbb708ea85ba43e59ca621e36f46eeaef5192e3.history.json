@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6497712b11e8dd1d00d3c1c0edbb708ea85ba43e59ca621e36f46eeaef5192e3.json",
+  "versions": [
+    {
+      "sha256": "6497712b11e8dd1d00d3c1c0edbb708ea85ba43e59ca621e36f46eeaef5192e3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0ArgsType5046c0@@QEAA@PEAUTerrainNode510210@@FF@Z",
+        "?Function51caf0@@YAXPEADIPEBD@Z",
+        "?RequestTexture@@YA?AW4TextureResult_fd6990@@PEBDAEAVTextureEntryHolder_fd6990@@_N2HI2@Z",
+        "?Function51cb20@@YAXPEADIPEBD@Z",
+        "??1TextureEntryHolder_fd6990@@QEAA@XZ"
+      ]
+    }
+  ]
+}

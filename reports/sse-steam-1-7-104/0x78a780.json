@@ -26,9 +26,10 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "20efd37ad47f4f9b93907cf1212052cbd306ba0125f5cbc7e8aac136d77738c4",
+        "object_sha256": "e8be51e03f5e94b5cebb9d636d93524ab4b27918a70cdd452de4919e1d24ae48",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bscore/BSReadWriteLock.h",
           "reconstruction/bscore/BSTArray_ce0a20.h",
           "reconstruction/gamebryo/nimain/NiPointer.h",
           "reconstruction/skyrim/ai/Actor.h",
@@ -43,7 +44,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e0ffefecdf122b2a51adc4c64b20b35a33f5a310",
+    "base_sha": "833fb7fab67f9415c54d160151db63cf1696ed82",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -54,7 +55,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "a10d010b25f4e8edad1d8160746d8b53267b188e",
+    "head_sha": "e30dab355b523abdcc412be250df25f92ebf5bd6",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -67,10 +68,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52304883120,
+    "run_id": 52452435953,
     "rva": "0x78a780",
     "schema": 2,
-    "source_sha256": "4ee9bc5cd4ca4e5b3011a9cfb6880eb42edb202d3755ba56fc96147f90127a93",
+    "source_sha256": "87d309ca38cfdafcc73e223ca6775a6decadcd2ff34755def7d575d07142dc16",
     "status": "pass",
     "symbols": [
       "?PopStackableEffects@ProcessLists@@QEAAXAEBQEAVBSTempEffect@@@Z"
@@ -106,7 +107,7 @@
         "candidate": {
           "code_section_sha256": "3ebb8e7cb734c0acf1ad8e482ed79c318de5bb377ef3f3b0ae82689f60cb4f43",
           "code_sections": 2,
-          "object_sha256": "20efd37ad47f4f9b93907cf1212052cbd306ba0125f5cbc7e8aac136d77738c4"
+          "object_sha256": "e8be51e03f5e94b5cebb9d636d93524ab4b27918a70cdd452de4919e1d24ae48"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -182,7 +183,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/ProcessLists_78a780.cpp",
-          "source_revision": "4ee9bc5cd4ca4e5b3011a9cfb6880eb42edb202d3755ba56fc96147f90127a93"
+          "source_revision": "87d309ca38cfdafcc73e223ca6775a6decadcd2ff34755def7d575d07142dc16"
         },
         "symbol_map_sha256": "f0e6b8717b3a148880cab26496dec0616b6a7f18a823bd34c9be934a69b55751",
         "target": {
@@ -195,9 +196,10 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/ProcessLists_78a780.cpp",
-    "digest": "4ee9bc5cd4ca4e5b3011a9cfb6880eb42edb202d3755ba56fc96147f90127a93",
+    "digest": "87d309ca38cfdafcc73e223ca6775a6decadcd2ff34755def7d575d07142dc16",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bscore/BSReadWriteLock.h",
       "reconstruction/bscore/BSTArray_ce0a20.h",
       "reconstruction/gamebryo/nimain/NiPointer.h",
       "reconstruction/skyrim/ai/Actor.h",

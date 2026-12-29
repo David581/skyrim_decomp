@@ -4,21 +4,12 @@
 // SPDX-License-Identifier: CC0-1.0
 // Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
 // Adapted bodies: adapted from this project's reconstruction of 0x321c40 (skyrim_shared/audio/BGSMaterialObject_320fc0).
-// BGSMaterialObject::~BGSMaterialObject, BGSMaterialObject::ClearData, fileData, properties: declared in the included header, labelled there
+// BGSMaterialObject::~BGSMaterialObject, fileData, properties: declared in the included header, labelled there
 // BGSMaterialObject: EXE_RTTI
 // AutoMemContext: SYMBOLS(fo4-pdb); the class is declared in bscore/AutoMemContext.h
 // Clear: from skyrim_shared/audio/BGSMaterialObject_320fc0.h, labelled there
-// 0x65: OBSERVED; the allocation context number that the image passes in ClearData; the accepted skyrim_shared/forms/BGSKeywordForm_1d8d90.cpp passes the same
-// ctx: GUESS(low) STANDIN; placeholder name
+// context: GUESS(low)
+// 0x65: OBSERVED; the allocation context number that the image passes in the destructor; the accepted skyrim_shared/forms/BGSKeywordForm_1d8d90.cpp passes the same
 #pragma once
 
 #include "BGSMaterialObject_320fc0.h"
-
-
-// Clears the file data and the property list inside an AutoMemContext with the number 0x65.
-inline void BGSMaterialObject::ClearData()
-{
-    AutoMemContext ctx(0x65);
-    fileData.Clear(true);
-    properties.Clear();
-}

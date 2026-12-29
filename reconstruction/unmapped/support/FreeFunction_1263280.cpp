@@ -1,12 +1,14 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
-// 0x1263280 Function1263280
+// 0x1263280 CopyConstruct1263280
+// CI hash: 0x1263280 ?CopyConstruct1263280@@YAPEAV?$HookedFixedVector@_K$08@@PEAXAEBV1@@Z
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // Adapted bodies: none.
 #include "FreeFunction_1263280.h"
 
-// Construct a record in the supplied storage and load its contents.
-Record1263280* Function1263280(void* destination, const void* source)
+// Constructs a copy of the list in the storage given.
+HookedValues* CopyConstruct1263280(void* a_storage, const HookedValues& a_source)
 {
-    return new (destination) Record1263280(source);
+    return ::new (a_storage) HookedValues(a_source);
 }

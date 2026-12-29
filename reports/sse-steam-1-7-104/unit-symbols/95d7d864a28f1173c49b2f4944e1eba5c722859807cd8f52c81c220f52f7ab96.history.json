@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/95d7d864a28f1173c49b2f4944e1eba5c722859807cd8f52c81c220f52f7ab96.json",
+  "versions": [
+    {
+      "sha256": "95d7d864a28f1173c49b2f4944e1eba5c722859807cd8f52c81c220f52f7ab96",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__xmm@80000000800000008000000080000000",
+        "__real@3c23d70a",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__CxxFrameHandler3",
+        "?Function96c5e0@RaceSexMenu@@QEAAXMI@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetActorBase@PlayerCharacter@@QEAAPEAVTESNPC@@XZ",
+        "?GetFaceMorph@TESNPC@@QEBAMH@Z",
+        "?GetFaceParameter@TESNPC@@SAPEBDHM@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?g_faceGenManager219e5e0@@3PEAVBSFaceGenManager@@EA",
+        "?ApplyCharGenMorphToHead@BSFaceGenManager@@QEAAXPEAVBSFaceGenNiNode@@PEBVTESNPC@@AEBVBSFixedString@@M@Z",
+        "?SetFaceMorph@TESNPC@@QEAAXHM@Z",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

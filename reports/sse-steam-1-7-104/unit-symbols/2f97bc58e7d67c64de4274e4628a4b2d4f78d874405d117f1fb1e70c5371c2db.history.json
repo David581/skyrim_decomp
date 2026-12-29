@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2f97bc58e7d67c64de4274e4628a4b2d4f78d874405d117f1fb1e70c5371c2db.json",
+  "versions": [
+    {
+      "sha256": "2f97bc58e7d67c64de4274e4628a4b2d4f78d874405d117f1fb1e70c5371c2db",
+      "base": null,
+      "added": [
+        "?ProjectPointOntoSegment@BSNavmeshMath@@SAXAEBUNiPoint3@@00AEAU2@@Z"
+      ]
+    }
+  ]
+}

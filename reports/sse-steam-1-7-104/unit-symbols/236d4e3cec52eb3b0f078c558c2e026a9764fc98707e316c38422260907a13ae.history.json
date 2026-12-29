@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/236d4e3cec52eb3b0f078c558c2e026a9764fc98707e316c38422260907a13ae.json",
+  "versions": [
+    {
+      "sha256": "236d4e3cec52eb3b0f078c558c2e026a9764fc98707e316c38422260907a13ae",
+      "base": null,
+      "added": [
+        "?Functionc77e00@@YAXAEAUSlotTable@EntryCheckData@@AEAVhkMemoryAllocator@@@Z",
+        "?ResetIndices_c77d40@EntryChecks@@SAXPEAUSlotTable@EntryCheckData@@@Z"
+      ]
+    }
+  ]
+}

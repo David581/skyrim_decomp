@@ -1,0 +1,233 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "86f9bf3f9c6a4d23103a487714cad28ed93efa6a891a962e90c37c410bb6b395",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/BSSpinLock.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bscore/ThreadTable_19a5f0.h",
+          "reconstruction/bscore/ThreadTable_59d9a0.h",
+          "reconstruction/skyrim_shared/perks/BGSEntryPointFunctionDataBooleanGraphVariable_38e5b0.h",
+          "reconstruction/unmapped/support/SynchronizedQueue_19a310.h",
+          "reconstruction/unmapped/support/SynchronizedQueue_19e980.h",
+          "reconstruction/unmapped/support/SynchronizedQueue_59d830.cpp",
+          "reconstruction/unmapped/support/SynchronizedQueue_59d830.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "3424c07c7a17557ea44f7286a4c7fe1c1d959060",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "cd64738d723f7597430151a11fb0d4b857e5b47c",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "bea60dc87d6fc2a96a68108ed93373b2a6ea2dfeaf8d333805378c7e8b2ea156",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "2ae6f9d109358581e15314b5233c1e7c4344ab4f0c6f1fd598abdf9a583a00cf",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52370646879,
+    "rva": "0x59d830",
+    "schema": 2,
+    "source_sha256": "143846365ce08e244ac7211df5ccf11eb04c013e00dd9ee5d95cdbf7c59819ba",
+    "status": "pass",
+    "symbols": [
+      "??0?$SynchronizedQueue_19a310@PEAUcreateTask@TextureCreator@@@@QEAA@II@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "bea60dc87d6fc2a96a68108ed93373b2a6ea2dfeaf8d333805378c7e8b2ea156",
+      "normalized_sha256": "2ae6f9d109358581e15314b5233c1e7c4344ab4f0c6f1fd598abdf9a583a00cf",
+      "rva": 5888048,
+      "size": 363
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/SynchronizedQueue_59d830.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "function_id": "sse-steam-1-7-104-0x59d830",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "0c38eed5eeed8c3b34718f0e8692b303635592ed82051bee11ca5996f6918d11",
+          "code_sections": 4,
+          "object_sha256": "86f9bf3f9c6a4d23103a487714cad28ed93efa6a891a962e90c37c410bb6b395"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 88,
+          "code_bytes_exact": 275,
+          "code_bytes_total": 363,
+          "eh": {
+            "bytes": 124,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 12,
+            "ref_fields": 12,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 12,
+          "funclet_bytes_exact": 41,
+          "funclet_bytes_total": 53,
+          "funclet_end_evidence": {
+            "int3-padding": 2,
+            "pdata-end": 1
+          },
+          "funclet_ranges": [
+            [
+              23590592,
+              12
+            ],
+            [
+              23590608,
+              12
+            ],
+            [
+              23590624,
+              29
+            ]
+          ],
+          "funclet_sections": 3,
+          "relocations_by_type": {
+            "REL32": 21,
+            "REL32_1": 3,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 5888048,
+          "size": 363,
+          "symbol": "??0?$SynchronizedQueue_19a310@PEAUcreateTask@TextureCreator@@@@QEAA@II@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/SynchronizedQueue_59d830.cpp",
+          "source_revision": "143846365ce08e244ac7211df5ccf11eb04c013e00dd9ee5d95cdbf7c59819ba"
+        },
+        "symbol_map_sha256": "7e85a478b1e992d215549126d695837f86bef1e137023a0526b3b1754b566905",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x59d830"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/SynchronizedQueue_59d830.cpp",
+    "digest": "143846365ce08e244ac7211df5ccf11eb04c013e00dd9ee5d95cdbf7c59819ba",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/BSSpinLock.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bscore/ThreadTable_19a5f0.h",
+      "reconstruction/bscore/ThreadTable_59d9a0.h",
+      "reconstruction/skyrim_shared/perks/BGSEntryPointFunctionDataBooleanGraphVariable_38e5b0.h",
+      "reconstruction/unmapped/support/SynchronizedQueue_19a310.h",
+      "reconstruction/unmapped/support/SynchronizedQueue_19e980.h",
+      "reconstruction/unmapped/support/SynchronizedQueue_59d830.cpp",
+      "reconstruction/unmapped/support/SynchronizedQueue_59d830.h"
+    ]
+  },
+  "submitter": "nathanhikarov",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/7e85a478b1e992d215549126d695837f86bef1e137023a0526b3b1754b566905.json",
+    "sha256": "7e85a478b1e992d215549126d695837f86bef1e137023a0526b3b1754b566905"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

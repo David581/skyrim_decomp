@@ -1,9 +1,15 @@
-// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names; the pinned image listing; community declarations through the included shared headers).
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Source exposure: mixed (the executable's run-time type information; 2013 map symbol names; community headers; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; declarations from CharmedBaryon/CommonLibSSE-NG@b93280e (MIT) as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TESForm, TESBoundObject, TESFullName, BGSKeywordForm, MagicItem, BaseFormComponent, BGSEquipType, BGSMenuDisplayObject, TESDescription, SpellItem: EXE_RTTI; class names as the image's type descriptors give them; other bases may be left out, and their storage and members are then declared on the class here
-// SpellItem::unkC0, TESForm::unk08, TESBoundObject::unk20, TESFullName::unk08, BGSKeywordForm::unk08, MagicItem::unk58, BGSEquipType::unk08, BGSMenuDisplayObject::unk08, TESDescription::unk08: GUESS(low); offsets from the image, purposes unknown
-// MagicItem::sub_1401019B0: CRASHLOGGER_PDB(59818@2026.10.24)
+// Names from the 2013 map are permitted by the 2026-11-22 decision in docs/authorizations.md.
+// TESForm, TESBoundObject, TESFullName, BGSKeywordForm, MagicItem, BaseFormComponent, BGSEquipType, BGSMenuDisplayObject, TESDescription, SpellItem: EXE_RTTI; the virtual functions after the destructor are left out
+// MagicItem::RemoveAllEffects: SYMBOLS(tesv-2013-map); that it is the callee is a guess from what the function does
+// SpellItem::Data, data, costOverride, flags, spellType, chargeTime, castingType, delivery, castDuration, range, castingPerk: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// boundData, fullName, keywords, numKeywords, equipSlot, menuDispObject, fileOffset, descriptionText, BGSPerk, BGSKeyword, BGSEquipSlot, Effect: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// effects, hostileCount, avEffectSetting, preloadCount, preloadedItem, EffectSetting: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the three members of the effect array are declared one by one here
+// effectCapacity, effectCount, unk64, unk6C: GUESS(low)
+// TESForm::sourceFiles, TESForm::formFlags, TESForm::formID, TESForm::inGameFormFlags, TESForm::formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESForm::unk1B, TESForm::unk1C: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -11,21 +17,11 @@
 
 #include "bscore/BSFixedString.h"
 
-class TESForm
-{
-public:
-    virtual ~TESForm();  // callee at 0x1e3350
-
-    std::uint8_t unk08[0x18];  // 08
-};
-
-class TESBoundObject : public TESForm
-{
-public:
-    virtual ~TESBoundObject();  // callee at 0x276980
-
-    std::uint8_t unk20[0x10];  // 20
-};
+class BGSEquipSlot;
+class BGSKeyword;
+class BGSPerk;
+class Effect;
+class EffectSetting;
 
 class BaseFormComponent
 {
@@ -33,60 +29,121 @@ public:
     virtual ~BaseFormComponent() {}
 };
 
+class TESForm : public BaseFormComponent
+{
+public:
+    ~TESForm() override;  // callee at 0x1e3350
+
+    void*         sourceFiles;      // 08
+    std::uint32_t formFlags;        // 10
+    std::uint32_t formID;           // 14
+    std::uint16_t inGameFormFlags;  // 18
+    std::uint8_t  formType;         // 1A
+    std::uint8_t  unk1B;            // 1B
+    std::uint32_t unk1C;            // 1C
+};
+static_assert(sizeof(TESForm) == 0x20, "TESForm size");
+
+class TESBoundObject : public TESForm
+{
+public:
+    ~TESBoundObject() override;  // callee at 0x276980
+
+    std::int16_t  boundData[6];  // 20; the lower corner, then the upper one
+};
+static_assert(sizeof(TESBoundObject) == 0x30, "TESBoundObject size");
+
 class TESFullName : public BaseFormComponent
 {
 public:
-    virtual ~TESFullName() {}
+    ~TESFullName() override {}
 
-    BSFixedString unk08;  // 08
+    BSFixedString fullName;  // 08
 };
+static_assert(sizeof(TESFullName) == 0x10, "TESFullName size");
 
-class BGSKeywordForm
+class BGSKeywordForm : public BaseFormComponent
 {
 public:
-    virtual ~BGSKeywordForm();  // callee at 0x1d8600
+    ~BGSKeywordForm() override;  // callee at 0x1d8600
 
-    std::uint8_t unk08[0x10];  // 08
+    BGSKeyword**  keywords;     // 08
+    std::uint32_t numKeywords;  // 10
 };
+static_assert(sizeof(BGSKeywordForm) == 0x18, "BGSKeywordForm size");
 
-class MagicItem : public TESBoundObject, public TESFullName, public BGSKeywordForm
+class MagicItem :
+    public TESBoundObject,  // 00
+    public TESFullName,     // 30
+    public BGSKeywordForm   // 40
 {
 public:
-    virtual ~MagicItem();  // callee at 0x1500c0
-    void sub_1401019B0();  // callee at 0x151700
+    ~MagicItem() override;    // callee at 0x1500c0
+    void RemoveAllEffects();  // callee at 0x151700
 
-    std::uint8_t unk58[0x38];  // 58
+    Effect**       effects;          // 58
+    std::uint32_t  effectCapacity;   // 60
+    std::uint32_t  unk64;            // 64
+    std::uint32_t  effectCount;      // 68
+    std::uint32_t  unk6C;            // 6C
+    std::int32_t   hostileCount;     // 70
+    EffectSetting* avEffectSetting;  // 78
+    std::uint32_t  preloadCount;     // 80
+    void*          preloadedItem;    // 88
 };
+static_assert(sizeof(MagicItem) == 0x90, "MagicItem size");
 
 class BGSEquipType : public BaseFormComponent
 {
 public:
-    virtual ~BGSEquipType() = default;
+    ~BGSEquipType() override = default;
 
-    std::uint8_t unk08[0x8];  // 08
+    BGSEquipSlot* equipSlot;  // 08
 };
+static_assert(sizeof(BGSEquipType) == 0x10, "BGSEquipType size");
 
-class BGSMenuDisplayObject
+class BGSMenuDisplayObject : public BaseFormComponent
 {
 public:
-    virtual ~BGSMenuDisplayObject();  // callee at 0x1d8f60
+    ~BGSMenuDisplayObject() override;  // callee at 0x1d8f60
 
-    std::uint8_t unk08[0x8];  // 08
+    TESBoundObject* menuDispObject;  // 08
 };
+static_assert(sizeof(BGSMenuDisplayObject) == 0x10, "BGSMenuDisplayObject size");
 
 class TESDescription : public BaseFormComponent
 {
 public:
-    virtual ~TESDescription() = default;
+    ~TESDescription() override = default;
 
-    std::uint8_t unk08[0x8];  // 08
+    std::uint32_t fileOffset;       // 08
+    std::uint32_t descriptionText;  // 0C; the number of a text in the string tables
 };
+static_assert(sizeof(TESDescription) == 0x10, "TESDescription size");
 
-class SpellItem : public MagicItem, public BGSEquipType, public BGSMenuDisplayObject, public TESDescription
+class SpellItem :
+    public MagicItem,             // 00
+    public BGSEquipType,          // 90
+    public BGSMenuDisplayObject,  // A0
+    public TESDescription         // B0
 {
 public:
-    virtual ~SpellItem();
+    struct Data
+    {
+        std::int32_t  costOverride;  // 00
+        std::uint32_t flags;         // 04
+        std::uint32_t spellType;     // 08
+        float         chargeTime;    // 0C
+        std::uint32_t castingType;   // 10
+        std::uint32_t delivery;      // 14
+        float         castDuration;  // 18
+        float         range;         // 1C
+        BGSPerk*      castingPerk;   // 20
+    };
+    static_assert(sizeof(Data) == 0x28, "SpellItem::Data size");
 
-    std::uint8_t unkC0[0x28];  // C0
+    ~SpellItem() override;  // compared: 0x155120; its deleting destructor: 0x155c20
+
+    Data data;  // C0
 };
-static_assert(sizeof(SpellItem) == 0xe8, "the size its deleting destructor passes to the delete");
+static_assert(sizeof(SpellItem) == 0xE8, "the size its deleting destructor passes to the delete");

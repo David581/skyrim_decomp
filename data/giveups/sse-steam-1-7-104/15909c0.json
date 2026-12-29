@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15909c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the shared scrap array with a copying point type (much better)",
+        "a local for the first index, signed and unsigned, and an inline outline helper",
+        "a running index and three index locals (worse)"
+      ],
+      "still_differs": "the target works out the later indices of a triangle anew where ours keeps the first one",
+      "suspected_cause": "allocation; it is the method after the merged 0x15908f0 in the table of BSSphereConstructor",
+      "best_similarity": 41.42,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

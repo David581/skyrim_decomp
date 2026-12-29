@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b410a98c3110d98926fe53db73bc411d51bd7c073094e1e2837b179e82f769f1.json",
+  "versions": [
+    {
+      "sha256": "b410a98c3110d98926fe53db73bc411d51bd7c073094e1e2837b179e82f769f1",
+      "base": null,
+      "added": [
+        "?threadQuit@bhkMemorySystem_10a17f0@@UEAAXAEAUhkMemoryRouter_10a16e0@@UFlagSet@bhkMemorySystem_10a16e0@@@Z",
+        "?Quit@hkLifoAllocator@@QEAAXXZ",
+        "?Functionaaaa30@MemoryFill_10a17f0@@SAXPEAXHI@Z"
+      ]
+    }
+  ]
+}

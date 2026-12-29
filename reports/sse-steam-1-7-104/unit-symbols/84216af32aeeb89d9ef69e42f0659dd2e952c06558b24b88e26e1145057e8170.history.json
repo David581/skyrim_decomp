@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/84216af32aeeb89d9ef69e42f0659dd2e952c06558b24b88e26e1145057e8170.json",
+  "versions": [
+    {
+      "sha256": "84216af32aeeb89d9ef69e42f0659dd2e952c06558b24b88e26e1145057e8170",
+      "base": null,
+      "added": [
+        "?GetSupport1167ab0@SupportFinder1167ba0@@QEBAXAEBUhkVector4@@AEAUSupportPoint1167ba0@@@Z",
+        "?g_signMask@@3T__m128@@B"
+      ]
+    }
+  ]
+}

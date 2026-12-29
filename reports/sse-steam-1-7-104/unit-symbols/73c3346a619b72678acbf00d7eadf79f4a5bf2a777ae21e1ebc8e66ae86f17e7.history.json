@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/73c3346a619b72678acbf00d7eadf79f4a5bf2a777ae21e1ebc8e66ae86f17e7.json",
+  "versions": [
+    {
+      "sha256": "73c3346a619b72678acbf00d7eadf79f4a5bf2a777ae21e1ebc8e66ae86f17e7",
+      "base": null,
+      "added": [
+        "?Update@hkbEventsFromRangeModifier@@QEAAXAEBVhkbContext@@M@Z",
+        "?GetNodeClone@hkbBehaviorGraph@@QEBAPEBVhkbNode@@PEBV2@@Z",
+        "?Find@IdTable@hkbSymbolIdMap@@QEBA_K_K0@Z",
+        "?SetCapacity@?$hkQueue@VhkbEvent@@@@AEAAXH@Z"
+      ]
+    }
+  ]
+}

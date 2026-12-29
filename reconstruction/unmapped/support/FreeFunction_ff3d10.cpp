@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // 0xff3d10 Functionff3d10
+// CI hash: 0xff3d10 ?Functionff3d10@@YAXPEAUNode_ff3d10@@@Z
 // Adapted bodies: none.
 #include "FreeFunction_ff3d10.h"
 

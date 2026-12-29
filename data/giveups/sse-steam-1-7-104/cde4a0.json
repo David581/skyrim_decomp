@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xcde4a0",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "straight reallocate draft with small-block check, compacting-store range check, heap search, size fallback, inline copy"
+      ],
+      "still_differs": "the target toggles a global word around the size fallback and writes it back at the join",
+      "suspected_cause": "an engine wrapper around the runtime size query not explained yet; the owner is MemoryManager, callees are its Allocate and Deallocate",
+      "best_similarity": 17.33,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

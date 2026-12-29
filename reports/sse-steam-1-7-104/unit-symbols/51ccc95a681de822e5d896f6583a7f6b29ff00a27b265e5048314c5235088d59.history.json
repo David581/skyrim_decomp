@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/51ccc95a681de822e5d896f6583a7f6b29ff00a27b265e5048314c5235088d59.json",
+  "versions": [
+    {
+      "sha256": "51ccc95a681de822e5d896f6583a7f6b29ff00a27b265e5048314c5235088d59",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Load@TESObjectTREE@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormType@TESFile@@QEAAIXZ",
+        "?PrepareLoad@TESForm@@QEAA_NAEAVTESFile@@@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?LoadScriptData@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?LoadSubrecord@TESModel@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?LoadFullNameChunk@TESFullName@@SAXPEAV1@PEAVTESFile@@@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

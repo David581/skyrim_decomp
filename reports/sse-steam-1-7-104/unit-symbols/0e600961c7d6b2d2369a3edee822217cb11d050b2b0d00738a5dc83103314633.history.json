@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0e600961c7d6b2d2369a3edee822217cb11d050b2b0d00738a5dc83103314633.json",
+  "versions": [
+    {
+      "sha256": "0e600961c7d6b2d2369a3edee822217cb11d050b2b0d00738a5dc83103314633",
+      "base": null,
+      "added": [
+        "__real@ff7fffff",
+        "?UpdateCombatMusic@CombatManager@@QEAAXXZ",
+        "?g_clock324430c@@3MA",
+        "?gBGSSaveLoadGame@@3PEAVBGSSaveLoadGame@@EA",
+        "?fCombatMusicUpdateTime@@3VSetting@@A",
+        "?ShouldPlayCombatMusic@CombatManager@@QEAA_NXZ",
+        "?Function154440@@YAPEAVTESForm@@H@Z",
+        "?fCombatMusicStopTime@@3VSetting@@A",
+        "?g_musicEventSink31a57a0@@3PEAV?$BSTEventSink@UBSMusicEvent5ea2e0@@@@EA"
+      ]
+    }
+  ]
+}

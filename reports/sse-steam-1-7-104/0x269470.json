@@ -1,0 +1,198 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "cfd5af00099e51971cd5f7b20e325990201f8c95280be5056695d47004127edb",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/skyrim_shared/forms/BGSApparatus_25c550.h",
+          "reconstruction/unmapped/support/TESAmmo_269470.cpp",
+          "reconstruction/unmapped/support/TESAmmo_269470.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a7795b5066f0a516c7f62290567a8bb8631299d7",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "df9be1f345f1331b15ee1988fe9ec8bcc24a6d46",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "e83761430b84631f939d4dcc37354d642b3a27f8d7f6d26c5aea5d90afd5839e",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "cb2b4107dc5b438a82707795beb830973416303ab09c094f3b83b13750d8568e",
+    "os": "windows",
+    "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52370861547,
+    "rva": "0x269470",
+    "schema": 2,
+    "source_sha256": "0ed4766614c8050806117a08c91dc168233d508dc743bf4a2c2daa175e6295ee",
+    "status": "pass",
+    "symbols": [
+      "??_GTESAmmo@@UEAAPEAXI@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "e83761430b84631f939d4dcc37354d642b3a27f8d7f6d26c5aea5d90afd5839e",
+      "normalized_sha256": "cb2b4107dc5b438a82707795beb830973416303ab09c094f3b83b13750d8568e",
+      "rva": 2528368,
+      "size": 378
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/TESAmmo_269470.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0x269470",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-noeh-root-includes.json",
+    "sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "5c932c5c3a366cd7159bdef59db3912ed8f12d6e9bfd72cecefdadc3ea853dac",
+          "code_sections": 1,
+          "object_sha256": "cfd5af00099e51971cd5f7b20e325990201f8c95280be5056695d47004127edb"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 104,
+          "code_bytes_exact": 274,
+          "code_bytes_total": 378,
+          "eh": {
+            "bytes": 24,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 26
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 2528368,
+          "size": 378,
+          "symbol": "??_GTESAmmo@@UEAAPEAXI@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "929086d8f29db0b424a0df7b40092b0ffcf094dfb2f78936f3f3c6a0a4d75f6b"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/TESAmmo_269470.cpp",
+          "source_revision": "0ed4766614c8050806117a08c91dc168233d508dc743bf4a2c2daa175e6295ee"
+        },
+        "symbol_map_sha256": "6ee28766aca5b4b833b87a4e54a42423803398fd68314c7133f62dedc79eb924",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x269470"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/TESAmmo_269470.cpp",
+    "digest": "0ed4766614c8050806117a08c91dc168233d508dc743bf4a2c2daa175e6295ee",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/skyrim_shared/forms/BGSApparatus_25c550.h",
+      "reconstruction/unmapped/support/TESAmmo_269470.cpp",
+      "reconstruction/unmapped/support/TESAmmo_269470.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/6ee28766aca5b4b833b87a4e54a42423803398fd68314c7133f62dedc79eb924.json",
+    "sha256": "6ee28766aca5b4b833b87a4e54a42423803398fd68314c7133f62dedc79eb924"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

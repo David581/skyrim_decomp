@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/eb4c457cdb9529774a13e08f8aeac1055776d0433914e56b5c07fafecef2fa42.json",
+  "versions": [
+    {
+      "sha256": "eb4c457cdb9529774a13e08f8aeac1055776d0433914e56b5c07fafecef2fa42",
+      "base": null,
+      "added": [
+        "?IsScrolledToEnd@ScrollArea_15ea130@@QEBA_NM@Z",
+        "__real@437a0000"
+      ]
+    }
+  ]
+}

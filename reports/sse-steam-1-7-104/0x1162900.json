@@ -1,0 +1,218 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "ba473bd1b9cd8bdaa90fe65f2fdd33d6e90e49465cd124a558b606eeffde2930",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bshavok/ContainerArray.h",
+          "reconstruction/bshavok/hkArray.h",
+          "reconstruction/bshavok/hkArrayUtil.h",
+          "reconstruction/bshavok/hkContainerHeapAllocator.h",
+          "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
+          "reconstruction/bshavok/hkMemoryRouter_c467a0.h",
+          "reconstruction/bshavok/hkMemorySystem_abfb00.h",
+          "reconstruction/bshavok/hkOwningArray.h",
+          "reconstruction/bshavok/hkgpJobQueue_1162590.h",
+          "reconstruction/bshavok/hkgpJobQueue_1162900.cpp",
+          "reconstruction/bshavok/hkgpJobQueue_1162900.h",
+          "reconstruction/generated/crashlogger_pdb/types/RTL_CRITICAL_SECTION.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkResult.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a6dda9cec47a13b3ad83b4a18debbc62c08a8067",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "39217b23ee0f84d78271a56795baea1118b09c5a",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "ad9dd5006d2fb9543d2a9a5d8f9a9b61bccf8ee3600cb186735bb89c27888b66",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "e19aebf22516e352892ff88b6911f96b02cf021ff0867b8be123b096f6624d03",
+    "os": "windows",
+    "recipe_sha256": "179c2bf352c7eba9488c788c3b28f0f4bff54cb03ff7355b6d4117f59afbb1a6",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52430370437,
+    "rva": "0x1162900",
+    "schema": 2,
+    "source_sha256": "927cfbbd333895f18a5e30f2f8eb269b2603c4bfb9bbda5a059e98aa91168ddf",
+    "status": "pass",
+    "symbols": [
+      "?RunJobs1162900@hkgpJobQueue@@QEAAXXZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "ad9dd5006d2fb9543d2a9a5d8f9a9b61bccf8ee3600cb186735bb89c27888b66",
+      "normalized_sha256": "e19aebf22516e352892ff88b6911f96b02cf021ff0867b8be123b096f6624d03",
+      "rva": 18229504,
+      "size": 248
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bshavok/hkgpJobQueue_1162900.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Code",
+  "function_id": "sse-steam-1-7-104-0x1162900",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.00.23918-o2-noeh-reconstruction.json",
+    "sha256": "179c2bf352c7eba9488c788c3b28f0f4bff54cb03ff7355b6d4117f59afbb1a6"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "383d8fa3f5381529235f58faef7a40e76b371cd63cd030074b6668cd0a094ae0",
+          "code_sections": 1,
+          "object_sha256": "ba473bd1b9cd8bdaa90fe65f2fdd33d6e90e49465cd124a558b606eeffde2930"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 40,
+          "code_bytes_exact": 208,
+          "code_bytes_total": 248,
+          "eh": {
+            "bytes": 16,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 10
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 18229504,
+          "size": 248,
+          "symbol": "?RunJobs1162900@hkgpJobQueue@@QEAAXXZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "6eb5a82907d122084c992c75c3f5700da764aebee8fa5371fb816a9bff770902",
+          "compiler_version": "19.00.23918 for x64 (toolset dir 14.00.23918, VS 2015 Update 2 packages of Microsoft's vs2015.2.com_enu image)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "179c2bf352c7eba9488c788c3b28f0f4bff54cb03ff7355b6d4117f59afbb1a6"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bshavok/hkgpJobQueue_1162900.cpp",
+          "source_revision": "927cfbbd333895f18a5e30f2f8eb269b2603c4bfb9bbda5a059e98aa91168ddf"
+        },
+        "symbol_map_sha256": "5e2ca8fced56321435c1678994363fe3f1ce3be861eaca9b0286e2f468880f0e",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x1162900"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bshavok/hkgpJobQueue_1162900.cpp",
+    "digest": "927cfbbd333895f18a5e30f2f8eb269b2603c4bfb9bbda5a059e98aa91168ddf",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bshavok/ContainerArray.h",
+      "reconstruction/bshavok/hkArray.h",
+      "reconstruction/bshavok/hkArrayUtil.h",
+      "reconstruction/bshavok/hkContainerHeapAllocator.h",
+      "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
+      "reconstruction/bshavok/hkMemoryRouter_c467a0.h",
+      "reconstruction/bshavok/hkMemorySystem_abfb00.h",
+      "reconstruction/bshavok/hkOwningArray.h",
+      "reconstruction/bshavok/hkgpJobQueue_1162590.h",
+      "reconstruction/bshavok/hkgpJobQueue_1162900.cpp",
+      "reconstruction/bshavok/hkgpJobQueue_1162900.h",
+      "reconstruction/generated/crashlogger_pdb/types/RTL_CRITICAL_SECTION.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkResult.h"
+    ]
+  },
+  "submitter": "dunwich",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/5e2ca8fced56321435c1678994363fe3f1ce3be861eaca9b0286e2f468880f0e.json",
+    "sha256": "5e2ca8fced56321435c1678994363fe3f1ce3be861eaca9b0286e2f468880f0e"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned/19.00.23918.sha256",
+    "sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84"
+  }
+}

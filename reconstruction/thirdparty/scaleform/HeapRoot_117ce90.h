@@ -3,6 +3,7 @@
 // Adapted bodies: Scaleform::HeapPT::HeapRoot::DestroyArena, Locker::Locker and Locker::~Locker from the cited CC0 sibling.
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1422f0000_3_f4.cpp:507
 // Scaleform, LockSafe, Locker, SysAllocPaged, Bookkeeper, HeapRoot, DestroyArena, ArenaIsEmpty, Free, AllocBookkeeper, RootLock, pArenas, NumArenas, LockSafe::cs: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// DestroyArenas, ReleaseArena: GUESS(low); written for 0x117cd70 from the pinned image listing
 // EnterCriticalSection, LeaveCriticalSection, _RTL_CRITICAL_SECTION and its members: Windows API names
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142120000_b_f4.cpp:338 resembles Locker::Locker and Locker::~Locker (not opened; helpers adapted from the HeapRoot file cited above).
@@ -53,6 +54,25 @@ class HeapRoot
 public:
     int DestroyArena(std::uint64_t arena);
     bool ArenaIsEmpty(std::uint64_t arena);
+    // Destroys every arena that is empty, then the table of the arenas.
+    void DestroyArenas();  // compared: 0x117cd70
+    // Destroys an arena if it is empty. Tells whether its entry in the table is empty afterwards.
+    bool ReleaseArena(std::uint64_t arena)
+    {
+        if (!pArenas[arena - 1])
+        {
+            return true;
+        }
+        LockSafe::Locker locker(&RootLock);
+        if (!ArenaIsEmpty(arena))
+        {
+            return false;
+        }
+        pArenas[arena - 1]->~SysAllocPaged();
+        AllocBookkeeper.Free(pArenas[arena - 1], 0x168);
+        pArenas[arena - 1] = nullptr;
+        return true;
+    }
     unsigned char unknown00[0x230];
     Bookkeeper AllocBookkeeper;
     LockSafe RootLock;

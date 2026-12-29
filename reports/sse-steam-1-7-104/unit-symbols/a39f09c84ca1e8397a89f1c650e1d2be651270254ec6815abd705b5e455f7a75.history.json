@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a39f09c84ca1e8397a89f1c650e1d2be651270254ec6815abd705b5e455f7a75.json",
+  "versions": [
+    {
+      "sha256": "a39f09c84ca1e8397a89f1c650e1d2be651270254ec6815abd705b5e455f7a75",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessGetUp@ActorProcess@@QEAA_NPEAVActor@@@Z",
+        "?CanFly@Actor@@QEAA_NXZ",
+        "?GetPackageThatIsRunning@ActorProcess@@QEAAPEAVTESPackage@@XZ",
+        "?GetTargReference@PackageTarget@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?IsPerch@TESObjectREFR@@QEBA_NXZ",
+        "?RequestFlight@Actor@@QEAAXXZ",
+        "?AddToProcedureIndexRunning@ActorProcess@@QEAAXPEAVActor@@H@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function6a4e10@Actor@@QEAAXXZ",
+        "?GetSingleton@BGSDefaultObjectManager@@SAPEAV1@XZ",
+        "??0ActionInput@@QEAA@W4ACTIONPRIORITY@0@PEAVTESObjectREFR@@PEAVBGSAction@@1@Z",
+        "??0ActionOutput@@QEAA@XZ",
+        "??_7TESActionData@@6B@",
+        "?Process@TESActionData@@UEAA_NXZ",
+        "?Function424410@BSFaceGenAnimationData@@QEAAX_N0@Z",
+        "?Function7246a0@ActorProcess@@QEAAXPEAVActor@@W4SIT_SLEEP_STATE@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@I@Z",
+        "?IsFurniture@TESObjectREFR@@QEBA_NXZ",
+        "?CanLean@TESFurniture@@QEBA_NXZ",
+        "?StopInteractingQuick@Actor@@QEAAX_N@Z",
+        "??_7BGSActionData@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1ActionInput@@UEAA@XZ",
+        "?g_invalidHandle219e55c@@3V?$BSPointerHandle@VTESObjectREFR@@@@B",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1TESActionData@@UEAA@XZ"
+      ]
+    }
+  ]
+}

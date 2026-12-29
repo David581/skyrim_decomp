@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dc02c41b32a89ac905bdf27f92e5986c259a2170c467fd13ab48d1e3fa3f4ea3.json",
+  "versions": [
+    {
+      "sha256": "dc02c41b32a89ac905bdf27f92e5986c259a2170c467fd13ab48d1e3fa3f4ea3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CalcMagicHoldTime@CombatMagicCasterOffensive@@UEAAMPEAVCombatController@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?CalcCastOffensiveImmediateMagicHoldTime@CombatAIFormulas@@SAMPEAVActor@@0@Z",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

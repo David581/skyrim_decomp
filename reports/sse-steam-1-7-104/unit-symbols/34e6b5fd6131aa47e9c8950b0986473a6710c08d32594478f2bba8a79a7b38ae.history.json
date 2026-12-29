@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/34e6b5fd6131aa47e9c8950b0986473a6710c08d32594478f2bba8a79a7b38ae.json",
+  "versions": [
+    {
+      "sha256": "34e6b5fd6131aa47e9c8950b0986473a6710c08d32594478f2bba8a79a7b38ae",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Function145b5b0@@YAXAEAUTask_145b5b0@@UFrame_145b5b0@@@Z",
+        "__security_cookie",
+        "_Query_perf_frequency",
+        "_Query_perf_counter",
+        "?Build@State_145b5b0@@QEAAXAEBUSource_145b5b0@@@Z",
+        "?Assign@StateSlot_145b5b0@@QEAAXAEAUState_145b5b0@@@Z",
+        "?g_allocate_145b5b0@@3PEAXEA",
+        "?g_release_145b5b0@@3P6AXPEAX@ZEA",
+        "?Push@Queue_145b5b0@@QEAAX$$QEAUPending_145b5b0@@@Z",
+        "__security_check_cookie",
+        "??1Frame_145b5b0@@QEAA@XZ",
+        "??1Pending_145b5b0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

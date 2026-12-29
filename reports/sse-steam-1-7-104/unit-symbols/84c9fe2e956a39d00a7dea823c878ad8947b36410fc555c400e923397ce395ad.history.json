@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/84c9fe2e956a39d00a7dea823c878ad8947b36410fc555c400e923397ce395ad.json",
+  "versions": [
+    {
+      "sha256": "84c9fe2e956a39d00a7dea823c878ad8947b36410fc555c400e923397ce395ad",
+      "base": null,
+      "added": [
+        "?Sync@BShkVisibilityController@@QEAAXAEBUBShkVariableSource@@@Z",
+        "?GetRawValue@BShkFloatController@@QEBAMAEBUBShkVariableSource@@@Z"
+      ]
+    }
+  ]
+}

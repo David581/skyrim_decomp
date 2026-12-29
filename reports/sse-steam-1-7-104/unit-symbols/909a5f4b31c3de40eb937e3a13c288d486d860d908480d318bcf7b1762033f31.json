@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?Functionf508e0@NiControllerManagerView_f508e0@@QEAA_NAEBVBSFixedString@@0MH_NM0@Z": {
+      "rva": 16058592,
+      "size": 532
+    },
+    "?Functionf51d80@NiControllerManagerView_f508e0@@QEAA_NAEBVBSFixedString@@0MHM@Z": {
+      "rva": 16063872,
+      "size": 490
+    },
+    "??0BSFixedString@@QEAA@AEBV0@@Z": {
+      "rva": 15405120,
+      "size": null
+    },
+    "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z": {
+      "rva": 13510128,
+      "size": null
+    },
+    "??1BSFixedString@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "?GetAt@SequenceStringMap@@QEBA_NAEBVBSFixedStringCI@@AEAPEAVNiControllerSequence@@@Z": {
+      "rva": 16070864,
+      "size": null
+    },
+    "?CrossFade@NiControllerManagerView_f508e0@@QEAA_NPEAVNiControllerSequence@@0MH_NM0@Z": {
+      "rva": 16059136,
+      "size": null
+    },
+    "??1BSFixedStringCI@@QEAA@XZ": {
+      "rva": 1862128,
+      "size": null
+    },
+    "?Activate@NiControllerSequenceView_f508e0@@QEAA_NE_NMMPEAVNiControllerSequence@@0@Z": {
+      "rva": 16088400,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionf508e0@NiControllerManagerView_f508e0@@QEAA_NAEBVBSFixedString@@0MH_NM0@Z",
+        "rva": "0xf508e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionf51d80@NiControllerManagerView_f508e0@@QEAA_NAEBVBSFixedString@@0MHM@Z",
+        "rva": "0xf51d80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "rva": "0xeb1040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "rva": "0xce25f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedString@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetAt@SequenceStringMap@@QEBA_NAEBVBSFixedStringCI@@AEAPEAVNiControllerSequence@@@Z",
+        "rva": "0xf538d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CrossFade@NiControllerManagerView_f508e0@@QEAA_NPEAVNiControllerSequence@@0MH_NM0@Z",
+        "rva": "0xf50b00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFixedStringCI@@QEAA@XZ",
+        "rva": "0x1c69f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Activate@NiControllerSequenceView_f508e0@@QEAA_NE_NMMPEAVNiControllerSequence@@0@Z",
+        "rva": "0xf57d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

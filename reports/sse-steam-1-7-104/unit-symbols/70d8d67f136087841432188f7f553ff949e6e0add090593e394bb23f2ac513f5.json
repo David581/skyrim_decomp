@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??_GbhkMemorySystem@@UEAAPEAXI@Z": {
+      "rva": 17439056,
+      "size": 167
+    },
+    "??_7bhkMemorySystem@@6B@": {
+      "rva": 27831760,
+      "size": null
+    },
+    "??1hkMemoryRouter@@QEAA@XZ": {
+      "rva": 11183872,
+      "size": null
+    },
+    "??_7hkThreadMemory@@6B@": {
+      "rva": 27831656,
+      "size": null
+    },
+    "?Function10e11c0@hkThreadMemory@@QEAAXXZ": {
+      "rva": 17699264,
+      "size": null
+    },
+    "??1hkMemoryAllocator@@UEAA@XZ": {
+      "rva": 11183872,
+      "size": null
+    },
+    "??1hkSolverAllocator@@QEAA@XZ": {
+      "rva": 17696944,
+      "size": null
+    },
+    "??1bhkThreadMemorySource@@QEAA@XZ": {
+      "rva": 17701392,
+      "size": null
+    },
+    "??1hkMemorySystem@@UEAA@XZ": {
+      "rva": 11270784,
+      "size": null
+    },
+    "?__global_delete@@YAXPEAX_K@Z": {
+      "rva": 18315904,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "??1hkMemoryRouter@@QEAA@XZ",
+      "??1hkMemoryAllocator@@UEAA@XZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_GbhkMemorySystem@@UEAAPEAXI@Z",
+        "rva": "0x10a1950",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkMemorySystem@@6B@",
+        "rva": "0x1a8add0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkMemoryRouter@@QEAA@XZ",
+        "rva": "0xaaa700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkThreadMemory@@6B@",
+        "rva": "0x1a8ad68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function10e11c0@hkThreadMemory@@QEAAXXZ",
+        "rva": "0x10e11c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkMemoryAllocator@@UEAA@XZ",
+        "rva": "0xaaa700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkSolverAllocator@@QEAA@XZ",
+        "rva": "0x10e08b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkThreadMemorySource@@QEAA@XZ",
+        "rva": "0x10e1a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1hkMemorySystem@@UEAA@XZ",
+        "rva": "0xabfa80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?__global_delete@@YAXPEAX_K@Z",
+        "rva": "0x1177a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

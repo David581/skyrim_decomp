@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ad14dc727c65608761eb2f5503a8e39ae9012ae9c0232a5ceccb7caaee436d06.json",
+  "versions": [
+    {
+      "sha256": "ad14dc727c65608761eb2f5503a8e39ae9012ae9c0232a5ceccb7caaee436d06",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@BSLightingShaderMaterialSnow@@UEAAPEAVBSShaderMaterial@@XZ",
+        "??0BSLightingShaderMaterialBase@@QEAA@XZ",
+        "??_7BSLightingShaderMaterialSnow@@6B@",
+        "?snowDefaults@@3USnowParameters@@A",
+        "??3@YAXPEAX_K@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z"
+      ]
+    }
+  ]
+}

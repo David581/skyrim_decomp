@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/511d5d894ab1fbaa0823adb46ba39c2907851eaf9c9aa72781578dce7c0797d3.json",
+  "versions": [
+    {
+      "sha256": "511d5d894ab1fbaa0823adb46ba39c2907851eaf9c9aa72781578dce7c0797d3",
+      "base": null,
+      "added": [
+        "__imp_BinkPause",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function11b3e80@MoviePlayer@@QEAAXXZ",
+        "?Close@Movie@@QEAAXXZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e2199204251d5f5a20791028120b6338017d1d9a54d68d72b2b2e47825ccf5b4.json",
+  "versions": [
+    {
+      "sha256": "e2199204251d5f5a20791028120b6338017d1d9a54d68d72b2b2e47825ccf5b4",
+      "base": null,
+      "added": [
+        "?LinkObject@NiParticles@@UEAAXAEAVNiStream@@@Z",
+        "?LinkObject@NiAVObject@@UEAAXAEAVNiStream@@@Z",
+        "?GetObjectFromLinkID@NiStream@@QEAAPEAVNiObject@@XZ",
+        "?LinkObject@BSGeometry@@UEAAXAEAVNiStream@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?HasMemoryToFree@MemoryLevelManager@@QEBA_N_N@Z": {
+      "rva": 6704400,
+      "size": 102
+    },
+    "?GetPendingCount_eec890@@YAIXZ": {
+      "rva": 15648912,
+      "size": null
+    },
+    "?HasNonePending_eec870@@YA_NXZ": {
+      "rva": 15648880,
+      "size": null
+    },
+    "?g_garbageCollector219e5d0@@3PEAVGarbageCollector@@EA": {
+      "rva": 35251664,
+      "size": null
+    },
+    "?HasWork_64f140@GarbageCollector@@QEAA_NXZ": {
+      "rva": 6615360,
+      "size": null
+    },
+    "?g_tes32303b8@@3PEAVTES@@EA": {
+      "rva": 52626360,
+      "size": null
+    },
+    "?HasWork_1a1c90@TES@@QEAA_NXZ": {
+      "rva": 1711248,
+      "size": null
+    },
+    "?g_ioManager219e5e8@@3PEAVIOManager_664d10@@EA": {
+      "rva": 35251688,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?HasMemoryToFree@MemoryLevelManager@@QEBA_N_N@Z",
+        "rva": "0x664d10",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetPendingCount_eec890@@YAIXZ",
+        "rva": "0xeec890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasNonePending_eec870@@YA_NXZ",
+        "rva": "0xeec870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_garbageCollector219e5d0@@3PEAVGarbageCollector@@EA",
+        "rva": "0x219e5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasWork_64f140@GarbageCollector@@QEAA_NXZ",
+        "rva": "0x64f140",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tes32303b8@@3PEAVTES@@EA",
+        "rva": "0x32303b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasWork_1a1c90@TES@@QEAA_NXZ",
+        "rva": "0x1a1c90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_ioManager219e5e8@@3PEAVIOManager_664d10@@EA",
+        "rva": "0x219e5e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

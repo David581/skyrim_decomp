@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4a5624a99fbedf1eb1ab9d04619c4e064467435d318840fffa3c01bef085834b.json",
+  "versions": [
+    {
+      "sha256": "4a5624a99fbedf1eb1ab9d04619c4e064467435d318840fffa3c01bef085834b",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__imp__stricmp",
+        "__CxxFrameHandler3",
+        "?GetCellCoordsFromFileByEditorID@TESWorldSpace@@QEAA_NPEBDAEAH1@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFile@TESForm@@QEBAPEAVTESFile@@H@Z",
+        "?Duplicate@TESFile@@QEAAPEAV1@I@Z",
+        "?GetOffsetData@TESWorldSpace@@QEAAPEAUOffsetData@@PEAVTESFile@@@Z",
+        "?GetIndexForCellCoord@TESWorldSpace@@QEAAIPEAVTESFile@@HH@Z",
+        "?Seek@TESFile@@QEAA_NI@Z",
+        "?GetFormType@TESFile@@QEAA?AW4FormType@@XZ",
+        "?GetCurrentSubRecordType@TESFile@@QEAAIXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "memset",
+        "?Function1cdf30@TESFile@@QEAAXPEAD@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

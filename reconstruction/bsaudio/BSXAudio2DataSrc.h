@@ -4,7 +4,7 @@
 // Declarations derived from powerof3/CommonLibSSE are GPL-3.0 (its licence).
 // BSXAudio2DataSrc, BSXAudio2DataSrc::~BSXAudio2DataSrc: COMMUNITY(powerof3/CommonLibSSE@654e55f, GPL-3.0) EXE_RTTI
 // BSAudioDataSrc_VBSXAudio2DataSrc: STANDIN EXE_RTTI
-// BSAudioDataSrc_VBSXAudio2DataSrc::~BSAudioDataSrc_VBSXAudio2DataSrc, unknown08, unknown18, formatTag, channels, sampleRate, unknown28, blockAlign, bitsPerSample, unknown30, field38, unknown3C, field40, unknown44, field48, field4C, unknown50, field64, unknown68, field6C, field70, field74, flags78, unknown7C, packetSizes, unknownB0, TestBitcdc0f0, Functioncdc0f0, Functioncdc210, Functioncdc240, Functioncdc2b0: GUESS(low)
+// BSAudioDataSrc_VBSXAudio2DataSrc::~BSAudioDataSrc_VBSXAudio2DataSrc, unknown08, unknown18, formatTag, channels, sampleRate, unknown28, blockAlign, bitsPerSample, unknown30, field38, unknown3C, field40, unknown44, field48, field4C, unknown50, field64, unknown68, field6C, field70, field74, flags78, unknown7C, packetSizes, unknownB0, TestBitcdc0f0, GetEndSample, Functioncdc0f0, Functioncdc210, Functioncdc240, Functioncdc2b0: GUESS(low)
 // BSXAudio2DataSrc::MillisecondsToSamples: CRASHLOGGER_PDB(59818@2026.10.24) SYMBOLS(tesv-2013-map)
 #pragma once
 
@@ -34,6 +34,20 @@ public:
     std::uint32_t Functioncdc240(std::uint32_t a_samples) const;
     std::uint32_t MillisecondsToSamples(std::uint32_t a_milliseconds) const;
     void Functioncdc2b0(std::uint32_t* a_samples) const;
+    // Returns the last sample of the data for the source's format.
+    std::uint32_t GetEndSample() const
+    {
+        switch (formatTag) {
+        case 0x0001:
+            return field64 / blockAlign;
+        case 0x0161:
+            return (packetSizes[field6C - 1] << 3) / (bitsPerSample * channels);
+        case 0x0166:
+            return field38;
+        default:
+            return 0u;
+        }
+    }
     void Functioncdc0f0(std::uint32_t* a_outStart, std::uint32_t* a_outEnd) const;
 
     std::uint8_t unknown18[0x8];  // 18

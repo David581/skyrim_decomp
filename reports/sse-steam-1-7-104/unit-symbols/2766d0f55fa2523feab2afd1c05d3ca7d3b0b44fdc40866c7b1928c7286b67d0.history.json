@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2766d0f55fa2523feab2afd1c05d3ca7d3b0b44fdc40866c7b1928c7286b67d0.json",
+  "versions": [
+    {
+      "sha256": "2766d0f55fa2523feab2afd1c05d3ca7d3b0b44fdc40866c7b1928c7286b67d0",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?sub_1405B1710@Main@@QEAAXH@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_drawing332e470@@3_NA",
+        "?g_cameraOwner3230740@@3PEAUCameraOwner3230740@@EA",
+        "?g_drawCamera3698b58@@3PEAVNiCamera@@EA",
+        "?g_scaledSkyColor33d3e70@@3UNiColor@@A",
+        "?g_renderer3331f40@@3VRenderer@BSGraphics@@A",
+        "?SetClearColors@Renderer@BSGraphics@@QEAAXMMMM@Z",
+        "?g_shadowSceneNode20d68b0@@3PEAVShadowSceneNode@@EA",
+        "?g_cameraState3436230@@3PEAUCameraState3436230@@EA",
+        "?Function1537420@@YAXXZ",
+        "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA",
+        "?g_menuManager219e5c0@@3PEAVMenuManager@@EA",
+        "?IsMenuOpen@MenuManager@@QEAA_NAEBUBSFixedString@@@Z",
+        "?Draw@Main@@QEAAXH_N@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1DrawingScope@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/54740dee3731d0e698260f2a7cb6e576740b593f2869d0184eddf9ec5aa2b444.json",
+  "versions": [
+    {
+      "sha256": "54740dee3731d0e698260f2a7cb6e576740b593f2869d0184eddf9ec5aa2b444",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SetWrappedConstraint@AhkpBreakableConstraintData@@QEAAXPEAVhkpConstraintData_10bbd70@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?AddReference@hkReferencedObject@@QEAAXXZ",
+        "?RemoveReference@hkReferencedObject@@QEAAXXZ",
+        "?init@hkpBridgeConstraintAtom_10bbd70@@QEAAXPEAVhkpConstraintData_10bbd70@@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

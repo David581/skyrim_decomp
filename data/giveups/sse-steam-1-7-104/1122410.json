@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1122410",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed segment-to-segment closest distance and clamped parameter solver under the fast floating-point recipe",
+        "Matched unwind metadata and zero general register renames at 532 versus 554 bytes"
+      ],
+      "still_differs": "Candidate is 22 bytes shorter than the 554-byte target with divergent clamping branches for parallel and boundary segment pairs",
+      "suspected_cause": "Clamped segment parameter branch structure and denominator-near-zero fallback differ from the target solver",
+      "best_similarity": 74.19,
+      "similarity_basis": "exact byte match (82.85 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1122410.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetObjectByName@BSFlattenedBoneTree@@UEAAPEAVNiAVObject@@AEBVBSFixedString@@@Z": {
+      "rva": 15682976,
+      "size": 98
+    },
+    "?GetBoneIndex@BSFlattenedBoneTree@@QEBAHAEBVBSFixedString@@@Z": {
+      "rva": 15682112,
+      "size": null
+    },
+    "?GetBoneNode@BSFlattenedBoneTree@@QEAAPEAVNiNode@@H_N@Z": {
+      "rva": 15682288,
+      "size": null
+    },
+    "?GetObjectByName@NiNode@@UEAAPEAVNiAVObject@@AEBVBSFixedString@@@Z": {
+      "rva": 15606688,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetObjectByName@BSFlattenedBoneTree@@UEAAPEAVNiAVObject@@AEBVBSFixedString@@@Z",
+        "rva": "0xef4da0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBoneIndex@BSFlattenedBoneTree@@QEBAHAEBVBSFixedString@@@Z",
+        "rva": "0xef4a40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetBoneNode@BSFlattenedBoneTree@@QEAAPEAVNiNode@@H_N@Z",
+        "rva": "0xef4af0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetObjectByName@NiNode@@UEAAPEAVNiAVObject@@AEBVBSFixedString@@@Z",
+        "rva": "0xee23a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

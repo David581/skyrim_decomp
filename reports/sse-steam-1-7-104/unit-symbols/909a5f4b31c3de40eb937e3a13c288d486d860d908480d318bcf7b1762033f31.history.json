@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/909a5f4b31c3de40eb937e3a13c288d486d860d908480d318bcf7b1762033f31.json",
+  "versions": [
+    {
+      "sha256": "909a5f4b31c3de40eb937e3a13c288d486d860d908480d318bcf7b1762033f31",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__real@3f800000",
+        "?Functionf508e0@NiControllerManagerView_f508e0@@QEAA_NAEBVBSFixedString@@0MH_NM0@Z",
+        "?Functionf51d80@NiControllerManagerView_f508e0@@QEAA_NAEBVBSFixedString@@0MHM@Z",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?GetAt@SequenceStringMap@@QEBA_NAEBVBSFixedStringCI@@AEAPEAVNiControllerSequence@@@Z",
+        "?CrossFade@NiControllerManagerView_f508e0@@QEAA_NPEAVNiControllerSequence@@0MH_NM0@Z",
+        "??1BSFixedStringCI@@QEAA@XZ",
+        "?Activate@NiControllerSequenceView_f508e0@@QEAA_NE_NMMPEAVNiControllerSequence@@0@Z"
+      ]
+    }
+  ]
+}

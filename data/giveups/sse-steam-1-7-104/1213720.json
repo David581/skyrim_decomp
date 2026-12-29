@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1213720",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "accessor as if-return",
+        "typed clear loop with a pointer counter",
+        "sub-object and static-helper shift-down variants"
+      ],
+      "still_differs": "register choice at the loop head and the index loop, and frame setup",
+      "suspected_cause": "the owner is a small-array class whose count sits after its storage; taking that sub-object's address makes the compiler hoist it",
+      "best_similarity": 26.27,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

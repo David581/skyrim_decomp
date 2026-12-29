@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5b42d0917fed9c29b655e23cef639e8d19b0da05c13060940a7cbc2f9267fa23.json",
+  "versions": [
+    {
+      "sha256": "5b42d0917fed9c29b655e23cef639e8d19b0da05c13060940a7cbc2f9267fa23",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "__CxxFrameHandler3",
+        "?ReadFromFile_140326510@INISettingCollection@@QEAA_NPEBD@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

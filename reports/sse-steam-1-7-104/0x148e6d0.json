@@ -1,0 +1,200 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "7cc70d619ba59f94a8108fc101fa20e4a23806dfb204d0f5ea260710c05343a6",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/ByteOrder.h",
+          "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
+          "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.h",
+          "reconstruction/unmapped/leaves/ClassTypeLeaf545380.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "9e41569d2c7566382835cb9c78369e693fa5168b",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "e125137b9904040029d52910523eff9070d1486b",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "0804bf329280cb3e42802177ab194808ed46ee2eebe3477da80d223f2c28fca3",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "0bbcf8bb8c0a1bfa9f46b245025bda8a78fb004aba99e725c8a4b4d2b14e17d3",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52411245691,
+    "rva": "0x148e6d0",
+    "schema": 2,
+    "source_sha256": "a889e6b63af26fb776c4791f12e0d3fed40223c5e644c87bb87cb1b438d4b634",
+    "status": "pass",
+    "symbols": [
+      "?Function148e6d0@SaveStorageWrapper@@QEAA_NAEBVIVMSaveLoadInterface@BSScript@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "0804bf329280cb3e42802177ab194808ed46ee2eebe3477da80d223f2c28fca3",
+      "normalized_sha256": "0bbcf8bb8c0a1bfa9f46b245025bda8a78fb004aba99e725c8a4b4d2b14e17d3",
+      "rva": 21554896,
+      "size": 452
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Patrick Jr",
+  "function_id": "sse-steam-1-7-104-0x148e6d0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "43a9e8a8d746b3a11d210fee41544f620799341a4037323821076202c35c0546",
+          "code_sections": 1,
+          "object_sha256": "7cc70d619ba59f94a8108fc101fa20e4a23806dfb204d0f5ea260710c05343a6"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 428,
+          "code_bytes_total": 452,
+          "eh": {
+            "bytes": 12,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 6
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 21554896,
+          "size": 452,
+          "symbol": "?Function148e6d0@SaveStorageWrapper@@QEAA_NAEBVIVMSaveLoadInterface@BSScript@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
+          "source_revision": "a889e6b63af26fb776c4791f12e0d3fed40223c5e644c87bb87cb1b438d4b634"
+        },
+        "symbol_map_sha256": "be9b56a6d24511d0a4f1e84160528f4bdc9cd39149a401fea25ff47c71ff270a",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x148e6d0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
+    "digest": "a889e6b63af26fb776c4791f12e0d3fed40223c5e644c87bb87cb1b438d4b634",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/ByteOrder.h",
+      "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
+      "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.h",
+      "reconstruction/unmapped/leaves/ClassTypeLeaf545380.h"
+    ]
+  },
+  "submitter": "patrickjnr",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/be9b56a6d24511d0a4f1e84160528f4bdc9cd39149a401fea25ff47c71ff270a.json",
+    "sha256": "be9b56a6d24511d0a4f1e84160528f4bdc9cd39149a401fea25ff47c71ff270a"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

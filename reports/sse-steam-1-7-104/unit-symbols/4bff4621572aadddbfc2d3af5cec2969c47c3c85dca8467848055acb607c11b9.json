@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?LoadGame@CombatPathRequestHover@@QEAAXPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 9287104,
+      "size": 309
+    },
+    "?LoadGame@?$CombatPathRequest@VCombatPathingRequestAdapter@@@@QEAAXPEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 9296736,
+      "size": null
+    },
+    "??0PathingStreamLoadGame@@QEAA@PEAVBGSLoadGameBuffer@@@Z": {
+      "rva": 8043232,
+      "size": null
+    },
+    "?LoadVariableSizedValue@BGSLoadGameBuffer@@QEAAIXZ": {
+      "rva": 6520336,
+      "size": null
+    },
+    "??1BSPathingLocation@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z": {
+      "rva": 13503696,
+      "size": null
+    },
+    "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z": {
+      "rva": 13503824,
+      "size": null
+    },
+    "?ConstructItems@?$BSTArray@UBSPathingGoal@@VBSTArrayHeapAllocator@@@@QEAAXII@Z": {
+      "rva": 5204288,
+      "size": null
+    },
+    "?Read@BSPathingGoal@@QEAAXAEAVPathingStreamLoadGame@@@Z": {
+      "rva": 18658544,
+      "size": null
+    },
+    "??1PathingStreamLoadGame@@QEAA@XZ": {
+      "rva": 8043264,
+      "size": null
+    },
+    "?DestructItems@?$BSTArray@UBSPathingGoal@@VBSTArrayHeapAllocator@@@@QEAAXII@Z": {
+      "rva": 5204448,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@CombatPathRequestHover@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x8db5c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadGame@?$CombatPathRequest@VCombatPathingRequestAdapter@@@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x8ddb60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PathingStreamLoadGame@@QEAA@PEAVBGSLoadGameBuffer@@@Z",
+        "rva": "0x7abae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LoadVariableSizedValue@BGSLoadGameBuffer@@QEAAIXZ",
+        "rva": "0x637e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@BSTArrayHeapAllocator@@QEAA_NII@Z",
+        "rva": "0xce0cd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reallocate@BSTArrayHeapAllocator@@QEAA_NIIIII@Z",
+        "rva": "0xce0d50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConstructItems@?$BSTArray@UBSPathingGoal@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "rva": "0x4f6940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Read@BSPathingGoal@@QEAAXAEAVPathingStreamLoadGame@@@Z",
+        "rva": "0x11cb4f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PathingStreamLoadGame@@QEAA@XZ",
+        "rva": "0x7abb00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DestructItems@?$BSTArray@UBSPathingGoal@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "rva": "0x4f69e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

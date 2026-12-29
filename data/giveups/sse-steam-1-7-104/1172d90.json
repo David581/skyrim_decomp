@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1172d90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "hand length loop and std strlen",
+        "holder for the texture entry",
+        "counters of two widths"
+      ],
+      "still_differs": "register assignment and spills in the case-insensitive prefix search; same instruction count",
+      "suspected_cause": "register allocation of loop-carried counters",
+      "best_similarity": 23.45,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

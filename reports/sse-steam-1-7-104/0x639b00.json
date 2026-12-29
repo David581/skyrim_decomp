@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "ca93fc26427d6e036703fd443bda4fa0143e3a817c9eb27f68718e9e9deeb095",
+        "object_sha256": "22b334f00cf97b07616be491e0b89bb85a2cd87923ef083d9926262dae7ca8f6",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/skyrim_shared/forms/TESForm_1e6620.h",
@@ -38,7 +38,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "60f6de8299f00987675018e88a8a65185b673ef6",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -49,7 +49,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "d8d5059115f85266653964b43d80928b2a544d3b",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -62,10 +62,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52432752382,
     "rva": "0x639b00",
     "schema": 2,
-    "source_sha256": "a9abc04498c4dd522f34441e04a6cd513b400db6fdb6448cc106f77b0bfa1244",
+    "source_sha256": "a15b27ec3b3121d64a57fbe4b2aef6b113fddfbacffd0b8cfb1db2083e346ffc",
     "status": "pass",
     "symbols": [
       "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z"
@@ -100,7 +100,7 @@
         "candidate": {
           "code_section_sha256": "0a5370a579ed009bcf6c0eb9e6ff1244860c895903592c5d475cb6801f7adfb2",
           "code_sections": 1,
-          "object_sha256": "ca93fc26427d6e036703fd443bda4fa0143e3a817c9eb27f68718e9e9deeb095"
+          "object_sha256": "22b334f00cf97b07616be491e0b89bb85a2cd87923ef083d9926262dae7ca8f6"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -163,7 +163,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/saveload/BGSSaveGameBuffer_639b00.cpp",
-          "source_revision": "a9abc04498c4dd522f34441e04a6cd513b400db6fdb6448cc106f77b0bfa1244"
+          "source_revision": "a15b27ec3b3121d64a57fbe4b2aef6b113fddfbacffd0b8cfb1db2083e346ffc"
         },
         "symbol_map_sha256": "8ff9095be49c28c62faa6be0114f82127755b93ea69c4cb7f6239c8579a94c71",
         "target": {
@@ -176,7 +176,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/saveload/BGSSaveGameBuffer_639b00.cpp",
-    "digest": "a9abc04498c4dd522f34441e04a6cd513b400db6fdb6448cc106f77b0bfa1244",
+    "digest": "a15b27ec3b3121d64a57fbe4b2aef6b113fddfbacffd0b8cfb1db2083e346ffc",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/skyrim_shared/forms/TESForm_1e6620.h",

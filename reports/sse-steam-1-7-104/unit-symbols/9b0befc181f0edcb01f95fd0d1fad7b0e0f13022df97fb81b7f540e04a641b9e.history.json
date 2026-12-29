@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9b0befc181f0edcb01f95fd0d1fad7b0e0f13022df97fb81b7f540e04a641b9e.json",
+  "versions": [
+    {
+      "sha256": "9b0befc181f0edcb01f95fd0d1fad7b0e0f13022df97fb81b7f540e04a641b9e",
+      "base": null,
+      "added": [
+        "?CreateRenderTarget@Renderer@BSGraphics@@QEAAXIPEBDAEBURenderTargetProperties@2@@Z",
+        "?g_device@BSGraphics@@3PEAUID3D11Device@@EA"
+      ]
+    }
+  ]
+}

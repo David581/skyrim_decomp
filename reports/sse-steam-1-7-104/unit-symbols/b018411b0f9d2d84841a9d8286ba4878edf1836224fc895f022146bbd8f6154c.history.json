@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b018411b0f9d2d84841a9d8286ba4878edf1836224fc895f022146bbd8f6154c.json",
+  "versions": [
+    {
+      "sha256": "b018411b0f9d2d84841a9d8286ba4878edf1836224fc895f022146bbd8f6154c",
+      "base": null,
+      "added": [
+        "?InitByDefaultValues@TextFormat@@QEAAXXZ",
+        "?GetLength@GString@@QEBA_KXZ",
+        "?g_defaultLabel_11805c0@@3QBDB",
+        "?CompareNoCase_cfe300@@YAHPEBD0_K@Z",
+        "?Release@FontHandle@@QEAAXXZ",
+        "?Clear@GString@@QEAAXXZ",
+        "?AppendString@GString@@QEAAXPEBD_K@Z",
+        "strchr",
+        "?SetFirstFlag@TextFormat@@QEAAXE@Z",
+        "?SetStateFlag@TextFormat@@QEAAXE@Z"
+      ]
+    }
+  ]
+}

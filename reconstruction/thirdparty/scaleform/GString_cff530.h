@@ -2,7 +2,7 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction from the pinned image listing
 // GString, DataDesc, Release, capacity, refCount, data, get_desc, c_str: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// kHeapTypeMask, kUnknownSize, HasOneByteCharacters, Append, ToLower, GetLength, Substring, taggedDesc, GStringLH, DecRef: GUESS(low)
+// kHeapTypeMask, kUnknownSize, HasOneByteCharacters, Append, ToLower, GetLength, Substring, taggedDesc, GStringLH, DecRef, Clear: GUESS(low)
 // g_emptyStringData, GetByteIndex: GUESS(low)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142290000_7_o2.cpp:1301 resembles DataDesc::Release (found by a similarity scan after drafting; that file was not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140b30000_3_f4.cpp:700 resembles DataDesc::Release (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -61,6 +61,7 @@ public:
     GString& operator=(const char* a_rhs);     // callee at 0xcfd440
 
     void Append(const wchar_t* a_text, std::size_t a_length);  // callee at 0xcfde30
+    void Clear();                                              // callee at 0xcfe280
 
     GString     ToLower() const;                                          // callee at 0xcff5f0
     std::size_t GetLength() const;                                        // callee at 0xcfeb40

@@ -2,7 +2,12 @@
 // Code origin: adapted from the sibling decompilation; adapted bodies are named in the .cpp.
 // SPDX-License-Identifier: CC0-1.0
 // Scaleform::String_cfe110::AssignString, DataDesc, AddRef, Release, GetHeapType, GetData, SetData, GetHeap, AllocData, HeapType, HT_Global, HT_Local, HT_Dynamic, HT_Mask, Size, RefCount, Data, pData, HeapTypeBits, pHeap: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); body and declarations adapted from the file named in the .cpp; where the sibling only has an address, the name is chosen here
-// Scaleform, String_cfe110, MemoryHeap_cfe110, g_globalHeap_cfe110, g_emptyStringData_cfe110: GUESS(low); replaces a Scaleform string buffer with a copy of a UTF-8 byte range
+// Scaleform, String_cfe110, MemoryHeap_cfe110, g_globalHeap_cfe110, g_emptyStringData_cfe110: GUESS(low); replaces a Scaleform string buffer with a copy of a UTF-8 text range
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142120000_3_o2.cpp:1049 resembles DataDesc::AddRef (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142120000_3_o2.cpp:1044 resembles DataDesc::Release (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// InitStruct, InitString: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the form of src/f4global/f4g_142081630.cpp:446
+// a_source, a_dest, a_size, size, src: GUESS(low)
+// flags, thisPtr, pdesc, putf8str, pheap, lengthIsSize, dst, poldData, pnewData, heap, ht, old, p: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -108,7 +113,15 @@ public:
         return heap;
     }
 
+    // Fills a new buffer of a string.
+    struct InitStruct
+    {
+        virtual ~InitStruct();  // external
+        virtual void InitString(char* a_dest, UPInt a_size) const = 0;
+    };
+
     void AssignString(const char* putf8str, UPInt size);
+    void AssignString(const InitStruct& a_source, UPInt size);
     DataDesc* AllocData(MemoryHeap_cfe110* pheap, UPInt size, UPInt lengthIsSize);
 
     union

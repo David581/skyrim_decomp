@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd2e1c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "both exception recipes",
+        "callees that cannot throw",
+        "one variable for the result",
+        "forms of the last return"
+      ],
+      "still_differs": "the target calls the setter of the object and returns after it, where the draft leaves through it; this changes the registers of the whole function",
+      "suspected_cause": "something in the original keeps the function alive after the last call, such as a local or a conversion of the result",
+      "best_similarity": 46.24,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

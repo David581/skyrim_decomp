@@ -1,8 +1,18 @@
-// Source exposure: mixed (community headers; compared functions from the pinned image).
+// Source exposure: mixed (community headers; CrashLogger PDB names; Fallout 3 and Fallout 4 sibling source, for comparison only; compared functions from the pinned image).
 // Code origin: original reconstruction from the pinned image listing and CrashLogger PDB layout.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c60000_1_o2.cpp:403 (similar body: NiMeshParticleSystem::UpdateDownwardPass; opened after this unit was merged, nothing was taken from it)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140050000_3_o2.cpp:231 (similar body: NiObject::IsKindOf; opened after this unit was merged, nothing was taken from it)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00780000_o2.cpp:25926 (similar body: NiObject::IsKindOf; opened after this unit was merged, nothing was taken from it)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 (similar body: TestBit; opened after this unit was merged, nothing was taken from it)
 // NiRTTI, NiObject, NiObjectNET, NiAVObject, BSGeometry, NiParticles, NiParticleSystem, NiMeshParticleSystem, NiMeshParticleSystem::UpdateDownwardPass, NiMeshParticleSystem::time, NiMeshParticleSystem::updateControllers, NiUpdateData, NiUpdateData::time, NiUpdateData::flags, NiTimeController, BSGeometry::alphaProperty, BSGeometry::shaderProperty: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiUpdateFlags, kNiUpdateControllers, kNiUpdateDeferred, g_updateCtlrRTTI, NiObjectNET::UpdateObjectControllers, NiTimeController::Update, NiAVObject::UpdateWorldBound, NiAVObject::UpdateWorldData, IsUpdateCtlr, TestBit: GUESS(low)
+// NiUpdateFlags, kNiUpdateControllers, kNiUpdateDeferred, g_updateCtlrRTTI, NiObjectNET::UpdateObjectControllers, IsUpdateCtlr, TestBit: GUESS(low)
+// NiTimeController::Update, NiAVObject::UpdateWorldBound, NiAVObject::UpdateWorldData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiPoint3, NiMatrix3, NiTransform, NiBound, x, y, z, entry, rotate, translate, scale, center, radius: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// parent, parentIndex, collisionObject, local, world, previousWorld, worldBound, NiAVObject::flags, userData, fadeAmount, lastUpdatedFrameCounter, lodMode, flags02: CRASHLOGGER_PDB(59818@2026.10.24)
+// particleData, modifierListHead, modifierListTail, modifierListCount, lastUpdate, resetSystem, dynamicBounds, isWorldspace: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// unk3C, unk10A, unk10C, unk160, unk180, unk184, unk188: GUESS(low)
+// unk194: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -152,6 +162,32 @@ public:
 static_assert(sizeof(NiObjectNET) == 0x30, "NiObjectNET size");
 static_assert(offsetof(NiObjectNET, controllers) == 0x18, "NiObjectNET::controllers offset");
 
+struct NiPoint3
+{
+    float x;  // 0
+    float y;  // 4
+    float z;  // 8
+};
+
+struct NiMatrix3
+{
+    float entry[3][3];  // 00
+};
+
+struct NiTransform
+{
+    NiMatrix3 rotate;     // 00
+    NiPoint3  translate;  // 24
+    float     scale;      // 30
+};
+static_assert(sizeof(NiTransform) == 0x34, "NiTransform size");
+
+struct NiBound
+{
+    NiPoint3 center;  // 00
+    float    radius;  // 0C
+};
+
 class NiAVObject : public NiObjectNET
 {
 public:
@@ -166,7 +202,22 @@ public:
     virtual void UpdateWorldBound();                 // 2F (+0x178)
     virtual void UpdateWorldData(NiUpdateData* a_data); // 30 (+0x180)
 
-    std::uint8_t unk30[0xE0]; // 30
+    NiAVObject*   parent;                  // 30
+    std::uint32_t parentIndex;             // 38
+    std::uint32_t unk3C;                   // 3C
+    NiObject*     collisionObject;         // 40
+    NiTransform   local;                   // 48
+    NiTransform   world;                   // 7C
+    NiTransform   previousWorld;           // B0
+    NiBound       worldBound;              // E4
+    std::uint32_t flags;                   // F4
+    void*         userData;                // F8
+    float         fadeAmount;              // 100
+    std::uint32_t lastUpdatedFrameCounter; // 104
+    std::uint8_t  lodMode;                 // 108
+    std::uint8_t  flags02;                 // 109
+    std::uint16_t unk10A;                  // 10A
+    std::uint32_t unk10C;                  // 10C
 };
 static_assert(sizeof(NiAVObject) == 0x110, "NiAVObject size");
 
@@ -185,14 +236,25 @@ static_assert(offsetof(BSGeometry, shaderProperty) == 0x128, "BSGeometry::shader
 class NiParticles : public BSGeometry
 {
 public:
-    std::uint8_t unk158[0x10]; // 158
+    NiObject*     particleData; // 158
+    std::uint64_t unk160;       // 160
 };
 static_assert(sizeof(NiParticles) == 0x168, "NiParticles size");
 
 class NiParticleSystem : public NiParticles
 {
 public:
-    std::uint8_t unk168[0x30]; // 168
+    void*         modifierListHead;  // 168
+    void*         modifierListTail;  // 170
+    std::uint32_t modifierListCount; // 178
+    float         unk180;            // 180
+    float         unk184;            // 184
+    float         unk188;            // 188
+    float         lastUpdate;        // 18C
+    bool          resetSystem;       // 190
+    bool          dynamicBounds;     // 191
+    bool          isWorldspace;      // 192
+    std::uint32_t unk194;            // 194
 };
 static_assert(sizeof(NiParticleSystem) == 0x198, "NiParticleSystem size");
 

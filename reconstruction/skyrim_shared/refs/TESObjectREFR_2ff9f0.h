@@ -1,60 +1,69 @@
-// Source exposure: mixed (community declarations and the contributor-owned pack).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; the sources of the included headers).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// TESObjectREFR: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESObjectREFR::extraList, ExtraDataList::GetByType, TESBoundObject::formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ExtraDataList::RemoveExtraData: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
-// TESBoundObject, ExtraDataList: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Adapted bodies: none
+// TESObjectREFR, TESObjectREFR::extraList, TESBoundObject, TESForm, TESForm::formType, kFurniture, kUsedMarkers: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; only what the compared code uses is declared
 // TESObjectREFR::objectReference: CRASHLOGGER_PDB(59818@2026.10.24)
-// TESObjectREFR::Function2ff9f0, unknown00, unknown20, unknown48, unknown88, kWeaponFormType, kExtraType12: GUESS(low)
+// TESObjectREFR::Function2ff9f0, RemoveUsedMarkers, a_list, a_furniture, unk08, unk10, unk18, unk1B, unk1C, unk20, unk28, unk30, unk38, unk48, unk50, unk58, unk60, unk68: GUESS(low)
+// ExtraDataListBase, ExtraDataType, BSExtraData: from the included header, labelled there
 #pragma once
 
-#include <cstdint>
 #include <cstddef>
-#include "declarations/TESForm.h"
+#include <cstdint>
 
-class BSExtraData;
+#include "../extradata/ExtraDataListBase.h"
 
-class ExtraDataList
+// The form type of furniture.
+constexpr std::uint8_t kFurniture = 0x28;
+
+// The record of the places of a piece of furniture that are taken; the included list of kinds does not have it.
+constexpr ExtraDataType kUsedMarkers = static_cast<ExtraDataType>(0x12);
+
+// A partial view of the common base of all forms.
+class TESForm
 {
 public:
-    BSExtraData* GetByType(std::uint32_t a_type);
-    bool         RemoveExtraData(BSExtraData* a_extra, bool a_destroy);
+    virtual ~TESForm();  // 00
 
-    // 00
-    std::uint8_t unknown00[0x18];
+    std::uint64_t unk08;     // 08
+    std::uint64_t unk10;     // 10
+    std::uint16_t unk18;     // 18
+    std::uint8_t  formType;  // 1A
+    std::uint8_t  unk1B;     // 1B
+    std::uint32_t unk1C;     // 1C
 };
-static_assert(sizeof(ExtraDataList) == 0x18, "the extra data list header occupies 0x18 bytes");
+static_assert(sizeof(TESForm) == 0x20, "TESForm size");
 
-class TESBoundObject
-{
-public:
-    // 00
-    std::uint8_t unknown00[0x1a];
-    // 1A
-    std::uint8_t formType;
-};
+// No data members: partial view.
+class TESBoundObject : public TESForm {};
 
-// The two values the compared body tests: a weapon form type and one extra data type.
-constexpr std::uint8_t  kWeaponFormType = 0x28;
-constexpr std::uint32_t kExtraType12    = 0x12;
-
+// A partial view of a placed object, up to its extra data.
 class TESObjectREFR : public TESForm
 {
 public:
-    void Function2ff9f0();  // compared: 0x2ff9f0; TODO signature: no community declaration, read it from the listing
+    void Function2ff9f0();  // compared: 0x2ff9f0
 
-    // 20
-    std::uint8_t unknown20[0x20];
-    // 40
-    TESBoundObject* objectReference;
-    // 48
-    std::uint8_t unknown48[0x28];
-    // 70
-    ExtraDataList extraList;
-    // 88
-    std::uint8_t unknown88[0x10];
+    std::uint64_t     unk20;            // 20
+    std::uint64_t     unk28;            // 28
+    std::uint64_t     unk30;            // 30
+    std::uint64_t     unk38;            // 38
+    TESBoundObject*   objectReference;  // 40
+    std::uint64_t     unk48;            // 48
+    std::uint64_t     unk50;            // 50
+    std::uint64_t     unk58;            // 58
+    std::uint64_t     unk60;            // 60
+    std::uint64_t     unk68;            // 68
+    ExtraDataListBase extraList;        // 70
 };
-static_assert(offsetof(TESObjectREFR, objectReference) == 0x40, "base object pointer offset");
-static_assert(offsetof(TESObjectREFR, extraList) == 0x70, "extra data list offset");
-static_assert(sizeof(TESObjectREFR) == 0x98, "TESObjectREFR size");
+static_assert(offsetof(TESObjectREFR, objectReference) == 0x40, "TESObjectREFR::objectReference offset");
+static_assert(offsetof(TESObjectREFR, extraList) == 0x70, "TESObjectREFR::extraList offset");
+
+// Forgets which places of a piece of furniture are taken; without furniture nothing changes.
+inline void RemoveUsedMarkers(ExtraDataListBase& a_list, const TESBoundObject* a_furniture)
+{
+    BSExtraData* const markers = a_list.GetByType(kUsedMarkers);
+    // NOTE: original also tests the furniture, which its only caller here has already read
+    if (a_furniture && markers) {
+        a_list.Remove(markers, true);
+    }
+}

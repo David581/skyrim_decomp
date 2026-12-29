@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc54590",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed articulated chain workspace packing for body indices, angular limits, and headers",
+        "Reached 437 versus 447 bytes with six general register renames under the Havok no-exception recipe"
+      ],
+      "still_differs": "Candidate is 10 bytes shorter than the 447-byte target with unwind mismatch and divergent pointer advancement in the body and limit copy loops",
+      "suspected_cause": "Workspace sub-array alignment computation and limit-packing loop structure differ from target",
+      "best_similarity": 15.88,
+      "similarity_basis": "exact byte match (58.61 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c54590.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/55102f860d542f42ec01e01ae099149e7d9477460090a9ba2658212229d37c7a.json",
+  "versions": [
+    {
+      "sha256": "55102f860d542f42ec01e01ae099149e7d9477460090a9ba2658212229d37c7a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ProcessEvent@PathManagerPositionPlayerAdapter_650a90@@UEAA?AW4BSEventNotifyControl@@PEBUTESSleepStopEvent@@PEAV?$BSTEventSource@UTESSleepStopEvent@@@@@Z",
+        "?Function4d45c0@@YAPEAUPlayerState_650a10@@XZ",
+        "??1ScopedCtx_147420@@QEAA@XZ",
+        "?g_tlsMemCtx@@3IA"
+      ]
+    }
+  ]
+}

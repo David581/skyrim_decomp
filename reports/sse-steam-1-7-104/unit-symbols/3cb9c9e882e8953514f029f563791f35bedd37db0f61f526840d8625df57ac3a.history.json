@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3cb9c9e882e8953514f029f563791f35bedd37db0f61f526840d8625df57ac3a.json",
+  "versions": [
+    {
+      "sha256": "3cb9c9e882e8953514f029f563791f35bedd37db0f61f526840d8625df57ac3a",
+      "base": null,
+      "added": [
+        "?Functionec68f0@@YAPEAXPEBVArchiveStream@BSResource@@@Z",
+        "?CopyArchiveSource@@YAXPEBVArchiveStream@BSResource@@AEAUArchiveSourcePtr@2@@Z",
+        "?DeleteArchiveSource@BSResource@@YAXPEAUArchiveSource@1@I@Z"
+      ]
+    }
+  ]
+}

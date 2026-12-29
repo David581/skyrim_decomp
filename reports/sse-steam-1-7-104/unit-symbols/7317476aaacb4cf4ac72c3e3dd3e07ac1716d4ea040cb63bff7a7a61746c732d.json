@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?_libpadDeleteDevice@@YAHH@Z": {
+      "rva": 15351808,
+      "size": 89
+    },
+    "?LibpadLock_ea4a00@@YAHXZ": {
+      "rva": 15354368,
+      "size": null
+    },
+    "?g_libpadDevices_ea4000@@3PAULibpadDevice_ea4000@@A": {
+      "rva": 52914448,
+      "size": null
+    },
+    "?LibpadUnlock_ea4a30@@YAHXZ": {
+      "rva": 15354416,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?_libpadDeleteDevice@@YAHH@Z",
+        "rva": "0xea4000",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LibpadLock_ea4a00@@YAHXZ",
+        "rva": "0xea4a00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_libpadDevices_ea4000@@3PAULibpadDevice_ea4000@@A",
+        "rva": "0x3276910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LibpadUnlock_ea4a30@@YAHXZ",
+        "rva": "0xea4a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5c98b974495f6dd42ee6d8efd538a3f67c39cb7039624e4f10cbff291878e0d6.json",
+  "versions": [
+    {
+      "sha256": "5c98b974495f6dd42ee6d8efd538a3f67c39cb7039624e4f10cbff291878e0d6",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?SelectClosestSphereRayHit@@YAHPEBUhkVector4@@HPEBMPEBHHPEBUSphereRayInput_b46150@@PEAUSphereRayOutput_b46150@@@Z",
+        "?g_vectorOne183dd50@@3T__m128@@B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x111fec0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed three-plane intersection solver with determinant check under the Havok no-exception recipe",
+        "Matched zero general register renames and 90.84 percent aligned shape, testing plane negation orderings"
+      ],
+      "still_differs": "Candidate is 4 bytes shorter than the 273-byte target with unwind mismatch and minor vector scheduling differences in plane negation",
+      "suspected_cause": "Stack-frame register save sequence and negated-plane temporary packing differ in the matrix-column setup",
+      "best_similarity": 76.56,
+      "similarity_basis": "exact byte match (90.84 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/111fec0.cpp"
+      }
+    }
+  ]
+}

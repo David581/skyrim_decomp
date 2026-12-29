@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1a7660",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "forward and count-down loops",
+        "a form-loading helper and a Load method of the entry",
+        "a factory helper for the whole entry",
+        "push to the front by const reference"
+      ],
+      "still_differs": "only the registers of the counter and the new entry in the first loop are swapped",
+      "suspected_cause": "register priority; the handle maker returning by value and binding the array slot before the form id is read brought it this far",
+      "best_similarity": 96.44,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

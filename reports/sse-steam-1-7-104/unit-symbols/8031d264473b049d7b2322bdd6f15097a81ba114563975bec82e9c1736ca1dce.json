@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ProcessClone@NiNode_ee2f60@@UEAAXAEAVNiCloningProcess@@@Z": {
+      "rva": 15609696,
+      "size": 169
+    },
+    "?ProcessClone@NiAVObject@@UEAAXAEAVNiCloningProcess@@@Z": {
+      "rva": 15601520,
+      "size": null
+    },
+    "?HashPointer_ce25f0@@YAXPEAIPEBVNiAVObject@@@Z": {
+      "rva": 13510128,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ProcessClone@NiNode_ee2f60@@UEAAXAEAVNiCloningProcess@@@Z",
+        "rva": "0xee2f60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessClone@NiAVObject@@UEAAXAEAVNiCloningProcess@@@Z",
+        "rva": "0xee0f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HashPointer_ce25f0@@YAXPEAIPEBVNiAVObject@@@Z",
+        "rva": "0xce25f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

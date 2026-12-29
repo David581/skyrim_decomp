@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/92873db7c2ec80baf750097ea586da6bc0fad7e172f67e0a2209da360bcf32c9.json",
+  "versions": [
+    {
+      "sha256": "92873db7c2ec80baf750097ea586da6bc0fad7e172f67e0a2209da360bcf32c9",
+      "base": null,
+      "added": [
+        "?FindQuadTexture@TESObjectLAND@@QEBAHEPEBVTESLandTexture@@@Z"
+      ]
+    }
+  ]
+}

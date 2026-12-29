@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/480efe817bf1ca97e26cd3e6729abb1136f00bb9dc006b2fb8e1738876f1291b.json",
+  "versions": [
+    {
+      "sha256": "480efe817bf1ca97e26cd3e6729abb1136f00bb9dc006b2fb8e1738876f1291b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?GameTimeToString@Utility@papyrus@@SA_NPEAVVM@@IPEAXM@Z",
+        "??0CalendarDate@@QEAA@XZ",
+        "?GetDateFromDaysPassed@Calendar@@SAXAEAVCalendarDate@@M@Z",
+        "?GetHourFromDaysPassed@Calendar@@SAMM@Z",
+        "?GetMinutesFromDaysPassed@Calendar@@SAMM@Z",
+        "memset",
+        "?GetYear@CalendarDate@@QEBAGXZ",
+        "?GetDay@CalendarDate@@QEBAGXZ",
+        "?GetMonth@CalendarDate@@QEBAIXZ",
+        "?kDateFormat_19b2470@@3QBDB",
+        "?sprintf_s@@YAHPEAD_KPEBDZZ",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?Function14906d0@Variable@@QEAAXAEBVBSFixedString@@@Z",
+        "?Cleanup@Variable@@QEAAXXZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1CalendarDate@@QEAA@XZ",
+        "??1Variable@@QEAA@XZ"
+      ]
+    }
+  ]
+}

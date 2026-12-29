@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/29c0017905ab7731cf840e5f4e486aae09ddcec3345bee0d3c1c4030f8b452a7.json",
+  "versions": [
+    {
+      "sha256": "29c0017905ab7731cf840e5f4e486aae09ddcec3345bee0d3c1c4030f8b452a7",
+      "base": null,
+      "added": [
+        "?RemoveLightRoom@@YAXPEAVBSLight@@PEAVBSPortalGraphEntry@@PEAVBSMultiBoundRoom@@@Z",
+        "?MoveItems@BSTArrayBase@@QEAAXPEAXIIII@Z",
+        "?FindVisibility@BSPortalGraphEntry@@QEAAPEAXPEBX@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cb270d03dd46ae1bea40e3b38ba0895e63dfb98f3eadd6059816b3e1273adc1e.json",
+  "versions": [
+    {
+      "sha256": "cb270d03dd46ae1bea40e3b38ba0895e63dfb98f3eadd6059816b3e1273adc1e",
+      "base": null,
+      "added": [
+        "?ProcessMemoryProblem@MemoryManager_cdde40@@QEAAHPEAVIMemoryHeap@@HPEA_N@Z",
+        "?g_memoryProblemDepth_tls_0x6b4@@3HA",
+        "?g_memoryPass_tls_0x6b8@@3HA",
+        "?GetSingleton@MemoryProblemEventSource_cdde40@@SAPEAV1@XZ",
+        "?SendEvent@MemoryProblemEventSource_cdde40@@QEAAXPEBUMemoryProblemEvent_cdde40@@@Z",
+        "?ProcessMemoryProblemImpl@MemoryManager_cdde40@@QEAAHPEAVIMemoryHeap@@HPEA_N@Z"
+      ]
+    }
+  ]
+}

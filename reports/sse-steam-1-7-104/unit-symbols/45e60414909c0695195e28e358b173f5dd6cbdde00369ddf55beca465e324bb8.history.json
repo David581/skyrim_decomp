@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/45e60414909c0695195e28e358b173f5dd6cbdde00369ddf55beca465e324bb8.json",
+  "versions": [
+    {
+      "sha256": "45e60414909c0695195e28e358b173f5dd6cbdde00369ddf55beca465e324bb8",
+      "base": null,
+      "added": [
+        "?Functione1f0f0@@YAXPEAV?$GHash@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@U?$GlobalHashAllocator@$01@@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@V?$GHashsetCachedEntry@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@@@@@AEBIAEBUResourceHandle_e1f0f0@@@Z",
+        "?AddRef@Resource_e1f0f0@@QEAAXXZ",
+        "?Release@Resource_e1f0f0@@QEAAXXZ",
+        "??$Add@UNodeRef@?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@@?$GHashSetBase@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@U?$GlobalHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@UNodeHashF@1@@@@@QEAAXPEAXAEBUNodeRef@?$GHashNode@IUResourceHandle_e1f0f0@@V?$GFixedSizeHash@I@@@@_K@Z"
+      ]
+    }
+  ]
+}

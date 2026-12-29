@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/70212250eda953d624582d234b9bc55d65c910fa317a63aab2fb2cf033e1c4db.json",
+  "versions": [
+    {
+      "sha256": "70212250eda953d624582d234b9bc55d65c910fa317a63aab2fb2cf033e1c4db",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CheckRestoreTarget@CombatMagicCasterRestore@@SA_NPEAVCombatController_834000@@PEAVActor@@I_N@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetActorValuePercentage@@YAMPEAVActor@@I@Z",
+        "?CalcRestorePercentage@CombatAIFormulas@@SAMPEAVActor@@I@Z",
+        "?g_restoreStopMargin20a2d40@@3MB",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

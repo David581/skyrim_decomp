@@ -1,6 +1,7 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations through the included headers).
+// Source exposure: mixed (CrashLogger PDB names and layout seen, none taken as a name of this unit; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations through BSTDerivedCreator.h; community declarations through the included headers; CombatPathT_8e8d90.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// BSPathingRequest, BSTSmartPointer, CombatObject, CombatPathDestinationNone, CombatPathRequestGeneric, CombatPathT, CombatPathingRequestGeneric, CombatPathingSearchPolicyStandard, NiPoint3: from skyrim/ai/combat/CombatPathT_8e8d90.h, labelled there
 // CombatPathingGoalPolicyFindAttackLocation: EXE_RTTI; the class name is that of the image's type descriptors, whose empty base CombatPathingGoalPolicy is left out
 // ScatterTable, ScatterTableEntries, ScatterTableTraits: STANDIN GUESS(low); the part of the hash table classes that the creators construct
 // capacity, freeCount, lastFree, terminator, entries, a_terminator, g_tableEnd20b9ea0, ScatterTableEntries::unk00, ScatterTableEntries::unk18, ScatterTable::unk00, ScatterTable::unk08: GUESS(low)

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4e4a301ee6ba6be5fc55be0c815004c31e3f62d0172e6c14661d833001caa136.json",
+  "versions": [
+    {
+      "sha256": "4e4a301ee6ba6be5fc55be0c815004c31e3f62d0172e6c14661d833001caa136",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSProceduralLightningController@@QEAA@XZ",
+        "??0NiInterpController@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7BSProceduralLightningController@@6B@",
+        "??0Instance@Lightning@BSProceduralGeometry@@QEAA@XZ",
+        "??1?$NiPointer@VNiInterpolator@@@@QEAA@XZ",
+        "??0?$NiPointer@VNiInterpolator@@@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "??1NiInterpController@@UEAA@XZ",
+        "??1?$BSTEventSource@UBSProceduralGeomEvent@@@@QEAA@XZ",
+        "??1?$NiPointer@VBSDynamicTriShape@@@@QEAA@XZ",
+        "??1Instance@Lightning@BSProceduralGeometry@@QEAA@XZ",
+        "??1?$NiPointer@VNiShadeProperty@@@@QEAA@XZ",
+        "??1EventSinkArray@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

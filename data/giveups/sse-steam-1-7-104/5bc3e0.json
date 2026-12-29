@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5bc3e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "reference in place of a pointer",
+        "unsigned archetype and an if form for it",
+        "loop variable forms and a count-down loop",
+        "insert through a free helper, by const reference, flag before the node"
+      ],
+      "still_differs": "the size is equal; the list pointer and the saved archetype sit in the registers of each other",
+      "suspected_cause": "register priority; the exception data needs the list node destructor that calls RemoveAll with two null functions",
+      "best_similarity": 90.77,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

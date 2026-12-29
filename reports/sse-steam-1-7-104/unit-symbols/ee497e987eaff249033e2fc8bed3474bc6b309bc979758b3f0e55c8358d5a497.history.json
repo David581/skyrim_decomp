@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee497e987eaff249033e2fc8bed3474bc6b309bc979758b3f0e55c8358d5a497.json",
+  "versions": [
+    {
+      "sha256": "ee497e987eaff249033e2fc8bed3474bc6b309bc979758b3f0e55c8358d5a497",
+      "base": null,
+      "added": [
+        "__std_terminate",
+        "??0Sha256TextDigest@@QEAA@XZ",
+        "memset",
+        "InitSha256_14443d0"
+      ]
+    }
+  ]
+}

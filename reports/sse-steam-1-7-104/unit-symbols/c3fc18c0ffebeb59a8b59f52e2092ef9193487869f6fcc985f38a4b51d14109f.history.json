@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c3fc18c0ffebeb59a8b59f52e2092ef9193487869f6fcc985f38a4b51d14109f.json",
+  "versions": [
+    {
+      "sha256": "c3fc18c0ffebeb59a8b59f52e2092ef9193487869f6fcc985f38a4b51d14109f",
+      "base": null,
+      "added": [
+        "__xmm@7f7fffff7f7fffff7f7fffff00000000",
+        "__CxxFrameHandler3",
+        "?UpdateMovementSpeed@Character@@QEAAXXZ",
+        "?Function701250@ActorProcess@@QEBA_NAEAUTypeData@Movement@@@Z",
+        "?Function6ae5c0@Character@@QEAAXAEAUTypeData@Movement@@@Z",
+        "?Function702560@ActorProcess@@QEAAXAEBUTypeData@Movement@@@Z",
+        "?GetTypeID@MovementMessageMovementTypeChange@@SAIXZ",
+        "?Function797c60@MovementControllerNPC@@QEAA_NI@Z",
+        "??0MovementMessageMovementTypeChange@@QEAA@AEBUTypeData@Movement@@0@Z",
+        "?Function120eb60@MaxSpeeds@Movement@@QEBA_NXZ",
+        "?Function798400@MovementControllerNPC@@QEAAX_N@Z",
+        "??1MovementMessageMovementTypeChange@@UEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1TypeData@Movement@@QEAA@XZ"
+      ]
+    }
+  ]
+}

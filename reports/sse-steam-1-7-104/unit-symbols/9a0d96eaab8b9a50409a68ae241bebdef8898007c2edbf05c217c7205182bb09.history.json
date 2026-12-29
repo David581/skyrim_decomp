@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9a0d96eaab8b9a50409a68ae241bebdef8898007c2edbf05c217c7205182bb09.json",
+  "versions": [
+    {
+      "sha256": "9a0d96eaab8b9a50409a68ae241bebdef8898007c2edbf05c217c7205182bb09",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?ProcessFadingLODFeature@BSShaderProperty@@SA_NMMMMAEAMAEAH@Z"
+      ]
+    }
+  ]
+}

@@ -4,6 +4,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140480000_2_f4.cpp:162
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/staging/blk_00560000_od.cpp:1460
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bscore/bssimplelist.inl:62
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140400000_d_f4.cpp:292 resembles AIProcess::operator new (operatornew) (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Adapted bodies: BSSimpleList::RemoveAll, after bssimplelist.inl:62; the shared headers name those of their helpers
 // BSSimpleList::RemoveAll: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); its callback follows the merged unmapped/support/FreeFunction_17f6b0.cpp
 // ObjectRefHandleList, a_destroy, a_context: GUESS(low)
@@ -17,6 +18,12 @@
 
 using ObjectRefHandleList = BSSimpleList<ObjectRefHandle>;
 static_assert(sizeof(ObjectRefHandleList) == 0x10, "ObjectRefHandleList size");
+
+// The room for a new process, from the heap of the game.
+inline void* AIProcess::operator new(std::size_t a_size)
+{
+    return MemoryManager::Instance().Allocate(a_size, 0, false);
+}
 
 // Drops every element of a list; the other nodes go to the callback, or are deleted when there is none.
 template <class T>

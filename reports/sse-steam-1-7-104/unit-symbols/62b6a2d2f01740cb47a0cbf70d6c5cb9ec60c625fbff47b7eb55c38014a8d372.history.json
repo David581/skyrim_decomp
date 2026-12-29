@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/62b6a2d2f01740cb47a0cbf70d6c5cb9ec60c625fbff47b7eb55c38014a8d372.json",
+  "versions": [
+    {
+      "sha256": "62b6a2d2f01740cb47a0cbf70d6c5cb9ec60c625fbff47b7eb55c38014a8d372",
+      "base": null,
+      "added": [
+        "__std_terminate",
+        "?Function3ff440@@YAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_collector31e0b40@@3PEAVPhantomPointCollector3ffb10@@EA",
+        "??_GPhantomPointCollector3ffb10@@QEAAPEAXI@Z",
+        "?g_collector31e0b38@@3PEAVPhantomPointCollector3ffb10@@EA"
+      ]
+    }
+  ]
+}

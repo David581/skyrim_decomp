@@ -1,12 +1,13 @@
 // Source exposure: mixed (the pinned image listing; the run-time type information of the pinned image; community headers (CommonLibSSE-NG); CrashLogger PDB names; the FO4 sibling).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140180000_5_o2.cpp:649 resembles RefHandle::operator= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // TESForm, TESObjectREFR, Hazard, Projectile, Explosion: EXE_RTTI STANDIN; partial views, other headers declare their own
 // TESForm::~TESForm: EXE_RTTI
 // RefHandle: GUESS(low) STANDIN; partial views, other headers declare their own
-// kAgeStep, kHasHandleShift, kHandleIndexShift, g_invalidHandle219e55c, TESForm::unk08, RefHandle::RefHandle, RefHandle::operator=, RefHandle::Set, RefHandle::handle, RefHandleCreator, RefHandleCreator::Create, RefHandleCreator::GetHandle, RefHandleCreator::HasHandle, RefHandleCreator::CurrentHandle, RefHandleCreator::SetHandleIndex: GUESS(low)
+// TESForm::formType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// kAgeStep, kHasHandleShift, kHandleIndexShift, g_invalidHandle219e55c, TESForm::unk08, TESForm::unk1B, RefHandle::RefHandle, RefHandle::operator=, RefHandle::Set, RefHandle::handle, RefHandleCreator, RefHandleCreator::Create, RefHandleCreator::GetHandle, RefHandleCreator::HasHandle, RefHandleCreator::CurrentHandle, RefHandleCreator::SetHandleIndex: GUESS(low)
 // a_object, a_handle, a_rhs, a_index, a_age, index, result, lock, entry, next: GUESS(low)
 #pragma once
 
@@ -30,7 +31,9 @@ class TESForm
 public:
     virtual ~TESForm();
 
-    std::uint8_t unk08[0x18];  // 08
+    std::uint8_t unk08[0x12];  // 08
+    std::uint8_t formType;     // 1A
+    std::uint8_t unk1B[0x05];  // 1B
 };
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
 

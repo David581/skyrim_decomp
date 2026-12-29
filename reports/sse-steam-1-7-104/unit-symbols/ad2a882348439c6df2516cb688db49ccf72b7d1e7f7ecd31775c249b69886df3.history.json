@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ad2a882348439c6df2516cb688db49ccf72b7d1e7f7ecd31775c249b69886df3.json",
+  "versions": [
+    {
+      "sha256": "ad2a882348439c6df2516cb688db49ccf72b7d1e7f7ecd31775c249b69886df3",
+      "base": null,
+      "added": [
+        "?ClearItems@ListSourcee34dc0@@UEAAXPEAU?$ReallocArray@UIteme34dc0@@U?$MovableHeapAllocator@UIteme34dc0@@$01@@UGArrayDefaultPolicy@@@@@Z",
+        "?pGlobalHeap@GMemory@@2PEAVGMemoryHeap@@EA",
+        "?Reserve@?$ReallocArrayBase@UIteme34dc0@@U?$MovableHeapAllocator@UIteme34dc0@@$01@@UGArrayDefaultPolicy@@@@QEAAXPEBX_K@Z"
+      ]
+    }
+  ]
+}

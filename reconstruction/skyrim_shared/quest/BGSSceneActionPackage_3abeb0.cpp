@@ -1,39 +1,43 @@
-// Source exposure: mixed (community headers; the pinned image listing).
-// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// Code origin: written from the pinned image listing for 0x3abeb0.
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; the pinned image listing).
+// Code origin: written from the pinned image listing for 0x3abeb0; this version of the merged unit uses the member and callee names of the header.
 // Adapted bodies: none
-// 0x3abeb0 BGSSceneActionPackage::Function3abeb0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0x3abeb0 BGSSceneActionPackage::Unk_02
+// CI hash: 0x3abeb0 ?Unk_02@BGSSceneActionPackage@@UEAAXPEAVTESForm@@@Z
 #include "BGSSceneActionPackage_3abeb0.h"
 
-void ResolveFormID(std::uint32_t& a_id, TESFile* a_file);
-TESForm* LookupFormByID(std::uint32_t a_id);
-
-// Resolves each stored package form ID to a TESPackage pointer and removes invalid entries.
-void BGSSceneActionPackage::Function3abeb0(TESForm* a_parent)
+namespace
 {
-    InitItemBase(a_parent);
+constexpr std::uint8_t kPackageFormType = 0x4F;
+constexpr std::int32_t kOwnFile = -1;  // the last file that changes the form
+}
 
-    for (std::uint32_t i = 0; i < pkgCount.size; ++i) {
-        std::uint32_t formID = static_cast<std::uint32_t>(reinterpret_cast<std::uintptr_t>(packages[i]));
-        ResolveFormID(formID, a_parent->GetFile(-1));
+// Turns the saved form number of each package into the package itself and drops the entries that name no package.
+void BGSSceneActionPackage::Unk_02(TESForm* a_parent)
+{
+    BGSSceneAction::Unk_02(a_parent);
+
+    for (std::uint32_t i = 0; i < packages.count.value; ++i) {
+        std::uint32_t formID = packages.items[i].savedFormID;
+        TESForm::AddCompileIndex(formID, a_parent->GetFile(kOwnFile));
         if (formID != 0) {
-            TESForm* form = LookupFormByID(formID);
-            if (form && form->formType == 0x4F) {
-                packages[i] = static_cast<TESPackage*>(form);
+            TESForm* const form = TESForm::LookupFormById(formID);
+            if (form && form->formType == kPackageFormType) {
+                packages.items[i].form = static_cast<TESPackage*>(form);
             } else {
                 formID = 0;
             }
         }
         if (formID == 0) {
-            std::uint32_t count = pkgCount.size;
-            TESPackage** data = packages;
-            if (count == 1) {
-                if (data) {
-                    pkgCount.size = 0;
+            const std::uint32_t size = packages.count.value;
+            SavedPackage* const items = packages.items;
+            if (size == 1) {
+                if (items) {
+                    packages.count.value = 0;
                 }
             } else {
-                pkgCount.ShiftElements(data, i, i + 1, count - i - 1, 8);
-                --pkgCount.size;
+                packages.count.RemoveElements(items, i, i + 1, size - i - 1, sizeof(SavedPackage));
+                --packages.count.value;
             }
             --i;
         }

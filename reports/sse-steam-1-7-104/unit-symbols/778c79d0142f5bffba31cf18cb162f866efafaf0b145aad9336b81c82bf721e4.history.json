@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/778c79d0142f5bffba31cf18cb162f866efafaf0b145aad9336b81c82bf721e4.json",
+  "versions": [
+    {
+      "sha256": "778c79d0142f5bffba31cf18cb162f866efafaf0b145aad9336b81c82bf721e4",
+      "base": null,
+      "added": [
+        "?FixNextIdles@TESIdleForm_3b74c0@@QEAAXPEAVNiFormArray@@@Z",
+        "??_R0?AVTESIdleForm@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?Compact@NiFormArray@@QEAAXXZ",
+        "?InsertFormAt@NiFormArray@@QEAAXIPEAVTESForm@@@Z"
+      ]
+    }
+  ]
+}

@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "7e0259d372402421fb4dc2ccd492cb4f61f7b5bc44ab540950690d91e403bc71",
+        "object_sha256": "ed07c96c7b68388bfc2d3198b847a55c580ba2580d9c487c4f5b12086bcba58f",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/skyrim/interface/ContentMenu_5741b0.cpp",
@@ -37,7 +37,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "519b06de97a86da6b00f3fc40adc9e091ad5a8c9",
+    "base_sha": "c5d3ae7e4a8384d58529b20d2dd184f735e77155",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -48,7 +48,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "2a3c55fcbd807595e1d3cda615cf6a3c33126396",
+    "head_sha": "7838d362910d2d223f725f36e2ae3362a99e7003",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -61,10 +61,10 @@
     "recipe_sha256": "82cadfcb4415b21c1f923d1c9f2f49e7a72cf49fbb5c4765d3fe6f78ad23c4a3",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52215542220,
+    "run_id": 52441085405,
     "rva": "0x5741b0",
     "schema": 2,
-    "source_sha256": "59d7800fd29ebd3b7b62ec18719f07986e4514d577e5d7c4334bf4d37cb9ef4c",
+    "source_sha256": "48d8dedbb4b2593e0bb370d830d143bee008bccfa4d18161609cc51a29f07ae9",
     "status": "pass",
     "symbols": [
       "?Function5741b0@ContentMenu@@QEAAX_NPEBDAEBVGFxValue@@@Z"
@@ -100,7 +100,7 @@
         "candidate": {
           "code_section_sha256": "4acda926b9773c649c00417c85e5c33da5a78211369f751ac969f05121b07127",
           "code_sections": 5,
-          "object_sha256": "7e0259d372402421fb4dc2ccd492cb4f61f7b5bc44ab540950690d91e403bc71"
+          "object_sha256": "ed07c96c7b68388bfc2d3198b847a55c580ba2580d9c487c4f5b12086bcba58f"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -199,7 +199,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/interface/ContentMenu_5741b0.cpp",
-          "source_revision": "59d7800fd29ebd3b7b62ec18719f07986e4514d577e5d7c4334bf4d37cb9ef4c"
+          "source_revision": "48d8dedbb4b2593e0bb370d830d143bee008bccfa4d18161609cc51a29f07ae9"
         },
         "symbol_map_sha256": "e89f97364860ea4863bf49256d47866b739349fda928a605693554828c4fc8a0",
         "target": {
@@ -212,7 +212,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/interface/ContentMenu_5741b0.cpp",
-    "digest": "59d7800fd29ebd3b7b62ec18719f07986e4514d577e5d7c4334bf4d37cb9ef4c",
+    "digest": "48d8dedbb4b2593e0bb370d830d143bee008bccfa4d18161609cc51a29f07ae9",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/skyrim/interface/ContentMenu_5741b0.cpp",

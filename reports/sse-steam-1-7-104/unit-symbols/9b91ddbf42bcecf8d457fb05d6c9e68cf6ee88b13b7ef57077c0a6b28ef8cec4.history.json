@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9b91ddbf42bcecf8d457fb05d6c9e68cf6ee88b13b7ef57077c0a6b28ef8cec4.json",
+  "versions": [
+    {
+      "sha256": "9b91ddbf42bcecf8d457fb05d6c9e68cf6ee88b13b7ef57077c0a6b28ef8cec4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VMovementPlannerArbiter@@VMovementArbiter@@@@UEBAPEAVMovementArbiter@@XZ",
+        "_Init_thread_epoch",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MovementArbiter@@QEAA@XZ",
+        "??_7MovementPlannerArbiter@@6BMovementArbiter@@@",
+        "??_7MovementPlannerArbiter@@6BIMovementPlannerSetArbitration@@@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?$TSS0@?1??NullPlannerTracker@@YAPEAV?$IMovementAgentDataTracker@UIMovementPlannerAgent@@VMovementPlannerAgentReturnDataSmallDelta@@@@XZ@4HA",
+        "?tracker@?1??NullPlannerTracker@@YAPEAV?$IMovementAgentDataTracker@UIMovementPlannerAgent@@VMovementPlannerAgentReturnDataSmallDelta@@@@XZ@4V?$MovementAgentNullTracker@UIMovementPlannerAgent@@VMovementPlannerAgentReturnDataSmallDelta@@@@A",
+        "_Init_thread_header",
+        "??_7?$MovementAgentNullTracker@UIMovementPlannerAgent@@VMovementPlannerAgentReturnDataSmallDelta@@@@6B@",
+        "??__Ftracker@?1??NullPlannerTracker@@YAPEAV?$IMovementAgentDataTracker@UIMovementPlannerAgent@@VMovementPlannerAgentReturnDataSmallDelta@@@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??3@YAXPEAX_K@Z",
+        "??1MovementArbiter@@UEAA@XZ",
+        "??1IMovementPlannerSetArbitration@@UEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

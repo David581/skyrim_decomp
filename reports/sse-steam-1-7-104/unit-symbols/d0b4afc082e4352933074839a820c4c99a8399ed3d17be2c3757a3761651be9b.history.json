@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d0b4afc082e4352933074839a820c4c99a8399ed3d17be2c3757a3761651be9b.json",
+  "versions": [
+    {
+      "sha256": "d0b4afc082e4352933074839a820c4c99a8399ed3d17be2c3757a3761651be9b",
+      "base": null,
+      "added": [
+        "?Function122edf0@@YAXPEAU?$BSTSmallArray@UObstaclePolygon@VelocityObstacle@@$03@@II@Z",
+        "??0ObstaclePolygon@VelocityObstacle@@QEAA@XZ"
+      ]
+    }
+  ]
+}

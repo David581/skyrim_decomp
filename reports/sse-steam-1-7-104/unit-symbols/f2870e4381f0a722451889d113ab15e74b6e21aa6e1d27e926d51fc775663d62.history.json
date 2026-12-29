@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f2870e4381f0a722451889d113ab15e74b6e21aa6e1d27e926d51fc775663d62.json",
+  "versions": [
+    {
+      "sha256": "f2870e4381f0a722451889d113ab15e74b6e21aa6e1d27e926d51fc775663d62",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??0hkgpJobQueue@@QEAA@H@Z",
+        "?DetectHardwareThreads@HkpObj_ab37d0@@QEAAXXZ",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "??0hkCriticalSection@@QEAA@H@Z",
+        "??0hkSemaphore@@QEAA@HH@Z",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "?_reserve@hkArrayUtil@@SAXAEAVhkMemoryAllocator@@PEAXHH@Z",
+        "??0hkThread@@QEAA@XZ",
+        "?g_emptyText19bfc31@@3QBDB",
+        "?threadStart@hkgpJobQueue@@CAIPEAX@Z",
+        "?Start@hkThread@@QEAA?AW4hkResult@@P6AIPEAX@Z0PEBDH@Z"
+      ]
+    }
+  ]
+}

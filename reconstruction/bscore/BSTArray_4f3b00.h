@@ -2,8 +2,10 @@
 // Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h:427
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140260000_c_f2_mbstarrayheap-nipoint3copy-nipoint3.cpp:266 resembles BSTArray::ConstructDefaultItems (not opened while drafting the member change of this unit; the body comes from the source above; CC0-1.0)
 // BSTArray, BSTArrayHeapAllocator, ConstructDefaultItems, QBuffer: SIBLING(fo4-private@1b765c70, author-permission) STANDIN; declarations
-// BSPathingLocation, pBuffer, iAllocSize, data: GUESS(low)
+// BSPathingLocation, pBuffer, iAllocSize: GUESS(low)
+// position, ptr10, ptr18, ptr20, flags28: GUESS(low); as in the merged bscore/BSTArray_4f3b50.h, from the constructor at 0x11b65c0
 #pragma once
 
 #include <new>
@@ -11,10 +13,15 @@
 class BSPathingLocation
 {
 public:
-    BSPathingLocation();
+    BSPathingLocation();  // callee at 0x11b65c0
 
-    unsigned char data[0x30];
+    float position[3];     // 00
+    void* ptr10;           // 10
+    void* ptr18;           // 18
+    void* ptr20;           // 20
+    unsigned int flags28;  // 28
 };
+static_assert(sizeof(BSPathingLocation) == 0x30, "pathing location size");
 
 class BSTArrayHeapAllocator
 {

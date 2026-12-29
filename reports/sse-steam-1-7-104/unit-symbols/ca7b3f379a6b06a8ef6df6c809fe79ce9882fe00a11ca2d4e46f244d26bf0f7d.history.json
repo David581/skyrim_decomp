@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ca7b3f379a6b06a8ef6df6c809fe79ce9882fe00a11ca2d4e46f244d26bf0f7d.json",
+  "versions": [
+    {
+      "sha256": "ca7b3f379a6b06a8ef6df6c809fe79ce9882fe00a11ca2d4e46f244d26bf0f7d",
+      "base": null,
+      "added": [
+        "__std_terminate",
+        "??$emplace_back@$$V@?$FixedVector@UElement_14051f0@@$07$00$00V?$GrowthAllocator@UElement_14051f0@@@@@impl@bnet@@QEAAAEAUElement_14051f0@@XZ",
+        "??$construct@UElement_14051f0@@$$V@?$GrowthAllocator@UElement_14051f0@@@@QEAAXPEAUElement_14051f0@@@Z",
+        "??$_Emplace_reallocate@$$V@?$vector@UElement_14051f0@@V?$GrowthAllocator@UElement_14051f0@@@@@std@@QEAAPEAUElement_14051f0@@QEAU2@@Z",
+        "gLogChannel_20d5024",
+        "LogFilter_128c360",
+        "LogConsoleEn_128c380",
+        "LogVerbosity_128c340",
+        "?g_capacityExceeded_1acf9a0@@3QBDB",
+        "?g_fixedVectorWarning_1acf9f0@@3QBDB",
+        "LogConsole_12586a0",
+        "LogSinkEn_128c1a0",
+        "LogSink_12586e0",
+        "?_Reallocate_exactly@?$vector@UElement_14051f0@@V?$GrowthAllocator@UElement_14051f0@@@@@std@@AEAAX_K@Z",
+        "??0Element_14051f0@@QEAA@$$QEAU0@@Z",
+        "??$_Emplace_reallocate@UElement_14051f0@@@?$vector@UElement_14051f0@@V?$GrowthAllocator@UElement_14051f0@@@@@std@@QEAAPEAUElement_14051f0@@QEAU2@$$QEAU2@@Z",
+        "?destroyLocal@?$FixedVector@UElement_14051f0@@$07$00$00V?$GrowthAllocator@UElement_14051f0@@@@@impl@bnet@@QEAAXXZ",
+        "memset",
+        "?_Xlength@?$vector@UElement_14051f0@@V?$GrowthAllocator@UElement_14051f0@@@@@std@@CAXXZ"
+      ]
+    }
+  ]
+}

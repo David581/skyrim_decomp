@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d1e330d090538bbec6e7a4c512b6c9e3fef0fa057e2627eb153c833b6bb0b255.json",
+  "versions": [
+    {
+      "sha256": "d1e330d090538bbec6e7a4c512b6c9e3fef0fa057e2627eb153c833b6bb0b255",
+      "base": null,
+      "added": [
+        "??0BGSReferenceEffect@@QEAA@XZ",
+        "??0TESForm@@QEAA@XZ",
+        "??_7BGSReferenceEffect@@6B@"
+      ]
+    }
+  ]
+}

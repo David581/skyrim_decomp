@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6175d0607bd7708c031286b6411955fc8fd2fd1e925168ca196f5d13b9bf523b.json",
+  "versions": [
+    {
+      "sha256": "6175d0607bd7708c031286b6411955fc8fd2fd1e925168ca196f5d13b9bf523b",
+      "base": null,
+      "added": [
+        "??4ArgsType@DBTraits@BGSBtoDB@@QEAAAEAV012@$$QEAV012@@Z",
+        "?Release@BSTextureDBHandle@@SAXPEAX@Z"
+      ]
+    }
+  ]
+}

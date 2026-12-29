@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0SummonCreatureEffect_5e2ee0@@QEAA@PEAVMagicCaster@@PEAVMagicItem@@PEAVEffect@@@Z": {
+      "rva": 6172384,
+      "size": 178
+    },
+    "??0ActiveEffect@@QEAA@PEAVMagicCaster@@PEAVMagicItem@@PEAVEffect@@@Z": {
+      "rva": 6007344,
+      "size": null
+    },
+    "??_7SummonCreatureEffect_5e2ee0@@6B@": {
+      "rva": 26198168,
+      "size": null
+    },
+    "?ZERO@NiPoint3@@2U1@B": {
+      "rva": 53593176,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0SummonCreatureEffect_5e2ee0@@QEAA@PEAVMagicCaster@@PEAVMagicItem@@PEAVEffect@@@Z",
+        "rva": "0x5e2ee0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ActiveEffect@@QEAA@PEAVMagicCaster@@PEAVMagicItem@@PEAVEffect@@@Z",
+        "rva": "0x5baa30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7SummonCreatureEffect_5e2ee0@@6B@",
+        "rva": "0x18fc098",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ZERO@NiPoint3@@2U1@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

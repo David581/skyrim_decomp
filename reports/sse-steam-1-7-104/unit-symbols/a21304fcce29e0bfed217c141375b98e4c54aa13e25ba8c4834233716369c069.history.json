@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a21304fcce29e0bfed217c141375b98e4c54aa13e25ba8c4834233716369c069.json",
+  "versions": [
+    {
+      "sha256": "a21304fcce29e0bfed217c141375b98e4c54aa13e25ba8c4834233716369c069",
+      "base": null,
+      "added": [
+        "?sub_140BDE5D0@hkMemoryStreamReader_cba670@@UEAAHH@Z"
+      ]
+    }
+  ]
+}

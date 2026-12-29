@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dd334f429c0f7d0b1df0903e7b9681cf7299682d677b9923024aa08be4dfee4a.json",
+  "versions": [
+    {
+      "sha256": "dd334f429c0f7d0b1df0903e7b9681cf7299682d677b9923024aa08be4dfee4a",
+      "base": null,
+      "added": [
+        "?GetString@BSWaterShaderPixelConstants@@SAPEBDI@Z",
+        "__ImageBase",
+        "?kTextureProjName@@3QBDB",
+        "?kShallowColorName@@3QBDB",
+        "?kDeepColorName@@3QBDB",
+        "?kReflectionColorName@@3QBDB",
+        "?kFresnelRIName@@3QBDB",
+        "?kBlendRadiusName@@3QBDB",
+        "?kPosAdjustName@@3QBDB",
+        "?kReflectPlaneName@@3QBDB",
+        "?kCameraDataName@@3QBDB",
+        "?kProjDataName@@3QBDB",
+        "?kVarAmountsName@@3QBDB",
+        "?kFogParamName@@3QBDB",
+        "?kFogNearColorName@@3QBDB",
+        "?kFogFarColorName@@3QBDB",
+        "?kSunDirName@@3QBDB",
+        "?kSunColorName@@3QBDB",
+        "?kNumLightsName@@3QBDB",
+        "?kLightPosName@@3QBDB",
+        "?kLightColorName@@3QBDB",
+        "?kWaterParamsName@@3QBDB",
+        "?kDepthControlName@@3QBDB",
+        "?kSSRParamsName@@3QBDB",
+        "?kSSRParams2Name@@3QBDB",
+        "?kNormalsAmplitudeName@@3QBDB",
+        "?kVPOSOffsetName@@3QBDB",
+        "?kNoWaterPixelConstantName@@3QBDB"
+      ]
+    }
+  ]
+}

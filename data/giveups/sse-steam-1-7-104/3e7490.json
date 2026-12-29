@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3e7490",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the holder of a model with an inline destructor",
+        "loading both weights in place and through a helper",
+        "the helper with an array, or with race and sex"
+      ],
+      "still_differs": "23 bytes short",
+      "suspected_cause": "a helper that is a member of the array or takes the model object",
+      "best_similarity": 40.7,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -1,20 +1,9 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// Argument_1275ef0, data, Owner_1275ef0, reserved, state, Forward_1275ef0, Function1275ef0, owner, argument, first, second: GUESS(low)
+// Code origin: original reconstruction from the pinned image listing; the class is in the included KeyedTextLists1275e80.h.
+// AddFirst1275ef0, a_lists, a_key, a_value, a_text: GUESS(low)
 #pragma once
 
-struct Argument_1275ef0 {
-    unsigned long long data[5];
-    Argument_1275ef0(const Argument_1275ef0&);
-    ~Argument_1275ef0();
-};
+#include "unmapped/support/KeyedTextLists1275e80.h"
 
-struct Owner_1275ef0 {
-    void* reserved[39];
-    void* state;
-};
-
-void Forward_1275ef0(Owner_1275ef0*, Argument_1275ef0, void*, void*, void**);
-
-void Function1275ef0(Owner_1275ef0* owner, Argument_1275ef0 argument, void* first, void* second);
+void AddFirst1275ef0(KeyedTextLists1275e80& a_lists, Capture584b00 a_key, std::uint64_t a_value, const char* a_text);  // compared: 0x1275ef0

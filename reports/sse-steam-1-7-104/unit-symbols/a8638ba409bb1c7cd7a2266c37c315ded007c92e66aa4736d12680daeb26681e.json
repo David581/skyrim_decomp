@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkpListAgent_c8b3e0@@QEAA@AEBUhkpCdBody@@0AEBUhkpCollisionInput_c7f5e0@@PEAVhkpContactMgr@@@Z": {
+      "rva": 13153248,
+      "size": 75
+    },
+    "??_7hkpListAgent_c8b3e0@@6B@": {
+      "rva": 27372488,
+      "size": null
+    },
+    "?Init_c9caf0@@YAXAEAUAgentEntryArray_c7f5e0@@@Z": {
+      "rva": 13224688,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkpListAgent_c8b3e0@@QEAA@AEBUhkpCdBody@@0AEBUhkpCollisionInput_c7f5e0@@PEAVhkpContactMgr@@@Z",
+        "rva": "0xc8b3e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpListAgent_c8b3e0@@6B@",
+        "rva": "0x1a1abc8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init_c9caf0@@YAXAEAUAgentEntryArray_c7f5e0@@@Z",
+        "rva": "0xc9caf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

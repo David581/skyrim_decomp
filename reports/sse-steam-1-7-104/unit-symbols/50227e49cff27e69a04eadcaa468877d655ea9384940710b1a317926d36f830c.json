@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Setup@ImageSpaceEffectDepthOfField@@UEAAXPEAVImageSpaceManager@@PEAVImageSpaceEffectParam@@@Z": {
+      "rva": 22351136,
+      "size": 1343
+    },
+    "?Function1553df0@ImageSpaceEffect@@QEAAXI@Z": {
+      "rva": 22363632,
+      "size": null
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "??0ImageSpaceShaderParam@@QEAA@XZ": {
+      "rva": 22195728,
+      "size": null
+    },
+    "?Function152b1e0@ImageSpaceShaderParam@@QEAAXXZ": {
+      "rva": 22196704,
+      "size": null
+    },
+    "?ResizeConstantGroup@ImageSpaceShaderParam@@QEAAXHH@Z": {
+      "rva": 22066736,
+      "size": null
+    },
+    "?g_dofParams20d7410@@3PAMA": {
+      "rva": 34436112,
+      "size": null
+    },
+    "?Function152b1b0@ImageSpaceShaderParam@@QEAAXHPEBMH@Z": {
+      "rva": 22196656,
+      "size": null
+    },
+    "?Function1554150@ImageSpaceEffect@@QEAAXIPEAV1@PEAVImageSpaceShaderParam@@I@Z": {
+      "rva": 22364496,
+      "size": null
+    },
+    "?Function1554270@ImageSpaceEffect@@QEAAXIII@Z": {
+      "rva": 22364784,
+      "size": null
+    },
+    "?Function1554310@ImageSpaceEffect@@QEAAXIIIII@Z": {
+      "rva": 22364944,
+      "size": null
+    },
+    "?Function1554480@ImageSpaceEffectDepthOfField@@QEAAXIIIIIIIII@Z": {
+      "rva": 22365312,
+      "size": null
+    },
+    "?Function1554550@ImageSpaceEffectDepthOfField@@QEAAXIIIIIIIIIII@Z": {
+      "rva": 22365520,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Setup@ImageSpaceEffectDepthOfField@@UEAAXPEAVImageSpaceManager@@PEAVImageSpaceEffectParam@@@Z",
+        "rva": "0x1550d20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1553df0@ImageSpaceEffect@@QEAAXI@Z",
+        "rva": "0x1553df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ImageSpaceShaderParam@@QEAA@XZ",
+        "rva": "0x152ae10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function152b1e0@ImageSpaceShaderParam@@QEAAXXZ",
+        "rva": "0x152b1e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResizeConstantGroup@ImageSpaceShaderParam@@QEAAXHH@Z",
+        "rva": "0x150b630",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_dofParams20d7410@@3PAMA",
+        "rva": "0x20d7410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function152b1b0@ImageSpaceShaderParam@@QEAAXHPEBMH@Z",
+        "rva": "0x152b1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1554150@ImageSpaceEffect@@QEAAXIPEAV1@PEAVImageSpaceShaderParam@@I@Z",
+        "rva": "0x1554150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1554270@ImageSpaceEffect@@QEAAXIII@Z",
+        "rva": "0x1554270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1554310@ImageSpaceEffect@@QEAAXIIIII@Z",
+        "rva": "0x1554310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1554480@ImageSpaceEffectDepthOfField@@QEAAXIIIIIIIII@Z",
+        "rva": "0x1554480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1554550@ImageSpaceEffectDepthOfField@@QEAAXIIIIIIIIIII@Z",
+        "rva": "0x1554550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5925ad46670b6c38e530567b3d894224a0b166985ceb7afdcebb1ac534d8cd0d.json",
+  "versions": [
+    {
+      "sha256": "5925ad46670b6c38e530567b3d894224a0b166985ceb7afdcebb1ac534d8cd0d",
+      "base": null,
+      "added": [
+        "?IsInFaction@TESActorBaseData_1ddf00@@QEBA_NPEBVTESFaction@@@Z"
+      ]
+    }
+  ]
+}

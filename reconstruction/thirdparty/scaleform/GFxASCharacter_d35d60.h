@@ -3,12 +3,15 @@
 // Code origin: original reconstruction from the pinned image listing; placeholder names.
 // GFxCharacter, GASObjectInterface: declared and labelled in the included GFxASCharacter.h and GASObject.h
 // GFxASCharacter_d35d60, GASEnvironment_d35d60, GASValue_d35d60, EventKey_d35d60, EventHandlerList_d35d60, EventHandlerPair_d35d60, EventHandlerEntry_d35d60, EventHandlerTable_d35d60, EventHandlerHash_d35d60: STANDIN GUESS(low)
+// GMemory, GMemory::pGlobalHeap, GMemoryHeap, AllocInfo: from GArrayDataBase_e5f480.h, labelled there
+// EventHandlerRef_d35d60, AddEventHandler, CopyFrom, GetHash, kHasKey, kAllocationType, kUnused, kEndOfChain, Resize, PushBack, Assign, Add, FindIndex, Set, ref, natural, a_other, a_owner, a_size, a_list, a_heapOwner, a_newSize, a_value, a_handlers, a_ref, a_hash, a_handler: GUESS(low)
 // InvokeEventHandlers, Invoke_d26750, FindIndex_d30130, FindPair, Get, HandlerKey, GetTopIndex, code, unk04, unk08, unk0A, unk0B, unk0C, unk0D, data, size, capacity, key, handlers, next, hash, pair, mask, entries, table, stackTop, stackPageStart, pageCount, unk00, unk08, unk10, unk18, unk20, unk28, unk30, unk0B0, unk0B8, unk0C0, unk0C8, unk0D0, unk0D8, eventHandlers, unk0E8, unk0F0, unk0F8, unk100, unk108: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+#include "GArrayDataBase_e5f480.h"
 #include "GASObject.h"
 #include "GFxASCharacter.h"
 
@@ -19,6 +22,9 @@ struct GASValue_d35d60
     std::uint64_t unk08;  // 08
     std::uint64_t unk10;  // 10
     std::uint64_t unk18;  // 18
+
+    // The constructor that makes a copy at a place.
+    void CopyFrom(const GASValue_d35d60& a_other);  // callee at 0xd0b700, declared only; the CrashLogger PDB calls it GASValue::AssignFrom
 };
 static_assert(sizeof(GASValue_d35d60) == 0x20, "GASValue_d35d60 size");
 
@@ -58,6 +64,20 @@ struct EventKey_d35d60
         return *this;
     }
 
+    // Codes with this bit stand for a key of the keyboard, which counts as well.
+    static constexpr std::uint32_t kHasKey = 0x20000;
+
+    std::uint64_t GetHash() const
+    {
+        std::uint64_t hash = code;
+        if (code & kHasKey) {
+            hash ^= static_cast<std::int64_t>(static_cast<std::int16_t>(unk08));
+        }
+        return hash;
+    }
+
+    bool operator==(const EventKey_d35d60& a_other) const { return code == a_other.code && (!(code & kHasKey) || unk08 == a_other.unk08); }
+
     std::uint32_t code;  // 00
     std::uint32_t unk04;  // 04
     std::uint16_t unk08;  // 08
@@ -70,6 +90,30 @@ static_assert(sizeof(EventKey_d35d60) == 0x10, "EventKey_d35d60 size");
 
 struct EventHandlerList_d35d60
 {
+    EventHandlerList_d35d60() : data(nullptr), size(0), capacity(0) {}
+    ~EventHandlerList_d35d60();                                                    // callee at 0xd30610, compared as ReleaseValuesd30610
+    EventHandlerList_d35d60& operator=(const EventHandlerList_d35d60& a_other);  // callee at 0xd30b60, compared as Functiond30b60
+
+    // A list gets its memory from the heap that its owner is in.
+    static void* operator new(std::size_t a_size, const void* a_owner)
+    {
+        AllocInfo info(kAllocationType);
+        return GMemory::pGlobalHeap->AllocAutoHeap(a_owner, a_size, &info);
+    }
+    static void operator delete(void* a_list) { GMemory::pGlobalHeap->Free(a_list); }
+    static void operator delete(void* a_list, const void*) { GMemory::pGlobalHeap->Free(a_list); }
+
+    void Resize(const void* a_heapOwner, std::uint64_t a_newSize);  // callee at 0xd36f90, compared as ValueArrayd36f90::Resize
+
+    // Adds a copy of the value at the end.
+    void PushBack(const GASValue_d35d60& a_value)
+    {
+        Resize(this, size + 1);
+        data[size - 1].CopyFrom(a_value);
+    }
+
+    static constexpr std::uint32_t kAllocationType = 0x143;
+
     GASValue_d35d60* data;  // 00
     std::uint64_t size;  // 08
     std::uint64_t capacity;  // 10
@@ -79,11 +123,20 @@ struct EventHandlerPair_d35d60
 {
     EventKey_d35d60 key;  // 00
     EventHandlerList_d35d60 handlers;  // 10
+
+    void Assign(const EventKey_d35d60& a_key, const EventHandlerList_d35d60& a_handlers)
+    {
+        key = a_key;
+        handlers = a_handlers;
+    }
 };
 
 struct EventHandlerEntry_d35d60
 {
-    std::uint64_t next;  // 00
+    static constexpr std::int64_t kUnused = -2;
+    static constexpr std::int64_t kEndOfChain = -1;
+
+    std::int64_t next;  // 00
     std::uint64_t hash;  // 08
     EventHandlerPair_d35d60 pair;  // 10
 };
@@ -95,6 +148,15 @@ struct EventHandlerTable_d35d60
     std::uint64_t unk00;  // 00
     std::uint64_t mask;  // 08
     EventHandlerEntry_d35d60 entries[1];  // 10
+};
+
+// A key and a list that are not in a table yet.
+struct EventHandlerRef_d35d60
+{
+    EventHandlerRef_d35d60(const EventKey_d35d60& a_key, const EventHandlerList_d35d60& a_handlers) : key(&a_key), handlers(&a_handlers) {}
+
+    const EventKey_d35d60* key;  // 00
+    const EventHandlerList_d35d60* handlers;  // 08
 };
 
 // Event code to handler list hash.
@@ -117,6 +179,49 @@ struct EventHandlerHash_d35d60
         return pair ? &pair->handlers : nullptr;
     }
 
+    void Add(void* a_heapOwner, const EventHandlerRef_d35d60& a_ref, std::uint64_t a_hash);  // callee at 0xd2ff80, compared as an insert of GHashSetBase
+
+    // The place of a key whose hash is known; negative when the table does not have it.
+    std::int64_t FindIndex(const EventKey_d35d60& a_key, std::uint64_t a_hash) const
+    {
+        if (!table) {
+            return -1;
+        }
+        const std::uint64_t natural = a_hash & table->mask;
+        std::int64_t index = natural;
+        const EventHandlerEntry_d35d60* entry = &table->entries[index];
+        if (entry->next == EventHandlerEntry_d35d60::kUnused || entry->hash != natural) {
+            return -1;
+        }
+        for (;;) {
+            if (entry->hash == natural && entry->pair.key == a_key) {
+                return index;
+            }
+            index = entry->next;
+            if (index == EventHandlerEntry_d35d60::kEndOfChain) {
+                return -1;
+            }
+            entry = &table->entries[index];
+        }
+    }
+
+    // Puts a copy of the list under the key, in place of what was there.
+    void Set(const EventHandlerRef_d35d60& a_ref, std::uint64_t a_hash)
+    {
+        const std::int64_t index = FindIndex(*a_ref.key, a_hash);
+        if (index >= 0) {
+            table->entries[index].pair.Assign(*a_ref.key, *a_ref.handlers);
+        } else {
+            Add(this, a_ref, a_hash);
+        }
+    }
+    void Set(const EventKey_d35d60& a_key, const EventHandlerList_d35d60& a_handlers)
+    {
+        const EventHandlerRef_d35d60 ref(a_key, a_handlers);
+        const std::uint64_t hash = a_key.GetHash();
+        Set(ref, hash);
+    }
+
     EventHandlerTable_d35d60* table;  // 00
 };
 
@@ -128,7 +233,10 @@ bool Invoke_d26750(const GASValue_d35d60& a_function, GASValue_d35d60* a_result,
 class GFxASCharacter_d35d60 : public GFxCharacter, public GASObjectInterface
 {
 public:
-    bool InvokeEventHandlers(GASEnvironment_d35d60* a_env, const EventKey_d35d60& a_event);
+    bool InvokeEventHandlers(GASEnvironment_d35d60* a_env, const EventKey_d35d60& a_event);  // compared: 0xd35d60
+
+    // Adds a handler for an event.
+    void AddEventHandler(const EventKey_d35d60& a_event, const GASValue_d35d60& a_handler);  // compared: 0xd386e0
 
     std::uint64_t unk0B0;  // 0B0
     std::uint64_t unk0B8;  // 0B8

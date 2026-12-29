@@ -1,61 +1,68 @@
-// Source exposure: binary-analysis (pinned image listing and CrashLogger PDB names).
+// Source exposure: mixed (pinned image listing; CrashLogger PDB names; community headers).
 // Code origin: original reconstruction from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x1d3490 TESBoundObject::GetDestructibleForm
+// CI hash: 0x1d3490 ?GetDestructibleForm@TESBoundObject@@SAPEAVBGSDestructibleObjectForm@@PEAV1@@Z
 // Adapted bodies: none
 #include "TESBoundObject_1d3490.h"
 
-// Return the destructible-object component for supported bound-object form types.
-BoundDestructibleForm* TESBoundObject::GetDestructibleForm(TESBoundObject* obj)
+// CrashLogger lists a smaller size: it leaves out the table of the switch, which the compared size includes.
+// Returns the destructible component of an object, or null when its form type has none.
+BGSDestructibleObjectForm* TESBoundObject::GetDestructibleForm(TESBoundObject* a_object)
 {
-    BoundDestructibleForm* result = nullptr;
-    if (obj)
-    {
-        switch (static_cast<std::uint32_t>(obj->formType1A))
-        {
-        case 0x1E:
-            result = &static_cast<BoundDestructF8*>(obj)->destructF8;
+    BGSDestructibleObjectForm* result = nullptr;
+    if (a_object) {
+        switch (a_object->GetFormType()) {
+        case FormType::Ingredient:
+            result = static_cast<IngredientItem*>(a_object);
             break;
-        case 0x2E:
-            result = &static_cast<BoundDestruct110*>(obj)->destruct110;
+        case FormType::AlchemyItem:
+            result = static_cast<AlchemyItem*>(a_object);
             break;
-        case 0x29:
-            result = &static_cast<BoundDestructD0*>(obj)->destructD0;
+        case FormType::Weapon:
+            result = static_cast<TESObjectWEAP*>(a_object);
             break;
-        case 0x20:
-        case 0x21:
-        case 0x2D:
-        case 0x31:
-            result = &static_cast<BoundDestructA8*>(obj)->destructA8;
+        case FormType::Misc:
+        case FormType::Apparatus:
+        case FormType::KeyMaster:
+        // NOTE: original: a recipe is handled like a miscellaneous item here, although its class is a plain form that
+        // has no such component. guess: left over from an older engine, where it was a kind of miscellaneous item.
+        case FormType::ConstructibleObject:
+            result = static_cast<TESObjectMISC*>(a_object);
             break;
-        case 0x1C:
-            result = &static_cast<BoundDestructA0*>(obj)->destructA0;
+        case FormType::Container:
+            result = static_cast<TESObjectCONT*>(a_object);
             break;
-        case 0x1B:
-            result = &static_cast<BoundDestructB8*>(obj)->destructB8;
+        case FormType::Book:
+            result = static_cast<TESObjectBOOK*>(a_object);
             break;
-        case 0x1A:
-            result = &static_cast<BoundDestruct88*>(obj)->destruct88;
+        case FormType::Armor:
+            result = static_cast<TESObjectARMO*>(a_object);
             break;
-        case 0x1F:
-        case 0x2A:
-            result = &static_cast<BoundDestructC0*>(obj)->destructC0;
+        case FormType::Light:
+            result = static_cast<TESObjectLIGH*>(a_object);
             break;
-        case 0x18:
-        case 0x19:
-        case 0x1D:
-        case 0x27:
-        case 0x28:
-            result = &static_cast<BoundDestruct78*>(obj)->destruct78;
+        case FormType::Ammo:
+            result = static_cast<TESAmmo*>(a_object);
             break;
-        case 0x24:
-            result = static_cast<BoundDestructibleForm*>(static_cast<BoundDestruct24*>(obj));
+        case FormType::Activator:
+        case FormType::TalkingActivator:
+        case FormType::Flora:
+        case FormType::Furniture:
+            result = static_cast<TESObjectACTI*>(a_object);
             break;
-        case 0x32:
-            result = &static_cast<BoundDestruct70*>(obj)->destruct70;
+        case FormType::Door:
+            result = static_cast<TESObjectDOOR*>(a_object);
             break;
-        case 0x2B:
-            result = &static_cast<BoundDestructF0*>(obj)->destructF0;
+        case FormType::MovableStatic:
+            result = static_cast<BGSMovableStatic*>(a_object);
+            break;
+        case FormType::Projectile:
+            result = static_cast<BGSProjectile*>(a_object);
+            break;
+        case FormType::NPC:
+            result = static_cast<TESActorBase*>(a_object);
             break;
         default:
             break;

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetFarthestVertex@ConvexHull10f3f10@@QEBAXW4HullSource10f3f10@@AEBUhkVector4@@AEAU3@@Z": {
+      "rva": 17776672,
+      "size": 240
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetFarthestVertex@ConvexHull10f3f10@@QEBAXW4HullSource10f3f10@@AEBUhkVector4@@AEAU3@@Z",
+        "rva": "0x10f4020",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

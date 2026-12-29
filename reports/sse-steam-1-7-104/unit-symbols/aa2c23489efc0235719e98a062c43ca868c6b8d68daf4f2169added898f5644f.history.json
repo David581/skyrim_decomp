@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aa2c23489efc0235719e98a062c43ca868c6b8d68daf4f2169added898f5644f.json",
+  "versions": [
+    {
+      "sha256": "aa2c23489efc0235719e98a062c43ca868c6b8d68daf4f2169added898f5644f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AddCallback@BSPathEventManager_1211840@@QEAAIPEBX@Z",
+        "?HashKeyce25f0@@YAXAEAIPEBX@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?InitialReserve@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor@@@?$BSTScatterTable@PEBXPEAVCallbackList1211840@@@@QEAA_NAEBQEBXAEBQEAVCallbackList1211840@@AEAUNoOpPreviousValueFunctor@@@Z",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

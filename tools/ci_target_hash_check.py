@@ -24,6 +24,7 @@ import bind
 import draft_bundle
 import giveup
 import pdb_types
+import leakgrep
 import lint_reconstruction as lint
 import compare
 from pecoff import SCN_CNT_CODE, SCN_MEM_EXECUTE, STORAGE_STATIC, CoffObject, Reject
@@ -799,6 +800,32 @@ def summary_text(report):
     return '\n'.join(lines) + '\n'
 
 
+# The bot reads the error of a failed job from the annotation with this title (tools/pr_bot.py).
+ERROR_TITLE = 'hash check could not complete'
+
+
+def error_line(exc, folders=()):
+    """The error itself on one line, for a public log: its words are kept and only what must not be published is
+    censored. `folders` are (path, name) pairs written by name; any other absolute path becomes <path>."""
+    text = str(exc)
+    stderr = getattr(exc, 'stderr', None)
+    if stderr:  # a failed command: its own words say why, the exception only that it failed
+        stderr = stderr.decode(errors='replace') if isinstance(stderr, bytes) else str(stderr)
+        # First: the command in the exception can be long enough to push them past the cut.
+        text = '\n'.join(stderr.strip().splitlines()[-3:]) + '\n' + text
+    for folder, name in (*folders, (Path.home(), '~')):
+        for spelled in {str(folder), Path(folder).as_posix(), str(folder).replace('\\', '\\\\')}:
+            text = text.replace(spelled, name)
+    lines = []
+    for line in text.splitlines():
+        line = re.sub(r'(?<![\w.~<>/\\-])(?:[A-Za-z]:)?[\\/]+[^\s\'",;:)]+', '<path>', line.strip())
+        if line:
+            lines.append(leakgrep.censor_line(line))
+    # Each line was censored alone, before the type name, so line-anchored rules see its start. A cut can
+    # leave a new hit, so the cut text is scanned once more.
+    return leakgrep.censor_line(f'{type(exc).__name__}: {" | ".join(lines)}'[:500])
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('command', choices=('prepare', 'check', 'regress', 'sample'))
@@ -863,11 +890,17 @@ def main(argv=None):
                                                            a.work / 'objects', manifest)
     except (ValueError, OSError, KeyError, StopIteration, Reject, contrib.Stop,
             subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:
-        report['error'] = type(exc).__name__
         if isinstance(exc, (PrepareRevisionError, DeletionRefused, toolsets.ToolsetMissing)):
             report['error'] = str(exc)
         elif isinstance(exc, LintFailure):
+            report['error'] = type(exc).__name__
             report['findings'] = exc.findings
+        else:
+            report['error'] = error_line(exc, ((a.work.resolve(), 'work'), (a.work, 'work'), (ROOT, '.')))
+        if os.environ.get('GITHUB_ACTIONS'):
+            line = ' | '.join([report['error'], *(leakgrep.censor_line(f) for f in report.get('findings', [])[:1])])
+            line = line.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+            print(f'::error title={ERROR_TITLE}::{line}')
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(json.dumps(report, indent=2) + '\n')
     print(json.dumps(report, indent=2))

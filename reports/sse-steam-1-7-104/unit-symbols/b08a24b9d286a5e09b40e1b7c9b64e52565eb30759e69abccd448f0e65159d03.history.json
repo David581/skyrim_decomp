@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b08a24b9d286a5e09b40e1b7c9b64e52565eb30759e69abccd448f0e65159d03.json",
+  "versions": [
+    {
+      "sha256": "b08a24b9d286a5e09b40e1b7c9b64e52565eb30759e69abccd448f0e65159d03",
+      "base": null,
+      "added": [
+        "?AddPathingNode@IPathingNodeGenerator@@UEAA_NAEBUBSNavmeshEdgeLocation@@AEBUNiPoint3@@@Z",
+        "??0BSPathingLocation@@QEAA@AEBUBSNavmeshEdgeLocation@@@Z",
+        "?Add@PathingNodeArray_12418c0@@QEAAIVBSPathingLocation@@UNiPoint3@@@Z"
+      ]
+    }
+  ]
+}

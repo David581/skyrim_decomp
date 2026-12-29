@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?HealthModifiedCallback@Actor@@SAXPEAV1@W4ActorValue@@MM0@Z": {
+      "rva": 7104672,
+      "size": 568
+    },
+    "?CheckActorValueDamaged@Actor@@SAXPEAV1@W4ActorValue@@MM@Z": {
+      "rva": 7103888,
+      "size": null
+    },
+    "?HandleBleedoutHealthModification@Actor@@QEAAXMM@Z": {
+      "rva": 7140144,
+      "size": null
+    },
+    "?GetEssentialDownTimer@ActorProcess@@QEBAMXZ": {
+      "rva": 7247504,
+      "size": null
+    },
+    "?SetEssentialDownTimer@ActorProcess@@QEAAXM@Z": {
+      "rva": 7247520,
+      "size": null
+    },
+    "?Function693940@Actor@@QEAAX_N@Z": {
+      "rva": 6895936,
+      "size": null
+    },
+    "?Function693200@Actor@@QEAAX_N@Z": {
+      "rva": 6894080,
+      "size": null
+    },
+    "?g_player@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?Function6abb90@Actor@@QEBA_NPEBVPlayerCharacter@@@Z": {
+      "rva": 6994832,
+      "size": null
+    },
+    "?Function6ab8e0@Actor@@QEBA_NXZ": {
+      "rva": 6994144,
+      "size": null
+    },
+    "?Function75e0d0@PlayerCharacter@@QEAAX_N@Z": {
+      "rva": 7725264,
+      "size": null
+    },
+    "?SetInjured@Actor@@QEAAX_N@Z": {
+      "rva": 6765760,
+      "size": null
+    },
+    "?g_playerActor@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?UpdatePlayerHeartbeatSound@@YAXM@Z": {
+      "rva": 6200128,
+      "size": null
+    },
+    "?UpdateLowHealthIMod@PlayerCharacter@@QEAAXM@Z": {
+      "rva": 7697344,
+      "size": null
+    },
+    "?g_nullHandle@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?CreateActorHandle@@YA?AVActorHandle@@PEAVActor@@@Z": {
+      "rva": 1565872,
+      "size": null
+    },
+    "?Function98db30@@YAXAEBVActorHandle@@@Z": {
+      "rva": 10017584,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HealthModifiedCallback@Actor@@SAXPEAV1@W4ActorValue@@MM0@Z",
+        "rva": "0x6c68a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckActorValueDamaged@Actor@@SAXPEAV1@W4ActorValue@@MM@Z",
+        "rva": "0x6c6590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HandleBleedoutHealthModification@Actor@@QEAAXMM@Z",
+        "rva": "0x6cf330",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEssentialDownTimer@ActorProcess@@QEBAMXZ",
+        "rva": "0x6e9690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetEssentialDownTimer@ActorProcess@@QEAAXM@Z",
+        "rva": "0x6e96a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function693940@Actor@@QEAAX_N@Z",
+        "rva": "0x693940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function693200@Actor@@QEAAX_N@Z",
+        "rva": "0x693200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6abb90@Actor@@QEBA_NPEBVPlayerCharacter@@@Z",
+        "rva": "0x6abb90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6ab8e0@Actor@@QEBA_NXZ",
+        "rva": "0x6ab8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function75e0d0@PlayerCharacter@@QEAAX_N@Z",
+        "rva": "0x75e0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetInjured@Actor@@QEAAX_N@Z",
+        "rva": "0x673cc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_playerActor@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdatePlayerHeartbeatSound@@YAXM@Z",
+        "rva": "0x5e9b40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateLowHealthIMod@PlayerCharacter@@QEAAXM@Z",
+        "rva": "0x7573c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nullHandle@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateActorHandle@@YA?AVActorHandle@@PEAVActor@@@Z",
+        "rva": "0x17e4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function98db30@@YAXAEBVActorHandle@@@Z",
+        "rva": "0x98db30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

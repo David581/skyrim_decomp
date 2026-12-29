@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "22ca64d542e2921c67e5d25fb8ce559b32b198b80d08d6f705ced66e0de3f55d",
+        "object_sha256": "e4f1bdbf4be31873e88ef834062da0e71fa7fd8c2e09d082f68f4880a76f354e",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bshavok/BSTimerModifier_bbbcd0.cpp",
@@ -35,6 +35,7 @@
           "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
           "reconstruction/bshavok/hkRefPtr.h",
           "reconstruction/bshavok/hkbEventQueue.h",
+          "reconstruction/bshavok/hkbEventQueue_bd0690.h",
           "reconstruction/bshavok/hkbModifier.h",
           "reconstruction/bshavok/hkbNode.h",
           "reconstruction/bshavok/hkbSymbolIdMap.h"
@@ -43,7 +44,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "b5a5a14a70bf31fe9de7ecfc571cccbd99d05864",
+    "base_sha": "a6dda9cec47a13b3ad83b4a18debbc62c08a8067",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
     "conclusion": "success",
@@ -54,7 +55,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "42ef99a7b2a548cb3b30a40f9579437c60ad757f",
+    "head_sha": "42bb4b6581732576ed0bf5bf1ebf302f29ea47f0",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -67,10 +68,10 @@
     "recipe_sha256": "e7477902a95bae4f1409c55b273398d7eff23e7a88a5f43e5687d0effb5bf54a",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52243655131,
+    "run_id": 52429335229,
     "rva": "0xbbbcd0",
     "schema": 2,
-    "source_sha256": "7bf04f1781d04c144dfe378ea89023796c82a4935a761cb7287b65df6f437d9d",
+    "source_sha256": "1a1dc4f7fe2798295dcbddf32020ad8a8a7d177266daedb2d6e17effb5230e10",
     "status": "pass",
     "symbols": [
       "?Clone@BSTimerModifier@@QEBAPEAV1@XZ"
@@ -106,7 +107,7 @@
         "candidate": {
           "code_section_sha256": "9e3c41ddc0ff4aee496d5fa4768fe7a29999e14b96c0e14d505e9aef34c955ba",
           "code_sections": 1,
-          "object_sha256": "22ca64d542e2921c67e5d25fb8ce559b32b198b80d08d6f705ced66e0de3f55d"
+          "object_sha256": "e4f1bdbf4be31873e88ef834062da0e71fa7fd8c2e09d082f68f4880a76f354e"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -169,7 +170,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bshavok/BSTimerModifier_bbbcd0.cpp",
-          "source_revision": "7bf04f1781d04c144dfe378ea89023796c82a4935a761cb7287b65df6f437d9d"
+          "source_revision": "1a1dc4f7fe2798295dcbddf32020ad8a8a7d177266daedb2d6e17effb5230e10"
         },
         "symbol_map_sha256": "58ef3678e2609abcb9d73b55a5596618f48bf9ee1bacbe7de53d49142c987be7",
         "target": {
@@ -182,7 +183,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bshavok/BSTimerModifier_bbbcd0.cpp",
-    "digest": "7bf04f1781d04c144dfe378ea89023796c82a4935a761cb7287b65df6f437d9d",
+    "digest": "1a1dc4f7fe2798295dcbddf32020ad8a8a7d177266daedb2d6e17effb5230e10",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bshavok/BSTimerModifier_bbbcd0.cpp",
@@ -191,6 +192,7 @@
       "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
       "reconstruction/bshavok/hkRefPtr.h",
       "reconstruction/bshavok/hkbEventQueue.h",
+      "reconstruction/bshavok/hkbEventQueue_bd0690.h",
       "reconstruction/bshavok/hkbModifier.h",
       "reconstruction/bshavok/hkbNode.h",
       "reconstruction/bshavok/hkbSymbolIdMap.h"

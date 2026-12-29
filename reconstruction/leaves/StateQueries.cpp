@@ -1,5 +1,5 @@
-// Source exposure: binary-analysis (pinned image listing).
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction.
 // StateQueries, StateQueryData: GUESS(low); names and partial layouts inferred from field access and control flow.
 // Adapted bodies: none
@@ -35,7 +35,7 @@
 // 0x114cbd0 StateQueries::ReplaceValues_114cbd0
 // 0x702600 StateQueries::SubmitValue_702600
 // 0x7023e0 StateQueries::CopyTriple_7023e0
-// 0x6f50f0 StateQueries::SetActive_6f50f0
+// 0x6f50f0 ActorProcess::SetInCommandState6f50f0
 // 0x11111b0 StateQueries::PackCoordinates_11111b0
 // 0xc5f770 StateQueries::GetIndexedValue_c5f770
 // 0x10d4610 StateQueries::AddToAll_10d4610
@@ -50,7 +50,7 @@
 // CI hash: 0x576400 ?ConsumeCount_576400@StateQueries@@SAXPEAUCountState@StateQueryData@@@Z
 // CI hash: 0x6767c0 ?GetType71_6767c0@StateQueries@@SAPEAUTypedEntry@StateQueryData@@PEBUTypedLink@3@@Z
 // CI hash: 0x6efb60 ?ReleaseCount_6efb60@StateQueries@@SAXPEBQEAUCountedRecord@StateQueryData@@@Z
-// CI hash: 0x6f50f0 ?SetActive_6f50f0@StateQueries@@SAXPEBUActivityLink@StateQueryData@@_N@Z
+// CI hash: 0x6f50f0 ?SetInCommandState6f50f0@ActorProcess@@QEAAX_N@Z
 // CI hash: 0x7023e0 ?CopyTriple_7023e0@StateQueries@@SAXPEBUTripleLink@StateQueryData@@PEBUWordTriple@3@@Z
 // CI hash: 0x702600 ?SubmitValue_702600@StateQueries@@SAXPEBUSubmissionLink@StateQueryData@@E_K@Z
 // CI hash: 0x729da0 ?ClearPair_729da0@StateQueries@@SAXPEBUPairLink@StateQueryData@@@Z
@@ -374,13 +374,13 @@ void StateQueries::CopyTriple_7023e0(const TripleLink* link, const WordTriple* v
     }
 }
 
-// Clear the linked value when deactivating the state.
-void StateQueries::SetActive_6f50f0(const ActivityLink* link, bool active)
+// Notes whether the actor is under command; leaving that state also clears the value kept for it.
+void ActorProcess::SetInCommandState6f50f0(bool a_inCommandState)
 {
-    if (link->state) {
-        link->state->active = active;
-        if (!active && link->state) {
-            link->state->value = 0;
+    if (high) {
+        high->inCommandState = a_inCommandState;
+        if (!a_inCommandState) {
+            ClearUnk358();
         }
     }
 }

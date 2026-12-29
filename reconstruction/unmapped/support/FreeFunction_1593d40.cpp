@@ -2,11 +2,12 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // 0x1593d40 Function1593d40
+// CI hash: 0x1593d40 ?Function1593d40@@YAPEBDI@Z
 // Adapted bodies: none.
 #include "FreeFunction_1593d40.h"
 
 // Select a label for each supported kind and use a fallback for unknown values.
-const char* Function1593d40(unsigned kind)
+const char* Function1593d40(unsigned int kind)
 {
     switch (kind) {
     case 0: return g_label0_1593d40;

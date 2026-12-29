@@ -1,6 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0xfb2a0 InstanceCounted<Counted3351410>::live (initializer)
 // CI hash: 0xfb2a0 ??__E?live@?$InstanceCounted@UCounted3351410@@@@2VInstanceCounter@@A@@YAXXZ
 // 0xfb2b0 InstanceCounted<Counted3351400>::live (initializer)

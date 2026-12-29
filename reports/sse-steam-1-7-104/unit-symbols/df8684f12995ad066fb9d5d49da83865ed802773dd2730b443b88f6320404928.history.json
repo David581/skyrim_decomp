@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/df8684f12995ad066fb9d5d49da83865ed802773dd2730b443b88f6320404928.json",
+  "versions": [
+    {
+      "sha256": "df8684f12995ad066fb9d5d49da83865ed802773dd2730b443b88f6320404928",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Update@CombatMeleeAimController@@UEAAXXZ",
+        "?Update@CombatTrackTargetAimController@@UEAAXXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?CalculateDistanceSquared@CombatUtilities@@SAMPEBVActor@@0@Z",
+        "?kNullHandle@@3V?$BSPointerHandle@VActor@@@@B",
+        "?g_playerHandle@@3V?$BSPointerHandle@VActor@@@@B",
+        "?fCombatAimMeleeHighPriorityUpdateTime@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?fCombatAimMeleeUpdateTime@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_currentAITime@@3MB",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

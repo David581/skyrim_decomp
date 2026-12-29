@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8d6fbd87cc9f22389036dd01365315a5df5c74b5c1db68d6ddf20cbb00a6cbd0.json",
+  "versions": [
+    {
+      "sha256": "8d6fbd87cc9f22389036dd01365315a5df5c74b5c1db68d6ddf20cbb00a6cbd0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CheckStartCast@CombatMagicCasterReanimate@@UEAA_NPEAVCombatController_834000@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?CheckCost@CombatMagicCaster_834000@@QEAA_NPEAVCombatController_834000@@@Z",
+        "?CheckAlreadyCast@CombatMagicCaster_834000@@SA_NPEAVActor@@PEAVMagicItem@@@Z",
+        "?GetSmartPointer@?$HandleManager18ff80@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?CheckTargetValid@CombatMagicCaster_834000@@SA_NPEAVCombatController_834000@@PEAVActor@@PEAVCombatInventoryItemMagic@@@Z",
+        "?FindTarget@CombatMagicCasterReanimate@@SA?AVActorHandle_837980@@PEAVCombatController_834000@@PEAVCombatInventoryItemMagic@@@Z",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1ActorPointer18ff80@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

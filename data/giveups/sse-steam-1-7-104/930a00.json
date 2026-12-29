@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x930a00",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "inline owner-handle getter in several forms",
+        "inline actor cast",
+        "filter in an inline helper",
+        "filter inside a member of the form list"
+      ],
+      "still_differs": "only the stack position of the local list filter",
+      "suspected_cause": "one more small local, or another shape of the visitor; the logic is complete",
+      "best_similarity": 89.62,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

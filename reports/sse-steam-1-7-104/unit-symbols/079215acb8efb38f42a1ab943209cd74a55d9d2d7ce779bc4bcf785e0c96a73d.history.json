@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/079215acb8efb38f42a1ab943209cd74a55d9d2d7ce779bc4bcf785e0c96a73d.json",
+  "versions": [
+    {
+      "sha256": "079215acb8efb38f42a1ab943209cd74a55d9d2d7ce779bc4bcf785e0c96a73d",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__real@7f7fffff",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FindNextTarget@ChainExplosion@@QEAA_NXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetHeight@Actor@@QEBAMXZ",
+        "?CreateRefHandle17e4b0@@YAXPEAIPEAVActor@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?GetOwnerActor@Explosion@@QEAAPEAVActor@@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7ActorTargetCheck@@6B@",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?GetActorsWithinRangeOfPointFilter@ProcessLists@@QEAAXAEBUNiPoint3@@MAEAV?$OwningArray5b6ed0@V?$NiPointer@VActor@@@@VBSScrapArrayAllocator@@@@AEAVGetActorsFilter@1@_N@Z",
+        "?GetDistanceSqFromPoint@TESObjectREFR@@QEBAMAEBUNiPoint3@@@Z",
+        "?SetCurrentTarget@ChainExplosion@@QEAAXPEAVActor@@@Z",
+        "??_7GetActorsFilter@ProcessLists@@6B@",
+        "?FreeStorage@@YAXAEAVBSScrapArrayAllocator@@@Z",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$OwningArray5b6ed0@V?$NiPointer@VActor@@@@VBSScrapArrayAllocator@@@@QEAA@XZ",
+        "??1ActorTargetCheck@@UEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

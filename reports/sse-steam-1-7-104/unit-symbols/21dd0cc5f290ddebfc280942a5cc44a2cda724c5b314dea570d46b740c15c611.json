@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function40b740@Atmosphere@@QEAAXPEAVNiNode@@PEAVBSFogProperty@@@Z": {
+      "rva": 4241216,
+      "size": 515
+    },
+    "?Init@SkyObject@@UEAAXPEAVNiNode@@@Z": {
+      "rva": 4301328,
+      "size": null
+    },
+    "?g_atmosphereModelPath@@3QBDB": {
+      "rva": 25593088,
+      "size": null
+    },
+    "?DemandModel40b740@@YAHPEBDAEAVModelEntryRef40b740@@AEAUModelArgs40b740@@@Z": {
+      "rva": 16551904,
+      "size": null
+    },
+    "?Function14ec020@@YAXHPEAVBSFogProperty@@@Z": {
+      "rva": 21938208,
+      "size": null
+    },
+    "?unk@Global219dee8@@2PEAXEA": {
+      "rva": 35249896,
+      "size": null
+    },
+    "?ms_BSTriShapeRTTI@@3VNiRTTI@@B": {
+      "rva": 53593768,
+      "size": null
+    },
+    "??1ModelEntryRef40b740@@QEAA@XZ": {
+      "rva": 1682880,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function40b740@Atmosphere@@QEAAXPEAVNiNode@@PEAVBSFogProperty@@@Z",
+        "rva": "0x40b740",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Init@SkyObject@@UEAAXPEAVNiNode@@@Z",
+        "rva": "0x41a210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_atmosphereModelPath@@3QBDB",
+        "rva": "0x1868500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DemandModel40b740@@YAHPEBDAEAVModelEntryRef40b740@@AEAUModelArgs40b740@@@Z",
+        "rva": "0xfc8fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function14ec020@@YAXHPEAVBSFogProperty@@@Z",
+        "rva": "0x14ec020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global219dee8@@2PEAXEA",
+        "rva": "0x219dee8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ms_BSTriShapeRTTI@@3VNiRTTI@@B",
+        "rva": "0x331c6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ModelEntryRef40b740@@QEAA@XZ",
+        "rva": "0x19adc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

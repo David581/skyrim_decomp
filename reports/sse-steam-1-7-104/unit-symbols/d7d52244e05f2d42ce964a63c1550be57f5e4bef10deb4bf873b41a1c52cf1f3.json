@@ -1,0 +1,397 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0MovementAgentPathFollowerStandard@@QEAA@XZ": {
+      "rva": 18663936,
+      "size": 478
+    },
+    "??0MovementAgent@@QEAA@XZ": {
+      "rva": 19005472,
+      "size": null
+    },
+    "??_7MovementAgentPathFollowerStandard@@6BMovementAgent@@@": {
+      "rva": 28041840,
+      "size": null
+    },
+    "??_7MovementAgentPathFollowerStandard@@6BIMovementPlannerAgent@@@": {
+      "rva": 28041952,
+      "size": null
+    },
+    "??_7MovementAgentPathFollowerStandard@@6BIMovementPathManagerAgent@@@": {
+      "rva": 28041992,
+      "size": null
+    },
+    "??_7MovementAgentPathFollowerStandard@@6BIMovementQueryPathFollowing@@@": {
+      "rva": 28042056,
+      "size": null
+    },
+    "??_7MovementAgentPathFollowerStandard@@6BIMovementSetPathFollowing@@@": {
+      "rva": 28042232,
+      "size": null
+    },
+    "??_7MovementAgentPathFollowerStandard@@6BIMovementPlayIdleResult@@@": {
+      "rva": 28042256,
+      "size": null
+    },
+    "??_7MovementAgentPathFollowerStandard@@6BIMovementHandlerAgent@@@": {
+      "rva": 28042296,
+      "size": null
+    },
+    "??0PathFollowerStatePlayIdle@@QEAA@XZ": {
+      "rva": 19158832,
+      "size": null
+    },
+    "??0PathFollowerStateTurnToAngle@@QEAA@XZ": {
+      "rva": 19163264,
+      "size": null
+    },
+    "??0PathFollowerStateFollowPathToParameter@@QEAA@XZ": {
+      "rva": 19160560,
+      "size": null
+    },
+    "??0PathFollowerStateKeepLastDirection@@QEAA@XZ": {
+      "rva": 19163888,
+      "size": null
+    },
+    "??0CheckFunctorBase@@QEAA@XZ": {
+      "rva": 19158624,
+      "size": null
+    },
+    "??_7CheckParameterReachedFunctor@@6B@": {
+      "rva": 28041720,
+      "size": null
+    },
+    "??_7CheckGoalReachedFunctor@@6B@": {
+      "rva": 28041760,
+      "size": null
+    },
+    "??_7CheckStoppedMovingFunctor@@6B@": {
+      "rva": 28041800,
+      "size": null
+    },
+    "?g_pointZero@@3UNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?g_point20ced88@@3UNiPoint3@@B": {
+      "rva": 34401672,
+      "size": null
+    },
+    "??0BSReadWriteLock@@QEAA@XZ": {
+      "rva": 13513264,
+      "size": null
+    },
+    "??1MovementAgent@@UEAA@XZ": {
+      "rva": 19005632,
+      "size": null
+    },
+    "??1IMovementPlannerAgent@@UEAA@XZ": {
+      "rva": 18688080,
+      "size": null
+    },
+    "??1IMovementPathManagerAgent@@UEAA@XZ": {
+      "rva": 18688064,
+      "size": null
+    },
+    "??1IMovementQueryPathFollowing@@UEAA@XZ": {
+      "rva": 18662816,
+      "size": null
+    },
+    "??1IMovementSetPathFollowing@@UEAA@XZ": {
+      "rva": 18688096,
+      "size": null
+    },
+    "??1IMovementPlayIdleResult@@UEAA@XZ": {
+      "rva": 19090224,
+      "size": null
+    },
+    "??1IMovementHandlerAgent@@UEAA@XZ": {
+      "rva": 18688048,
+      "size": null
+    },
+    "??1PathFollowerStatePlayIdle@@UEAA@XZ": {
+      "rva": 19158880,
+      "size": null
+    },
+    "??1PathFollowerStateTurnToAngle@@UEAA@XZ": {
+      "rva": 19163360,
+      "size": null
+    },
+    "??1PathFollowerStateFollowPathToParameter@@UEAA@XZ": {
+      "rva": 19160624,
+      "size": null
+    },
+    "??1PathFollowerStateKeepLastDirection@@UEAA@XZ": {
+      "rva": 19163984,
+      "size": null
+    },
+    "??1CheckParameterReachedFunctor@@UEAA@XZ": {
+      "rva": 18663184,
+      "size": null
+    },
+    "??1CheckGoalReachedFunctor@@UEAA@XZ": {
+      "rva": 18663584,
+      "size": null
+    },
+    "??1CheckStoppedMovingFunctor@@UEAA@XZ": {
+      "rva": 18663856,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementAgentPathFollowerStandard@@QEAA@XZ",
+        "rva": "0x11cca00",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0MovementAgent@@QEAA@XZ",
+        "rva": "0x1220020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentPathFollowerStandard@@6BMovementAgent@@@",
+        "rva": "0x1abe270",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentPathFollowerStandard@@6BIMovementPlannerAgent@@@",
+        "rva": "0x1abe2e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentPathFollowerStandard@@6BIMovementPathManagerAgent@@@",
+        "rva": "0x1abe308",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentPathFollowerStandard@@6BIMovementQueryPathFollowing@@@",
+        "rva": "0x1abe348",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentPathFollowerStandard@@6BIMovementSetPathFollowing@@@",
+        "rva": "0x1abe3f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentPathFollowerStandard@@6BIMovementPlayIdleResult@@@",
+        "rva": "0x1abe410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementAgentPathFollowerStandard@@6BIMovementHandlerAgent@@@",
+        "rva": "0x1abe438",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PathFollowerStatePlayIdle@@QEAA@XZ",
+        "rva": "0x1245730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PathFollowerStateTurnToAngle@@QEAA@XZ",
+        "rva": "0x1246880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PathFollowerStateFollowPathToParameter@@QEAA@XZ",
+        "rva": "0x1245df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PathFollowerStateKeepLastDirection@@QEAA@XZ",
+        "rva": "0x1246af0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CheckFunctorBase@@QEAA@XZ",
+        "rva": "0x1245660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CheckParameterReachedFunctor@@6B@",
+        "rva": "0x1abe1f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CheckGoalReachedFunctor@@6B@",
+        "rva": "0x1abe220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7CheckStoppedMovingFunctor@@6B@",
+        "rva": "0x1abe248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pointZero@@3UNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_point20ced88@@3UNiPoint3@@B",
+        "rva": "0x20ced88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSReadWriteLock@@QEAA@XZ",
+        "rva": "0xce3230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1MovementAgent@@UEAA@XZ",
+        "rva": "0x12200c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementPlannerAgent@@UEAA@XZ",
+        "rva": "0x11d2850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementPathManagerAgent@@UEAA@XZ",
+        "rva": "0x11d2840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementQueryPathFollowing@@UEAA@XZ",
+        "rva": "0x11cc5a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementSetPathFollowing@@UEAA@XZ",
+        "rva": "0x11d2860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementPlayIdleResult@@UEAA@XZ",
+        "rva": "0x1234b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1IMovementHandlerAgent@@UEAA@XZ",
+        "rva": "0x11d2830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PathFollowerStatePlayIdle@@UEAA@XZ",
+        "rva": "0x1245760",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PathFollowerStateTurnToAngle@@UEAA@XZ",
+        "rva": "0x12468e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PathFollowerStateFollowPathToParameter@@UEAA@XZ",
+        "rva": "0x1245e30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PathFollowerStateKeepLastDirection@@UEAA@XZ",
+        "rva": "0x1246b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CheckParameterReachedFunctor@@UEAA@XZ",
+        "rva": "0x11cc710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CheckGoalReachedFunctor@@UEAA@XZ",
+        "rva": "0x11cc8a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CheckStoppedMovingFunctor@@UEAA@XZ",
+        "rva": "0x11cc9b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

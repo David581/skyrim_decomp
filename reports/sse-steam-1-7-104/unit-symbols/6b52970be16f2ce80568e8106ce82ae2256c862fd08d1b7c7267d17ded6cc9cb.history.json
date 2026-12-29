@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6b52970be16f2ce80568e8106ce82ae2256c862fd08d1b7c7267d17ded6cc9cb.json",
+  "versions": [
+    {
+      "sha256": "6b52970be16f2ce80568e8106ce82ae2256c862fd08d1b7c7267d17ded6cc9cb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0?$HookedFixedVector@V?$HookedText@$0EA@@@$03@@QEAA@AEBV0@@Z",
+        "??0?$vector@V?$HookedText@$0EA@@@V?$CopyingHookAllocator@V?$HookedText@$0EA@@@@@@std@@QEAA@AEBV01@@Z",
+        "?AssignElements@@YAXAEAV?$HookedFixedVector@V?$HookedText@$0EA@@@$03@@AEBV1@@Z",
+        "??1?$vector@V?$HookedText@$0EA@@@V?$CopyingHookAllocator@V?$HookedText@$0EA@@@@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

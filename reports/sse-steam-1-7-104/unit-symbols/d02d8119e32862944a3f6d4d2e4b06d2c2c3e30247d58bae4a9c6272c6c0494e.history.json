@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d02d8119e32862944a3f6d4d2e4b06d2c2c3e30247d58bae4a9c6272c6c0494e.json",
+  "versions": [
+    {
+      "sha256": "d02d8119e32862944a3f6d4d2e4b06d2c2c3e30247d58bae4a9c6272c6c0494e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0DetectionChecker@DisguiseEffect@@QEAA@PEAV1@@Z",
+        "??0DetectionCollector@@QEAA@I@Z",
+        "??_7DetectionChecker@DisguiseEffect@@6B@",
+        "?GetOwnerActor@MagicTarget@@QEBAPEAVActor@@XZ",
+        "?kNullHandle@@3IB",
+        "?CreateRefHandle@@YAPEAUActorHandle@@PEAU1@PEAVActor@@@Z",
+        "??1DetectionCollector@@UEAA@XZ"
+      ]
+    }
+  ]
+}

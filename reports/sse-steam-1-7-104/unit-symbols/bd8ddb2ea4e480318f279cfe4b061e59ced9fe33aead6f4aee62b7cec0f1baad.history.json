@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bd8ddb2ea4e480318f279cfe4b061e59ced9fe33aead6f4aee62b7cec0f1baad.json",
+  "versions": [
+    {
+      "sha256": "bd8ddb2ea4e480318f279cfe4b061e59ced9fe33aead6f4aee62b7cec0f1baad",
+      "base": null,
+      "added": [
+        "?ProcessMessage@LoadingMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z",
+        "?ProcessMessage@IMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z",
+        "?g_controlMap31a5690@@3PEAVControlMap@@EA",
+        "?g_flag20d8c08@@3_NA",
+        "?PushInputContext@ControlMap@@QEAAXW4InputContextID@1@@Z",
+        "?kText18f51e0@@3QBDB",
+        "?Invoke@ObjectInterface@GFxValue@@QEAA_NPEAXPEAV2@PEBDPEBV2@_K_N@Z",
+        "?g_owner3230a00@@3PEAVOwner3230a00@@EA",
+        "?Function98ad10@Owner3230a00@@QEAAXI@Z",
+        "?Function965710@@YAXI@Z",
+        "?RefreshPlatform@IMenu@@QEAAXXZ",
+        "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA",
+        "?g_ui219e5c0@@3PEAVUI@@EA",
+        "?IsMenuOpen@UI@@QEAA_NAEBVBSFixedString@@@Z",
+        "?Function98dd00@@YAX_N0M0M@Z",
+        "?PopInputContext@ControlMap@@QEAA_NW4InputContextID@1@@Z",
+        "?Function94bee0@LoadingMenu@@QEAAXXZ",
+        "?kText18f51d0@@3QBDB"
+      ]
+    }
+  ]
+}

@@ -1,18 +1,19 @@
-// Source exposure: mixed (the executable's run-time type information; the pinned image listing; sibling body through a matched unit; community headers).
-// Code origin: original reconstruction from the pinned image listing, except BSTArray::Add (see Adapted bodies).
+// Source exposure: mixed (the executable's run-time type information; the pinned image listing; sibling body through BSScrapArray.h; community headers).
+// Code origin: original reconstruction from the pinned image listing, except the array members named under Adapted bodies.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: fo4-private@1b765c70 src/BSCore/BSTArray.h:332
-// Adapted bodies: BSTArray::Add, from reconstruction/bscore/BSTArray_3aa130.h (author-permission)
+// Adapted bodies: BSTArray::Add, through reconstruction/bscore/BSScrapArray.h, from fo4-private@1b765c70 src/BSCore/BSTArray.h:332 (author-permission), and BSTArray::capacity and BSTArrayBase::size, through the same header, from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTArray.h (MIT)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bsshader/debugshader.cpp:959 resembles Larger (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/debugshader.cpp:1023 resembles Larger (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140660000_8_f2.cpp:17 resembles Larger (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // NiRefObject, NiBoneMatrixSetterI, BSReloadShaderI, BSShader, ImageSpaceEffect, BSImagespaceShader: EXE_RTTI
 // BSImagespaceShaderISDepthOfFieldBlurHCS, BSImagespaceShaderISDepthOfFieldBlurVCS, BSImagespaceShaderISParallaxMaskBlurHCS, BSImagespaceShaderISParallaxMaskBlurVCS, BSImagespaceShaderISVolumetricLightingBlurHCS, BSImagespaceShaderISVolumetricLightingBlurVCS, BSImagespaceShaderReflectionBlurHCS, BSImagespaceShaderReflectionBlurVCS: EXE_RTTI
 // BSImagespaceShaderNoiseNormalmap, BSImagespaceShaderNoiseScrollAndBlend, BSImagespaceShaderWaterDisplacementNormals, BSImagespaceShaderWaterDisplacementTexOffset, BSImagespaceShaderWaterRainHeightmap, BSImagespaceShaderWaterSmoothHeightmap, BSImagespaceShaderWaterWadingHeightmap: EXE_RTTI
-// BSTArray, BSTArrayBase, BSTArrayHeapAllocator, BSTArrayAllocatorFunctor: EXE_RTTI
-// Add, AddUninitialized, QBuffer, QAllocSize: SIBLING(fo4-private@1b765c70, author-permission)
-// IAllocatorFunctor, Allocate, Reallocate, Deallocate: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSTArray, capacity, size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as labelled in the included BSScrapArray.h
+// Add: SIBLING(fo4-private@1b765c70, author-permission); as labelled in the included BSScrapArray.h
+// Reserve: GUESS(low); as labelled in the included BSScrapArray.h
 // NiTPrimitiveArray, effectTextures: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ReloadShaders, data, pBuffer, iAllocSize, iSize, pAllocator, SetSize, QSize, Reserve, Larger, kNotFound: GUESS(low)
+// ReloadShaders, data, SetSize, Larger, a_left, a_name, a_right, a_size, unk08, unk10, unk20, unk58, unk88, unk130, unk198: GUESS(low)
 // CreateShaders, className, fileName, technique, constants, textures, outputs, unk138, computeOnly, hasComputeShader: GUESS(low); named after what the constructors store there
 // kBlurComputeFile, kNoiseFile, kWaterDisplacementFile, kOutputScreenInfosConstant, kDynamicResolutionRangeConstant, kImageTexture, kDepthTexture, kOutputBuffer: GUESS(low) STANDIN
 // kTexScroll0Constant, kTexScroll1Constant, kTexScroll2Constant, kNoiseScaleConstant, kTexScaleConstant, kAmplitudeConstant, kNoiseMapTexture, kTimeConstant: GUESS(low) STANDIN
@@ -25,10 +26,8 @@
 
 #include <cstddef>
 #include <cstdint>
-#include <new>
 
-// The index an array add returns when there is no room.
-constexpr std::uint32_t kNotFound = 0xFFFFFFFF;
+#include "../bscore/BSScrapArray.h"
 
 // The larger of two values.
 template <class T>
@@ -36,85 +35,6 @@ T Larger(T a_left, T a_right)
 {
     return a_left > a_right ? a_left : a_right;
 }
-
-// The element count of an engine array and its shared growth steps.
-class BSTArrayBase
-{
-public:
-    // How the growth step reaches the storage of the array it works for.
-    class IAllocatorFunctor
-    {
-    public:
-        virtual bool Allocate(std::uint32_t a_count, std::uint32_t a_itemSize) const = 0;
-        virtual bool Reallocate(std::uint32_t a_newCount, std::uint32_t a_oldCount, std::uint32_t a_copyFrom, std::uint32_t a_copyCount, std::uint32_t a_itemSize) const = 0;
-        virtual void Deallocate() const = 0;
-        // Nothing to release.
-        virtual ~IAllocatorFunctor() {}
-    };
-
-    ~BSTArrayBase();
-
-    std::uint32_t AddUninitialized(const IAllocatorFunctor& a_allocator, std::uint32_t a_allocSize, std::uint32_t a_itemSize);  // callee at 0xce0a20
-    void Reserve(const IAllocatorFunctor& a_allocator, std::uint32_t a_allocSize, std::uint32_t a_newSize, std::uint32_t a_itemSize);  // callee at 0xce0c10
-
-    std::uint32_t iSize;  // 00
-};
-
-// The heap block of an engine array.
-class BSTArrayHeapAllocator
-{
-public:
-    ~BSTArrayHeapAllocator();
-
-    void* QBuffer() { return pBuffer; }
-    std::uint32_t QAllocSize() const { return iAllocSize; }
-
-    void* pBuffer;             // 00
-    std::uint32_t iAllocSize;  // 08
-};
-
-// Forwards the growth step's calls to one allocator.
-template <class A>
-struct BSTArrayAllocatorFunctor : public BSTArrayBase::IAllocatorFunctor
-{
-    // Remembers the allocator to forward to.
-    BSTArrayAllocatorFunctor(A* a_allocator) :
-        pAllocator(a_allocator)
-    {
-    }
-
-    bool Allocate(std::uint32_t a_count, std::uint32_t a_itemSize) const override;
-    bool Reallocate(std::uint32_t a_newCount, std::uint32_t a_oldCount, std::uint32_t a_copyFrom, std::uint32_t a_copyCount, std::uint32_t a_itemSize) const override;
-    void Deallocate() const override;
-
-    A* pAllocator;  // 08
-};
-
-template <class T, class A = BSTArrayHeapAllocator>
-class BSTArray : public A, public BSTArrayBase
-{
-public:
-    std::uint32_t QSize() const { return iSize; }
-
-    // Grows the block to hold a_newSize elements.
-    void Reserve(std::uint32_t a_newSize)
-    {
-        BSTArrayBase::Reserve(BSTArrayAllocatorFunctor<A>(this), A::QAllocSize(), a_newSize, sizeof(T));
-    }
-
-    // Appends an element built from a_arg; returns its index, or kNotFound when there is no room.
-    template <class U>
-    std::uint32_t Add(U a_arg)
-    {
-        std::uint32_t index = BSTArrayBase::AddUninitialized(BSTArrayAllocatorFunctor<A>(this), A::QAllocSize(), sizeof(T));
-        if (index != kNotFound) {
-            T* item = static_cast<T*>(A::QBuffer()) + index;
-            new (item) T(a_arg);
-        }
-        return index;
-    }
-};
-static_assert(sizeof(BSTArray<const char*>) == 0x18, "BSTArray size");
 
 template <class T>
 class NiTPrimitiveArray

@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "homelab-wine": {
+      "mac-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "0413856946a40e25786817950b710b295955f6721d5447a8d4de9abf4acc0e77",
+        "object_sha256": "0b6fbedac0e14445d05f56e6c7ed4658218dbafe86f35277460b63baa86cda36",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/MemoryManager.h",
@@ -37,18 +37,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e0ffefecdf122b2a51adc4c64b20b35a33f5a310",
+    "base_sha": "b5b5f52bb49afb3b82f99baf17745dde370b64ed",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "homelab-wine",
+      "host_id": "mac-wine",
       "loader": "wine",
-      "machine": "homelab-podman",
-      "os": "linux"
+      "machine": "maintainer-mac",
+      "os": "macos"
     },
-    "head_sha": "09e85a754ee0eefcb413c7952f1eba7e382f7c75",
+    "head_sha": "29fda13ba320c45755c71fc8818199f4d127f377",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -61,10 +61,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52305218423,
+    "run_id": 52425059037,
     "rva": "0x1287c10",
     "schema": 2,
-    "source_sha256": "d525628494c000ab2ea129b1575afbf77c656abc99d70ec2b9cade7c7f6684f2",
+    "source_sha256": "7e0ba700f6e617f915bb79c4d201c59378a56fa82bd8f2231168fb7a11b7871c",
     "status": "pass",
     "symbols": [
       "??$_Emplace_reallocate@UStdElement1289ce0@@@?$vector@UStdElement1289ce0@@V?$allocator@UStdElement1289ce0@@@std@@@std@@QEAAPEAUStdElement1289ce0@@QEAU2@$$QEAU2@@Z"
@@ -80,7 +80,7 @@
     "unit": "reconstruction/std/StdElement1289ce0.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
-  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6",
+  "drafter_model": "claude-sonnet-5-6",
   "function_id": "sse-steam-1-7-104-0x1287c10",
   "match_record_schema": 2,
   "matchers": [
@@ -104,14 +104,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "homelab-wine",
-      "compiled_on": "homelab-wine",
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "62fae3596d4f85fc2d82d392be7a757eb465cde6472c814d6e2d03b46ceccabe",
           "code_sections": 2,
-          "object_sha256": "0413856946a40e25786817950b710b295955f6721d5447a8d4de9abf4acc0e77"
+          "object_sha256": "0b6fbedac0e14445d05f56e6c7ed4658218dbafe86f35277460b63baa86cda36"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -189,7 +189,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/std/StdElement1289ce0.cpp",
-          "source_revision": "d525628494c000ab2ea129b1575afbf77c656abc99d70ec2b9cade7c7f6684f2"
+          "source_revision": "7e0ba700f6e617f915bb79c4d201c59378a56fa82bd8f2231168fb7a11b7871c"
         },
         "symbol_map_sha256": "208731d90304d743219d9d276bae39761ce3853a5386618d80640bade16b42d8",
         "target": {
@@ -202,7 +202,7 @@
   ],
   "source": {
     "compiled": "reconstruction/std/StdElement1289ce0.cpp",
-    "digest": "d525628494c000ab2ea129b1575afbf77c656abc99d70ec2b9cade7c7f6684f2",
+    "digest": "7e0ba700f6e617f915bb79c4d201c59378a56fa82bd8f2231168fb7a11b7871c",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/MemoryManager.h",

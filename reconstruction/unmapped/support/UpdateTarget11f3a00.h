@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSSpinLock: from bscore/BSSpinLockGuard_14b8dd0.h, labelled there
-// UpdateTarget11f3a00, State, kIdle, kStarting, kRunning, kStopping, state, lock, numUsers, Update, Prepare, unk00, unk2C: GUESS(low) STANDIN; something that is stepped until it reaches a state
+// UpdateTarget11f3a00, State, kIdle, kStarting, kRunning, kStopping, state, lock, numUsers, Update, Prepare, unk00, unk2C, Release: GUESS(low) STANDIN; something that is stepped until it reaches a state
 #pragma once
 
 #include <cstddef>
@@ -24,6 +24,8 @@ public:
     void Update(std::uint32_t a_unused);  // callee at 0x11f59b0; guess: moves the state on
     // noexcept: in 0x11f3a00 the first unwind state starts at Update, after Prepare returns.
     void Prepare() noexcept;                       // callee at 0x11f60b0
+    // Takes back one Prepare; the last user stops the object and waits until it is idle. True for the last user.
+    bool Release();  // compared: 0x11f6230
 
     std::uint64_t unk00[5];  // 00
     State         state;     // 28

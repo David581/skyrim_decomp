@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5f7f45395f1b28a1df0d6890ea53526884dd93b63d11e2b190f223e60223940a.json",
+  "versions": [
+    {
+      "sha256": "5f7f45395f1b28a1df0d6890ea53526884dd93b63d11e2b190f223e60223940a",
+      "base": null,
+      "added": [
+        "?Load@?$StoredObjectLoader_79adb0@VStoredObject79adb0@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject79adb0@@@@@Z",
+        "?Load@?$StoredObjectLoader_79adb0@VStoredObject7acbf0@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject7acbf0@@@@@Z",
+        "?Load@?$StoredObjectLoader_79adb0@VStoredObject11b8ac0@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject11b8ac0@@@@@Z",
+        "?Load@?$StoredObjectLoader_79adb0@VStoredObject11cc2b0@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject11cc2b0@@@@@Z",
+        "?Load@?$StoredObjectLoader_79adb0@VStoredObject11eb040@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject11eb040@@@@@Z",
+        "?Load@?$StoredObjectLoader_79adb0@VStoredObject12304c0@@@@SA_NPEAVLoadStream@@AEAV?$BSTSmartPointer@VStoredObject12304c0@@@@@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject79adb0@@@@SAAEAV2@XZ@4HA",
+        "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject79adb0@@@@SAAEAV2@XZ@4V2@A",
+        "_Init_thread_header",
+        "memset",
+        "?endOfChain@?$CreatorTable@VStoredObject79adb0@@@@2IA",
+        "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject79adb0@@@@SAAEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acbf0@@@@SAAEAV2@XZ@4HA",
+        "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acbf0@@@@SAAEAV2@XZ@4V2@A",
+        "?endOfChain@?$CreatorTable@VStoredObject7acbf0@@@@2IA",
+        "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject7acbf0@@@@SAAEAV1@XZ@YAXXZ",
+        "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject11b8ac0@@@@SAAEAV2@XZ@4HA",
+        "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject11b8ac0@@@@SAAEAV2@XZ@4V2@A",
+        "?endOfChain@?$CreatorTable@VStoredObject11b8ac0@@@@2IA",
+        "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject11b8ac0@@@@SAAEAV1@XZ@YAXXZ",
+        "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject11cc2b0@@@@SAAEAV2@XZ@4HA",
+        "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject11cc2b0@@@@SAAEAV2@XZ@4V2@A",
+        "?endOfChain@?$CreatorTable@VStoredObject11cc2b0@@@@2IA",
+        "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject11cc2b0@@@@SAAEAV1@XZ@YAXXZ",
+        "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject11eb040@@@@SAAEAV2@XZ@4HA",
+        "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject11eb040@@@@SAAEAV2@XZ@4V2@A",
+        "?endOfChain@?$CreatorTable@VStoredObject11eb040@@@@2IA",
+        "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject11eb040@@@@SAAEAV1@XZ@YAXXZ",
+        "?$TSS0@?1??GetSingleton@?$CreatorRegistry@VStoredObject12304c0@@@@SAAEAV2@XZ@4HA",
+        "?registry@?1??GetSingleton@?$CreatorRegistry@VStoredObject12304c0@@@@SAAEAV2@XZ@4V2@A",
+        "?endOfChain@?$CreatorTable@VStoredObject12304c0@@@@2IA",
+        "??__Fregistry@?1??GetSingleton@?$CreatorRegistry@VStoredObject12304c0@@@@SAAEAV1@XZ@YAXXZ",
+        "?SizeOf32@CRC32Calculator@@SAXAEAII@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x23c0b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "alignment of the container item type",
+        "bit-field save state flags",
+        "the body inside a condition in place of an early return"
+      ],
+      "still_differs": "the target has a larger frame, keeps a second copy of the saved memory context and leaves one argument on the stack until the loop",
+      "suspected_cause": "the memory context guard or one more local; the item count is read as 32 bits, and the third argument is used as a form",
+      "best_similarity": 39.49,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

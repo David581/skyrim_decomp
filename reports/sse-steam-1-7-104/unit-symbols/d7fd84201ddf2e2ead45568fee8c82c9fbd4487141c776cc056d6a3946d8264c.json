@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?getInertiaWorld@hkpBoxMotion@@UEBAXAEAUInertiaMatrix_b693c0@@@Z": {
+      "rva": 11965376,
+      "size": 94
+    },
+    "?g_smallest19ba540@@3UQuadVector@@B": {
+      "rva": 26977600,
+      "size": null
+    },
+    "?changeBasis@InertiaMatrix_b693c0@@QEAAXPEBUQuadVector@@@Z": {
+      "rva": 11186416,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getInertiaWorld@hkpBoxMotion@@UEBAXAEAUInertiaMatrix_b693c0@@@Z",
+        "rva": "0xb693c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_smallest19ba540@@3UQuadVector@@B",
+        "rva": "0x19ba540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?changeBasis@InertiaMatrix_b693c0@@QEAAXPEBUQuadVector@@@Z",
+        "rva": "0xaab0f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

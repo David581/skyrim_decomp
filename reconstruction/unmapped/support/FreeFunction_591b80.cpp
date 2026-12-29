@@ -1,6 +1,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original; written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x591b80 Function591b80
 // Adapted bodies: none
 // CI hash: 0x591b80 ?Function591b80@@YA_NH@Z

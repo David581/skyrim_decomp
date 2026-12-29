@@ -1,9 +1,9 @@
-// Source exposure: mixed (type names in the pinned image; the pinned image listing).
-// Code origin: written from the pinned image listing; the text at 0x3B0 is the merged Buffer126dff0.
+// Source exposure: mixed (pinned image analysis and the project's collection request declarations).
+// Code origin: revised Little7om's defaulted destructor (#4108, d88f25e5ab) using the layout from CreateCollectionInfo.h (#4526).
 // SPDX-License-Identifier: CC0-1.0
+// Adapted bodies: bnet::Optional::Get, from Owner12841e0::Function12841e0 (unmapped/support/Owner12841e0_12841e0.cpp, CC0-1.0)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
 // 0x12c8820 Obj12c8820::~Obj12c8820
-// Adapted bodies: none
 #include "Obj12c8820.h"
 
-// Destroys the members that hold memory, last one first.
 Obj12c8820::~Obj12c8820() = default;

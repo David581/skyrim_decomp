@@ -7,6 +7,9 @@
 // BGSLoadGameBuffer::kHalfFloatVersion, BGSLoadGameBuffer::Function4b4240, BGSLoadGameBuffer::Function637ef0, BGSLoadGameBuffer::LoadFloats, a_decalData, a_elementSize, dest, byteCount: GUESS(low)
 // BGSLoadGameBuffer::GetVersion, BGSLoadGameBuffer::LoadDataEndian, BGSLoadGameBuffer::buffer, BGSLoadGameBuffer::unk*, BGSLoadGameBuffer::bufferPosition, a_data, a_size: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSLoadGameBuffer::LoadVariableSizedValue: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// BGSLoadGameBuffer::ReadFormID: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
+// a_formID: GUESS(low)
+// BGSLoadGameBuffer::ReadBlock16: GUESS(low); the name in the merged BGSLoadGameBuffer_637eb0.h
 #pragma once
 
 #include <cstddef>
@@ -24,9 +27,11 @@ public:
     virtual ~BGSLoadGameBuffer();       // 00
     virtual std::uint8_t GetVersion();  // 01
 
-    void          Function4b4240(DECAL_CREATION_DATA& a_decalData);                                    // callee at 0x4b4240
+    void          Function4b4240(DECAL_CREATION_DATA& a_decalData);                                    // compared: 0x4b4240
+    bool          ReadFormID(std::uint32_t& a_formID);                                                 // callee at 0x637ab0
     std::uint32_t LoadVariableSizedValue();                                                            // callee at 0x637e10; LoadPackedSize in one merged caller
     void          LoadDataEndian(void* a_data, std::uint32_t a_size, std::uint32_t a_elementSize);     // callee at 0x637e70
+    void          ReadBlock16(void* a_data, std::uint32_t a_size);                                     // the function at 0x637eb0; the size is not used there
     void          Function637ef0(float* dest, std::uint32_t byteCount);                                // callee at 0x637ef0
 
     // Reads float values, which one save version stores in half the space.

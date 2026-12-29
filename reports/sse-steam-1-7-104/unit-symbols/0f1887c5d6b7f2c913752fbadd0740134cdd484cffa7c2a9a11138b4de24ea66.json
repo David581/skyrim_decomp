@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?MovePlayer@LatentPlayerMover@SkyrimScript@@QEAAXAEBVBSFixedString@@W4MoveType@12@IPEAVCountedVirtualMachine_a228a0@@@Z": {
+      "rva": 10626496,
+      "size": 489
+    },
+    "?Functionce43d0@Unlockce43d0@@SA_JXZ": {
+      "rva": 13517776,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?AddEventSink@?$BSTEventSource@UBGSActorCellEvent@@@@QEAAXPEAV?$BSTEventSink@UBGSActorCellEvent@@@@@Z": {
+      "rva": 6206208,
+      "size": null
+    },
+    "?Function1e59a0@@YAPEAXPEBQEBD@Z": {
+      "rva": 1989024,
+      "size": null
+    },
+    "?g_invalidHandle219e55c@@3IB": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ": {
+      "rva": 3096064,
+      "size": null
+    },
+    "?RequestPositionPlayer@PlayerCharacter@@QEAAXAEBUPLAYER_TARGET_LOC@@@Z": {
+      "rva": 7618128,
+      "size": null
+    },
+    "?g_text199d7e8@@3QBDB": {
+      "rva": 26859496,
+      "size": null
+    },
+    "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?CenterOnCell_Impl@PlayerCharacter@@QEAAXPEBDPEAVTESObjectCELL@@@Z": {
+      "rva": 7613936,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?MovePlayer@LatentPlayerMover@SkyrimScript@@QEAAXAEBVBSFixedString@@W4MoveType@12@IPEAVCountedVirtualMachine_a228a0@@@Z",
+        "rva": "0xa225c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionce43d0@Unlockce43d0@@SA_JXZ",
+        "rva": "0xce43d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEventSink@?$BSTEventSource@UBGSActorCellEvent@@@@QEAAXPEAV?$BSTEventSink@UBGSActorCellEvent@@@@@Z",
+        "rva": "0x5eb300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1e59a0@@YAPEAXPEBQEBD@Z",
+        "rva": "0x1e59a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_invalidHandle219e55c@@3IB",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ",
+        "rva": "0x2f3e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RequestPositionPlayer@PlayerCharacter@@QEAAXAEBUPLAYER_TARGET_LOC@@@Z",
+        "rva": "0x743e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_text199d7e8@@3QBDB",
+        "rva": "0x199d7e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CenterOnCell_Impl@PlayerCharacter@@QEAAXPEBDPEAVTESObjectCELL@@@Z",
+        "rva": "0x742df0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function126f3f0@@YAPEAV?$InlineArray@UItem12747a0@@@@PEAV1@PEBV1@@Z": {
+      "rva": 19330032,
+      "size": 157
+    },
+    "?Reset126f3f0@@YAXPEAV?$InlineArray@UItem12747a0@@@@@Z": {
+      "rva": 19351456,
+      "size": null
+    },
+    "?CopyRange126f3f0@@YAXPEAU?$ItemRange@UItem12747a0@@@@PEBUItem12747a0@@1URangeTag126f3f0@@@Z": {
+      "rva": 19284080,
+      "size": null
+    },
+    "?CopyItem126f3f0@@YAXPEAUItem12747a0@@PEBU1@@Z": {
+      "rva": 19323088,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function126f3f0@@YAPEAV?$InlineArray@UItem12747a0@@@@PEAV1@PEBV1@@Z",
+        "rva": "0x126f3f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Reset126f3f0@@YAXPEAV?$InlineArray@UItem12747a0@@@@@Z",
+        "rva": "0x12747a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyRange126f3f0@@YAXPEAU?$ItemRange@UItem12747a0@@@@PEBUItem12747a0@@1URangeTag126f3f0@@@Z",
+        "rva": "0x1264070",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyItem126f3f0@@YAXPEAUItem12747a0@@PEBU1@@Z",
+        "rva": "0x126d8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

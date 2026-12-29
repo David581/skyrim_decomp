@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f49b107d3ae444abb895488943a114ebe87f95680aa034287c2510e4fb0c6c9.json",
+  "versions": [
+    {
+      "sha256": "3f49b107d3ae444abb895488943a114ebe87f95680aa034287c2510e4fb0c6c9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VTESFlora@@$0CH@@@UEAAPEAVTESForm@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESObjectACTI@@QEAA@XZ",
+        "??0TESProduceForm@@QEAA@XZ",
+        "??_7TESFlora@@6BTESBoundAnimObject@@@",
+        "??_7TESFlora@@6BTESFullName@@@",
+        "??_7TESFlora@@6BTESModelTextureSwap@@@",
+        "??_7TESFlora@@6BBGSDestructibleObjectForm@@@",
+        "??_7TESFlora@@6BBGSOpenCloseForm@@@",
+        "??_7TESFlora@@6BBGSKeywordForm@@@",
+        "??_7TESFlora@@6B@",
+        "?SetFormFlag@TESForm@@QEAAX_N@Z",
+        "?InitializeData@TESObjectACTI@@UEAAXXZ",
+        "??3@YAXPEAX_K@Z",
+        "??1TESObjectACTI@@UEAA@XZ",
+        "??1TESProduceForm@@UEAA@XZ"
+      ]
+    }
+  ]
+}

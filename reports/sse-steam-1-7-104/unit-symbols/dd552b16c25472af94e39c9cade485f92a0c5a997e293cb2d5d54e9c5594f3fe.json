@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?sub_1409EAFC0@hkbRagdollDriver_ac6f60@@QEAAXXZ": {
+      "rva": 11300704,
+      "size": 70
+    },
+    "?sub_1409EABC0@hkbRagdollDriver_ac6f60@@QEBA_NXZ": {
+      "rva": 11299680,
+      "size": null
+    },
+    "?sub_1409EE060@hkbRagdollDriver_ac6f60@@QEAAXXZ": {
+      "rva": 11313152,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?sub_1409EAFC0@hkbRagdollDriver_ac6f60@@QEAAXXZ",
+        "rva": "0xac6f60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_1409EABC0@hkbRagdollDriver_ac6f60@@QEBA_NXZ",
+        "rva": "0xac6b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sub_1409EE060@hkbRagdollDriver_ac6f60@@QEAAXXZ",
+        "rva": "0xaca000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

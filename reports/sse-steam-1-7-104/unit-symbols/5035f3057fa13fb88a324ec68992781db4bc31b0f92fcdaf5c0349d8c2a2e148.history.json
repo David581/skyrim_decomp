@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5035f3057fa13fb88a324ec68992781db4bc31b0f92fcdaf5c0349d8c2a2e148.json",
+  "versions": [
+    {
+      "sha256": "5035f3057fa13fb88a324ec68992781db4bc31b0f92fcdaf5c0349d8c2a2e148",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "?DoIsCopy@BSLightingShaderMaterialBase@@UEAA_NPEAVBSShaderMaterial@@@Z",
+        "?DoIsCopy@BSShaderMaterial@@UEAA_NPEAV1@@Z"
+      ]
+    }
+  ]
+}

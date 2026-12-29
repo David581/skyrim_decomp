@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e3321af98b7bac547b9785d80ae6cb43636e734ebe47fb3374bc84e869de96e4.json",
+  "versions": [
+    {
+      "sha256": "e3321af98b7bac547b9785d80ae6cb43636e734ebe47fb3374bc84e869de96e4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Load@BGSProcedureTreeProcedure@@QEAAXPEAVTESFile@@@Z",
+        "?Load@TESCondition@@QEAAXPEAVTESFile@@@Z",
+        "?NextChunk_1cdc60@TESFile@@QEAAXXZ",
+        "?GetChunkType_1cdc10@TESFile@@QEAAIXZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAAHAEAUIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?GetChunkData_1cdf30@TESFile@@QEAAXPEAX@Z",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?CreateProcedure_472700@@YAPEAVBGSProcedureBase@@AEBVBSFixedString@@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Deallocate@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$ScrapArray_48a500@D@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

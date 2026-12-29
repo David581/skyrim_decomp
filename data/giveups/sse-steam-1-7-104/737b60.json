@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x737b60",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "three forms of the table lookup, with the found node left open or cleared first, all 76 lines"
+      ],
+      "still_differs": "the search loop of the lookup is laid out differently",
+      "suspected_cause": "the hash table's inline search is not known",
+      "similarity_basis": "differing lines of a local normalised diff",
+      "best_distance": 76.0,
+      "model": "claude-opus-5-6",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

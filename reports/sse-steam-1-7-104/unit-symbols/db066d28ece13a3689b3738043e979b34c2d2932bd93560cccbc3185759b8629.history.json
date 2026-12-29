@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db066d28ece13a3689b3738043e979b34c2d2932bd93560cccbc3185759b8629.json",
+  "versions": [
+    {
+      "sha256": "db066d28ece13a3689b3738043e979b34c2d2932bd93560cccbc3185759b8629",
+      "base": null,
+      "added": [
+        "?Create@?$BSTDerivedCreator@VCombatAreaStandard_80fcc0@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7NiRefObject@@6B@",
+        "niRefObjectTotalCount",
+        "??_7CombatAreaRadius_80fcc0@@6B@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??_7CombatAreaStandard_80fcc0@@6B@"
+      ]
+    }
+  ]
+}

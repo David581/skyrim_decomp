@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?SetGoal@MovementPathManagerArbiter_11d4470@@UEAA_NAEBV?$PathingObjectPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@@Z": {
+      "rva": 18692384,
+      "size": 423
+    },
+    "?LockForWrite@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13513424,
+      "size": null
+    },
+    "?IsValid@BSPathingRequest@@QEAA_NXZ": {
+      "rva": 18661536,
+      "size": null
+    },
+    "??1BSPathingSolution@@QEAA@XZ": {
+      "rva": 18707200,
+      "size": null
+    },
+    "??3@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    },
+    "??2BSActorPathingMessageQueue_11d3920@@SAPEAX_K@Z": {
+      "rva": 1096176,
+      "size": null
+    },
+    "??0BSActorPathingMessageQueue_11d3920@@QEAA@XZ": {
+      "rva": 18699920,
+      "size": null
+    },
+    "??4?$PathingObjectPointer@VBSActorPathingMessageQueue@@UBSTSmartPointerIntrusiveRefCount@@@@QEAAAEAV0@PEAVBSActorPathingMessageQueue@@@Z": {
+      "rva": 18700576,
+      "size": null
+    },
+    "?SetStaticPathState@MovementPathManagerArbiter_11d4470@@AEAAX_N@Z": {
+      "rva": 18697808,
+      "size": null
+    },
+    "?GetSingleton@BSPathManager@@SAPEAV1@XZ": {
+      "rva": 5064128,
+      "size": null
+    },
+    "?BuildPath@BSPathManager@@QEAA_NAEBV?$PathingObjectPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@AEBV?$PathingObjectPointer@VBSActorPathingMessageQueue@@UBSTSmartPointerIntrusiveRefCount@@@@_N@Z": {
+      "rva": 18821344,
+      "size": null
+    },
+    "?ClearPath@MovementPathManagerArbiter_11d4470@@AEAAX_N@Z": {
+      "rva": 18698432,
+      "size": null
+    },
+    "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13514016,
+      "size": null
+    },
+    "??1BSWriteLockGuard@@QEAA@XZ": {
+      "rva": 1553840,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetGoal@MovementPathManagerArbiter_11d4470@@UEAA_NAEBV?$PathingObjectPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "rva": "0x11d3920",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce32d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsValid@BSPathingRequest@@QEAA_NXZ",
+        "rva": "0x11cc0a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingSolution@@QEAA@XZ",
+        "rva": "0x11d7300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??2BSActorPathingMessageQueue_11d3920@@SAPEAX_K@Z",
+        "rva": "0x10b9f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSActorPathingMessageQueue_11d3920@@QEAA@XZ",
+        "rva": "0x11d5690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4?$PathingObjectPointer@VBSActorPathingMessageQueue@@UBSTSmartPointerIntrusiveRefCount@@@@QEAAAEAV0@PEAVBSActorPathingMessageQueue@@@Z",
+        "rva": "0x11d5920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetStaticPathState@MovementPathManagerArbiter_11d4470@@AEAAX_N@Z",
+        "rva": "0x11d4e50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetSingleton@BSPathManager@@SAPEAV1@XZ",
+        "rva": "0x4d45c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BuildPath@BSPathManager@@QEAA_NAEBV?$PathingObjectPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@AEBV?$PathingObjectPointer@VBSActorPathingMessageQueue@@UBSTSmartPointerIntrusiveRefCount@@@@_N@Z",
+        "rva": "0x11f30e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearPath@MovementPathManagerArbiter_11d4470@@AEAAX_N@Z",
+        "rva": "0x11d50c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSWriteLockGuard@@QEAA@XZ",
+        "rva": "0x17b5b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

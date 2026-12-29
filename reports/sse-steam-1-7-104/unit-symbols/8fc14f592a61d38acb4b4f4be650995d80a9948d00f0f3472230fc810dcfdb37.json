@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?reserve@?$vector@UElement1410420@@U?$StdAllocator1412c60@UElement1410420@@@@@std@@QEAAX_K@Z": {
+      "rva": 21048416,
+      "size": 87
+    },
+    "?_Reallocate_exactly@?$vector@UElement1410420@@U?$StdAllocator1412c60@UElement1410420@@@@@std@@AEAAX_K@Z": {
+      "rva": 20440976,
+      "size": null
+    },
+    "?_Xlength@?$vector@UElement1410420@@U?$StdAllocator1412c60@UElement1410420@@@@@std@@CAXXZ": {
+      "rva": 20441504,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?reserve@?$vector@UElement1410420@@U?$StdAllocator1412c60@UElement1410420@@@@@std@@QEAAX_K@Z",
+        "rva": "0x1412c60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Reallocate_exactly@?$vector@UElement1410420@@U?$StdAllocator1412c60@UElement1410420@@@@@std@@AEAAX_K@Z",
+        "rva": "0x137e790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Xlength@?$vector@UElement1410420@@U?$StdAllocator1412c60@UElement1410420@@@@@std@@CAXXZ",
+        "rva": "0x137e9a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

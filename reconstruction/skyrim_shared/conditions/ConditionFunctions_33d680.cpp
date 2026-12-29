@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing, except NiPoint3::Length in the header, which follows CommonLibSSE-NG; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x33d680 ConditionFunctions::GetPathingCurrentSpeed
+// CI hash: 0x33d680 ?GetPathingCurrentSpeed@ConditionFunctions@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // Recipe reason: the vector length takes its square root inline, without the library call and its error check, only under the fast floating-point recipe.
 // Adapted bodies: none

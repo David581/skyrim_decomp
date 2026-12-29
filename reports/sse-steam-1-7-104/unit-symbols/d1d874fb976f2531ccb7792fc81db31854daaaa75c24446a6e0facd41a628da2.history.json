@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d1d874fb976f2531ccb7792fc81db31854daaaa75c24446a6e0facd41a628da2.json",
+  "versions": [
+    {
+      "sha256": "d1d874fb976f2531ccb7792fc81db31854daaaa75c24446a6e0facd41a628da2",
+      "base": null,
+      "added": [
+        "?InitItem@TESCustomPackageData@@QEAAXPEAVTESForm@@@Z",
+        "?InitItems@BGSPackageDataList@@QEAAXPEAVTESForm@@@Z",
+        "?GetFile@TESForm@@QEBAPEAVTESFile@@H@Z",
+        "?AddCompileIndex@TESForm@@SAXAEAIPEAVTESFile@@@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "?GetCustomPackageData@TESPackage@@QEAAPEAVTESCustomPackageData@@XZ",
+        "??1NameTable_49f0d0@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??_7HasForceGreetVisitor@@6B@",
+        "?GetProcedureTree@TESCustomPackageData@@QEAAPEAVIProcedureTreeItem@@XZ"
+      ]
+    }
+  ]
+}

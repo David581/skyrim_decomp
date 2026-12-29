@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fbb26d9a2b32c9f655fa1c31fa985596efbf99ac9c633b298818f888d01d0ea4.json",
+  "versions": [
+    {
+      "sha256": "fbb26d9a2b32c9f655fa1c31fa985596efbf99ac9c633b298818f888d01d0ea4",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@bf800000",
+        "?ProcessButton@ThirdPersonState@@UEAAXPEAVButtonEvent@@PEAVPlayerControlsData@@@Z",
+        "?g_userEvents32048d0@@3PEAUUserEvents@@EA",
+        "?g_longPressSeconds20b8658@@3MA",
+        "?g_zeroPoint331c658@@3UNiPoint2@@B",
+        "?g_repeatHoldEnabled20ba708@@3_NA",
+        "?g_repeatHoldSeconds20ba0f8@@3MA",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?g_playerControls31a5698@@3PEAVPlayerControls@@EA",
+        "?IsCamSwitchControlsEnabled@PlayerControls@@QEBA_NXZ",
+        "?IsOnFlyingMount@Actor@@QEAA_NXZ",
+        "?g_minZoom20ba570@@3MA",
+        "?ForceFirstPerson@PlayerCamera@@QEAAXXZ",
+        "?g_zoomStep20ba5b8@@3MA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1120b6b128c99ed2898f6bfacedf1ebad2fd509adc7756deeff488a82423e505.json",
+  "versions": [
+    {
+      "sha256": "1120b6b128c99ed2898f6bfacedf1ebad2fd509adc7756deeff488a82423e505",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RemoveAt@?$BSTList_1081fc0@V?$NiPointer@VbhkEntity@@@@VBSTListHeapAllocator@@@@QEAA?AV?$BSTListIterator@V?$NiPointer@VbhkEntity@@@@@@V2@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z"
+      ]
+    }
+  ]
+}

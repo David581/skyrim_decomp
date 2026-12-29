@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/514513e96ea252d2d07afce42cd8598b177fd1c88fc78a76e0df2a402bb0b1a0.json",
+  "versions": [
+    {
+      "sha256": "514513e96ea252d2d07afce42cd8598b177fd1c88fc78a76e0df2a402bb0b1a0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function93dba0@Inventory3DManager@@QEAAXXZ",
+        "?UnloadInventoryItem@Inventory3DManager@@QEAAXXZ",
+        "?UnloadModel@Inventory3DManager@@QEAAXAEAULoadedInventoryModel@@@Z",
+        "?IsCreated@TESForm@@QEBA_NXZ",
+        "?g_createdObjectManager219e588@@3PEAVBGSCreatedObjectManager@@EA",
+        "?DecrementRef@BGSCreatedObjectManager@@QEAAXPEAVAlchemyItem@@@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AUBSPointerHandle@@XZ",
+        "?g_handleLock@@3VBSReadWriteLock@@A",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?g_handleTable@@3PAUHandleTableEntry@@A",
+        "?g_freeListTail@@3IC",
+        "?g_freeListHead@@3IC",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?g_uiSceneManager3230a00@@3PEAVUI3DSceneManager@@EA",
+        "?Function98adc0@UI3DSceneManager@@QEAAXI@Z",
+        "?g_byte3257cd8@@3EA",
+        "?g_menuControls31dfd78@@3PEAVMenuControls@@EA",
+        "?UnregisterHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z",
+        "??1BSWriteLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -2,32 +2,55 @@
 // Code origin: original reconstruction written from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // ConvertDownloadData_1412e30: OBSERVED; the messages that the function writes carry its name
-// DownloadData_1412e30, DownloadData_1412e30::unk000, DownloadData_1412e30::unk008, DownloadData_1412e30::unk010, DownloadData_1412e30::unk018, DownloadData_1412e30::unk020, DownloadData_1412e30::unk028, DownloadData_1412e30::unk030, DownloadData_1412e30::unk038, DownloadData_1412e30::unk040, DownloadData_1412e30::url, DownloadData_1412e30::checksum, DownloadData_1412e30::createTime, DownloadData_1412e30::lastUpdated, DownloadData_1412e30::updateTime, DownloadData_1412e30::size, ReadDouble_1447ce0, Text_1b10e58, Text_1b10e70, Text_1b10e80, Text_1b0f708, Text_1b0f710, Text_1842b6c: GUESS(low) STANDIN; the members are named after the keys of their fields
+// DownloadSource_1412e30, DownloadData_1412e30, DownloadSource_1412e30::unk000, DownloadSource_1412e30::unk020, DownloadSource_1412e30::unk028, DownloadSource_1412e30::unk030, DownloadSource_1412e30::unk038, DownloadSource_1412e30::url, DownloadData_1412e30::checksum, DownloadData_1412e30::createTime, DownloadData_1412e30::lastUpdated, DownloadData_1412e30::updateTime, DownloadData_1412e30::size, ReadDouble_1447ce0, Text_1b10e58, Text_1b10e70, Text_1b10e80, Text_1b0f708, Text_1b0f710, Text_1842b6c: GUESS(low) STANDIN; the members are named after the keys of their fields
 // Adapted bodies: none.
+// Buffer137fad0: from unmapped/support/Buffer137fad0.h, labelled there
+// ObjectOwner, ServiceText: from unmapped/support/ReplyRequest.h, labelled there
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+#include "Buffer137fad0.h"
 #include "JsonText.h"
+#include "ReplyRequest.h"
 
-// A file that the player can download. The function fills only its last part in; the caller at 0x137fe60 stores the address.
-class DownloadData_1412e30
+// Where a file is and how it is loaded. guess: that this part of the record is a class of its own.
+class DownloadSource_1412e30
 {
 public:
-    std::uint64_t           unk000;             // 000; the caller starts the first four with zero
-    std::uint64_t           unk008;             // 008
-    std::uint64_t           unk010;             // 010
-    std::uint64_t           unk018;             // 018
-    std::uint64_t           unk020;             // 020
-    std::uint64_t           unk028;             // 028
-    std::size_t             unk030;             // 030; the caller starts it with 0xC800. guess: how much is loaded at once
-    void*                   unk038;             // 038
-    void                    (*unk040)(void*);   // 040; releases unk038
-    InlineText<char, 0x800> url;                // 048; where the file is
-    InlineText<char, 0x50>  checksum;           // 868
+    // Starts an empty record of the file at a_url.
+    explicit DownloadSource_1412e30(const char* a_url) :
+        unk000(),
+        unk030(0xC800),
+        url(a_url)
+    {
+    }
+
+    Buffer137fad0       unk000;             // 000; the constructor starts it empty. guess: memory of its own
+    std::uint64_t       unk020;             // 020
+    std::uint64_t       unk028;             // 028
+    std::size_t         unk030;             // 030; the constructor starts it with 0xC800. guess: how much is loaded at once
+    ObjectOwner<void>   unk038;             // 038; guess: memory and the function that gives it back
+    ServiceText<0x800>  url;                // 048; where the file is
+};
+
+// A file that the player can download. ConvertDownloadData_1412e30 fills only its last part in; the address is stored when
+// the record is made.
+class DownloadData_1412e30 : public DownloadSource_1412e30
+{
+public:
+    // Starts an empty record of the file at a_url.
+    explicit DownloadData_1412e30(const char* a_url) :
+        DownloadSource_1412e30(a_url),
+        createTime(0),
+        updateTime(0)
+    {
+    }
+
+    ServiceText<0x50>   checksum;           // 868
     std::int64_t            createTime;         // 8D8
-    InlineText<char, 0x50>  lastUpdated;        // 8E0
+    ServiceText<0x50>   lastUpdated;        // 8E0
     std::int64_t            updateTime;         // 950
     std::uint64_t           size;               // 958
 };

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x7e0c90",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "points with and without a copy constructor",
+        "two unitize forms",
+        "cross product from a copy and from the live matrix",
+        "the fast float recipe (needed)"
+      ],
+      "still_differs": "the target reads the bound and the world matrix up front and builds the radius through a copy",
+      "suspected_cause": "other helpers for the transform of the bound; it is ScaleVisitor7e0c90 of gamebryo/nimain/NiAVObject_7e08a0.h, no projectile method",
+      "best_similarity": 26.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

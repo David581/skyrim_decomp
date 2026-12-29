@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5e2ca8fced56321435c1678994363fe3f1ce3be861eaca9b0286e2f468880f0e.json",
+  "versions": [
+    {
+      "sha256": "5e2ca8fced56321435c1678994363fe3f1ce3be861eaca9b0286e2f468880f0e",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?RunJobs1162900@hkgpJobQueue@@QEAAXXZ",
+        "?acquire@hkSemaphore@@QEAAIXZ",
+        "?release@hkSemaphore@@QEAAHH@Z"
+      ]
+    }
+  ]
+}

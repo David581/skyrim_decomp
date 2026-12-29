@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fb7850a70a4df7018fd8db2a5310ff1acd53e67520fd9b9dcf69d1040842e537.json",
+  "versions": [
+    {
+      "sha256": "fb7850a70a4df7018fd8db2a5310ff1acd53e67520fd9b9dcf69d1040842e537",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Complete@MovementPathManagerArbiter_11d4f60@@QEAAXXZ",
+        "?g_unk3350a40@Obj17b6a20@@2VBSFixedString@@A",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MovementMessagePathComplete@@QEAA@AEBV?$PathingObjectPointer@VBSPathingRequest@@UBSTSmartPointerIntrusiveRefCount@@@@AEBV?$PathingObjectPointer@VBSPathingSolution@@UBSTSmartPointerIntrusiveRefCount@@@@@Z",
+        "?SetStaticPathState@MovementPathManagerArbiter_11d4f60@@AEAAX_N@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1?$MessageRef11d4e50@VMovementMessagePathComplete@@@@QEAA@XZ",
+        "??1?$MessageRef11d4e50@UBaseMessage11d4e50@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

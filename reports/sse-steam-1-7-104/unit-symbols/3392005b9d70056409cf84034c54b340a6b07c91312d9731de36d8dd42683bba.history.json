@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3392005b9d70056409cf84034c54b340a6b07c91312d9731de36d8dd42683bba.json",
+  "versions": [
+    {
+      "sha256": "3392005b9d70056409cf84034c54b340a6b07c91312d9731de36d8dd42683bba",
+      "base": null,
+      "added": [
+        "?Function4417e0@ActionPoints@@SAMPEBVTESObjectWEAP@@_N1@Z",
+        "?g_table_441780@@3PAPEAUEntry_441780@@A",
+        "?g_multA_441780@@3MB",
+        "?g_multB_441780@@3MB",
+        "?g_multC_441780@@3MB"
+      ]
+    }
+  ]
+}

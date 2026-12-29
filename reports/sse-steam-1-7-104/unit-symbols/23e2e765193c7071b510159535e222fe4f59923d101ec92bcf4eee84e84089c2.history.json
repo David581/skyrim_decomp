@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/23e2e765193c7071b510159535e222fe4f59923d101ec92bcf4eee84e84089c2.json",
+  "versions": [
+    {
+      "sha256": "23e2e765193c7071b510159535e222fe4f59923d101ec92bcf4eee84e84089c2",
+      "base": null,
+      "added": [
+        "??1Ownerabda70@@QEAA@XZ",
+        "?Clear_ab27e0@Mapabda70@@QEAAXXZ",
+        "??1Mapabda70@@QEAA@XZ",
+        "?unk@Global20bce08@@2VHeapAllocator20bce08@@A"
+      ]
+    }
+  ]
+}

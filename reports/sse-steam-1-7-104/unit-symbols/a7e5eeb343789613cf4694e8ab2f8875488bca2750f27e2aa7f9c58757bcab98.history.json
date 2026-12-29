@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a7e5eeb343789613cf4694e8ab2f8875488bca2750f27e2aa7f9c58757bcab98.json",
+  "versions": [
+    {
+      "sha256": "a7e5eeb343789613cf4694e8ab2f8875488bca2750f27e2aa7f9c58757bcab98",
+      "base": null,
+      "added": [
+        "?Slot04@?$CombatBehaviorTreeNodeUpdateFunction@V?$CombatBehaviorExpression@V?$CombatBehaviorMemberFunc@VCombatBehaviorContextSearch@@P81@EAA_NXZ@@@@@@UEAAXPEAVCombatBehaviorThread@@@Z",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA",
+        "?Ascend@CombatBehaviorThread@@QEAAXXZ"
+      ]
+    }
+  ]
+}

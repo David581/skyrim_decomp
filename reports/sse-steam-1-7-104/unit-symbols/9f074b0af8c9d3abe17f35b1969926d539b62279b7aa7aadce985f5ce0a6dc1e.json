@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ProcessMessage@CursorMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z": {
+      "rva": 9609328,
+      "size": 293
+    },
+    "?g_menuControls31dfd78@@3PEAVMenuControls@@EA": {
+      "rva": 52297080,
+      "size": null
+    },
+    "?AddHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z": {
+      "rva": 9827504,
+      "size": null
+    },
+    "?g_menuCursor3210e38@@3PEAUMenuCursor@@EA": {
+      "rva": 52497976,
+      "size": null
+    },
+    "?RemoveHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z": {
+      "rva": 9827712,
+      "size": null
+    },
+    "?g_controlMap31a5690@@3PEAVControlMap@@EA": {
+      "rva": 52057744,
+      "size": null
+    },
+    "?PopInputContext@ControlMap@@QEAA_NW4InputContextID@1@@Z": {
+      "rva": 13564288,
+      "size": null
+    },
+    "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA": {
+      "rva": 35259848,
+      "size": null
+    },
+    "?ResetCursorContext@CursorMenu@@QEAAXXZ": {
+      "rva": 9609760,
+      "size": null
+    },
+    "?ProcessMessage@IMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z": {
+      "rva": 18279904,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ProcessMessage@CursorMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z",
+        "rva": "0x92a070",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_menuControls31dfd78@@3PEAVMenuControls@@EA",
+        "rva": "0x31dfd78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z",
+        "rva": "0x95f4b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_menuCursor3210e38@@3PEAUMenuCursor@@EA",
+        "rva": "0x3210e38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveHandler@MenuControls@@QEAAXPEAVMenuEventHandler@@@Z",
+        "rva": "0x95f580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_controlMap31a5690@@3PEAVControlMap@@EA",
+        "rva": "0x31a5690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PopInputContext@ControlMap@@QEAA_NW4InputContextID@1@@Z",
+        "rva": "0xcef980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_interfaceStrings21a05c8@@3PEAUInterfaceStrings@@EA",
+        "rva": "0x21a05c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResetCursorContext@CursorMenu@@QEAAXXZ",
+        "rva": "0x92a220",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ProcessMessage@IMenu@@UEAA?AW4UI_MESSAGE_RESULTS@@PEAVUIMessage@@@Z",
+        "rva": "0x116ede0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

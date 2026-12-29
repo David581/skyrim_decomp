@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1ce1fcda569b918c7ac90e17575fcc7559cc7e4797835f9dae7acf8e9666c5bd.json",
+  "versions": [
+    {
+      "sha256": "1ce1fcda569b918c7ac90e17575fcc7559cc7e4797835f9dae7acf8e9666c5bd",
+      "base": null,
+      "added": [
+        "?GetAllocatedSize@hkPooledAllocator_c76f20@@UEAAHPEBXH@Z"
+      ]
+    }
+  ]
+}

@@ -74,7 +74,7 @@ def weave(strands, gap):
         for a, b in zip(points, points[1:]):
             along.append(along[-1] + math.dist(a, b))
         under = sorted(cross[k][side][1] for (k, side), above in over.items() if not above and cross[k][side][0] == i)
-        ends = [0] + [end for at in under for end in (at - gap, at + gap)] + [along[-1]]
+        ends = [0] + [end for distance in under for end in (distance - gap, distance + gap)] + [along[-1]]
         runs = [[at(points, along, s)] + [p for p, d in zip(points, along) if s + 1e-6 < d < e - 1e-6] + [at(points, along, e)]
                 for s, e in zip(ends[::2], ends[1::2])]
         if loop and len(runs) > 1:

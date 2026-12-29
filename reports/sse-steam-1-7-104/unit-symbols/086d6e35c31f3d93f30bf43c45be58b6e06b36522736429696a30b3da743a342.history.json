@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/086d6e35c31f3d93f30bf43c45be58b6e06b36522736429696a30b3da743a342.json",
+  "versions": [
+    {
+      "sha256": "086d6e35c31f3d93f30bf43c45be58b6e06b36522736429696a30b3da743a342",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1ImageSpaceTexture@@QEAA@XZ",
+        "??4ImageSpaceTexture@@QEAAAEAU0@AEBU0@@Z"
+      ]
+    }
+  ]
+}

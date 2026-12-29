@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$FindFirstGreaterEqualSorted@U?$BSTTuple@MPEAVCombatInventoryItem@@@@U?$FirstObjectSortingFunctor@MPEAVCombatInventoryItem@@@TupleUtils@@V?$BSTSmallArrayHeapAllocator@$0IAA@@@U1@@@YAIAEBV?$BSTArray@U?$BSTTuple@MPEAVCombatInventoryItem@@@@V?$BSTSmallArrayHeapAllocator@$0IAA@@@@@AEBU?$BSTTuple@MPEAVCombatInventoryItem@@@@AEBU?$FirstObjectSortingFunctor@MPEAVCombatInventoryItem@@@TupleUtils@@AEA_N@Z": {
+      "rva": 8561936,
+      "size": 157
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$FindFirstGreaterEqualSorted@U?$BSTTuple@MPEAVCombatInventoryItem@@@@U?$FirstObjectSortingFunctor@MPEAVCombatInventoryItem@@@TupleUtils@@V?$BSTSmallArrayHeapAllocator@$0IAA@@@U1@@@YAIAEBV?$BSTArray@U?$BSTTuple@MPEAVCombatInventoryItem@@@@V?$BSTSmallArrayHeapAllocator@$0IAA@@@@@AEBU?$BSTTuple@MPEAVCombatInventoryItem@@@@AEBU?$FirstObjectSortingFunctor@MPEAVCombatInventoryItem@@@TupleUtils@@AEA_N@Z",
+        "rva": "0x82a510",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3e291c148e7d73852d86e34e999f6ae65643bfeb50289694daa9d158620f2efb.json",
+  "versions": [
+    {
+      "sha256": "3e291c148e7d73852d86e34e999f6ae65643bfeb50289694daa9d158620f2efb",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "??_GhkpSymmetricAgentFlipCollector@@UEAAPEAXI@Z",
+        "??_7PointCollector_c7ba40@@6B@",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "?__global_delete@@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

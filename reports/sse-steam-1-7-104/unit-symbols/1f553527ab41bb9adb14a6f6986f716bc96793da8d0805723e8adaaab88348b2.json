@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?EnsureQuestStarted@TESQuest_3d0cb0@@QEAA_NAEA_N_N@Z": {
+      "rva": 4000944,
+      "size": 258
+    },
+    "?FillAliases@TESQuest_3d0cb0@@QEAA_NPEAX00@Z": {
+      "rva": 4013328,
+      "size": null
+    },
+    "?g_21a36e8@@3PEAVQuestStarter@@EA": {
+      "rva": 35272424,
+      "size": null
+    },
+    "?BeginStartUpQuest@QuestStarter@@QEAAXPEAVTESQuest_3d0cb0@@@Z": {
+      "rva": 5483088,
+      "size": null
+    },
+    "??0QuestStartEvent@@QEAA@PEAVTESQuest_3d0cb0@@@Z": {
+      "rva": 5443408,
+      "size": null
+    },
+    "?GetManager_36dc90@@YAPEAVBGSStoryEventManager@@XZ": {
+      "rva": 3595408,
+      "size": null
+    },
+    "?g_20b3ad8@@3IA": {
+      "rva": 34290392,
+      "size": null
+    },
+    "?AddEvent@BGSStoryEventManager@@QEAAXIAEBVQuestStartEvent@@@Z": {
+      "rva": 5454256,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?EnsureQuestStarted@TESQuest_3d0cb0@@QEAA_NAEA_N_N@Z",
+        "rva": "0x3d0cb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FillAliases@TESQuest_3d0cb0@@QEAA_NPEAX00@Z",
+        "rva": "0x3d3d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_21a36e8@@3PEAVQuestStarter@@EA",
+        "rva": "0x21a36e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BeginStartUpQuest@QuestStarter@@QEAAXPEAVTESQuest_3d0cb0@@@Z",
+        "rva": "0x53aa50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0QuestStartEvent@@QEAA@PEAVTESQuest_3d0cb0@@@Z",
+        "rva": "0x530f50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetManager_36dc90@@YAPEAVBGSStoryEventManager@@XZ",
+        "rva": "0x36dc90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_20b3ad8@@3IA",
+        "rva": "0x20b3ad8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddEvent@BGSStoryEventManager@@QEAAXIAEBVQuestStartEvent@@@Z",
+        "rva": "0x5339b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

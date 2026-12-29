@@ -1,21 +1,22 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// 0x449ed0 Function449ed0
+// Source exposure: mixed (community declarations; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0x449ed0 AttackDataDiffers
+// CI hash: 0x449ed0 ?AttackDataDiffers@@YA_NPEBUBGSAttackData449ed0@@0@Z
 // Adapted bodies: none
 #include "FreeFunction_449ed0.h"
 
 #include <cstring>
 
-// Returns true when the two entries differ in their +0x10 key or 0x38-byte block at +0x18.
-bool Function449ed0(const Entry_449ed0* a_lhs, const Entry_449ed0* a_rhs)
+// Tells whether two attacks have different events or numbers. Event names are pooled, so their addresses decide.
+bool AttackDataDiffers(const BGSAttackData449ed0* a_lhs, const BGSAttackData449ed0* a_rhs)
 {
-    bool changed = false;
-    if (a_lhs->key10 != a_rhs->key10) {
+    bool differs = false;
+    if (a_lhs->event != a_rhs->event) {
         return true;
     }
-    if (std::memcmp(a_lhs->data18, a_rhs->data18, 0x38) != 0) {
-        changed = true;
+    if (std::memcmp(&a_lhs->data, &a_rhs->data, sizeof(AttackData)) != 0) {
+        differs = true;
     }
-    return changed;
+    return differs;
 }

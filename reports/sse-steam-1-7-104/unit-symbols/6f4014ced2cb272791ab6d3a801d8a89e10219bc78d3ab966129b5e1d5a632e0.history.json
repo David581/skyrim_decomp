@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6f4014ced2cb272791ab6d3a801d8a89e10219bc78d3ab966129b5e1d5a632e0.json",
+  "versions": [
+    {
+      "sha256": "6f4014ced2cb272791ab6d3a801d8a89e10219bc78d3ab966129b5e1d5a632e0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@BGSProcedureUseIdleMarkerExecState@@QEAAXPEAVBGSLoadFormBuffer@@PEAVCustomActorPackageData@@@Z",
+        "?LoadDataEndian@BGSLoadFormBuffer@@QEAAXPEAXII@Z",
+        "?LoadFormID@BGSLoadFormBuffer@@QEAAXAEAI@Z",
+        "?LookupFormById_1e5860@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVTESObjectREFR@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?kNullHandle219e55c@@3V?$BSPointerHandle@VTESObjectREFR@@@@B",
+        "?CreateRefHandle_17e640@@YAXAEAV?$BSPointerHandle@VTESObjectREFR@@@@PEAVTESObjectREFR@@@Z",
+        "??_R0?AVTESIdleForm@@@8",
+        "??0PathingStreamLoadGame@@QEAA@PEAVBGSLoadFormBuffer@@@Z",
+        "??1PathingStreamLoadGame@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

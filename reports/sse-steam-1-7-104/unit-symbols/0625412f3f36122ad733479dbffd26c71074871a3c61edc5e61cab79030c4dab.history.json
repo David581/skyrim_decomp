@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0625412f3f36122ad733479dbffd26c71074871a3c61edc5e61cab79030c4dab.json",
+  "versions": [
+    {
+      "sha256": "0625412f3f36122ad733479dbffd26c71074871a3c61edc5e61cab79030c4dab",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "__CxxFrameHandler3",
+        "?sub_140E38930@bhkThreadMemorySource@@QEAAPEAX_KPEAX@Z",
+        "?Function10e3660@bhkThreadMemorySource@@QEAAPEAX_KPEAX@Z",
+        "??1CriticalSectionGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

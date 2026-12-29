@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function7da910@@YA_NPEBVTESObjectREFR@@PEAXI1@Z": {
+      "rva": 8235280,
+      "size": 145
+    },
+    "?Function7daac0@@YA_NPEAXPEAVBSAnimationGraphManager@@I0@Z": {
+      "rva": 8235712,
+      "size": null
+    },
+    "??1?$BSTSmartPointer@VBSAnimationGraphManager@@@@QEAA@XZ": {
+      "rva": 1555504,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function7da910@@YA_NPEBVTESObjectREFR@@PEAXI1@Z",
+        "rva": "0x7da910",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function7daac0@@YA_NPEAXPEAVBSAnimationGraphManager@@I0@Z",
+        "rva": "0x7daac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTSmartPointer@VBSAnimationGraphManager@@@@QEAA@XZ",
+        "rva": "0x17bc30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

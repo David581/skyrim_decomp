@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f2080f8789fa716e5352343a0adfb367ec8f7bc65865a41e5a0cf2dcca4a3caa.json",
+  "versions": [
+    {
+      "sha256": "f2080f8789fa716e5352343a0adfb367ec8f7bc65865a41e5a0cf2dcca4a3caa",
+      "base": null,
+      "added": [
+        "?FillInByteSizeArray@NiAGDDataStream_f1ca50@@QEBAXPEAIAEAI@Z",
+        "__ImageBase"
+      ]
+    }
+  ]
+}

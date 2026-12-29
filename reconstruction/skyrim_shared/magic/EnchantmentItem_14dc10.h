@@ -7,6 +7,7 @@
 // InitItemImpl, baseEnchantment, wornRestrictions: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetFormFile, AddFormCompileIndex, FindFormByID: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); free-function spellings of TESForm::GetFile, TESForm::AddCompileIndex and TESForm::LookupByID, which the included TESForm.h does not declare
 // MagicItemView, ResolveLink, TestBit, a_word, a_bit, kInitializedBit, unk20, unk90, a_owner, a_index, a_formID, a_file, a_link: GUESS(low); MagicItemView is MagicItem, whose class in the included TESForm.h has no InitItemImpl
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d7b020.cpp:972 holds the same helper as TestBit (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4b8340",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "no-exception and default recipes (default is better)",
+        "branch order",
+        "separate object local"
+      ],
+      "still_differs": "the result and the object pointer swap saved registers, and the target has extra return stubs in the node walk",
+      "suspected_cause": "a register role swap that changes the whole body",
+      "best_similarity": 40.14,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "4b90cbb47b51cc1fbd2675ee3802844d8a44602083cc7123c8dbf9b2249660a4",
+        "object_sha256": "240831d5b586e789cd99307d81225c13ceb1baad5b391b6cb42b45eb61b4f2eb",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bshavok/FreeFunction_c41680.h",
@@ -41,7 +41,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "bdafa9099c03885981408209a0006bdbb88a05d7",
+    "base_sha": "a582c70c4aa2cc51792de5197098881094d8ebb8",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -52,7 +52,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "3a6646d00374c481960deaab528f9845c92a5471",
+    "head_sha": "fa2e283341315ed079a85b1decc50e1878b70232",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -65,10 +65,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52113014625,
+    "run_id": 52412458032,
     "rva": "0xb071b0",
     "schema": 2,
-    "source_sha256": "7fe778f32ab1785e1b7b5c5d30ba7537993956d91d89162cd1310ac71ba1a0a0",
+    "source_sha256": "bd2e0e20a52724d2f0e584c532557eae3c4106b7887de52311018353033aa0ae",
     "status": "pass",
     "symbols": [
       "?Functionb071b0@hkbDampingModifier@@QEAAXXZ"
@@ -104,7 +104,7 @@
         "candidate": {
           "code_section_sha256": "878144885cc8465705ef5925fe12fc89585a9e50d07b689df03b64368ca9d574",
           "code_sections": 1,
-          "object_sha256": "4b90cbb47b51cc1fbd2675ee3802844d8a44602083cc7123c8dbf9b2249660a4"
+          "object_sha256": "240831d5b586e789cd99307d81225c13ceb1baad5b391b6cb42b45eb61b4f2eb"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -167,7 +167,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bshavok/hkbDampingModifier_b071b0.cpp",
-          "source_revision": "7fe778f32ab1785e1b7b5c5d30ba7537993956d91d89162cd1310ac71ba1a0a0"
+          "source_revision": "bd2e0e20a52724d2f0e584c532557eae3c4106b7887de52311018353033aa0ae"
         },
         "symbol_map_sha256": "ec3aadad0f0f5c4db48e78edd9dc1d1b34ca71811f474714a7ab07aefb04fea5",
         "target": {
@@ -180,7 +180,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bshavok/hkbDampingModifier_b071b0.cpp",
-    "digest": "7fe778f32ab1785e1b7b5c5d30ba7537993956d91d89162cd1310ac71ba1a0a0",
+    "digest": "bd2e0e20a52724d2f0e584c532557eae3c4106b7887de52311018353033aa0ae",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bshavok/FreeFunction_c41680.h",

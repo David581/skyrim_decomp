@@ -3,7 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSTSmartPointer, BSIntrusiveRefCounted, DecRef: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared in bscore/BSTSmartPointer.h
 // Assign follows the shape of BSTSmartPointer::reset, TryAttach and TryDetach from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/B/BSTSmartPointer.h (MIT).
-// BSTScatterTableKernel, Key, Value, pNext, uiSize, uiFree, uiLastFree: SIBLING(fo4-private@1b765c70, author-permission) STANDIN; declared in bscore/BSTScatterTableKernel_12b7770.h
+// Key, Value, pNext, uiSize, uiFree, uiLastFree: SIBLING(fo4-private@1b765c70, author-permission) STANDIN; declared in bscore/BSTScatterTableKernel_12b7770.h
+// EntryType, HashOf, pSentinel, kStorage, pTable: from bscore/BSTScatterTable.h, labelled there
 // StoredObjectLoader_79adb0, Load, LoadStream, ReadId, ObjectCreator, Create, CreatorTable, CreatorRegistry, GetSingleton, CreateObject, Assign, endOfChain, StoredObject79adb0, StoredObject7acbf0, StoredObject11b8ac0, StoredObject11cc2b0, StoredObject11eb040, StoredObject12304c0: GUESS(low) STANDIN; the classes are not identified
 // unk*, Vfunc*, a_stream, a_object, a_holder, a_id, id, object, held, found, entry, registry, table: GUESS(low)
 #pragma once
@@ -46,14 +47,14 @@ public:
         std::memset(this, 0, sizeof(*this));
         this->uiSize = 0;
         this->uiFree = 0;
-        this->sentinel = reinterpret_cast<Entry*>(&endOfChain);
+        this->pSentinel = reinterpret_cast<EntryType*>(&endOfChain);
         this->uiLastFree = 0;
-        this->entries = nullptr;
+        this->kStorage.pTable = nullptr;
     }
 
     ~CreatorTable();  // compiled as a StaticHashMap destructor in bscore/StaticHashMap_3253b0.cpp
 
-    using Entry = typename InlineScatterTable_3255b0<ObjectCreator<T>, 64>::Entry;
+    using EntryType = typename InlineScatterTable_3255b0<ObjectCreator<T>, 64>::EntryType;
 
     static std::uint32_t endOfChain;  // its address ends every chain
 };
@@ -85,16 +86,16 @@ public:
 private:
     ObjectCreator<T>* Find(const std::uint32_t& a_id)
     {
-        const BSCRC32 idHash(a_id);
-        if (table.entries) {
-            typename CreatorTable<T>::Entry* entry = &table.entries[idHash.hashValue & (table.uiSize - 1)];
+        const std::uint32_t idHash = CreatorTable<T>::HashOf(a_id);
+        if (table.kStorage.pTable) {
+            typename CreatorTable<T>::EntryType* entry = &table.kStorage.pTable[idHash & (table.uiSize - 1)];
             if (entry->pNext) {
                 do {
                     if (entry->Key == a_id) {
                         return entry->Value;
                     }
                     entry = entry->pNext;
-                } while (entry != table.sentinel);
+                } while (entry != table.pSentinel);
             }
         }
         return nullptr;

@@ -1,18 +1,10 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// Function126be10, Base_126be10, storage, extra, Configure_126be10, ~Base_126be10: GUESS(low)
+// Code origin: original reconstruction from the pinned image listing; the container is in the included HookedFixedVector.h.
+// AssignElements, a_target, a_source: GUESS(low)
 #pragma once
 
-struct Base_126be10 {
-    explicit Base_126be10(void* source);
-    ~Base_126be10();
-    unsigned char storage[0x18];
-};
+#include "unmapped/support/HookedFixedVector.h"
 
-struct Function126be10 : Base_126be10 {
-    explicit Function126be10(void* source);
-    void* extra;
-};
-
-void Configure_126be10(Function126be10* object, void* source);
+// Empties the target, then copies the heap part, the elements held in place and their count.
+void AssignElements(HookedTexts& a_target, const HookedTexts& a_source);  // callee at 0x126f200

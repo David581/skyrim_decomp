@@ -405,6 +405,26 @@ class DropLandedTests(unittest.TestCase):
                 self.assertEqual(calls.count('cat-file'), 2)
                 self.assertEqual(calls.count('show'), 6 if truncate else 0)
 
+    def test_a_fetch_refused_for_a_stale_commit_graph_restores_the_object(self):
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            up, down = Path(tmp) / 'up', Path(tmp) / 'down'
+            def git(repo, *a):
+                return subprocess.run(['git', '-C', str(repo), '-c', 'user.email=t@example.invalid',
+                                       '-c', 'user.name=t', *a], check=True, capture_output=True, text=True).stdout.strip()
+            git(tmp, 'init', '-q', '-b', 'main', str(up))
+            git(up, 'commit', '-qm', 'a', '--allow-empty')
+            git(tmp, 'clone', '-q', '--no-local', str(up), str(down))
+            git(up, 'commit', '-qm', 'b', '--allow-empty')
+            git(down, '-c', 'fetch.unpackLimit=1000', 'fetch', '-q')
+            git(down, 'commit-graph', 'write', '--reachable')
+            lost = git(down, 'rev-parse', 'origin/main')
+            loose = down / '.git/objects' / lost[:2] / lost[2:]
+            loose.chmod(0o600)  # git writes objects read-only, which Windows will not delete
+            loose.unlink()
+            bot = pr_bot.Bot(root=down, work=Path(tmp) / 'w')
+            bot.run(['git', 'fetch', '--quiet', 'origin', 'main'])
+            self.assertEqual(git(down, 'cat-file', '-t', lost), 'commit')
+
     def test_only_files_that_differ_from_main_remain(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
@@ -2161,6 +2181,26 @@ class Host1Tests(unittest.TestCase):
         self.wait_with(on_sleep)
         with self.assertRaisesRegex(pr_bot.Stop, 'left no result'):
             self.host1()
+
+    def test_the_stop_quotes_the_error_the_hash_job_annotated(self):
+        self.bot.probe_hash_run = lambda number, head, force=False: True
+        self.bot.approve_pending = lambda head: None
+        self.bot.gh_json = mock.Mock(return_value=[
+            dict(title='Node', message='deprecated'),
+            dict(title=pr_bot.HASH_ERROR_TITLE, message='ValueError: `A.h` is ambiguous')])
+        self.assertEqual(self.bot.hash_error(dict(id=1)), "ValueError: 'A.h' is ambiguous")
+        self.bot.gh_json = mock.Mock(side_effect=pr_bot.Stop('gh failed'))
+        self.assertEqual(self.bot.hash_error(dict(id=1)), '')
+
+    def test_a_job_that_wrote_only_its_report_stops_with_that_error(self):
+        self.bot.gh_json = mock.Mock(return_value=dict(artifacts=[dict(name='hash-result')]))
+
+        def download(argv, **kw):
+            (Path(argv[-1]) / 'target-result.json').write_text('{"error": "ValueError: A.h is ambiguous"}')
+        self.bot.run = download
+        with tempfile.TemporaryDirectory() as tmp, self.assertRaisesRegex(
+                pr_bot.Stop, 'left no result: ValueError: A.h is ambiguous'):
+            self.bot.download_hash_result('1', Path(tmp) / 'run')
 
     def test_a_run_cancelled_by_the_probe_is_waited_past_not_a_stop(self):
         self.bot.probe_hash_run = lambda number, head, force=False: True

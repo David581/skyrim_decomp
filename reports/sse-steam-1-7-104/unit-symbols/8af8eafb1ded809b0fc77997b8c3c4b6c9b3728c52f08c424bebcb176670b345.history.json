@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8af8eafb1ded809b0fc77997b8c3c4b6c9b3728c52f08c424bebcb176670b345.json",
+  "versions": [
+    {
+      "sha256": "8af8eafb1ded809b0fc77997b8c3c4b6c9b3728c52f08c424bebcb176670b345",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0MovementControllerNPC@@QEAA@I@Z",
+        "??0MovementControllerAI@@QEAA@I@Z",
+        "??_7MovementControllerNPC@@6BMovementControllerAI@@@",
+        "??_7MovementControllerNPC@@6BIMovementMessageInterface@@@",
+        "??_7MovementControllerNPC@@6BIMovementMotionDrivenControl@@@",
+        "??_7MovementControllerNPC@@6BIMovementSelectIdle@@@",
+        "??_7MovementControllerNPC@@6BIMovementDirectControl@@@",
+        "??_7MovementControllerNPC@@6BIMovementPlannerDirectControl@@@",
+        "??_7MovementControllerNPC@@6BIAnimationSetCallbackFunctor@@@",
+        "??0BSTArrayAllocator@@QEAA@XZ",
+        "??0BSTArraySize@@QEAA@XZ",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??1MovementControllerAI@@UEAA@XZ",
+        "??1IMovementMessageInterface@@UEAA@XZ",
+        "??1IMovementMotionDrivenControl@@UEAA@XZ",
+        "??1IMovementSelectIdle@@UEAA@XZ",
+        "??1IMovementDirectControl@@UEAA@XZ",
+        "??1IMovementPlannerDirectControl@@UEAA@XZ",
+        "??1IAnimationSetCallbackFunctor@@UEAA@XZ",
+        "??1?$TypedArray794d20@UUnk158@@@@QEAA@XZ",
+        "??1?$TypedArray794d20@UUnk170@@@@QEAA@XZ",
+        "??1?$TypedArray794d20@UUnk188@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@UUnk1B0@@@@QEAA@XZ",
+        "??1BSTArrayAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

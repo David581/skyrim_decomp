@@ -1,0 +1,199 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "9104adf3dc8892b3c145eed433263f2674289b23ee2fa679c43297505f5ba26c",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/ScrapHeapAllocator1d04c0.h",
+          "reconstruction/unmapped/support/bhkLifoAllocator_10a0bc0.cpp",
+          "reconstruction/unmapped/support/bhkLifoAllocator_10a0bc0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "608bd2906f3cc266f54bbec8047d71a2095d389c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "78ff2c1da4f229e8f88ba60f83c61242212d02fc",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "8738552fbf59b9227ab472a2e1103528e1729589f383de0c46669504f36acee6",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "5b0ed95f32cefc677f4312e4b2417055a1466439323aaa43fc74ede58173ac32",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52369412840,
+    "rva": "0x10a0bc0",
+    "schema": 2,
+    "source_sha256": "3db546660269b45f5962f6c5f9499a5d0187e8810a22c2738b0fcaf32354c998",
+    "status": "pass",
+    "symbols": [
+      "?BlockAlloc@bhkLifoAllocator@@UEAAPEAXH@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "8738552fbf59b9227ab472a2e1103528e1729589f383de0c46669504f36acee6",
+      "normalized_sha256": "5b0ed95f32cefc677f4312e4b2417055a1466439323aaa43fc74ede58173ac32",
+      "rva": 17435584,
+      "size": 73
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/bhkLifoAllocator_10a0bc0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude Code",
+  "function_id": "sse-steam-1-7-104-0x10a0bc0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "0c65144d32ee3256582d7d5e7ad1b287ee413fc6c831f9ced96b7007181a9c23",
+          "code_sections": 1,
+          "object_sha256": "9104adf3dc8892b3c145eed433263f2674289b23ee2fa679c43297505f5ba26c"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 28,
+          "code_bytes_exact": 45,
+          "code_bytes_total": 73,
+          "eh": {
+            "bytes": 8,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 6,
+            "REL32_1": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 8,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 17435584,
+          "size": 73,
+          "symbol": "?BlockAlloc@bhkLifoAllocator@@UEAAPEAXH@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/bhkLifoAllocator_10a0bc0.cpp",
+          "source_revision": "3db546660269b45f5962f6c5f9499a5d0187e8810a22c2738b0fcaf32354c998"
+        },
+        "symbol_map_sha256": "927e45ce76d210d13624de8929026f44e74bb19928b609c74126d2fc83ad6446",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x10a0bc0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/bhkLifoAllocator_10a0bc0.cpp",
+    "digest": "3db546660269b45f5962f6c5f9499a5d0187e8810a22c2738b0fcaf32354c998",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/ScrapHeapAllocator1d04c0.h",
+      "reconstruction/unmapped/support/bhkLifoAllocator_10a0bc0.cpp",
+      "reconstruction/unmapped/support/bhkLifoAllocator_10a0bc0.h"
+    ]
+  },
+  "submitter": "dunwich",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/927e45ce76d210d13624de8929026f44e74bb19928b609c74126d2fc83ad6446.json",
+    "sha256": "927e45ce76d210d13624de8929026f44e74bb19928b609c74126d2fc83ad6446"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b00a01c49c68d543908cd2e1a5d8efa9856c7d2440ee86a8be4afcd56c8f9ed3.json",
+  "versions": [
+    {
+      "sha256": "b00a01c49c68d543908cd2e1a5d8efa9856c7d2440ee86a8be4afcd56c8f9ed3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Invoke@?$CallableBase@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAUFileChunkParams@bnet@@@Z@detail@bnet_std@@UDownloadHandler_1284490@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAUFileChunkParams@bnet@@@Z@detail@bnet_std@@UEAAX$$QEAUFileChunkParams@bnet@@@Z",
+        "??0FileChunkParams@bnet@@QEAA@$$QEAU01@@Z",
+        "?Function12b4840@@YAIPEBX@Z",
+        "?FinishDownload_1284d70@@YAXPEAUDownloadState_1284490@@I@Z",
+        "??1FileChunkParams@bnet@@QEAA@XZ",
+        "?ReadNext12ed9c0@@YAXPEAUStream12eb060@@PEBX_K@Z"
+      ]
+    }
+  ]
+}

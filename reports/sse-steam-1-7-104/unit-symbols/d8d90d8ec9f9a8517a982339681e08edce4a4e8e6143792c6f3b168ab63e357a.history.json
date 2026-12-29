@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d8d90d8ec9f9a8517a982339681e08edce4a4e8e6143792c6f3b168ab63e357a.json",
+  "versions": [
+    {
+      "sha256": "d8d90d8ec9f9a8517a982339681e08edce4a4e8e6143792c6f3b168ab63e357a",
+      "base": null,
+      "added": [
+        "?Function156dfd0@@YAPEAUString156dfd0@@PEAU1@D@Z",
+        "Free156dfd0",
+        "Allocate156dfd0"
+      ]
+    }
+  ]
+}

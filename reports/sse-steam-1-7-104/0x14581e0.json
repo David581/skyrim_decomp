@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "9a59aebb93b0e948825f800476f011c1f71eee7f46d7c65ab31ca99f42a1fdba",
+        "object_sha256": "39543a03433ed58e9b1fe2f3893dabceed7c951cc0ddbad2a8bf991027dacb68",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/unmapped/buffers/HookedText_1268750.h",
@@ -41,7 +41,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "b50fcb9fc0a5b3ef9d3af3a48f8396efee39411e",
+    "base_sha": "36488fcd8c962ec86174f5ce19ad7bfd45dd1314",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -52,7 +52,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "728c4670e7c757e0a79a6c61f698f63bac5ad368",
+    "head_sha": "216aa87b0536dcb6c8dff732f75f7606898bdcee",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -65,10 +65,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52103122761,
+    "run_id": 52448894624,
     "rva": "0x14581e0",
     "schema": 2,
-    "source_sha256": "7d26b1dd1a1b3a89770a71a685a4b9166a817edf5d9f898c549b48fb3597f1d7",
+    "source_sha256": "efbd35f11357126c8459add56cb6786b06db7a58bd365c9c3a3d8d2949755c01",
     "status": "pass",
     "symbols": [
       "??$_Ucopy@PEBUEntry14581e0@@@?$vector@UEntry14581e0@@V?$GrowthAllocator@UEntry14581e0@@@@@std@@AEAAPEAUEntry14581e0@@PEBU2@0PEAU2@@Z"
@@ -84,9 +84,17 @@
     "unit": "reconstruction/unmapped/support/Entry14581e0.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
-  "drafter_model": "claude-opus-5-6 and gpt-6.3-astra",
+  "drafter_model": "Claude Code",
   "function_id": "sse-steam-1-7-104-0x14581e0",
   "match_record_schema": 2,
+  "matchers": [
+    {
+      "handle": "dunwich"
+    },
+    {
+      "handle": "awarebayes"
+    }
+  ],
   "notes": [
     "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
   ],
@@ -104,7 +112,7 @@
         "candidate": {
           "code_section_sha256": "0fb0c387e33db2c7a4836f5e471c7e52887e292105c952a08f196fc684e823a4",
           "code_sections": 4,
-          "object_sha256": "9a59aebb93b0e948825f800476f011c1f71eee7f46d7c65ab31ca99f42a1fdba"
+          "object_sha256": "39543a03433ed58e9b1fe2f3893dabceed7c951cc0ddbad2a8bf991027dacb68"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -188,7 +196,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/Entry14581e0.cpp",
-          "source_revision": "7d26b1dd1a1b3a89770a71a685a4b9166a817edf5d9f898c549b48fb3597f1d7"
+          "source_revision": "efbd35f11357126c8459add56cb6786b06db7a58bd365c9c3a3d8d2949755c01"
         },
         "symbol_map_sha256": "51f5159be2eb199cd46aca13268b1cdf88e614e1ddffdd3c99efa7df3e8e5db2",
         "target": {
@@ -201,7 +209,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/Entry14581e0.cpp",
-    "digest": "7d26b1dd1a1b3a89770a71a685a4b9166a817edf5d9f898c549b48fb3597f1d7",
+    "digest": "efbd35f11357126c8459add56cb6786b06db7a58bd365c9c3a3d8d2949755c01",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/unmapped/buffers/HookedText_1268750.h",
@@ -213,7 +221,7 @@
       "reconstruction/unmapped/support/UniquePtr.h"
     ]
   },
-  "submitter": "awarebayes",
+  "submitter": "dunwich",
   "symbol_map": {
     "path": "reports/sse-steam-1-7-104/unit-symbols/51f5159be2eb199cd46aca13268b1cdf88e614e1ddffdd3c99efa7df3e8e5db2.json",
     "sha256": "51f5159be2eb199cd46aca13268b1cdf88e614e1ddffdd3c99efa7df3e8e5db2"

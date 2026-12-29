@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strcpy_s": {
+      "rva": 24941040,
+      "size": null
+    },
+    "__imp_strcat_s": {
+      "rva": 24941016,
+      "size": null
+    },
+    "?GetEffectTechniqueName@@YAXIPEADI@Z": {
+      "rva": 22381968,
+      "size": 637
+    },
+    "?kEffectTechnique@@3QBDB": {
+      "rva": 28609328,
+      "size": null
+    },
+    "?kVertexColorTag@@3QBDB": {
+      "rva": 28603588,
+      "size": null
+    },
+    "?kIndexedTag@@3QBDB": {
+      "rva": 25955240,
+      "size": null
+    },
+    "?kTextureTag@@3QBDB": {
+      "rva": 28609340,
+      "size": null
+    },
+    "?kSkinnedTag@@3QBDB": {
+      "rva": 28603592,
+      "size": null
+    },
+    "?kNormalsTag@@3QBDB": {
+      "rva": 25955248,
+      "size": null
+    },
+    "?kBinormalTangentTag@@3QBDB": {
+      "rva": 28219944,
+      "size": null
+    },
+    "?kFogTag@@3QBDB": {
+      "rva": 28609344,
+      "size": null
+    },
+    "?kAlphaBlendTag@@3QBDB": {
+      "rva": 28609348,
+      "size": null
+    },
+    "?kMultiplyBlendTag@@3QBDB": {
+      "rva": 28609352,
+      "size": null
+    },
+    "?kParticlesTag@@3QBDB": {
+      "rva": 28609356,
+      "size": null
+    },
+    "?kStripParticlesTag@@3QBDB": {
+      "rva": 28609364,
+      "size": null
+    },
+    "?kBloodTag@@3QBDB": {
+      "rva": 28609372,
+      "size": null
+    },
+    "?kMembraneTag@@3QBDB": {
+      "rva": 28609380,
+      "size": null
+    },
+    "?kLightingTag@@3QBDB": {
+      "rva": 28609384,
+      "size": null
+    },
+    "?kProjectedUvTag@@3QBDB": {
+      "rva": 28603628,
+      "size": null
+    },
+    "?kSoftTag@@3QBDB": {
+      "rva": 28609388,
+      "size": null
+    },
+    "?kGrayscaleColorAlphaTag@@3QBDB": {
+      "rva": 28609396,
+      "size": null
+    },
+    "?kGrayscaleColorTag@@3QBDB": {
+      "rva": 28609404,
+      "size": null
+    },
+    "?kGrayscaleAlphaTag@@3QBDB": {
+      "rva": 28609412,
+      "size": null
+    },
+    "?kIgnoreTextureAlphaTag@@3QBDB": {
+      "rva": 28609420,
+      "size": null
+    },
+    "?kMultiplyBlendDecalTag@@3QBDB": {
+      "rva": 28609432,
+      "size": null
+    },
+    "?kAlphaTestTag@@3QBDB": {
+      "rva": 28609440,
+      "size": null
+    },
+    "?kSkyObjectTag@@3QBDB": {
+      "rva": 26239168,
+      "size": null
+    },
+    "?kOpaqueTag@@3QBDB": {
+      "rva": 25429520,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strcpy_s",
+        "rva": "0x17c91f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_strcat_s",
+        "rva": "0x17c91d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEffectTechniqueName@@YAXIPEADI@Z",
+        "rva": "0x1558590",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kEffectTechnique@@3QBDB",
+        "rva": "0x1b48b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVertexColorTag@@3QBDB",
+        "rva": "0x1b474c4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kIndexedTag@@3QBDB",
+        "rva": "0x18c0ba8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTextureTag@@3QBDB",
+        "rva": "0x1b48b3c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkinnedTag@@3QBDB",
+        "rva": "0x1b474c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNormalsTag@@3QBDB",
+        "rva": "0x18c0bb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBinormalTangentTag@@3QBDB",
+        "rva": "0x1ae9a28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFogTag@@3QBDB",
+        "rva": "0x1b48b40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAlphaBlendTag@@3QBDB",
+        "rva": "0x1b48b44",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kMultiplyBlendTag@@3QBDB",
+        "rva": "0x1b48b48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kParticlesTag@@3QBDB",
+        "rva": "0x1b48b4c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kStripParticlesTag@@3QBDB",
+        "rva": "0x1b48b54",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBloodTag@@3QBDB",
+        "rva": "0x1b48b5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kMembraneTag@@3QBDB",
+        "rva": "0x1b48b64",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kLightingTag@@3QBDB",
+        "rva": "0x1b48b68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kProjectedUvTag@@3QBDB",
+        "rva": "0x1b474ec",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSoftTag@@3QBDB",
+        "rva": "0x1b48b6c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kGrayscaleColorAlphaTag@@3QBDB",
+        "rva": "0x1b48b74",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kGrayscaleColorTag@@3QBDB",
+        "rva": "0x1b48b7c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kGrayscaleAlphaTag@@3QBDB",
+        "rva": "0x1b48b84",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kIgnoreTextureAlphaTag@@3QBDB",
+        "rva": "0x1b48b8c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kMultiplyBlendDecalTag@@3QBDB",
+        "rva": "0x1b48b98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAlphaTestTag@@3QBDB",
+        "rva": "0x1b48ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSkyObjectTag@@3QBDB",
+        "rva": "0x19060c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kOpaqueTag@@3QBDB",
+        "rva": "0x1840610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

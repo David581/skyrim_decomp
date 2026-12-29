@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/44a5953e1c9accc9b53810073650d533a2ec758b64d834f6327ed422fe826995.json",
+  "versions": [
+    {
+      "sha256": "44a5953e1c9accc9b53810073650d533a2ec758b64d834f6327ed422fe826995",
+      "base": null,
+      "added": [
+        "?GetPathingCurrentSpeed@ConditionFunctions@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z",
+        "?Script_tls_0x600@@3_NA",
+        "?Function6af250@Character@@QEAAHXZ",
+        "?Function702fb0@AIProcess@@QEAAPEBVNiPoint3@@XZ",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_format1839338@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?g_format1839358@@3QBDB",
+        "?g_format1839390@@3QBDB",
+        "?g_format18393c8@@3QBDB"
+      ]
+    }
+  ]
+}

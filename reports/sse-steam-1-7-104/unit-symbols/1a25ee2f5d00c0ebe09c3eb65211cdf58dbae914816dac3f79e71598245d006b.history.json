@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1a25ee2f5d00c0ebe09c3eb65211cdf58dbae914816dac3f79e71598245d006b.json",
+  "versions": [
+    {
+      "sha256": "1a25ee2f5d00c0ebe09c3eb65211cdf58dbae914816dac3f79e71598245d006b",
+      "base": null,
+      "added": [
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "?freeSegmentTiny@@YAXPEAUFunction1195520Engine@@PEAUFunction1195520Seg@@@Z",
+        "?g_unk14333fdf0@@3PEAUFunction1195520Root@@EA",
+        "?FreeSegment@Function1195520Engine@@QEAAXPEAUFunction1195520Seg@@@Z"
+      ]
+    }
+  ]
+}

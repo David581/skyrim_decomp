@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/27f2c3316fc49f02d1e5c19d9a1a3547488d67edbda56ea46134a3fe41245e55.json",
+  "versions": [
+    {
+      "sha256": "27f2c3316fc49f02d1e5c19d9a1a3547488d67edbda56ea46134a3fe41245e55",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Exit@?$CombatBehaviorTreeNodeObjectBase@VCombatBehaviorFlyingAttack@@@@UEAAXPEAVCombatBehaviorThread@@@Z"
+      ]
+    }
+  ]
+}

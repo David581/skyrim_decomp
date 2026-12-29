@@ -1,7 +1,7 @@
 // Source exposure: mixed (names from the sibling momusdigital/f4_decomp@ac7151ed; community headers; CrashLogger PDB names and layouts; merged units of this project; the image's run-time type information; the pinned image listing; the sources the included headers name).
 // Code origin: adapted from the sibling momusdigital/f4_decomp@ac7151ed; the adapted bodies are named in the .cpp.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// CombatRayCastPath, RAYCASTPATH_RESULT, RAYCASTPATH_RESULT::kNone, RAYCASTPATH_RESULT::kSuccess, request, startLocation, endLocation, result, pathNodes, kNotOnMesh, PathNodes, CopyNodes4f3240, BSPathManager, Get4d45c0, GetRayCastPathToNavMesh11f36e0: from skyrim/ai/combat/CombatRayCastPath_8de880.h, labelled there
+// CombatRayCastPath, RAYCASTPATH_RESULT, RAYCASTPATH_RESULT::kNone, RAYCASTPATH_RESULT::kSuccess, request, startLocation, endLocation, result, pathNodes, kNotOnMesh, PathNodes, CombatRayCastPath::GetResult, a_location, CopyNodes4f3240, BSPathManager, Get4d45c0, GetRayCastPathToNavMesh11f36e0: from skyrim/ai/combat/CombatRayCastPath_8de880.h, labelled there
 // BSRayCastPathRequest, eType, spInitialPathRequest, StartLocation, GoalLocation, Edges, BSNavmeshEdgeLocation, BSTaskletManager, BSWin32TaskletManager, GetSingleton, Slot01, Slot02, Slot03, BSPathManagerUtils, QIsTaskletThread, GetCurrentThreadId: from skyrim_shared/pathfinding/BSPathBuilder_1207e10.h, labelled there
 // BuildPath: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BSNavmeshEdgeLocation::mesh, triangle, edge, point, unk0A, unk0C, unk14, unk24: from skyrim_shared/pathfinding/BSPathBuilder_1207e10.h, labelled there
@@ -20,14 +20,14 @@ extern "C" __declspec(dllimport) unsigned long __stdcall GetCurrentThreadId();
 // A point on an edge of a navigation mesh's triangle.
 struct BSNavmeshEdgeLocation
 {
-    void*         mesh;      // 00
-    std::uint16_t triangle;  // 08
-    std::uint16_t unk0A;     // 0A
-    std::uint32_t unk0C;     // 0C
-    std::uint32_t edge;      // 10
-    std::uint32_t unk14;     // 14
-    NiPoint3      point;     // 18
-    std::uint32_t unk24;     // 24
+    BSNavmeshInfo* mesh;      // 00
+    std::uint16_t  triangle;  // 08
+    std::uint16_t  unk0A;     // 0A
+    std::uint32_t  unk0C;     // 0C
+    std::uint32_t  edge;      // 10
+    std::uint32_t  unk14;     // 14
+    NiPoint3       point;     // 18
+    std::uint32_t  unk24;     // 24
 };
 static_assert(sizeof(BSNavmeshEdgeLocation) == 0x28, "BSNavmeshEdgeLocation size");
 
@@ -132,6 +132,7 @@ public:
     bool BuildPath(const BSPathingLocation& aStart, const BSScrapArray<BSNavmeshEdgeLocation>& aEdges);  // compared: 0x8de410
     bool BuildPath(const BSPathingLocation& aStart, const BSPathingLocation& aEnd);                    // compared: 0x8de1d0
     void BuildPath(BSRayCastPathRequest& aRequest);                                                     // external: 0x8deb50
+    bool GetResult(BSPathingLocation& a_location);                                                      // external: 0x8de880
 
     BSTSmartPointer<BSPathingRequest> request;        // 00
     BSPathingLocation                 startLocation;  // 08

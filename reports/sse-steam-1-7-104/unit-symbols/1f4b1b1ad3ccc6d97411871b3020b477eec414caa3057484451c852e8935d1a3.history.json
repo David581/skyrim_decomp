@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1f4b1b1ad3ccc6d97411871b3020b477eec414caa3057484451c852e8935d1a3.json",
+  "versions": [
+    {
+      "sha256": "1f4b1b1ad3ccc6d97411871b3020b477eec414caa3057484451c852e8935d1a3",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?GetObjectTypeFromForm@TESPackage@@SA?AW4PACKAGE_OBJECT_TYPE@@PEAVTESForm@@@Z",
+        "?IsSpellOrScrollForm@@YA_NPEBVTESForm@@@Z"
+      ]
+    }
+  ]
+}

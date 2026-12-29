@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7326550aa094f677bc702d2152a122b1237c091445d8b1fbbc7850eb9e24f6ee.json",
+  "versions": [
+    {
+      "sha256": "7326550aa094f677bc702d2152a122b1237c091445d8b1fbbc7850eb9e24f6ee",
+      "base": null,
+      "added": [
+        "?InverseRotatePoints_edf120@@YAXAEBUNiMatrix3@@IPEBUNiPoint3@@PEAU2@@Z"
+      ]
+    }
+  ]
+}

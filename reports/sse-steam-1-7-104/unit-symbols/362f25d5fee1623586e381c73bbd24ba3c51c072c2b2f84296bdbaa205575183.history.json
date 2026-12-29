@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/362f25d5fee1623586e381c73bbd24ba3c51c072c2b2f84296bdbaa205575183.json",
+  "versions": [
+    {
+      "sha256": "362f25d5fee1623586e381c73bbd24ba3c51c072c2b2f84296bdbaa205575183",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?LoadRelativeArray@ClassResolver_cbd1f0@@QEAAHAEAURelativeArray_cbc460@@AEBUMemberInfo_cbd1f0@@AEBUArrayView_c6f280@@AEAULoadTracker_cbb230@@AEAUFreeSpace_cbc460@@PEBX@Z",
+        "?GetCount@ArrayView_c6f280@@QEBAHXZ",
+        "??AArrayView_c6f280@@QEBA?AUElemHandle_c6f280@@H@Z",
+        "?AsInt@ElemHandle_c6f280@@QEBAHXZ",
+        "?AsInt64@ElemHandle_c6f280@@QEBA_JXZ",
+        "?AsReal@ElemHandle_c6f280@@QEBAMXZ",
+        "?AsVec@ElemHandle_c6f280@@QEBAPEBMH@Z",
+        "?AsObject@ElemHandle_c6f280@@QEBA?AUNode_cbd1f0@@XZ",
+        "?ResolveClass@ClassResolver_cbd1f0@@QEAAPEAUClassInfo_cbd1f0@@PEBUMemberInfo_cbd1f0@@PEBUNode_cbd1f0@@@Z",
+        "??1Node_cbd1f0@@QEAA@XZ",
+        "?GetObjectSize@ClassInfo_cbd1f0@@QEBAHXZ",
+        "?Functionaa5f90@Owneraa5f90@@SAXPEAXHI@Z",
+        "?LoadStruct@ClassResolver_cbd1f0@@QEAAHPEAXAEBUNode_cbd1f0@@AEAULoadTracker_cbb230@@@Z",
+        "?AddPlain@TaggedEntrycbdb30@@SAXAEAU?$hkArray@UTaggedEntrycbdb30@@@@PEBUHandlec5adb0@@PEBXH@Z",
+        "?AddMarked@TaggedEntrycbdb30@@SAXAEAU?$hkArray@UTaggedEntrycbdb30@@@@PEBUHandlec5adb0@@PEBXH@Z",
+        "?LoadValue@ClassResolver_cbd1f0@@QEAAHPEAXHAEBUElemHandle_c6f280@@PEBUClassInfo_cbd1f0@@HAEAULoadTracker_cbb230@@@Z"
+      ]
+    }
+  ]
+}

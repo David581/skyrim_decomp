@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "21dfd62ee9696f35582b5821d1f3e244df33844a37524b8e66a96abc8788fcea",
+        "object_sha256": "220c7ead59a37e0d845cda1cc2eacedb4150687e26ed1c10877b09910d91bb94",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTSmartPointer.h",
@@ -44,7 +44,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "60f6de8299f00987675018e88a8a65185b673ef6",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -55,7 +55,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "d8d5059115f85266653964b43d80928b2a544d3b",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -68,10 +68,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52432752382,
     "rva": "0x8d5d10",
     "schema": 2,
-    "source_sha256": "4afbc45c4353ec3b723133c132c5d4bf76efc7313261158f1f941ffda7706d23",
+    "source_sha256": "5b84f3917f4bfbab750be23fb335fb758ed616d434ee206990ab604cf711fc53",
     "status": "pass",
     "symbols": [
       "?LoadGame@?$CombatPathingRequestGeneric_85eef0@VCombatPathingGoalPolicy_8d5d10@@VCombatPathingSearchPolicyStandard_85eef0@@@@UEAAXPEAVBGSLoadGameBuffer@@@Z"
@@ -107,7 +107,7 @@
         "candidate": {
           "code_section_sha256": "ce93b6a1256d03c76503de517b2506bbb34fc9504b4f02c377eec202490054f2",
           "code_sections": 1,
-          "object_sha256": "21dfd62ee9696f35582b5821d1f3e244df33844a37524b8e66a96abc8788fcea"
+          "object_sha256": "220c7ead59a37e0d845cda1cc2eacedb4150687e26ed1c10877b09910d91bb94"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -170,7 +170,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicy_8d5d10.cpp",
-          "source_revision": "4afbc45c4353ec3b723133c132c5d4bf76efc7313261158f1f941ffda7706d23"
+          "source_revision": "5b84f3917f4bfbab750be23fb335fb758ed616d434ee206990ab604cf711fc53"
         },
         "symbol_map_sha256": "e673c6e68d7f6e9a05d3b7a8718507082c4b51a67d726911a594dd4042c566f7",
         "target": {
@@ -183,7 +183,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/combat/CombatPathingGoalPolicy_8d5d10.cpp",
-    "digest": "4afbc45c4353ec3b723133c132c5d4bf76efc7313261158f1f941ffda7706d23",
+    "digest": "5b84f3917f4bfbab750be23fb335fb758ed616d434ee206990ab604cf711fc53",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTSmartPointer.h",

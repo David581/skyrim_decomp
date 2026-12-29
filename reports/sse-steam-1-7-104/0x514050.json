@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "180c2509afde29e3521169f0f8456fcc8cd8ad9b4e642bdd3a2fe4e682644467",
+        "object_sha256": "95e67fd935cea58351aee7463c1de48a291a2acb9c223493957f67ccd0af3462",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTSingletonSDM.h",
@@ -47,7 +47,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "67d8c917c5521e92ef8523a9cebdd64cff821959",
+    "base_sha": "f51814978ddc90915ce8e97a99a831b8023d85c1",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -58,7 +58,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "72168d5219af202327a998270cc476bb08b05cc8",
+    "head_sha": "fee602a1414b88d41247834070b167d13dbf4250",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -71,10 +71,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52311203521,
+    "run_id": 52380954605,
     "rva": "0x514050",
     "schema": 2,
-    "source_sha256": "ad463d88a68ec8972882cbcf37eaa54745d11d5eca9e9b3064e43df020d02bc8",
+    "source_sha256": "776d53dfca9951ad06c881cd1a78fd9323bde021790806b167431fab3469360a",
     "status": "pass",
     "symbols": [
       "?Slot02@?$EntryDB@UDBTraits@BGSBtrDB@@@BSResource@@UEAAXXZ"
@@ -110,7 +110,7 @@
         "candidate": {
           "code_section_sha256": "7dbea0965fc7908ded10178f3fb59c458aa089a47deba9148e91568e5c14ad64",
           "code_sections": 1,
-          "object_sha256": "180c2509afde29e3521169f0f8456fcc8cd8ad9b4e642bdd3a2fe4e682644467"
+          "object_sha256": "95e67fd935cea58351aee7463c1de48a291a2acb9c223493957f67ccd0af3462"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -173,7 +173,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bssystem/EntryDB_2464e0.cpp",
-          "source_revision": "ad463d88a68ec8972882cbcf37eaa54745d11d5eca9e9b3064e43df020d02bc8"
+          "source_revision": "776d53dfca9951ad06c881cd1a78fd9323bde021790806b167431fab3469360a"
         },
         "symbol_map_sha256": "44ee10846b9904d13ac25e899b544c42c9d34fed5e01411b00a223d95b75ee57",
         "target": {
@@ -186,7 +186,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bssystem/EntryDB_2464e0.cpp",
-    "digest": "ad463d88a68ec8972882cbcf37eaa54745d11d5eca9e9b3064e43df020d02bc8",
+    "digest": "776d53dfca9951ad06c881cd1a78fd9323bde021790806b167431fab3469360a",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTSingletonSDM.h",

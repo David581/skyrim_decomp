@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f9b3ac1d7a591797c94429833a98c9719f124d51a72483d8b72d6efd4a10d217.json",
+  "versions": [
+    {
+      "sha256": "f9b3ac1d7a591797c94429833a98c9719f124d51a72483d8b72d6efd4a10d217",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateMenu@TrainingMenu_9863b0@@SAPEAVIMenu@@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GlobalHeapSlot3275ae0@@3PEAUScaleformGlobalHeap@@EA",
+        "??0IMenu@@QEAA@XZ",
+        "??_7TrainingMenu_9863b0@@6BIMenu@@@",
+        "??_7TrainingMenu_9863b0@@6B?$BSTEventSink@VMenuOpenCloseEvent@@@@@",
+        "?kTrainingMovieName19811b8@@3QBDB",
+        "?singleton@BSScaleformManager@@2PEAV1@EA",
+        "?LoadMovie@BSScaleformManager@@QEAA_NPEAVIMenu@@AEAV?$GPtr@VGFxMovieView@@@@PEBDW4ScaleModeType@1@M@Z",
+        "?g_inputDeviceManager3204b30@@3PEAVBSInputDeviceManager@@EA",
+        "?IsGamepadEnabled@BSInputDeviceManager@@QEAA_NXZ",
+        "?kTrainingHudMode19811c8@@3QBDB",
+        "?PushHUDMode@SendHUDMessage@@SAXPEBD@Z",
+        "?g_menuManager219e5c0@@3PEAVMenuManager@@EA",
+        "?AddEventSink@?$BSTEventSource@VMenuOpenCloseEvent@@@@QEAAXPEAV?$BSTEventSink@VMenuOpenCloseEvent@@@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3TrainingMenu_9863b0@@SAXPEAX@Z",
+        "??1IMenu@@UEAA@XZ",
+        "??1?$BSTEventSink@VMenuOpenCloseEvent@@@@UEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1GFxValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

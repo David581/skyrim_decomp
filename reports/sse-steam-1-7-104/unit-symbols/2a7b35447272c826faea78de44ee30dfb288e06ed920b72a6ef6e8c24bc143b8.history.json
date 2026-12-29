@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2a7b35447272c826faea78de44ee30dfb288e06ed920b72a6ef6e8c24bc143b8.json",
+  "versions": [
+    {
+      "sha256": "2a7b35447272c826faea78de44ee30dfb288e06ed920b72a6ef6e8c24bc143b8",
+      "base": null,
+      "added": [
+        "?RemoveAgent@MovementHandlerArbiter@@UEAA_NAEBV?$BSTSmartPointer@VMovementAgent_1223c90@@@@@Z",
+        "?MoveItems@BSTArrayBase_1223c90@@QEAAXPEAXIIII@Z"
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 // Adapted bodies: none. Body synthesized from the bounded leaf template.
 // BSNullImplGameSound: EXE_RTTI
 // Unk_08: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// member, padding: GUESS(low); storage names invented for the measured member offset
+// flags5C: GUESS(low); named by its offset
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0xcd6aa0 BSNullImplGameSound::Unk_08
 // Code origin: original; the listing and community declarations only
@@ -17,12 +17,13 @@ void BSNullImplGameSound::Functioncd6bf0()
 {
     flags5C &= ~std::uint32_t{0x60};
 }
+
+// Functioncd6bc0: GUESS(low)
+// Set bit 5 of the state flags and clear bit 6.
 void BSNullImplGameSound::Functioncd6bc0()
 {
-    volatile std::uint32_t& f = flags5C;
-    std::uint32_t v = f;
-    v = (v & ~std::uint32_t{0x40}) | std::uint32_t{0x20};
-    f = v;
+    flags5C |= std::uint32_t{0x20};
+    flags5C &= ~std::uint32_t{0x40};
 }
 
 // Unk_08: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)

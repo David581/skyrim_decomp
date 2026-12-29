@@ -1,6 +1,7 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; Fallout 4 sibling (f4_decomp) body named by the origin check only, not opened).
 // Code origin: original reconstruction written from the pinned image listing.
 // Adapted bodies: none.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142920000_a_o2.cpp:271 resembles ReverseBytes (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // SPDX-License-Identifier: CC0-1.0
 // Function1598020, SystemMonitorMessage25, unk0C, unk10, unk14, unk18, a_message, ReverseBytes, SystemMonitorHeader1598020, SystemMonitorHeader1598020::ReverseHeader, byteOrder, unk04, type: GUESS(low); the neighbouring functions and data belong to BSSystemMonitor, the message itself is not identified
 #pragma once

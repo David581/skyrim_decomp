@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b910a8850fcc38f49d874018e44bce21eb3790d68d2f9f1dfbb95b33ef85c419.json",
+  "versions": [
+    {
+      "sha256": "b910a8850fcc38f49d874018e44bce21eb3790d68d2f9f1dfbb95b33ef85c419",
+      "base": null,
+      "added": [
+        "?Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@4HA",
+        "?$TSS1@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@4HA",
+        "?$TSS2@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@4HA",
+        "?$TSS3@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@4HA",
+        "?$TSS4@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@4HA",
+        "?g_entry20ce920@@3UEntry_e86fc0@@A",
+        "?g_entry20ce910@@3UEntry_e86fc0@@A",
+        "?g_entry20ce900@@3UEntry_e86fc0@@A",
+        "?g_entry20ce8f0@@3UEntry_e86fc0@@A",
+        "?g_entry20ce8e0@@3UEntry_e86fc0@@A",
+        "_Init_thread_header",
+        "??__Fs_object20ce8d8@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??__Fs_object20ce8b8@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@YAXXZ",
+        "??__Fs_object20ce8c0@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@YAXXZ",
+        "??__Fs_object20ce8c8@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@YAXXZ",
+        "??__Fs_object20ce8d0@?1??Functione86fc0@@YAPEAUEntry_e86fc0@@PEAXH@Z@YAXXZ"
+      ]
+    }
+  ]
+}

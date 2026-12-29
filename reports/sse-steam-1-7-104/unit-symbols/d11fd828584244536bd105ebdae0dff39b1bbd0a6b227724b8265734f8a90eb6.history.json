@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d11fd828584244536bd105ebdae0dff39b1bbd0a6b227724b8265734f8a90eb6.json",
+  "versions": [
+    {
+      "sha256": "d11fd828584244536bd105ebdae0dff39b1bbd0a6b227724b8265734f8a90eb6",
+      "base": null,
+      "added": [
+        "__imp__strnicmp",
+        "__CxxFrameHandler3",
+        "?ReadConsoleFile@@YAIPEBD_N@Z",
+        "??0BSFile@@QEAA@PEBDW4OpenMode@0@I_N@Z",
+        "?g_allowConsoleFile20ba958@@3_NA",
+        "?Open@BSFile@@QEAA_N_N0@Z",
+        "?GetLine@BSFile@@QEAAIPEADII@Z",
+        "strchr",
+        "?Rstrip@BSStringUtilities@@YAPEADPEAD@Z",
+        "?FindMacro@@YAIPEBD@Z",
+        "?g_consoleMacros3256038@@3V?$ConsoleArray@VConsoleMacro@@@@A",
+        "?Add@?$ConsoleArray@VConsoleMacro@@@@QEAAIXZ",
+        "??0ConsoleMacro@@QEAA@PEBD0_N@Z",
+        "??4ConsoleMacro@@QEAAAEAV0@AEBV0@@Z",
+        "?FindHotkey@@YAIPEBD@Z",
+        "?g_consoleHotkeys3256050@@3V?$ConsoleArray@VConsoleHotkey@@@@A",
+        "?Add@?$ConsoleArray@VConsoleHotkey@@@@QEAAIXZ",
+        "??0ConsoleHotkey@@QEAA@PEBD0_N@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??1BSString@@QEAA@XZ",
+        "?kText1970b30@@3QBDB",
+        "?SortRange@?$ConsoleArray@VConsoleMacro@@@@QEAAXAEBUSortByName@@II@Z",
+        "?SortRange@?$ConsoleArray@VConsoleHotkey@@@@QEAAXAEBUSortByName@@II@Z",
+        "??1BSFile@@UEAA@XZ",
+        "??1ConsoleMacro@@QEAA@XZ",
+        "??1ConsoleHotkey@@QEAA@XZ"
+      ]
+    }
+  ]
+}

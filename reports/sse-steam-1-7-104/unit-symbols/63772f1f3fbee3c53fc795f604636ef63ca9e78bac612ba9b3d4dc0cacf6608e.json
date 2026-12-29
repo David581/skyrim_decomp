@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?SetLinearVelocity@hkpCharacterRigidBody@@QEAAXAEBUhkVector4@@M@Z": {
+      "rva": 12162832,
+      "size": 137
+    },
+    "?g_ragdollAbsMask@@3T__m128@@B": {
+      "rva": 25116080,
+      "size": null
+    },
+    "?g_tolerance17f4250@@3T__m128@@B": {
+      "rva": 25117264,
+      "size": null
+    },
+    "?Functionb99700@hkpCharacterRigidBody@@QEAAXAEBUhkVector4@@@Z": {
+      "rva": 12162816,
+      "size": null
+    },
+    "?activate@hkpRigidBody@@QEAAXXZ": {
+      "rva": 11841520,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetLinearVelocity@hkpCharacterRigidBody@@QEAAXAEBUhkVector4@@M@Z",
+        "rva": "0xb99710",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_ragdollAbsMask@@3T__m128@@B",
+        "rva": "0x17f3db0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tolerance17f4250@@3T__m128@@B",
+        "rva": "0x17f4250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionb99700@hkpCharacterRigidBody@@QEAAXAEBUhkVector4@@@Z",
+        "rva": "0xb99700",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?activate@hkpRigidBody@@QEAAXXZ",
+        "rva": "0xb4aff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

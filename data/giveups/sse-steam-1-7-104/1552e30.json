@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1552e30",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "switch with returns and with a result variable"
+      ],
+      "still_differs": "the target splits one case from the table",
+      "suspected_cause": "guess: one case is written apart from the others",
+      "best_similarity": 0.17,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

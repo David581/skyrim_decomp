@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d787b05a9f9a24f9d2583e87d54e04d0822eb8f5b817baffa7e33c1bd3685abc.json",
+  "versions": [
+    {
+      "sha256": "d787b05a9f9a24f9d2583e87d54e04d0822eb8f5b817baffa7e33c1bd3685abc",
+      "base": null,
+      "added": [
+        "__real@bf000000",
+        "?GetLaunchVelocity@FreeFunction_ba6de0@@YAXAEBUhkVector4@@00MAEAU2@@Z",
+        "?g_shortWay1829400@@3MB"
+      ]
+    }
+  ]
+}

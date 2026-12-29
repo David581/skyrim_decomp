@@ -1,30 +1,26 @@
-// Source exposure: mixed (CrashLogger PDB names and the pinned image listing).
-// Code origin: original reconstruction written from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
-// Recipe: reconstruction/recipes/o2-fpfast.json
+// Source exposure: mixed (CrashLogger PDB names, community headers through the included files, the pinned image listing and its RTTI).
+// Code origin: original reconstruction written from the pinned image listing; the statements follow the merged NiFloatExtraDataController_f691a0.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/o2-fpfast-root-includes.json
 // 0xf7c110 NiColorExtraDataController::Update
+// CI hash: 0xf7c110 ?Update@NiColorExtraDataController@@UEAAXAEBUNiUpdateData@@@Z
 // Adapted bodies: none
 #include "NiColorExtraDataController_f7c110.h"
 
 // Evaluates the color interpolator when active or forced and writes the resulting RGBA color to the extra data.
 void NiColorExtraDataController::Update(const NiUpdateData& a_data)
 {
-    if (DontDoUpdate(a_data))
-    {
-        if (interpolator48 == nullptr || !interpolator48->AlwaysUpdate())
-        {
+    if (ShouldSkipUpdate(a_data)) {
+        if (!interpolator || !interpolator->AlwaysUpdate()) {
             return;
         }
     }
 
-    if (interpolator48 != nullptr)
-    {
+    if (interpolator) {
         NiColorA value = { 0.0f, 0.0f, 0.0f, 0.0f };
-        if (interpolator48->Update(scaledTime30, target38, value))
-        {
-            if (extraData58 != nullptr)
-            {
-                extraData58->SetValue(value);
+        if (interpolator->Update(scaledTime, target, value)) {
+            if (extraData) {
+                extraData->SetValue(value);
             }
         }
     }

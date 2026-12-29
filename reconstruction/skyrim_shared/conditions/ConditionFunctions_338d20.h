@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; a Fallout 4 sibling body (f4_decomp) named by the origin check only, not opened for this revision).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // ConditionFunctions: GUESS(low); the static container as the merged units ConditionFunctions_330290.h and ConditionFunctions_32ffc0.h name it; the original signature is unverified
@@ -11,9 +11,21 @@
 // BSExtraDataList::GetDismemberedLimbs: GUESS(low); declared as the merged unit skyrim_shared/extradata/BSExtraDataList.h declares it
 // Function320140: GUESS(low); declared as the merged unit bsscript/Script_330e90.h declares it; presumably the index of a form in the list passed first, negative when it is absent
 // TESObjectREFR::AsActor: GUESS(low); a form-type checked cast to Actor
-// BSExtraData::unk08, ExtraDismemberedLimbs::unk10, BSExtraDataList::unk00, TESForm::unk08, TESForm::unk1B, TESObjectREFR::unk20, Actor::unkA0, Slot01 to Slot98, g_format1838050, a_thisObj, a_param1, a_result, actor, limbs: GUESS(low)
+// Slot01 to Slot98, g_format1838050, a_thisObj, a_param1, a_result, actor, limbs: GUESS(low)
 // ConsoleLog, ConsoleLog::GetSingleton, ConsoleLog::Function90f1b0, Script_tls_0x600, g_31dfb70: from skyrim_shared/conditions/Script.h and skyrim/interface/ConsoleLog_90f1b0.h, labelled there
-// TESObjectREFR::unk88: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); CommonLibSSE-NG names the unknown member at 0x88 so (RE/T/TESObjectREFR.h); here it covers the bytes up to 0xA0
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1401f0000_b_f4.cpp:275 resembles TESObjectREFR::AsActor (found by the origin check; not opened while this unit was revised, and nothing was adapted from it then; CC0-1.0)
+// BSExtraData::next: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSExtraDataList::unk00, BSExtraDataList::unk18, BSExtraDataList::unk1C: GUESS(low); a lock of eight bytes lies at 18
+// TESForm::sourceFiles, TESForm::formFlags, TESForm::formID, TESForm::inGameFormFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESForm::unk1B, TESForm::unk1C: GUESS(low); not used here, the types are guesses
+// ExtraDismemberedLimbs::unk10: GUESS(low); not used here, the types are guesses
+// TESObjectREFR::parentCell, TESObjectREFR::loadedData, TESObjectREFR::refScale, TESObjectREFR::modelState, TESObjectREFR::preDestroyed: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESObjectREFR::unk20, TESObjectREFR::unk30, TESObjectREFR::unk38, TESObjectREFR::unk40, TESObjectREFR::unk48, TESObjectREFR::unk50, TESObjectREFR::unk58, TESObjectREFR::unk90: GUESS(low); not used here, the types are guesses
+// Actor::postUpdateDispelList, Actor::boolBits, Actor::updateTargetTimer, Actor::criticalStage: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Actor::unkA0, Actor::unkB0, Actor::unkB8, Actor::unkC0, Actor::unkC8, Actor::unkCC, Actor::unkD0, Actor::unkD8, Actor::unkE0: GUESS(low); not used here, the types are guesses
+// LOADED_REF_DATA, TESObjectCELL: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only declared
+// BSExtraDataList::data, BSExtraDataList::presence: GUESS(low); CommonLibSSE-NG has them in BaseExtraList
+// TESObjectREFR::refCount: GUESS(low); the count of the base BSHandleRefObject in CommonLibSSE-NG
 #pragma once
 
 #include <cstddef>
@@ -31,9 +43,13 @@ class TESForm
 public:
     virtual ~TESForm();  // 00
 
-    std::uint8_t unk08[0x12];  // 08
+    void* sourceFiles;  // 08
+    std::uint32_t formFlags;  // 10
+    std::uint32_t formID;  // 14
+    std::uint16_t inGameFormFlags;  // 18
     FormType     formType;     // 1A
-    std::uint8_t unk1B[0x5];   // 1B
+    std::uint8_t unk1B;  // 1B
+    std::uint32_t unk1C;  // 1C
 };
 static_assert(offsetof(TESForm, formType) == 0x1A, "TESForm::formType offset");
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");
@@ -43,14 +59,14 @@ class BSExtraData
 public:
     virtual ~BSExtraData();  // 00
 
-    std::uint8_t unk08[0x8];  // 08
+    BSExtraData* next;  // 08
 };
 static_assert(sizeof(BSExtraData) == 0x10, "BSExtraData size");
 
 class ExtraDismemberedLimbs : public BSExtraData
 {
 public:
-    std::uint8_t unk10[0x8];   // 10
+    std::uint64_t unk10;  // 10
     TESForm*     deathObject;  // 18
 };
 static_assert(offsetof(ExtraDismemberedLimbs, deathObject) == 0x18, "ExtraDismemberedLimbs::deathObject offset");
@@ -60,11 +76,19 @@ class BSExtraDataList
 public:
     BSExtraData* GetDismemberedLimbs() const;  // compared callee: 0x171370
 
-    std::uint8_t unk00[0x18];  // 00
+    void*         unk00;     // 00
+    BSExtraData*  data;      // 08
+    std::uint8_t* presence;  // 10
+    std::uint32_t unk18;     // 18
+    std::uint32_t unk1C;     // 1C
 };
 
 class AIProcess;
 class Actor;
+
+struct LOADED_REF_DATA;
+
+class TESObjectCELL;
 
 class TESObjectREFR : public TESForm
 {
@@ -226,9 +250,21 @@ public:
     // Returns this reference as an Actor when its form type says it is one, otherwise null.
     Actor* AsActor();
 
-    std::uint8_t    unk20[0x50];  // 20
+    void* unk20;  // 20
+    std::uint32_t refCount;  // 28
+    void* unk30;  // 30
+    void* unk38;  // 38
+    std::uint64_t unk40;  // 40
+    std::uint64_t unk48;  // 48
+    std::uint64_t unk50;  // 50
+    std::uint64_t unk58;  // 58
+    TESObjectCELL* parentCell;  // 60
+    LOADED_REF_DATA* loadedData;  // 68
     BSExtraDataList extraList;    // 70
-    std::uint8_t    unk88[0x18];  // 88
+    std::uint64_t unk90;  // 90
+    std::uint16_t refScale;  // 98
+    std::int8_t modelState;  // 9A
+    bool preDestroyed;  // 9B
 };
 static_assert(offsetof(TESObjectREFR, extraList) == 0x70, "TESObjectREFR::extraList offset");
 static_assert(sizeof(TESObjectREFR) == 0xA0, "TESObjectREFR size");
@@ -236,7 +272,19 @@ static_assert(sizeof(TESObjectREFR) == 0xA0, "TESObjectREFR size");
 class Actor : public TESObjectREFR
 {
 public:
-    std::uint8_t unkA0[0x58];      // A0
+    void* unkA0;  // A0
+    void* postUpdateDispelList;  // A8
+    std::uint32_t unkB0;  // B0
+    void* unkB8;  // B8
+    void* unkC0;  // C0
+    std::uint32_t unkC8;  // C8
+    std::uint32_t unkCC;  // CC
+    void* unkD0;  // D0
+    void* unkD8;  // D8
+    void* unkE0;  // E0
+    std::uint32_t boolBits;  // E8
+    float updateTargetTimer;  // EC
+    std::uint32_t criticalStage;  // F0
     AIProcess*   currentProcess;  // F8
 };
 static_assert(offsetof(Actor, currentProcess) == 0xF8, "Actor::currentProcess offset");

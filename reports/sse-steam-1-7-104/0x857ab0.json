@@ -28,7 +28,7 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "7a876be437e08cd3bb5f19a63273770362eee074e8dea8b1cefae18518622d72",
+        "object_sha256": "3f7edb1a1e90cba5b1b47980be337943c0c4c10fd30ffb63702f9174f1fb53d5",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSFixedString.h",
@@ -55,7 +55,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "60f6de8299f00987675018e88a8a65185b673ef6",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -66,7 +66,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "d8d5059115f85266653964b43d80928b2a544d3b",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -79,10 +79,10 @@
     "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52432752382,
     "rva": "0x857ab0",
     "schema": 2,
-    "source_sha256": "9e01800975c7d8f059d5d5513f624194bed6b613869462a29e827a8615e65a7e",
+    "source_sha256": "afb00a8812313ff9a0e60f9b2e4a0f7efc179326faa52253fa39d0f950a66c7b",
     "status": "pass",
     "symbols": [
       "??$SetValue@U?$BSTTuple@PEAVTESObjectREFR@@UAITimeStamp@@@@@CombatBlackboard_857ab0@@QEAAXPEBV?$CombatBlackboardKey@U?$BSTTuple@PEAVTESObjectREFR@@UAITimeStamp@@@@@@AEBU?$BSTTuple@PEAVTESObjectREFR@@UAITimeStamp@@@@@Z"
@@ -118,7 +118,7 @@
         "candidate": {
           "code_section_sha256": "16998b59279c2fafc21de509df51b75fe3e171144d137f13fb9fd6d8419674c5",
           "code_sections": 1,
-          "object_sha256": "7a876be437e08cd3bb5f19a63273770362eee074e8dea8b1cefae18518622d72"
+          "object_sha256": "3f7edb1a1e90cba5b1b47980be337943c0c4c10fd30ffb63702f9174f1fb53d5"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -183,7 +183,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/combat/CombatBlackboard_857ab0.cpp",
-          "source_revision": "9e01800975c7d8f059d5d5513f624194bed6b613869462a29e827a8615e65a7e"
+          "source_revision": "afb00a8812313ff9a0e60f9b2e4a0f7efc179326faa52253fa39d0f950a66c7b"
         },
         "symbol_map_sha256": "a86b726637b3a6e3127cc3a2d1f78eb678c3073c84f49d30d4a52530b953d846",
         "target": {
@@ -196,7 +196,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/combat/CombatBlackboard_857ab0.cpp",
-    "digest": "9e01800975c7d8f059d5d5513f624194bed6b613869462a29e827a8615e65a7e",
+    "digest": "afb00a8812313ff9a0e60f9b2e4a0f7efc179326faa52253fa39d0f950a66c7b",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSFixedString.h",

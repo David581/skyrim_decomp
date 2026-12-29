@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a99fd2e68ba31ef459f6ad003b5a023a40fe81d6d8e9aafcc938d4ed87172aaf.json",
+  "versions": [
+    {
+      "sha256": "a99fd2e68ba31ef459f6ad003b5a023a40fe81d6d8e9aafcc938d4ed87172aaf",
+      "base": null,
+      "added": [
+        "?Function11cb160@BSPathingGoal@@QEAAMAEBUNiPoint3@@@Z",
+        "?GetPolarAngle_edbdc0@@YAMPEBUNiPoint3@@@Z",
+        "?g_pi1b5be64@@3MB",
+        "?g_minusPi17ed6b0@@3MB",
+        "?g_twoPi17ed6a0@@3MB",
+        "fmodf",
+        "?g_maxFloat17ed6a8@@3MB"
+      ]
+    }
+  ]
+}

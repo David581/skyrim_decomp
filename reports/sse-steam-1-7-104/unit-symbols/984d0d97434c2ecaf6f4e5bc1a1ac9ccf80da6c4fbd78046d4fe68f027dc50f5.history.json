@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/984d0d97434c2ecaf6f4e5bc1a1ac9ccf80da6c4fbd78046d4fe68f027dc50f5.json",
+  "versions": [
+    {
+      "sha256": "984d0d97434c2ecaf6f4e5bc1a1ac9ccf80da6c4fbd78046d4fe68f027dc50f5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CheckStartCast@CombatMagicCasterCloak@@UEAA_NPEAVCombatController_834000@@@Z",
+        "?CheckCost@CombatMagicCaster_834000@@QEAA_NPEAVCombatController_834000@@@Z",
+        "?CheckAlreadyCast@CombatMagicCaster_834000@@QEAA_NPEAVCombatController_834000@@@Z",
+        "?g_cloakRangeScale20a87b0@@3MB",
+        "?GetMagnitude@Effect@@QEBAMXZ",
+        "?g_cloakRangeBase20a2e48@@3MB",
+        "?g_cloakMinimumDuration20a2a88@@3MB",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?CalculateDesiredAttackRange@CombatUtilities@@SAMPEAVActor@@0@Z",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f582b60b0097a6397c44bde03c9ca7febb1a09c976b537792f08d28d9da462b5.json",
+  "versions": [
+    {
+      "sha256": "f582b60b0097a6397c44bde03c9ca7febb1a09c976b537792f08d28d9da462b5",
+      "base": null,
+      "added": [
+        "__imp_CreateFileA",
+        "__imp_WriteFile",
+        "__imp_CloseHandle",
+        "?Function1013540@@YAXPEBDIPEBUPixelShader1013540@@PEAVShaderCode1013540@@@Z",
+        "?g_pixelShaderCachePath1a74438@@3QBDB",
+        "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ"
+      ]
+    }
+  ]
+}

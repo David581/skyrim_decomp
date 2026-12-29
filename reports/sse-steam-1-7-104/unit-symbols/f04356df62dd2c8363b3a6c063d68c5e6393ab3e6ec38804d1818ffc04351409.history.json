@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f04356df62dd2c8363b3a6c063d68c5e6393ab3e6ec38804d1818ffc04351409.json",
+  "versions": [
+    {
+      "sha256": "f04356df62dd2c8363b3a6c063d68c5e6393ab3e6ec38804d1818ffc04351409",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0TESWorldSpace@@QEAA@XZ",
+        "??0TESForm@@QEAA@XZ",
+        "??_7TESFullName@@6B@",
+        "??0Unk20d030@@QEAA@XZ",
+        "??0TESModel@@QEAA@XZ",
+        "??_7TESWorldSpace@@6BTESForm@@@",
+        "??_7TESWorldSpace@@6BTESFullName@@@",
+        "??_7TESWorldSpace@@6BTESModel@@@",
+        "?endOfChain@?$BSTHashMap@UCellID@@PEAVTESObjectCELL@@@@2IA",
+        "?endOfChain@?$BSTHashMap@IV?$BSTArray@V?$NiPointer@VTESObjectREFR@@@@@@@@2IA",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?endOfChain@?$BSTHashMap@IPEAVBGSLocation@@@@2IA",
+        "?endOfChain@?$BSTHashMap@_KPEAX@@2IA",
+        "??0TESTexture@@QEAA@XZ",
+        "??0BGSLargeRefData@@QEAA@XZ",
+        "?IsDefaultForm@TESWorldSpace@@QEBA_NXZ",
+        "?SetModel@TESModel@@UEAAXPEBD@Z",
+        "??1TESForm@@UEAA@XZ",
+        "??1TESFullName@@UEAA@XZ",
+        "??1TESModel@@UEAA@XZ",
+        "??1?$BSTHashMap@UCellID@@PEAVTESObjectCELL@@@@QEAA@XZ",
+        "??1?$BSTHashMap@IV?$BSTArray@V?$NiPointer@VTESObjectREFR@@@@@@@@QEAA@XZ",
+        "??1?$BSTArray@V?$NiPointer@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$BSTHashMap@IPEAVBGSLocation@@@@QEAA@XZ",
+        "??1?$NiPointer@VBSPortalGraph@@@@QEAA@XZ",
+        "??1?$NiPointer@VNiNode@@@@QEAA@XZ",
+        "??1?$BSTHashMap@_KPEAX@@QEAA@XZ",
+        "??1?$BSStringT@D@@QEAA@XZ",
+        "??1TESTexture@@UEAA@XZ",
+        "??1BGSLargeRefData@@QEAA@XZ",
+        "??1BaseFormComponent@@UEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

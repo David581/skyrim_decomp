@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9123d09b52adac357e1c5afe0dfbb76633ef1514c50ad136b4173f993c223786.json",
+  "versions": [
+    {
+      "sha256": "9123d09b52adac357e1c5afe0dfbb76633ef1514c50ad136b4173f993c223786",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?PrecacheDescriptor@BSAudioManager@@QEAAXAEBVBSISoundDescriptor@@I@Z",
+        "?QEmptyString_17eed0@@YAAEBUBSFixedString@@XZ",
+        "??0ID@BSResource@@QEAA@PEBD@Z",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?nextID@BSAudioManager@@2JA",
+        "?platformInstance@BSAudio@@2PEAV1@EA",
+        "?ApplyResolutionToGameSound@@YAXPEAVBSGameSound@@AEBUResolution@BSISoundDescriptor@@@Z",
+        "?Precache@BSAudioManager@@QEAA_NPEAVBSGameSound@@@Z",
+        "?Free@?$BSTSmallArrayHeapAllocator@$07@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1Resolution@BSISoundDescriptor@@QEAA@XZ"
+      ]
+    }
+  ]
+}

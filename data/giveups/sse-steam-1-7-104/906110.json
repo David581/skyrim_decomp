@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x906110",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "merged BSStringT_10d710 setter: 676 of 683, all else lines up",
+        "merged BSString_60b4f0 setter (worse)",
+        "ten other spellings of the setter, see the cause"
+      ],
+      "still_differs": "the target reads the old text pointer before the size in the inlined setter, the merged setter computes the size first",
+      "suspected_cause": "reading the old pointer before the size makes this function match, but every such spelling breaks the setter itself, 0x10d710; one form must give both orders",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

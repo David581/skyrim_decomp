@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/40d15150d4b89d0194c987d0827924f50dc1595996ffded0a4a987c7076c1e49.json",
+  "versions": [
+    {
+      "sha256": "40d15150d4b89d0194c987d0827924f50dc1595996ffded0a4a987c7076c1e49",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetVarForArgument@CodeTasklet@Internal@BSScript@@AEBA_NAEBVArgument@ByteCode@3@AEA_N1AEAPEAVVariable@3@@Z",
+        "?GetLocalVarIndex@Argument@ByteCode@BSScript@@QEBAXPEAH@Z",
+        "?GetStackFrameVariable@Stack@BSScript@@QEAAAEAVVariable@2@PEBVStackFrame@2@II@Z",
+        "?GetMemberVarIndex@Argument@ByteCode@BSScript@@QEBAXPEAH@Z",
+        "?IsNoneObject@BSScript@@YA_NAEBVVariable@1@@Z",
+        "?AsObject@Variable@BSScript@@QEBAAEBV?$BSTSmartPointer@VObject@BSScript@@@@XZ",
+        "?g_staticMemberError@@3QBDB",
+        "?FormatError@BSScript@@YAXPEBVStack@1@PEBDW4Severity@ErrorLogger@1@PEADI@Z",
+        "?PostError@ErrorLogger@BSScript@@QEAAXPEBDW4Severity@12@@Z",
+        "?g_staticStateError@@3QBDB",
+        "?EmptyString@@YAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?GetIdentifier@Argument@ByteCode@BSScript@@QEBAXPEAVBSFixedString@@@Z",
+        "?g_identifierFormat@@3QBDB",
+        "?FormatErrorText@@YAHPEAD_KPEBDZZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1IdentifierName@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

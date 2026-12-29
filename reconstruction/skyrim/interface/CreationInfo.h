@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // MarketplaceEvent, MarketplaceEvent::MARKETPLACE_EVENT_TYPE, MarketplaceEvent::MARKETPLACE_REQUEST_RESULT, MarketplaceEvent::MarketplaceEventDetail: EXE_RTTI; the names only, out of the names of bound functions
-// CreationInfo, HasId, a_id, unk00, contentId, unk90, unkB0, unkB8, unkDE, unkDF, unkE1, unkE2, unkE5, unkE6, unk100, unk108, unk110, kNotSet, contents, kEvent_5, kEvent_3A, kEvent_3B, kEvent_CollectionDeleted, kResult_Success, id, names: GUESS(low)
+// CreationInfo, HasId, a_id, unk00, contentId, unk90, unkB0, unkB8, unkD9, unkDA, unkDE, unkDF, unkE1, unkE2, unkE5, unkE6, unk100, unk108, unk110, kNotSet, content, contents, kEvent_2, kEvent_5, kEvent_36, kEvent_3A, kEvent_3B, kEvent_CollectionDeleted, kResult_Success, id, names: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -31,7 +31,9 @@ public:
     CreationsString contentId;    // 80
     std::uint8_t    unk90[0x20];  // 90
     std::uint64_t   unkB0;        // B0
-    std::uint8_t    unkB8[0x26];  // B8
+    std::uint8_t    unkB8[0x21];  // B8
+    bool            unkD9;        // D9
+    std::uint8_t    unkDA[0x04];  // DA
     bool            unkDE;        // DE
     std::uint8_t    unkDF[0x02];  // DF
     bool            unkE1;        // E1
@@ -53,7 +55,9 @@ namespace MarketplaceEvent
     // Only the kinds used here are listed. Their names are guesses from what the menu does with them.
     enum MARKETPLACE_EVENT_TYPE : std::int32_t
     {
+        kEvent_2 = 0x02,
         kEvent_5 = 0x05,
+        kEvent_36 = 0x36,
         kEvent_3A = 0x3A,
         kEvent_3B = 0x3B,
         kEvent_CollectionDeleted = 0x3C
@@ -64,10 +68,11 @@ namespace MarketplaceEvent
         kResult_Success = 0
     };
 
-    // One value that comes with an event. Which member is meant depends on the event; only the three used here are listed.
+    // One value that comes with an event. Which member is meant depends on the event; only the four used here are listed.
     union MarketplaceEventDetail
     {
         const CreationsString*      id;        // 00
+        const CreationInfo*         content;   // 00
         std::vector<std::string>*   names;     // 00
         std::vector<CreationInfo*>* contents;  // 00
     };

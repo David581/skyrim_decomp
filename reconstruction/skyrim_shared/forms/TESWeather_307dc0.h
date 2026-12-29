@@ -7,15 +7,15 @@
 // TESWeather::~TESWeather, TESWeather::InitializeData: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESTexture1024, TESTexture1024::~TESTexture1024, GetMaxAllowedSize: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared again on the shared TESTexture of TESForm_2636c0.h, because the merged TESTexture1024.h and TESWeather_309420.h bring bases of their own
 // TESTexture1024::TESTexture1024: CRASHLOGGER_PDB(59818@2026.10.24); CrashLogger calls it TESTexture1024::ctor
-// BGSDirectionalAmbientLightingColors, Directional, MaxMin, max, min, x, y, z, specular, fresnelPower: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the colours are kept as plain 32-bit words. Declared again because the merged ConcreteFormFactory_295300.h has them on TESForm_264530.h, which lacks TESTexture
+// RE::BGSDirectionalAmbientLightingColors, Directional, MaxMin, max, min, x, y, z, specular, fresnelPower: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the colours are kept as plain 32-bit words. Declared again because the merged ConcreteFormFactory_295300.h has them on TESForm_264530.h, which lacks TESTexture
 // BGSDirectionalAmbientLightingColors::BGSDirectionalAmbientLightingColors: GUESS(low); the callee at 0x203e90 that builds the member
 // kTotalLayers, ColorTimes, ColorTime, kSunrise, kDay, kSunset, kNight, kTotal, ColorTypes, kSkyUpper, kFogNear, kUnknown, kAmbient, kSunlight, kSun, kStars, kSkyLower, kHorizon, kEffectLighting, kCloudLODDiffuse, kCloudLODAmbient, kFogFar, kSkyStatics, kWaterMultiplier, kSunGlare, kMoonGlare: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// TESWeather::Data, FogData, dayNear, dayFar, nightNear, nightFar, dayPower, nightPower, dayMax, nightMax, WeatherSound: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the 19 record bytes of TESWeather::Data are kept raw
+// TESWeather::Data, Color3, red, green, blue, windSpeed, transDelta, sunGlare, sunDamage, precipitationBeginFadeIn, precipitationEndFadeOut, thunderLightningBeginFadeIn, thunderLightningEndFadeOut, thunderLightningFrequency, lightningColor, visualEffectBegin, visualEffectEnd, windDirection, windDirectionRange, flags, FogData, dayNear, dayFar, nightNear, nightFar, dayPower, nightPower, dayMax, nightMax, unk01, unk02, WeatherSound: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); as in the merged TESWeather_309230.h
 // cloudTextures, cloudLayerSpeedY, cloudLayerSpeedX, cloudColorData, cloudAlpha, cloudLayerDisabledBits, TESWeather::data, fogData, colorData, sounds, skyStatics, numCloudLayers, imageSpaces, directionalAmbientLightingColors, aurora, sunGlareLensFlare, volumetricLighting, precipitationData, referenceEffect: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the colours are kept as plain 32-bit words
 // BGSLensFlare, BGSReferenceEffect, BGSShaderParticleGeometryData, BGSVolumetricLighting, TESImageSpace, TESObjectSTAT: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named as pointer types
 // kWeatherFormType: GUESS(low); the community value of FormType::Weather, which the shared enumeration leaves out
 // SetWhite, a_row, time, layer, kWhite, kDefaultLayerSpeed, T: GUESS(low)
-// rawBytes, unk677, unk7D4: GUESS(low); bytes whose use is not needed here
+// unk677, unk7D4: GUESS(low); bytes whose use is not needed here
 #pragma once
 
 #include <cstddef>
@@ -117,7 +117,31 @@ public:
 
     struct Data
     {
-        std::uint8_t rawBytes[0x13];  // 00
+        struct Color3
+        {
+            std::int8_t red;    // 0
+            std::int8_t green;  // 1
+            std::int8_t blue;   // 2
+        };
+        static_assert(sizeof(Color3) == 0x3, "TESWeather::Data::Color3 size");
+
+        std::uint8_t windSpeed;                    // 00
+        std::int8_t  unk01;                        // 01
+        std::int8_t  unk02;                        // 02
+        std::int8_t  transDelta;                   // 03
+        std::int8_t  sunGlare;                     // 04
+        std::int8_t  sunDamage;                    // 05
+        std::int8_t  precipitationBeginFadeIn;     // 06
+        std::int8_t  precipitationEndFadeOut;      // 07
+        std::int8_t  thunderLightningBeginFadeIn;  // 08
+        std::int8_t  thunderLightningEndFadeOut;   // 09
+        std::int8_t  thunderLightningFrequency;    // 0A
+        std::uint8_t flags;                        // 0B
+        Color3       lightningColor;               // 0C
+        std::int8_t  visualEffectBegin;            // 0F
+        std::int8_t  visualEffectEnd;              // 10
+        std::int8_t  windDirection;                // 11
+        std::int8_t  windDirectionRange;           // 12
     };
     static_assert(sizeof(Data) == 0x13, "TESWeather::Data size");
 

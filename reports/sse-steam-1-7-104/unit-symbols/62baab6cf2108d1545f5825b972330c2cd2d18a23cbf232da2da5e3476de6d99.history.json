@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/62baab6cf2108d1545f5825b972330c2cd2d18a23cbf232da2da5e3476de6d99.json",
+  "versions": [
+    {
+      "sha256": "62baab6cf2108d1545f5825b972330c2cd2d18a23cbf232da2da5e3476de6d99",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterWeaponNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?WeaponFire_a5e190@@YAXPEAVIVirtualMachine@BSScript@@IPEAVTESObjectWEAP@@PEAVTESObjectREFR@@PEAVTESAmmo@@@Z",
+        "?Data_1802f8c@@3QBDB",
+        "?kFireName_185b0c8@@3QBDB",
+        "??0?$NativeFunction2_a5e330@VTESObjectWEAP@@XPEAVTESObjectREFR@@PEAVTESAmmo@@@@QEAA@PEBD0P6AXPEAVIVirtualMachine@BSScript@@IPEAVTESObjectWEAP@@PEAVTESObjectREFR@@PEAVTESAmmo@@@ZAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

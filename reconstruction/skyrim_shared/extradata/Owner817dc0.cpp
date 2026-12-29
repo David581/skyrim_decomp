@@ -1,14 +1,16 @@
-// Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below Stamped as a twin of matched 0x1869c0 (skyrim_shared/extradata/ExtraGuardedRefData_1869c0): source copied, names replaced by placeholders. Loose twin: constants differ from the exemplar and follow this function's code.
-// SPDX-License-Identifier: CC0-1.0
-// 0x817dc0 Owner817dc0::Function817dc0
-// CI hash: 0x817dc0 ?Function817dc0@Owner817dc0@@QEAAXPEAVBGSLoadGameBuffer@@@Z
+// Source exposure: mixed (CrashLogger PDB names and layout; the merged unit ExtraGuardedRefData_1869c0 and its header; the pinned image listing).
+// Code origin: adapted from the merged twin 0x1869c0 (ExtraGuardedRefData::Load); names as labelled in the header
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// 0x817dc0 Owner817dc0::LoadGame
+// CI hash: 0x817dc0 ?LoadGame@Owner817dc0@@QEAAXPEAVBGSLoadGameBuffer@@@Z
+// Adapted bodies: the compared body, from its twin 0x1869c0 (reconstruction/skyrim_shared/extradata/ExtraGuardedRefData_1869c0.cpp)
 #include "Owner817dc0.h"
 
-// guess: same compiled code as matched 0x1869c0 apart from relocated fields; its role here is not established.
-void Owner817dc0::Function817dc0(BGSLoadGameBuffer* buffer)
+// Reads the member back in the order it is written.
+void Owner817dc0::LoadGame(BGSLoadGameBuffer* a_buffer)
 {
-    buffer->ReadFormID(&refId);
-    buffer->LoadDataEndian(&value, 4, 4);
-    buffer->LoadDataEndian(&flag, 4, 4);
+    a_buffer->ReadFormID(&memberHandle);
+    a_buffer->LoadDataEndian(&groupStrengthUpdateTimer, sizeof(groupStrengthUpdateTimer), sizeof(groupStrengthUpdateTimer));
+    a_buffer->LoadDataEndian(&threatValue, sizeof(threatValue), sizeof(threatValue));
 }

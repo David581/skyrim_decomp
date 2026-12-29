@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/672d3a9ffb0129f6d722481130e2bf96f3bb21507385983af103a3fb2d6ded1e.json",
+  "versions": [
+    {
+      "sha256": "672d3a9ffb0129f6d722481130e2bf96f3bb21507385983af103a3fb2d6ded1e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Load@TESCombatStyle@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormType@TESFile@@QEAAEXZ",
+        "?Function1e6900@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?FinishInitItem@TESForm@@QEAAX_N@Z",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?ReadGeneralData26a640@@YA_NPEAVTESFile@@PEAUCombatStyleGeneralData@@@Z",
+        "?Function1e6640@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?ReadFlightData26a570@@YA_NPEAVTESFile@@PEAUCombatStyleFlightData@@@Z",
+        "?ReadMeleeData26a780@@YA_NPEAVTESFile@@PEAUCombatStyleMeleeData@@@Z",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

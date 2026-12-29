@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0bhkRigidBody_2f7c40@@QEAA@PEAUbhkCinfo@@@Z": {
+      "rva": 3112000,
+      "size": 130
+    },
+    "??0BhkWorldObject@@QEAA@XZ": {
+      "rva": 17070752,
+      "size": null
+    },
+    "??_7bhkEntity_105c530@@6B@": {
+      "rva": 25325856,
+      "size": null
+    },
+    "?sInstanceCount_3337880@bhkEntity_105c530@@2HA": {
+      "rva": 53704832,
+      "size": null
+    },
+    "??_7bhkRigidBody_2f7c40@@6B@": {
+      "rva": 25330072,
+      "size": null
+    },
+    "??0BSTArrayAllocator@@QEAA@XZ": {
+      "rva": 13503664,
+      "size": null
+    },
+    "??0BSTArraySize@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "?Function10572a0@bhkRigidBody_2f7c40@@QEAAXPEAUbhkCinfo@@@Z": {
+      "rva": 17134240,
+      "size": null
+    },
+    "?sInstanceCount_3337670@bhkRigidBody_105c530@@2HA": {
+      "rva": 53704304,
+      "size": null
+    },
+    "??1bhkEntity_105c530@@UEAA@XZ": {
+      "rva": 17313744,
+      "size": null
+    },
+    "??1BSTArray@@QEAA@XZ": {
+      "rva": 3112560,
+      "size": null
+    },
+    "??1BSTArrayAllocator@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkRigidBody_2f7c40@@QEAA@PEAUbhkCinfo@@@Z",
+        "rva": "0x2f7c40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BhkWorldObject@@QEAA@XZ",
+        "rva": "0x1047aa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkEntity_105c530@@6B@",
+        "rva": "0x1827120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sInstanceCount_3337880@bhkEntity_105c530@@2HA",
+        "rva": "0x3337880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkRigidBody_2f7c40@@6B@",
+        "rva": "0x1828198",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayAllocator@@QEAA@XZ",
+        "rva": "0xce0cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArraySize@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function10572a0@bhkRigidBody_2f7c40@@QEAAXPEAUbhkCinfo@@@Z",
+        "rva": "0x10572a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sInstanceCount_3337670@bhkRigidBody_105c530@@2HA",
+        "rva": "0x3337670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkEntity_105c530@@UEAA@XZ",
+        "rva": "0x1082fd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArray@@QEAA@XZ",
+        "rva": "0x2f7e70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayAllocator@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -7,7 +7,7 @@
 // GenericFillData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only its storage, the constructors clear it as a whole
 // TESFile, TESForm, TESQuest, TESCondition: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); forward declarations only
 // AliasName39ef00, AliasName39ef00::AliasName39ef00, GetEmptyString17eed0: GUESS(low); NG types the member as BSFixedString, of which this is a derived class here
-// BGSBaseAlias::BGSBaseAlias, BGSRefAlias::BGSRefAlias, GenericFillData::GenericFillData, GenericFillData::words, a_quest, a_aliasID, a_name: GUESS(low)
+// BGSBaseAlias::BGSBaseAlias, BGSRefAlias::BGSRefAlias, GenericFillData::GenericFillData, GenericFillData::words, a_quest, a_aliasID, a_name, a_size: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -70,6 +70,8 @@ static_assert(sizeof(GenericFillData) == 0x18, "GenericFillData size");
 class BGSRefAlias : public BGSBaseAlias
 {
 public:
+    // Aliases live on the game heap. This is inline and stands beside the one function that makes them.
+    static void* operator new(std::size_t a_size);
     BGSRefAlias();                                                                           // compared: 0x39ef00
     BGSRefAlias(TESQuest* a_quest, std::uint32_t a_aliasID);                                 // compared: 0x39ef90
     BGSRefAlias(TESQuest* a_quest, std::uint32_t a_aliasID, const BSFixedString& a_name);  // compared: 0x39f040

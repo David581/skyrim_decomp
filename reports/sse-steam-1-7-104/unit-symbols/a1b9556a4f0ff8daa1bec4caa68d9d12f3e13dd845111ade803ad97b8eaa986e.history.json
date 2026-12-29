@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a1b9556a4f0ff8daa1bec4caa68d9d12f3e13dd845111ade803ad97b8eaa986e.json",
+  "versions": [
+    {
+      "sha256": "a1b9556a4f0ff8daa1bec4caa68d9d12f3e13dd845111ade803ad97b8eaa986e",
+      "base": null,
+      "added": [
+        "?SetViewRH@GMatrix3D_d026a0@@QEAAXAEBVGPoint3F_d02450@@00@Z",
+        "sqrt",
+        "__xmm@80000000800000008000000080000000"
+      ]
+    }
+  ]
+}

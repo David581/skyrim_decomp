@@ -1,27 +1,26 @@
-// Source exposure: binary-analysis
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
-// 0x10507c0 Function10507c0
-// Adapted bodies: none
-// Function10507c0, Object_10507c0, Buf_10507c0, Helper_10a20d0, Helper_10a2190, Helper_aa29b0: GUESS(low) STANDIN
+// Source exposure: mixed (the pinned image listing; through the included headers, community declarations, CrashLogger PDB names, 2013 map names and the executable's run-time type information).
+// Code origin: original reconstruction from the pinned image listing; the settings, the constraint list and the owner now have their real types from merged headers instead of the opaque buffer and the untyped object of the first version
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// bhkConstraintProjector, constraints, hkpConstraintInstance, hkArray, Owner10a20d0: from the included headers, labelled there
+// RemoveReferences: SYMBOLS(tesv-2013-map); removeReferences there
+// Project_10a2190: GUESS(low); the name in the merged bshavok/bhkWorld_104ac30.h
+// bhkConstraintProjector_10507c0, ProjectConstraints, a_settings, a_constraints, a_body, a_time, a_objects, a_numObjects, a_stride: GUESS(low)
 #pragma once
 
 #include <cstdint>
 
-struct Object_10507c0
+#include "bshavok/bhkConstraintProjector_1051510.h"
+#include "unmapped/support/Owner10a20d0_10a20d0.h"
+
+// Moves the bodies of the given constraints so that the constraints hold.
+void Project_10a2190(const Owner10a20d0& a_settings, hkArray<hkpConstraintInstance*>* a_constraints, void* a_body, float a_time);  // callee at 0x10a2190
+
+// Gives back one reference on each object of a list; the stride is the distance of two entries.
+void RemoveReferences(hkpConstraintInstance* const* a_objects, std::int32_t a_numObjects, std::int32_t a_stride);  // callee at 0xaa29b0
+
+// The merged class does not declare this function. The owner is inferred: the list at 08 is the one the projector's callback fills.
+class bhkConstraintProjector_10507c0 : public bhkConstraintProjector
 {
-    std::uint64_t unk_00;
-    void* data;
-    std::uint32_t count;
+public:
+    void ProjectConstraints();  // compared: 0x10507c0
 };
-
-struct Buf_10507c0
-{
-    std::uint8_t bytes[0x40];
-};
-
-extern void Helper_10a20d0(Buf_10507c0* buf, std::uint32_t mode);
-extern void Helper_10a2190(Buf_10507c0* buf, void** data, std::uint32_t arg, float val);
-extern void Helper_aa29b0(void* data, std::uint32_t count, std::uint32_t elem_size);
-
-void Function10507c0(Object_10507c0* self);

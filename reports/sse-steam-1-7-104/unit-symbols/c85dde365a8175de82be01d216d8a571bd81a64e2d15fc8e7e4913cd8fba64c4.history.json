@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c85dde365a8175de82be01d216d8a571bd81a64e2d15fc8e7e4913cd8fba64c4.json",
+  "versions": [
+    {
+      "sha256": "c85dde365a8175de82be01d216d8a571bd81a64e2d15fc8e7e4913cd8fba64c4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?PlayTerrainEffect@ConsoleFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSTerrainEffect@@QEAA@XZ",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AVObjectRefHandle@@XZ",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?Function784ad0@ProcessLists@@QEAAXPEAVBSTerrainEffect@@@Z",
+        "?g_format1842360@@3QBDB",
+        "?g_format18423b0@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

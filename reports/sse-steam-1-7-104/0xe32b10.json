@@ -28,17 +28,18 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "071e7f6fa3e6306df3fb59c53bbc4af10237aee228c5a1543f75a8893dbafe2c",
+        "object_sha256": "407e64c30b7a01649a6a4c4c2b9996379cd3b7b2db528fd32be6fcdc75056552",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/thirdparty/scaleform/LineBuffer_e32b10.cpp",
-          "reconstruction/thirdparty/scaleform/LineBuffer_e32b10.h"
+          "reconstruction/thirdparty/scaleform/LineBuffer_e32b10.h",
+          "reconstruction/unmapped/support/Vece33ae0.h"
         ]
       }
     }
   },
   "ci_confirmation": {
-    "base_sha": "15fc9e51ee9d8ca7af6cfb429304fb574d36ad72",
+    "base_sha": "36488fcd8c962ec86174f5ce19ad7bfd45dd1314",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -49,7 +50,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "2c01c45f1e7cb8ad55bfa763069ba1e5c2825cd6",
+    "head_sha": "216aa87b0536dcb6c8dff732f75f7606898bdcee",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -62,10 +63,10 @@
     "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52154406154,
+    "run_id": 52448894624,
     "rva": "0xe32b10",
     "schema": 2,
-    "source_sha256": "96488f7146ed4364adcd51c6cee68499fa9f7bbe1f46186e4fa474ee532ad103",
+    "source_sha256": "31fca4967ab3bca6e9487b7ed6cc9f95b2862f6387a4a204423d82da9f4b714b",
     "status": "pass",
     "symbols": [
       "?FindLineAtOffset@LineBuffer@Text@Render@Scaleform@@QEAA?AVIterator@1234@AEBUPointe32b10@@@Z"
@@ -101,7 +102,7 @@
         "candidate": {
           "code_section_sha256": "7e93e8e90e680e3eb9358df3790535c577a96b1eb6874a1e7ec56d44a6ea8f07",
           "code_sections": 1,
-          "object_sha256": "071e7f6fa3e6306df3fb59c53bbc4af10237aee228c5a1543f75a8893dbafe2c"
+          "object_sha256": "407e64c30b7a01649a6a4c4c2b9996379cd3b7b2db528fd32be6fcdc75056552"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -164,7 +165,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/thirdparty/scaleform/LineBuffer_e32b10.cpp",
-          "source_revision": "96488f7146ed4364adcd51c6cee68499fa9f7bbe1f46186e4fa474ee532ad103"
+          "source_revision": "31fca4967ab3bca6e9487b7ed6cc9f95b2862f6387a4a204423d82da9f4b714b"
         },
         "symbol_map_sha256": "ddac79afe110431b02986cbb3b75edb98bf93727bfa94d04ed55b92ef65968b6",
         "target": {
@@ -177,11 +178,12 @@
   ],
   "source": {
     "compiled": "reconstruction/thirdparty/scaleform/LineBuffer_e32b10.cpp",
-    "digest": "96488f7146ed4364adcd51c6cee68499fa9f7bbe1f46186e4fa474ee532ad103",
+    "digest": "31fca4967ab3bca6e9487b7ed6cc9f95b2862f6387a4a204423d82da9f4b714b",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/thirdparty/scaleform/LineBuffer_e32b10.cpp",
-      "reconstruction/thirdparty/scaleform/LineBuffer_e32b10.h"
+      "reconstruction/thirdparty/scaleform/LineBuffer_e32b10.h",
+      "reconstruction/unmapped/support/Vece33ae0.h"
     ]
   },
   "submitter": "schmuck176",

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cf242d394e5554bbd63b1be5265ae6b4926e7367b94a118c7cfc0b427e6a6876.json",
+  "versions": [
+    {
+      "sha256": "cf242d394e5554bbd63b1be5265ae6b4926e7367b94a118c7cfc0b427e6a6876",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?WriteAt@?$StreamBuffer@ULooseFileSBTraits@BSResource@@@BSResource@@QEAA?AW4ErrorCode@2@PEBX_K1AEA_K@Z",
+        "?LockAtWrite@?$StreamBuffer@ULooseFileSBTraits@BSResource@@@BSResource@@QEAA?AW4ErrorCode@2@AEAPEAXAEAI_K@Z",
+        "memcpy",
+        "memset",
+        "?DoWrite@BSSystemFile@@QEAA?AW4Error@1@PEBX_KAEA_K@Z"
+      ]
+    }
+  ]
+}

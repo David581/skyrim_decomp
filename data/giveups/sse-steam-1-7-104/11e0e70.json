@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11e0e70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "fast-float root-includes recipe",
+        "bounds as point locals",
+        "scalar locals with else-if",
+        "range check first"
+      ],
+      "still_differs": "the target branches on each corner compare where the draft merges into a minimum",
+      "suspected_cause": "the original running min and max form blocks that merge in some corners only",
+      "best_similarity": 18.43,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

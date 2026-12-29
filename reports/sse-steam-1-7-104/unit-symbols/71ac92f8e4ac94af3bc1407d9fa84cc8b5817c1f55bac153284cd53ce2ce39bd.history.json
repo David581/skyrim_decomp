@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/71ac92f8e4ac94af3bc1407d9fa84cc8b5817c1f55bac153284cd53ce2ce39bd.json",
+  "versions": [
+    {
+      "sha256": "71ac92f8e4ac94af3bc1407d9fa84cc8b5817c1f55bac153284cd53ce2ce39bd",
+      "base": null,
+      "added": [
+        "__real@40000000",
+        "__real@3f800000",
+        "__real@bf800000",
+        "__xmm@80000000800000008000000080000000",
+        "__real@40400000",
+        "__real@3fc90fdb",
+        "?UnprojectDirection1123510@@YAXAEBUhkVector4@@AEAU1@@Z",
+        "cosf",
+        "sinf"
+      ]
+    }
+  ]
+}

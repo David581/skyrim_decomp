@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0e4dd51e107305b61095a1883953ed031fb1a78fcf09e933abe9d29af5722e5a.json",
+  "versions": [
+    {
+      "sha256": "0e4dd51e107305b61095a1883953ed031fb1a78fcf09e933abe9d29af5722e5a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSGameDataSystemUtility@@QEAA@XZ",
+        "??_7BSGameDataSystemUtility@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArray@PEAX@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

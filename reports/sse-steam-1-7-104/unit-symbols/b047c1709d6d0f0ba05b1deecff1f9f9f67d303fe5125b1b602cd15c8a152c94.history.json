@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b047c1709d6d0f0ba05b1deecff1f9f9f67d303fe5125b1b602cd15c8a152c94.json",
+  "versions": [
+    {
+      "sha256": "b047c1709d6d0f0ba05b1deecff1f9f9f67d303fe5125b1b602cd15c8a152c94",
+      "base": null,
+      "added": [
+        "__real@40400000",
+        "__real@3f000000",
+        "?SetTriangleNormal@AngleTable@@SAXAEBUhkVector4@@00AEAU2@@Z",
+        "?GetAngle@AngleTable@@QEBAMAEAM0@Z",
+        "?Atan2Approx_aabb90@@YAMMM@Z"
+      ]
+    }
+  ]
+}

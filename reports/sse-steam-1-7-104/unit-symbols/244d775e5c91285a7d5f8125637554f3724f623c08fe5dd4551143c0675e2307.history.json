@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/244d775e5c91285a7d5f8125637554f3724f623c08fe5dd4551143c0675e2307.json",
+  "versions": [
+    {
+      "sha256": "244d775e5c91285a7d5f8125637554f3724f623c08fe5dd4551143c0675e2307",
+      "base": null,
+      "added": [
+        "__imp__invalid_parameter_noinfo_noreturn",
+        "?Functiona7c3c0@@YAXPEAURangea7c3c0@@@Z",
+        "DestroyRangea7c3c0",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

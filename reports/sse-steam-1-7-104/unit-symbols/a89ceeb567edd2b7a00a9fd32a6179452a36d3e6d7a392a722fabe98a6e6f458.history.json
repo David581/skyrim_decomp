@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a89ceeb567edd2b7a00a9fd32a6179452a36d3e6d7a392a722fabe98a6e6f458.json",
+  "versions": [
+    {
+      "sha256": "a89ceeb567edd2b7a00a9fd32a6179452a36d3e6d7a392a722fabe98a6e6f458",
+      "base": null,
+      "added": [
+        "__real@2f800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0BSFaceGenAnimationData@@QEAA@XZ",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??GetFaceGenName@BSFaceGenAnimationData@@SAAEBVBSFixedString@@XZ@4HA",
+        "?name@?1??GetFaceGenName@BSFaceGenAnimationData@@SAAEBVBSFixedString@@XZ@4V3@B",
+        "??0NiExtraData@@QEAA@AEBVBSFixedString@@@Z",
+        "??_7BSFaceGenAnimationData@@6B@",
+        "??0BSFaceGenKeyframeMultiple@@QEAA@IIPEBM@Z",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "?g_blinkDelayMax_20b0390@@3MA",
+        "?g_blinkDelayMin_20b0378@@3MA",
+        "?Op1ea850@StaticSingleton@@SAPEAVSingle_1ea850@@XZ",
+        "?Functionce44e0@Single_1ea850@@QEAAII@Z",
+        "_Init_thread_header",
+        "?g_faceGenAnimationDataName18bddf0@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__Fname@?1??GetFaceGenName@BSFaceGenAnimationData@@SAAEBVBSFixedString@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1NiExtraData@@UEAA@XZ",
+        "??1BSFaceGenKeyframeMultiple@@UEAA@XZ",
+        "??1Holder228@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

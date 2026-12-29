@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/74c0c019b5c62881f9df30d056f8aaa7048175e078818fe19354877e574d77c0.json",
+  "versions": [
+    {
+      "sha256": "74c0c019b5c62881f9df30d056f8aaa7048175e078818fe19354877e574d77c0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??R?$StoryEventArguments@VFormStoryEventArgConverter@SkyrimScript@@VEmptyStoryEventArgConverter@2@V32@V32@V32@V32@@SkyrimScript@@UEBA_NAEAV?$BSScrapArray@VVariable@BSScript@@@@@Z",
+        "?SetSize@?$BSScrapArray@VVariable@BSScript@@@@QEAA_NI@Z",
+        "?QForm@BGSStoryEvent_9d2c90@@QEBAPEAVTESForm@@I@Z",
+        "??$CreateVarFromValue@VTESForm@@@Internal@BSScript@@YA?AVVariable@1@PEBVTESForm@@AEAVIVirtualMachine@1@@Z",
+        "??4Variable@BSScript@@QEAAAEAV01@AEBV01@@Z",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "?ConvertVariable@EmptyStoryEventArgConverter@SkyrimScript@@QEBAXAEBVBGSStoryEvent_9d2c90@@AEAVIVirtualMachine@BSScript@@AEAVVariable@5@@Z",
+        "??1MemoryContextScope@@QEAA@XZ",
+        "??1Variable@BSScript@@QEAA@XZ",
+        "?t_memoryContext@@3IA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e63e086f48d75005a9c297462e19bfc79f8a23797f41fec9fce1824360b63265.json",
+  "versions": [
+    {
+      "sha256": "e63e086f48d75005a9c297462e19bfc79f8a23797f41fec9fce1824360b63265",
+      "base": null,
+      "added": [
+        "__imp_fopen",
+        "??0hkStdioStreamReader@@QEAA@PEBD@Z",
+        "??_7hkStdioStreamReader@@6B@",
+        "?g_readMode_aacdf0@@3QBDB"
+      ]
+    }
+  ]
+}

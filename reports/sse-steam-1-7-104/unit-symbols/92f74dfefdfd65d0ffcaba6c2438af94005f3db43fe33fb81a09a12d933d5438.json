@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Visit@UpdateConstellationAnims@@UEAA?AW4ForEachResult@BSContainer@@AEBQEAVStar983070@@@Z": {
+      "rva": 9973872,
+      "size": 417
+    },
+    "?GetActorValueInfo@ActorValueList@@SAPEAUActorValueInfo@@H@Z": {
+      "rva": 4469488,
+      "size": null
+    },
+    "??0PerkTreeVisitor4469c0@@QEAA@XZ": {
+      "rva": 4483520,
+      "size": null
+    },
+    "?Visit9812b0@PerkTree9812b0@@QEAAXAEAVPerkFinder9812b0@@@Z": {
+      "rva": 9966256,
+      "size": null
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?Function69f920@PlayerCharacter@@QEAAEPEAVBGSPerk@@@Z": {
+      "rva": 6945056,
+      "size": null
+    },
+    "?g_event32589d0@@3VBSFixedString@@A": {
+      "rva": 52791760,
+      "size": null
+    },
+    "?g_event32589c8@@3VBSFixedString@@A": {
+      "rva": 52791752,
+      "size": null
+    },
+    "?GetLevel@PlayerCharacter@@QEBAGXZ": {
+      "rva": 6789024,
+      "size": null
+    },
+    "?IsTrue@TESCondition@@QEBA_NPEAVTESObjectREFR@@0@Z": {
+      "rva": 4877856,
+      "size": null
+    },
+    "?g_event32589e0@@3VBSFixedString@@A": {
+      "rva": 52791776,
+      "size": null
+    },
+    "?g_event32589f0@@3VBSFixedString@@A": {
+      "rva": 52791792,
+      "size": null
+    },
+    "??1ScrapSet446b20@@QEAA@XZ": {
+      "rva": 4483872,
+      "size": null
+    },
+    "??1PerkFinder9812b0@@QEAA@XZ": {
+      "rva": 9969152,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Visit@UpdateConstellationAnims@@UEAA?AW4ForEachResult@BSContainer@@AEBQEAVStar983070@@@Z",
+        "rva": "0x983070",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetActorValueInfo@ActorValueList@@SAPEAUActorValueInfo@@H@Z",
+        "rva": "0x4432f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0PerkTreeVisitor4469c0@@QEAA@XZ",
+        "rva": "0x4469c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Visit9812b0@PerkTree9812b0@@QEAAXAEAVPerkFinder9812b0@@@Z",
+        "rva": "0x9812b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function69f920@PlayerCharacter@@QEAAEPEAVBGSPerk@@@Z",
+        "rva": "0x69f920",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_event32589d0@@3VBSFixedString@@A",
+        "rva": "0x32589d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_event32589c8@@3VBSFixedString@@A",
+        "rva": "0x32589c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLevel@PlayerCharacter@@QEBAGXZ",
+        "rva": "0x6797a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsTrue@TESCondition@@QEBA_NPEAVTESObjectREFR@@0@Z",
+        "rva": "0x4a6e20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_event32589e0@@3VBSFixedString@@A",
+        "rva": "0x32589e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_event32589f0@@3VBSFixedString@@A",
+        "rva": "0x32589f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ScrapSet446b20@@QEAA@XZ",
+        "rva": "0x446b20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1PerkFinder9812b0@@QEAA@XZ",
+        "rva": "0x981e00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -11,6 +11,8 @@
 // TESObjectREFR_2f0e20::ResetStartingPosition2e7310: GUESS(low); named as in TESObjectREFR_2f0da0.h
 // TESObjectREFR_2f0e20::AsActor, TESObjectREFR_2f0e20::Slot000 to TESObjectREFR_2f0e20::Slot009, TESObjectREFR_2f0e20::unk08, TESObjectREFR_2f0e20::unk1B, WrapAngle, kTwoPi, kActorFormType: GUESS(low)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380, resembled by NiPoint3::operator= (found by the author's similarity scan after drafting; the body was not opened while drafting; nothing was adapted from it)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 holds the same helper as NiPoint3::operator= (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 holds the same helper as TestBit (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d258d66d51b2d0af8b23b621ec752814ec6cf7865a187aecc4e4efcae521afe7.json",
+  "versions": [
+    {
+      "sha256": "d258d66d51b2d0af8b23b621ec752814ec6cf7865a187aecc4e4efcae521afe7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?MakeCombatComment@SpectatorPackage@@QEAAXPEAVActor@@_N@Z",
+        "_Init_thread_epoch",
+        "?SetGreetingPlayer@AIProcess@@QEAAX_N@Z",
+        "?unknownLocationConstant1b5be28@@3MB",
+        "?StopMoving@Actor@@QEAAXM@Z",
+        "?$TSS0@?7??MakeCombatComment@SpectatorPackage@@QEAAXPEAVActor@@_N@Z@4HA",
+        "?generator@?7??MakeCombatComment@SpectatorPackage@@QEAAXPEAVActor@@_N@Z@4VGenerator_ce4400@@A",
+        "?Functionce44e0@Generator_ce4400@@QEAAII@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?IsGreetingPlayer@AIProcess@@QEBA_NXZ",
+        "?fAISocialchanceForConversation@@3VSetting@@A",
+        "?GetHandle@?$BSPointerHandleManagerInterface@VActor@@@@SA?AV?$BSPointerHandle@VActor@@@@PEAVActor@@@Z",
+        "?ProcessGreet@AIProcess@@QEAA_NPEAVActor@@W4DIALOGUE_TYPE@@W4DIALOGUE_SUBTYPE@@PEAVTESObjectREFR@@PEAVBGSDialogueBranch@@_N555@Z",
+        "?fAISpectatorCommentTimer@@3VSetting@@A",
+        "?g_frameTime3275608@@3MA",
+        "_Init_thread_header",
+        "??0Generator_ce4400@@QEAA@XZ",
+        "??__Fgenerator@?7??MakeCombatComment@SpectatorPackage@@QEAAXPEAVActor@@_N@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "_Init_thread_abort",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // 0xa6de20 Functiona6de20
+// CI hash: 0xa6de20 ?Functiona6de20@@YAPEAURecorda6de20@@PEAU1@PEBU1@@Z
 // Adapted bodies: none.
 #include "FreeFunction_a6de20.h"
 
@@ -12,7 +13,7 @@ Recorda6de20* Functiona6de20(Recorda6de20* dst, const Recorda6de20* src)
     dst->kind = src->kind;
     SetTexta6de20(&dst->first, src->first.data ? src->first.data : g_emptya6de20, 0);
     SetTexta6de20(&dst->second, src->second.data ? src->second.data : g_emptya6de20, 0);
-    CopyContentsa6de20(src->contents, dst->contents);
+    CopyContentsa6de20(&src->contents, &dst->contents);
     dst->left = src->left;
     dst->right = src->right;
     return dst;

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc512e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed default animated reference frame translation and yaw sampler under the fast floating-point recipe",
+        "Matched unwind metadata and 89.95 percent aligned shape at 211 versus 209 bytes"
+      ],
+      "still_differs": "Candidate is 2 bytes larger than the 209-byte target with four general register renames and one extra vector move in the time-clamping tail",
+      "suspected_cause": "Time-clamp branch structure and reference-frame array indexing shift memory-operand folding and register lifetime",
+      "best_similarity": 29.19,
+      "similarity_basis": "exact byte match (89.95 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c512e0.cpp"
+      }
+    }
+  ]
+}

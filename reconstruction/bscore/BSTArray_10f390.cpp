@@ -1,6 +1,8 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing; through bscore/MemoryManager.h and bsscaleform/GFxValue.h, what their exposure lines name; sibling decompilations, for resemblances).
 // Code origin: the body of BSTArray::Resize follows ScriptValueArray::Resize of the merged unit bsscript/SkyrimVM_9d5630.cpp (0x9d5630); the types are read from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14001dcd0.cpp:36 resembles BSTArray::~BSTArray (found by the origin check; not opened for this file; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403b0000_9_f4_mbsscraparray-bstarray.cpp:79 resembles BSTArray::DestroyElements (found by the origin check; not opened for this file; CC0-1.0)
 // 0x10f390 BSTArray<BSString, BSTArrayHeapAllocator>::Resize
 // CI hash: 0x10f390 ?Resize@?$BSTArray@UBSString@@VBSTArrayHeapAllocator@@@@QEAA_NI@Z
 // 0x10f670 BSTArray<BSString, BSScrapArrayAllocator>::Resize
@@ -33,7 +35,7 @@ bool BSTArray<T, Allocator>::Resize(std::uint32_t a_newSize)
             DestroyElements(static_cast<T*>(this->data), this->size);
         }
     } else if (a_newSize == this->size) {
-        // NOTE: original sets the flag again here, as in the merged ScriptValueArray::Resize (bsscript/SkyrimVM_9d5630.cpp).
+        // NOTE: original sets the flag again here, as the merged script value array does in its Resize.
         success = true;
     } else if (a_newSize > this->capacity) {
         if (this->capacity == 0) {

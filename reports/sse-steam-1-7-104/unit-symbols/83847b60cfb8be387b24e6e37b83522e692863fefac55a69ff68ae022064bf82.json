@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function6de2d0@@YAXPEAXPEAVActor@@0PEBQEAVBGSEquipSlot@@@Z": {
+      "rva": 7201488,
+      "size": 200
+    },
+    "?g_state_tls_0x680@@3PEAXEA": {
+      "kind": "thread-local",
+      "tls_offset": 1664,
+      "size": null
+    },
+    "?Function38fa30@@YAPEAVBGSEquipSlot@@XZ": {
+      "rva": 3734064,
+      "size": null
+    },
+    "?Covers38f910@BGSEquipSlot@@QEBA_NPEBV1@@Z": {
+      "rva": 3733776,
+      "size": null
+    },
+    "?RevertSelectedSpell6d6d40@Actor@@QEAAXHPEAVMagicItem@@@Z": {
+      "rva": 7171392,
+      "size": null
+    },
+    "?Function38fa40@@YAPEAVBGSEquipSlot@@XZ": {
+      "rva": 3734080,
+      "size": null
+    },
+    "?Function38fa60@@YAPEAVBGSEquipSlot@@XZ": {
+      "rva": 3734112,
+      "size": null
+    },
+    "?Function6d6e90@Actor@@QEAAXPEAVMagicItem@@@Z": {
+      "rva": 7171728,
+      "size": null
+    },
+    "?g_player31df300@@3PEAVActor@@EA": {
+      "rva": 52294400,
+      "size": null
+    },
+    "?kText191e218@@3QBDB": {
+      "rva": 26337816,
+      "size": null
+    },
+    "?PlaySound9920a0@@YAXPEBD@Z": {
+      "rva": 10035360,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function6de2d0@@YAXPEAXPEAVActor@@0PEBQEAVBGSEquipSlot@@@Z",
+        "rva": "0x6de2d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_state_tls_0x680@@3PEAXEA",
+        "tls_offset": "0x680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function38fa30@@YAPEAVBGSEquipSlot@@XZ",
+        "rva": "0x38fa30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Covers38f910@BGSEquipSlot@@QEBA_NPEBV1@@Z",
+        "rva": "0x38f910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RevertSelectedSpell6d6d40@Actor@@QEAAXHPEAVMagicItem@@@Z",
+        "rva": "0x6d6d40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function38fa40@@YAPEAVBGSEquipSlot@@XZ",
+        "rva": "0x38fa40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function38fa60@@YAPEAVBGSEquipSlot@@XZ",
+        "rva": "0x38fa60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function6d6e90@Actor@@QEAAXPEAVMagicItem@@@Z",
+        "rva": "0x6d6e90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player31df300@@3PEAVActor@@EA",
+        "rva": "0x31df300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText191e218@@3QBDB",
+        "rva": "0x191e218",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlaySound9920a0@@YAXPEBD@Z",
+        "rva": "0x9920a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,23 +1,17 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// Function60ac50, Request60ac50, Key60ac50, Query60ac50, Test60ac50, Lookup60ac50, Fallback60ac50, g_manager60ac50, id, key, data, unknown: GUESS(low)
+// Source exposure: mixed (the pinned image listing; through the included headers, community headers and sibling symbol-file names).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below.
+// Function60ac50, Functiona69070, Functiona68d10, g_finder21a36f8, a_finder, a_record, a_name, a_request: GUESS(low); the finder at 0x21a36f8 has the two lists of Finder6b350, as the merged FreeFunction_a69070.h shows
+// Finder6b350, Request6b350, GetRecord, name, record, Function125b1d0: from unmapped/support/Finder6b350_a6b350.h, labelled there
 #pragma once
 
-struct Request60ac50 {
-    void* id;
-    char unknown[8];
-    struct Key60ac50 { char data[1]; } key;
-};
+#include "Finder6b350_a6b350.h"
 
-struct Query60ac50 {
-    char data[0x30];
-    Query60ac50(const Request60ac50::Key60ac50& key);
-};
+extern Finder6b350* g_finder21a36f8;  // data at 0x21a36f8
 
-extern void* g_manager60ac50;
-bool Test60ac50(const Query60ac50& query);
-bool Lookup60ac50(void* manager, const Query60ac50* query);
-bool Fallback60ac50(void* manager, void* id);
+// guess: whether the item found by its record, or by its name, is enabled.
+bool Functiona69070(Finder6b350* a_finder, Content125ac80 a_record);  // callee at 0xa69070
+bool Functiona68d10(Finder6b350* a_finder, const char* a_name);       // callee at 0xa68d10
 
-bool Function60ac50(void*, Request60ac50* request);
+// NOTE: original does not read the first argument.
+bool Function60ac50(void*, const Request6b350* a_request);  // compared: 0x60ac50

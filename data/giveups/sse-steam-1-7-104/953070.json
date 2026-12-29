@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x953070",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "member name by ternary, if/else, switch and an inline predicate",
+        "copy-constructed string",
+        "several forms of the array Add"
+      ],
+      "still_differs": "the size is equal; the form type is tested after the flags of the script object are loaded, and the card pointer is loaded after the count goes up",
+      "suspected_cause": "load order; the source shape of the test and of Add",
+      "best_similarity": 95.23,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

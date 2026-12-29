@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/eedc846862cc0cb759063de8abb3f79a60e7576ef121de674d7fffb90102c49d.json",
+  "versions": [
+    {
+      "sha256": "eedc846862cc0cb759063de8abb3f79a60e7576ef121de674d7fffb90102c49d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??1?$BSTList@UCollisionSoundHistoryItem@@VBSTListHeapAllocator@@@@QEAA@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z"
+      ]
+    }
+  ]
+}

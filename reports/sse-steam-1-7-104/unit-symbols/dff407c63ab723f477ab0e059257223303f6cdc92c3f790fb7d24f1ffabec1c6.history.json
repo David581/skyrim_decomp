@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dff407c63ab723f477ab0e059257223303f6cdc92c3f790fb7d24f1ffabec1c6.json",
+  "versions": [
+    {
+      "sha256": "dff407c63ab723f477ab0e059257223303f6cdc92c3f790fb7d24f1ffabec1c6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GActorMagicCaster@@UEAAPEAXI@Z",
+        "??_7ActorMagicCaster@@6BMagicCaster@@@",
+        "??_7ActorMagicCaster@@6BSimpleAnimationGraphManagerHolder@@@",
+        "??_7ActorMagicCaster@@6B?$BSTEventSink@UBSAnimationGraphEvent@@@@@",
+        "?Function5c0a40@ActorMagicCaster@@QEAAX_N@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Deallocate@MemoryManager@@QEAAXPEAX_N@Z",
+        "?g_actor31df300@@3PEAVActor@@EA",
+        "?g_casterNumbers20b4880@@3UCasterNumbers20b4880@@A",
+        "?RemoveCasterNumber5c3020@@YAXAEAUCasterNumbers20b4880@@I@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1AttachTechniqueInput@@UEAA@XZ",
+        "??_7?$BSTEventSink@UBSAnimationGraphEvent@@@@6B@",
+        "??1SimpleAnimationGraphManagerHolder@@UEAA@XZ",
+        "??1MagicCaster@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

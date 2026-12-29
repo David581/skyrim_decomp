@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/72476d8a8d8035fcf92e586a11f7e34d244c5fb0aebe39a2e2d7183f21982ca5.json",
+  "versions": [
+    {
+      "sha256": "72476d8a8d8035fcf92e586a11f7e34d244c5fb0aebe39a2e2d7183f21982ca5",
+      "base": null,
+      "added": [
+        "?LoadBink@Movie@@QEAA_NPEBD_N11@Z",
+        "?OpenBink@Movie@@QEAA_NPEBD_N11@Z",
+        "?g_moviePlayer_33508d0@@3PEAVMoviePlayer@@EA",
+        "?CalculateScale@MoviePlayer@@QEAAMII_N@Z",
+        "?CalculateXOffset@MoviePlayer@@QEAAMMI_N@Z",
+        "?CalculateYOffset@MoviePlayer@@QEAAMMI_N@Z",
+        "?OpenVideoTexture_11b2990@@YAPEAUVideoTexture@@IIIIMMM@Z",
+        "?g_noTextureFormat_1abb380@@3QBDB",
+        "?Function1c9850@Unlock1c9850@@SAHPEAXPEBDZZ"
+      ]
+    }
+  ]
+}

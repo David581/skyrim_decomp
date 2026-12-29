@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d74dbfb98371d08a1f36f8c5651ee0fe074e9660e7928ca780c71040ea4dd042.json",
+  "versions": [
+    {
+      "sha256": "d74dbfb98371d08a1f36f8c5651ee0fe074e9660e7928ca780c71040ea4dd042",
+      "base": null,
+      "added": [
+        "?Reallocate@BSScrapArrayAllocator_ce10a0@@QEAA_NIIIII@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap_cdd7e0@@YAPEAVScrapHeap_ce10a0@@PEAVMemoryManager@@I@Z",
+        "?Allocate@ScrapHeap_ce10a0@@QEAAPEAX_K0@Z",
+        "memmove_s",
+        "?Deallocate@ScrapHeap_ce10a0@@QEAAXPEAX@Z"
+      ]
+    }
+  ]
+}

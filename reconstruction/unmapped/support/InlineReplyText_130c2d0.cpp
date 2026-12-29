@@ -14,7 +14,7 @@
 
 namespace bnet {
 
-// The virtual twin of MoveToNew is only declared in this file, which does not emit it.
+// The virtual twin of MoveToNew is only declared in this file.
 extern template UniquePtr<ShortTextReplyCallback> ShortTextReplyCallback::MoveToHeap();
 
 // Each copies or moves a callback into a new heap object; the bodies are in ReplyCallback_12995a0.h.

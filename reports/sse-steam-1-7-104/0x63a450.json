@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "homelab-wine": {
+      "mac-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -26,28 +26,31 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "1b9943e9703b6100aedbc176272d035dc1d8f8db85e46fd65e0121dddd400f08",
+        "object_sha256": "7cc70d619ba59f94a8108fc101fa20e4a23806dfb204d0f5ea260710c05343a6",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/bscore/ByteOrder.h",
           "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
-          "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.h"
+          "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.h",
+          "reconstruction/unmapped/leaves/ClassTypeLeaf545380.h"
         ]
       }
     }
   },
   "ci_confirmation": {
-    "base_sha": "4d257cf1bd080db7002662b11bd10a570fb051f5",
+    "base_sha": "9e41569d2c7566382835cb9c78369e693fa5168b",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "homelab-wine",
+      "host_id": "mac-wine",
       "loader": "wine",
-      "machine": "homelab-podman",
-      "os": "linux"
+      "machine": "maintainer-mac",
+      "os": "macos"
     },
-    "head_sha": "7219575dc39a541ee7154942e63a722a12c1910b",
+    "head_sha": "e125137b9904040029d52910523eff9070d1486b",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -60,10 +63,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52251057120,
+    "run_id": 52411245691,
     "rva": "0x63a450",
     "schema": 2,
-    "source_sha256": "28672ca1b4c84fc458e87bf5be2fcfdea312e770b86ff5c6fff3bcb0e0b50968",
+    "source_sha256": "a889e6b63af26fb776c4791f12e0d3fed40223c5e644c87bb87cb1b438d4b634",
     "status": "pass",
     "symbols": [
       "??1SaveStorageWrapper@@UEAA@XZ"
@@ -100,14 +103,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "homelab-wine",
-      "compiled_on": "homelab-wine",
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "072957f9e9c8b3a14143355859239c52052f78ffb769dffd906187705cd4013c",
           "code_sections": 1,
-          "object_sha256": "1b9943e9703b6100aedbc176272d035dc1d8f8db85e46fd65e0121dddd400f08"
+          "object_sha256": "7cc70d619ba59f94a8108fc101fa20e4a23806dfb204d0f5ea260710c05343a6"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -175,9 +178,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
-          "source_revision": "28672ca1b4c84fc458e87bf5be2fcfdea312e770b86ff5c6fff3bcb0e0b50968"
+          "source_revision": "a889e6b63af26fb776c4791f12e0d3fed40223c5e644c87bb87cb1b438d4b634"
         },
-        "symbol_map_sha256": "c395731cb52bcfff3be5f90d940ed508745d4d7132cd970c478d541c8c06174f",
+        "symbol_map_sha256": "be9b56a6d24511d0a4f1e84160528f4bdc9cd39149a401fea25ff47c71ff270a",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -188,17 +191,20 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
-    "digest": "28672ca1b4c84fc458e87bf5be2fcfdea312e770b86ff5c6fff3bcb0e0b50968",
+    "digest": "a889e6b63af26fb776c4791f12e0d3fed40223c5e644c87bb87cb1b438d4b634",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/bscore/ByteOrder.h",
       "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.cpp",
-      "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.h"
+      "reconstruction/skyrim_shared/saveload/SaveStorageWrapper.h",
+      "reconstruction/unmapped/leaves/ClassTypeLeaf545380.h"
     ]
   },
   "submitter": "cbwpoet7",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/c395731cb52bcfff3be5f90d940ed508745d4d7132cd970c478d541c8c06174f.json",
-    "sha256": "c395731cb52bcfff3be5f90d940ed508745d4d7132cd970c478d541c8c06174f"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/be9b56a6d24511d0a4f1e84160528f4bdc9cd39149a401fea25ff47c71ff270a.json",
+    "sha256": "be9b56a6d24511d0a4f1e84160528f4bdc9cd39149a401fea25ff47c71ff270a"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

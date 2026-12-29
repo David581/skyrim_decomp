@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing; a Fallout 4 sibling body (f4_decomp) named by the origin check only, not opened for this revision).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // GameFunctions: GUESS(low); a static container for script command handlers; the original owner is unverified
@@ -12,7 +12,10 @@
 // Actor::GetCrimeFaction: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the merged unit skyrim_shared/actors/Actor_67ea40.h compares this address under the CrashLogger name Character::GetCrimeFaction_1405DA660 with an integer result; this caller holds an Actor and passes the result on as a faction
 // TESObjectREFR::AsActor: GUESS(low); a form-type checked cast to Actor
 // g_player3230778: GUESS(low); the player, typed as most merged units declare it
-// TESForm::unk08, TESForm::unk1B, Slot01 to SlotB8, actor, faction, keepInventory, notRealJail: GUESS(low)
+// Slot01 to SlotB8, actor, faction, keepInventory, notRealJail: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1401f0000_b_f4.cpp:275 resembles TESObjectREFR::AsActor (found by the origin check; not opened while this unit was revised, and nothing was adapted from it then; CC0-1.0)
+// TESForm::sourceFiles, TESForm::formFlags, TESForm::formID, TESForm::inGameFormFlags: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// TESForm::unk1B, TESForm::unk1C: GUESS(low); not used here, the types are guesses
 #pragma once
 
 #include <cstddef>
@@ -33,9 +36,13 @@ class TESForm
 public:
     virtual ~TESForm();  // 00
 
-    std::uint8_t unk08[0x12];  // 08
+    void* sourceFiles;  // 08
+    std::uint32_t formFlags;  // 10
+    std::uint32_t formID;  // 14
+    std::uint16_t inGameFormFlags;  // 18
     FormType     formType;     // 1A
-    std::uint8_t unk1B[0x5];   // 1B
+    std::uint8_t unk1B;  // 1B
+    std::uint32_t unk1C;  // 1C
 };
 static_assert(offsetof(TESForm, formType) == 0x1A, "TESForm::formType offset");
 static_assert(sizeof(TESForm) == 0x20, "TESForm size");

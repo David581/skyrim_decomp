@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functionba8b80@hkpGunProjectile_ba8b80@@QEAAXXZ": {
+      "rva": 12225408,
+      "size": 53
+    },
+    "?Functionba88a0@hkpGunProjectile_ba8b80@@QEAAXXZ": {
+      "rva": 12224672,
+      "size": null
+    },
+    "?RemoveReference@Bodyba8b80@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functionba8b80@hkpGunProjectile_ba8b80@@QEAAXXZ",
+        "rva": "0xba8b80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionba88a0@hkpGunProjectile_ba8b80@@QEAAXXZ",
+        "rva": "0xba88a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveReference@Bodyba8b80@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

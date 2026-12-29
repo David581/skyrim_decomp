@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c3433f64f1b3773e9b6845b37c4ee6fe20e126d9cf53b83b465853791489c1ff.json",
+  "versions": [
+    {
+      "sha256": "c3433f64f1b3773e9b6845b37c4ee6fe20e126d9cf53b83b465853791489c1ff",
+      "base": null,
+      "added": [
+        "?Write@PathingCell@@UEBAXAEAVBSPathingStreamWrite@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2a106339e3d2b7d728be0e7e877d57b79f4c3549b3c0ca0801b2f8bc4c19cb4.json",
+  "versions": [
+    {
+      "sha256": "c2a106339e3d2b7d728be0e7e877d57b79f4c3549b3c0ca0801b2f8bc4c19cb4",
+      "base": null,
+      "added": [
+        "?CountLinesToBlockEnd_34b8d0@ScriptCompiler@@QEAAHPEAUScriptCompileData@@AEBI@Z",
+        "?g_format183b9a8@@3QBDB",
+        "?g_format183b988@@3QBDB",
+        "?ScriptError_34a130@@YAXPEAUScriptCompileData@@PEBDZZ",
+        "?g_format183b9c8@@3QBDB"
+      ]
+    }
+  ]
+}

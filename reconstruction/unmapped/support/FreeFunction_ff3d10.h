@@ -1,7 +1,9 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; sibling source).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // MemoryManager_ff3d10, Entry_ff3d10, Map_ff3d10, ExtraDataBase_ff3d10, ExtraMap_ff3d10, Node_ff3d10, g_key_ff3d10, g_sentinel_ff3d10, g_memInit_ff3d10, g_memMgr_ff3d10, Functionff3d10: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140e788b0.cpp:26 holds the same helper as operatornew (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14001dcd0.cpp:26 holds the same helper as operatordelete (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

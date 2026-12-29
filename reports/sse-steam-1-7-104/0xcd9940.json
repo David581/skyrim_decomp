@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "31ae6d7b54eb7c141257d3efde93e4a0f408f320a46498af6b56d37422ef1b9b",
+        "object_sha256": "92f29d7d8104fff7473c9757a8c7c37faf79746c96d62bf4a96341aacf72e161",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsaudio/BSXAudio2GameSound_cd9940.cpp",
@@ -53,7 +53,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "a8616cea1aaadcabd8ed200690711c4963fce238",
+    "base_sha": "928e6f525ccf96122a148fdf25bb8c79c5da3979",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -64,7 +64,7 @@
       "machine": "maintainer-mac",
       "os": "macos"
     },
-    "head_sha": "3d068453f09dd56dd3f8bb45a133108313ab7497",
+    "head_sha": "b5ba20d0250c5d5975a07dec2235bdc1e04cdc97",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -77,10 +77,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52318014156,
+    "run_id": 52394969033,
     "rva": "0xcd9940",
     "schema": 2,
-    "source_sha256": "c0030e9681ab25edf74da1387579cec2f2ca5ec2f94adc9d783f80111d8a7187",
+    "source_sha256": "5d655ed8181c3d3524d1b24499f0fde327a1f6c7020e9d35f8be17f281e3603b",
     "status": "pass",
     "symbols": [
       "?Copy@BSXAudio2GameSound@@UEAAXPEAVBSGameSound@@_N@Z"
@@ -116,7 +116,7 @@
         "candidate": {
           "code_section_sha256": "6646d1c716dd1021907db186923b5cb21770365ed71ba78f1968da5a6a7c91be",
           "code_sections": 2,
-          "object_sha256": "31ae6d7b54eb7c141257d3efde93e4a0f408f320a46498af6b56d37422ef1b9b"
+          "object_sha256": "92f29d7d8104fff7473c9757a8c7c37faf79746c96d62bf4a96341aacf72e161"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -194,7 +194,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsaudio/BSXAudio2GameSound_cd9940.cpp",
-          "source_revision": "c0030e9681ab25edf74da1387579cec2f2ca5ec2f94adc9d783f80111d8a7187"
+          "source_revision": "5d655ed8181c3d3524d1b24499f0fde327a1f6c7020e9d35f8be17f281e3603b"
         },
         "symbol_map_sha256": "e7be3375d356b9b4a9c4a5f84794fa3fbf423e4d3ec1dbd601edb8fae711d32f",
         "target": {
@@ -207,7 +207,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bsaudio/BSXAudio2GameSound_cd9940.cpp",
-    "digest": "c0030e9681ab25edf74da1387579cec2f2ca5ec2f94adc9d783f80111d8a7187",
+    "digest": "5d655ed8181c3d3524d1b24499f0fde327a1f6c7020e9d35f8be17f281e3603b",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsaudio/BSXAudio2GameSound_cd9940.cpp",

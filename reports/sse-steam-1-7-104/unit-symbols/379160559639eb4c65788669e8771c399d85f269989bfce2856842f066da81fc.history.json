@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/379160559639eb4c65788669e8771c399d85f269989bfce2856842f066da81fc.json",
+  "versions": [
+    {
+      "sha256": "379160559639eb4c65788669e8771c399d85f269989bfce2856842f066da81fc",
+      "base": null,
+      "added": [
+        "local-zzk3nmwn-gaazbp7f-boiogao2-v33owimw-uwevaeck-oa67npnn-fcva",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_prefSettingDefault18a6e44@@3MB",
+        "__real@3f800000",
+        "?g_prefSetting20bc7d0@@3V?$SettingT@VINIPrefSettingCollection@@@@A",
+        "?CreateINIPrefSettingCollection@@YAPEAVINIPrefSettingCollection@@XZ",
+        "local-ruo5eq4n-w7gzo2bg-xsbwdcdo-xh6slg5i-yumg5nt6-wxwvpeu7-qp3a",
+        "atexit",
+        "??1Setting@@UEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "__CxxFrameHandler3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d5c0cd30354ecfc61f3d68ca156698a92424e5df20e2f8792e7e2d105e8d0540.json",
+  "versions": [
+    {
+      "sha256": "d5c0cd30354ecfc61f3d68ca156698a92424e5df20e2f8792e7e2d105e8d0540",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?ReleaseMessage@BSAudioManager@@QEAAXPEAUMessage_ccff00@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_emptyMessage_3273990@@3UMessage_ccff00@@A",
+        "?SetData18@Message_ccff00@@QEAAXAEBUMessageData18_ccff00@@@Z",
+        "?g_messageLock_3273958@@3VBSSpinLock_ccff00@@A",
+        "?Lock@BSSpinLock_ccff00@@QEAAXI@Z",
+        "?Functioncd50a0@@YAXPEAUPoolcd50a0@@PEAPEAUNodecd50a0@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1MessageLockGuard_ccff00@@QEAA@XZ"
+      ]
+    }
+  ]
+}

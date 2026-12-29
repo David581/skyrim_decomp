@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x47da90",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "Recovered the class method and member layout from the pinned image."
+      ],
+      "still_differs": "The bot rejected the unit on plausibility and class-model grounds.",
+      "suspected_cause": "The reader finds a hidden field in opaque storage and a mismatched CrashLogger name or prototype, so no source spelling is honest.",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

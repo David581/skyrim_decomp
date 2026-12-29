@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c891b997a6cfe085a344e6b434de41f1f996e7f015bfe003b73496e318cfe9cc.json",
+  "versions": [
+    {
+      "sha256": "c891b997a6cfe085a344e6b434de41f1f996e7f015bfe003b73496e318cfe9cc",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VBGSMenuIcon@@$07@@UEAAPEAVTESForm@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESForm@@QEAA@XZ",
+        "??0TESIcon@@QEAA@XZ",
+        "??_7BGSMenuIcon@@6BTESForm@@@",
+        "??_7BGSMenuIcon@@6BTESIcon@@@",
+        "?InitializeData@TESForm@@UEAAXXZ",
+        "??3@YAXPEAX_K@Z",
+        "??1TESForm@@UEAA@XZ",
+        "??1TESIcon@@UEAA@XZ"
+      ]
+    }
+  ]
+}

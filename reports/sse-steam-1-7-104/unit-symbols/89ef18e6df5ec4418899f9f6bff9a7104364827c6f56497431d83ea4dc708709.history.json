@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/89ef18e6df5ec4418899f9f6bff9a7104364827c6f56497431d83ea4dc708709.json",
+  "versions": [
+    {
+      "sha256": "89ef18e6df5ec4418899f9f6bff9a7104364827c6f56497431d83ea4dc708709",
+      "base": null,
+      "added": [
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "__CxxFrameHandler3",
+        "?LoadGame@ArrowItem_18ab60@@QEAAXPEAVBGSLoadGameBuffer_18ab60@@@Z",
+        "?ReadFormID@BGSLoadGameBuffer_18ab60@@QEAA_NAEAI@Z",
+        "?LookupByID@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVBGSProjectile@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiNode_18ab60@@QEAA@I@Z",
+        "?Function637ef0@BGSLoadGameBuffer@@QEAAXPEAMI@Z",
+        "?Function637eb0@BGSLoadGameBuffer_18ab60@@QEAAXPEAXI@Z",
+        "?Function637f50@BGSLoadGameBuffer_18ab60@@QEAAXPEAXI@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

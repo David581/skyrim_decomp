@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d696224808b8b68278052bf580379686940a4a65ad340d44621468c18462f2aa.json",
+  "versions": [
+    {
+      "sha256": "d696224808b8b68278052bf580379686940a4a65ad340d44621468c18462f2aa",
+      "base": null,
+      "added": [
+        "?GetGoalPolicy@?$CombatNavmeshSearchT@VCombatPathingGoalPolicyFindCover@@VCombatPathingSearchPolicyStandard@@@@UEAAPEAXI@Z",
+        "?GetClassType@CombatPathingGoalPolicyFindCover@@SAIXZ"
+      ]
+    }
+  ]
+}

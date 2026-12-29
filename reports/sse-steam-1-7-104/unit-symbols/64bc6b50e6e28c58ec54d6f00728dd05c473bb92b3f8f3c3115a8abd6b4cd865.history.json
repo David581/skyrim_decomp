@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/64bc6b50e6e28c58ec54d6f00728dd05c473bb92b3f8f3c3115a8abd6b4cd865.json",
+  "versions": [
+    {
+      "sha256": "64bc6b50e6e28c58ec54d6f00728dd05c473bb92b3f8f3c3115a8abd6b4cd865",
+      "base": null,
+      "added": [
+        "__imp_TryEnterCriticalSection",
+        "__imp_EnterCriticalSection",
+        "__imp_LeaveCriticalSection",
+        "__CxxFrameHandler3",
+        "?InitHavok@Actor@@UEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Function66ff80@Actor@@QEAAXXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

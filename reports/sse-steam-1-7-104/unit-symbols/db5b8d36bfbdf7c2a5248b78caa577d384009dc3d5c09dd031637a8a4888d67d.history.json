@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db5b8d36bfbdf7c2a5248b78caa577d384009dc3d5c09dd031637a8a4888d67d.json",
+  "versions": [
+    {
+      "sha256": "db5b8d36bfbdf7c2a5248b78caa577d384009dc3d5c09dd031637a8a4888d67d",
+      "base": null,
+      "added": [
+        "?Functiond599d0@@YAXPEAVGFxSprite@@PEAVGFxMovieRoot@@@Z",
+        "?HasEventHandler@GFxSprite@@QEAA_NAEBUGFxEventId@@@Z",
+        "?Functiond36b00@GFxASCharacter@@QEAAXPEAVGFxMovieRoot@@@Z",
+        "?AddToPlayList@GFxASCharacter@@QEAAXPEAVGFxMovieRoot@@@Z"
+      ]
+    }
+  ]
+}

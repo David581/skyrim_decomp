@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1aa9580d529e3211d7e78640ddd725eed13dc6ea616164ae784b6570c466f205.json",
+  "versions": [
+    {
+      "sha256": "1aa9580d529e3211d7e78640ddd725eed13dc6ea616164ae784b6570c466f205",
+      "base": null,
+      "added": [
+        "__real@3b808081",
+        "__real@3f800000",
+        "__real@3fb4b4b5",
+        "__real@3eb4b4b5",
+        "__real@2f800000",
+        "__real@40c90fdb",
+        "__real@3c8efa35",
+        "__real@c0c90fdb",
+        "?UpdateWind@Sky@@QEAAXXZ",
+        "?g_windSpeed20d6818@@3MA",
+        "?g_windAngle33d3d20@@3MA",
+        "?g_saveLoadGame3223e18@@3PEAUBGSSaveLoadGame@@EA",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?Get@BSRandom@@SAPEAV1@XZ",
+        "?GetRandomNumber@@YAIPEAVBSRandom@@I@Z"
+      ]
+    }
+  ]
+}

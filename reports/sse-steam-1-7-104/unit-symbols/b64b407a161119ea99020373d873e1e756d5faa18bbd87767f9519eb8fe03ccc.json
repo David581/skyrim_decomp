@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?SetFormType@BGSSaveLoadFormInfo@@QEAAXI@Z": {
+      "rva": 6499744,
+      "size": 97
+    },
+    "?g_saveFormTypes3230030@@3PAEA": {
+      "rva": 52625456,
+      "size": null
+    },
+    "?g_saveFormTypeCount3230020@@3IA": {
+      "rva": 52625440,
+      "size": null
+    },
+    "?formEnumString@@3PAUFORM_ENUM_STRING@@A": {
+      "rva": 34046480,
+      "size": null
+    },
+    "?g_emptyText1b58020@@3QBDB": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?g_unsavedFormTypeFormat190ba50@@3QBDB": {
+      "rva": 26262096,
+      "size": null
+    },
+    "?LogLoadGameError@@YAXPEBDZZ": {
+      "rva": 6373632,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetFormType@BGSSaveLoadFormInfo@@QEAAXI@Z",
+        "rva": "0x632da0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_saveFormTypes3230030@@3PAEA",
+        "rva": "0x3230030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_saveFormTypeCount3230020@@3IA",
+        "rva": "0x3230020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?formEnumString@@3PAUFORM_ENUM_STRING@@A",
+        "rva": "0x2078210",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_emptyText1b58020@@3QBDB",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unsavedFormTypeFormat190ba50@@3QBDB",
+        "rva": "0x190ba50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LogLoadGameError@@YAXPEBDZZ",
+        "rva": "0x614100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

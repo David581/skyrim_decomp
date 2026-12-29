@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc56330",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed mesh container child triangle-shape builder with vertex scaling into caller buffer",
+        "Reached 85.15 percent aligned shape at 521 versus 505 bytes under the Havok no-exception recipe"
+      ],
+      "still_differs": "Candidate is 16 bytes larger than the 505-byte target with unwind mismatch and eleven general register renames across vertex-index fetch and scaling",
+      "suspected_cause": "Subpart index-stride dispatch and triangle-shape placement initialization differ in temporary register pressure",
+      "best_similarity": 31.09,
+      "similarity_basis": "exact byte match (85.15 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c56330.cpp"
+      }
+    }
+  ]
+}

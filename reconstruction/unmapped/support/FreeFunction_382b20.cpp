@@ -1,17 +1,21 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (community headers and CrashLogger PDB names, through the included header; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x382b20 Function382b20
+// CI hash: 0x382b20 ?Function382b20@@YAIPEAVTESTopic@@@Z
 // Adapted bodies: none.
 #include "FreeFunction_382b20.h"
 
-// Visit entries until one stops traversal, then report success.
-int Function382b20(Group382b20* group)
+// Clears the said-once state of every response of a topic, and stops at the first response that does not report 1.
+// Always returns 1, also without a topic.
+std::uint32_t Function382b20(TESTopic* a_topic)
 {
-    if (group) {
-        for (unsigned i = 0; i < group->count; ++i) {
-            if (Visit382b20(group->entries[i]) != 1)
-                i = group->count;
+    if (a_topic) {
+        for (std::uint32_t i = 0; i < a_topic->numTopicInfos; ++i) {
+            if (Function382b00(a_topic->topicInfos[i]) != 1) {
+                // NOTE: original ends the loop by moving the index to the end
+                i = a_topic->numTopicInfos;
+            }
         }
     }
     return 1;

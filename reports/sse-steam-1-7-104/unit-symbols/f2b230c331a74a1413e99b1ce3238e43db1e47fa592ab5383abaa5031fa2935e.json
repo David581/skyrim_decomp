@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SetMul@MotionPair_cb9b40@@QEAAXAEBUMotionMatrix_cb9b40@@AEBU1@@Z": {
+      "rva": 13343552,
+      "size": 193
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SetMul@MotionPair_cb9b40@@QEAAXAEBUMotionMatrix_cb9b40@@AEBU1@@Z",
+        "rva": "0xcb9b40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

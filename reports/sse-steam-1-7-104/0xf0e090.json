@@ -28,7 +28,7 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "8827a5d4e36648087c3452528a91963603e89aa907c7122c43967abadcddfe54",
+        "object_sha256": "5bf9d01f092f959083c8290e5c360eb5f6afa05ef9cee8d702054d53bb875e4c",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/MemoryManager.h",
@@ -44,7 +44,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "70bc4f9b251b0fd7d5a4dbae9a57b9c2e27430c8",
+    "base_sha": "dc91a978b8eb096768be7058e8ec444ecc3f83c8",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -55,7 +55,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "b8525555b995b999cbb53a62ef2f577d4f981b59",
+    "head_sha": "5816a4a24cd081e33811a54368300e1fe7f93654",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -68,10 +68,10 @@
     "recipe_sha256": "d3b77ebfa44411a6c999e79068c1f0b70b8c41803da5a354f306ee41714b3217",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52318416654,
+    "run_id": 52450537021,
     "rva": "0xf0e090",
     "schema": 2,
-    "source_sha256": "c7243acf5d8d3e76cf4ffa1ff38a58b3b45326a1c1512e2c8a3f39e7f2dfda99",
+    "source_sha256": "b2e3a3be2155008c5fbde667fe11e39ac9d2d35c9aa77192c4b3d8f9e77eacf2",
     "status": "pass",
     "symbols": [
       "?Functionf0e090@BoneData@NiSkinData@@QEAAXXZ"
@@ -87,8 +87,17 @@
     "unit": "reconstruction/gamebryo/nimain/NiSkinData_f0db80.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
   "function_id": "sse-steam-1-7-104-0xf0e090",
   "match_record_schema": 2,
+  "matchers": [
+    {
+      "handle": "fullclogdestroyer"
+    },
+    {
+      "handle": "taylorturnerit"
+    }
+  ],
   "notes": [
     "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
   ],
@@ -106,7 +115,7 @@
         "candidate": {
           "code_section_sha256": "b3e5d7301ff297f3f6bc4c127bd40cdd92657f6f3941f7d995f5175e632c569f",
           "code_sections": 1,
-          "object_sha256": "8827a5d4e36648087c3452528a91963603e89aa907c7122c43967abadcddfe54"
+          "object_sha256": "5bf9d01f092f959083c8290e5c360eb5f6afa05ef9cee8d702054d53bb875e4c"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -188,7 +197,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/gamebryo/nimain/NiSkinData_f0db80.cpp",
-          "source_revision": "c7243acf5d8d3e76cf4ffa1ff38a58b3b45326a1c1512e2c8a3f39e7f2dfda99"
+          "source_revision": "b2e3a3be2155008c5fbde667fe11e39ac9d2d35c9aa77192c4b3d8f9e77eacf2"
         },
         "symbol_map_sha256": "1da1a68fc560f014d22d4f91167eda3265618a58b92768b6820688749e59a1d6",
         "target": {
@@ -201,7 +210,7 @@
   ],
   "source": {
     "compiled": "reconstruction/gamebryo/nimain/NiSkinData_f0db80.cpp",
-    "digest": "c7243acf5d8d3e76cf4ffa1ff38a58b3b45326a1c1512e2c8a3f39e7f2dfda99",
+    "digest": "b2e3a3be2155008c5fbde667fe11e39ac9d2d35c9aa77192c4b3d8f9e77eacf2",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/MemoryManager.h",
@@ -214,7 +223,7 @@
       "reconstruction/gamebryo/nimain/NiTransform_f09600.h"
     ]
   },
-  "submitter": "taylorturnerit",
+  "submitter": "fullclogdestroyer",
   "symbol_map": {
     "path": "reports/sse-steam-1-7-104/unit-symbols/1da1a68fc560f014d22d4f91167eda3265618a58b92768b6820688749e59a1d6.json",
     "sha256": "1da1a68fc560f014d22d4f91167eda3265618a58b92768b6820688749e59a1d6"

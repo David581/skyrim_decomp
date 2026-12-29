@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x15a9770",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "A range of function pointers with a check for empty entries before each call."
+      ],
+      "still_differs": "Loop entry and the indirect call differ.",
+      "suspected_cause": "Possibly compiler-generated call instrumentation. The exact cause is unknown.",
+      "best_similarity": 80.0,
+      "similarity_basis": "48 of 60 aligned bytes",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

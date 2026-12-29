@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/788283c81cab0b53bf62ac3ae3deebba58a010e1822274bb1fd7a38a46f78b8c.json",
+  "versions": [
+    {
+      "sha256": "788283c81cab0b53bf62ac3ae3deebba58a010e1822274bb1fd7a38a46f78b8c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0NavMeshObstacleManager_4c8c60@@QEAA@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_obstacleManager21a05a8@@3PEAVNavMeshObstacleManager@@EA",
+        "??_7NavMeshObstacleManager_4c8c60@@6B@",
+        "?kSentinel@?$BSTHashMap_4c8c60@IV?$NiPointer@VBSNavmeshReferenceObstacleArray@@@@@@0IA",
+        "??0BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ",
+        "??0BSTArrayBase_ce0970@@QEAA@XZ",
+        "?kSentinel@?$BSTHashMap_4c8c60@PEAVbhkNiCollisionObject@@V?$NiPointer@VBSNavmeshObstacleData@@@@@@0IA",
+        "?kSentinel@?$BSTHashMap_4c8c60@IPEAVObstacleTaskData@@@@0IA",
+        "?GetSingleton@BSWin32TaskletManager_4c8c60@@SAPEAV1@XZ",
+        "?CreateTaskGroup@BSWin32TaskletManager_4c8c60@@QEAA_NPEAPEAX@Z",
+        "?OpenTaskGroup@BSWin32TaskletManager_4c8c60@@QEAA_NPEBQEAX@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7bhkObstacleDeactivationListener@@6B@",
+        "??_7bhkObstacleRemovalListener@@6B@",
+        "??1?$BSTSingletonSDM@VNavMeshObstacleManager_4c8c60@@UBSTSingletonSDMOpStaticBuffer@@@@QEAA@XZ",
+        "??1?$BSTEventSink@UCellAttachDetachEvent@@@@UEAA@XZ",
+        "??1?$BSTHashMap_4c8c60@IV?$NiPointer@VBSNavmeshReferenceObstacleArray@@@@@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@PEAVTESObjectREFR@@@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@I@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@V?$NiPointer@VBSNavmeshObstacleData@@@@@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@PEBVbhkNiCollisionObject@@@@QEAA@XZ",
+        "??1?$BSTHashMap_4c8c60@PEAVbhkNiCollisionObject@@V?$NiPointer@VBSNavmeshObstacleData@@@@@@QEAA@XZ",
+        "??1?$BSTHashMap_4c8c60@IPEAVObstacleTaskData@@@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@PEAVObstacleTaskData@@@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@PEAVElement210_4c8c60@@@@QEAA@XZ",
+        "??1?$BSTArray_ce0cb0@PEAVElement228_4c8c60@@@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator_ce0cb0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

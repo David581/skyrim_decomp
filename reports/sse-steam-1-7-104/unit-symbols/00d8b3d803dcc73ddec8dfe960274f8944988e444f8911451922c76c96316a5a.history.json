@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/00d8b3d803dcc73ddec8dfe960274f8944988e444f8911451922c76c96316a5a.json",
+  "versions": [
+    {
+      "sha256": "00d8b3d803dcc73ddec8dfe960274f8944988e444f8911451922c76c96316a5a",
+      "base": null,
+      "added": [
+        "?FindCorrespondingMorphFrame@NiControllerSequence@@QEAAMPEAV1@M@Z",
+        "?ComputeScaledTime@NiControllerSequence@@QEAAMM_N@Z",
+        "?ms_iMorphTextKeyLength@@3IA",
+        "?ms_kMorphTextKey@@3PEBDEB",
+        "_strnicmp",
+        "_stricmp"
+      ]
+    }
+  ]
+}

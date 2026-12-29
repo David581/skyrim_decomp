@@ -7,6 +7,7 @@
 // NiSkinPartition, NiTransform, NiMatrix3, NiPoint3, NiBound, NiStream, NiBinaryStream: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // CreateObject, NiSkinData::operator new, a_size: GUESS(low)
 // Functionf0e090, Functionf0e350, Functionf0e540, Functionf0e720, CompareBoneVertData: GUESS(low)
+// NiSkinData::LoadBinary: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -33,7 +34,8 @@ public:
             return MemoryManager::Instance().Allocate(a_size, 0, false);
         }
 
-        static void operator delete[](void* a_ptr) noexcept
+        // The sized form: the array goes back with its size when a constructor of an element fails.
+        static void operator delete[](void* a_ptr, std::size_t) noexcept
         {
             MemoryManager::Instance().Deallocate(a_ptr, false);
         }
@@ -45,6 +47,14 @@ public:
 
     struct BoneData
     {
+        BoneData();  // taken in by the function at 0xf0d710; defined in its header
+
+        // Arrays come from the engine heap; throw() as for the object below.
+        static void* operator new[](std::size_t a_size) throw()
+        {
+            return MemoryManager::Instance().Allocate(a_size, 0, false);
+        }
+
         void Functionf0e090();
 
         NiTransform   skinToBone;    // 00
@@ -68,6 +78,7 @@ public:
     // Builds an empty object.
     static NiObject* CreateObject();  // compared: 0xf0eab0
 
+    void LoadBinary(NiStream& a_stream) override;  // 18, compared: 0xf0d710
     void SaveBinary(NiStream& a_stream) override;  // 1B
 
     static int __cdecl CompareBoneVertData(const void* a_lhs, const void* a_rhs);

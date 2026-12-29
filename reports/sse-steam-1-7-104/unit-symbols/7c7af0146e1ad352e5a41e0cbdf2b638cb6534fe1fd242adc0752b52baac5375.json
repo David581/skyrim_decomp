@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?isValid@BSIStateManagerModifier@@QEBA_NAEAVhkStringPtr@@@Z": {
+      "rva": 12266336,
+      "size": 373
+    },
+    "?g_errorTooFewStates@@3QBDB": {
+      "rva": 27275824,
+      "size": null
+    },
+    "??4hkStringPtr@@QEAAAEAV0@PEBD@Z": {
+      "rva": 11171824,
+      "size": null
+    },
+    "?g_errorNoStateMachine@@3QBDB": {
+      "rva": 27275912,
+      "size": null
+    },
+    "?GetStaticClass@hkbStateMachine@@SAPEBXXZ": {
+      "rva": 11401392,
+      "size": null
+    },
+    "?g_errorNotStateMachine@@3QBDB": {
+      "rva": 27275968,
+      "size": null
+    },
+    "?getStateIndex@hkbStateMachine@@QEBAHH@Z": {
+      "rva": 11487792,
+      "size": null
+    },
+    "?g_errorNoSuchState@@3QBDB": {
+      "rva": 27276032,
+      "size": null
+    },
+    "?printf@hkStringBuf@@QEAAXPEBDZZ": {
+      "rva": 11197760,
+      "size": null
+    },
+    "?s_alloc@hkContainerTempAllocator@@2UAllocator@1@A": {
+      "rva": 34328064,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?isValid@BSIStateManagerModifier@@QEBA_NAEAVhkStringPtr@@@Z",
+        "rva": "0xbb2b60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_errorTooFewStates@@3QBDB",
+        "rva": "0x1a03230",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4hkStringPtr@@QEAAAEAV0@PEBD@Z",
+        "rva": "0xaa77f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_errorNoStateMachine@@3QBDB",
+        "rva": "0x1a03288",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetStaticClass@hkbStateMachine@@SAPEBXXZ",
+        "rva": "0xadf8b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_errorNotStateMachine@@3QBDB",
+        "rva": "0x1a032c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?getStateIndex@hkbStateMachine@@QEBAHH@Z",
+        "rva": "0xaf4a30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_errorNoSuchState@@3QBDB",
+        "rva": "0x1a03300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?printf@hkStringBuf@@QEAAXPEBDZZ",
+        "rva": "0xaadd40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerTempAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8a75b6620e35bb69283767e41ce1d7a4cd8f8dfa946e79eb82ad1e0386b72f2b.json",
+  "versions": [
+    {
+      "sha256": "8a75b6620e35bb69283767e41ce1d7a4cd8f8dfa946e79eb82ad1e0386b72f2b",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck",
+        "?Functiondcf4b0@@YAXAEBVGASFnCall@@@Z",
+        "__security_cookie",
+        "?CheckThisPtr_d0c840@GASFnCall@@QEBA_NW4ScriptObjectType@@@Z",
+        "?g_className_1a2d648@@3QBDB",
+        "?ThisPtrError_d0dd80@GASFnCall@@QEBAXPEBD0H@Z",
+        "?Arg@GASFnCall@@QEBAAEAVGASValue@@I@Z",
+        "?ToUInt32_d0eff0@GASValue@@QEBAIPEAVGASEnvironment@@@Z",
+        "??0GASArrayObject_dcf4b0@@QEAA@PEAVGASEnvironment@@@Z",
+        "??_7GlyphVisitor_dcf4b0@@6B@",
+        "??0Matrix_dcf4b0@@QEAA@XZ",
+        "??_7TextRunVisitor_dcf4b0@@6B@",
+        "?Visit_e0a7e0@TextData_dcf4b0@@QEAAXPEAVGlyphVisitor_dcf4b0@@_K1@Z",
+        "?SetAsObject_d0d6d0@GASValue@@QEAAXPEAVGASObject@@@Z",
+        "?ReleaseInternal_cf6c80@GASRefCountBase@@QEAAXXZ",
+        "__security_check_cookie"
+      ]
+    }
+  ]
+}

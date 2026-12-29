@@ -1,0 +1,452 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?CopyScalar_2591c0@StateQueries@@SAPEAUScalarCopy@StateQueryData@@PEAU23@PEBU23@@Z": {
+      "rva": 2462144,
+      "size": 12
+    },
+    "?HasChildFlag_3a4b80@StateQueries@@SA_NPEBUFlagLink@StateQueryData@@@Z": {
+      "rva": 3820416,
+      "size": 17
+    },
+    "?CopyTaggedValue_3ae7d0@StateQueries@@SAXPEAUVariantRecord@StateQueryData@@PEBU23@@Z": {
+      "rva": 3860432,
+      "size": 29
+    },
+    "?GetIndexOrValue_3fdd50@StateQueries@@SAIPEBUAssignmentLink@StateQueryData@@@Z": {
+      "rva": 4185424,
+      "size": 27
+    },
+    "?ConsumeCount_576400@StateQueries@@SAXPEAUCountState@StateQueryData@@@Z": {
+      "rva": 5727232,
+      "size": 24
+    },
+    "?GetType71_6767c0@StateQueries@@SAPEAUTypedEntry@StateQueryData@@PEBUTypedLink@3@@Z": {
+      "rva": 6776768,
+      "size": 23
+    },
+    "?ReleaseCount_6efb60@StateQueries@@SAXPEBQEAUCountedRecord@StateQueryData@@@Z": {
+      "rva": 7273312,
+      "size": 16
+    },
+    "?CopyTriple_7023e0@StateQueries@@SAXPEBUTripleLink@StateQueryData@@PEBUWordTriple@3@@Z": {
+      "rva": 7349216,
+      "size": 39
+    },
+    "?SubmitValue_702600@StateQueries@@SAXPEBUSubmissionLink@StateQueryData@@E_K@Z": {
+      "rva": 7349760,
+      "size": 38
+    },
+    "?ClearPair_729da0@StateQueries@@SAXPEBUPairLink@StateQueryData@@@Z": {
+      "rva": 7511456,
+      "size": 28
+    },
+    "?GetWithFallback_acae70@StateQueries@@SAPEAUFallbackValue@StateQueryData@@PEBUFallbackLink@3@@Z": {
+      "rva": 11316848,
+      "size": 30
+    },
+    "?AlignedByteCount_aedb60@StateQueries@@SAHH@Z": {
+      "rva": 11459424,
+      "size": 19
+    },
+    "?SelectBit_b64b80@StateQueries@@SAXPEAULongSelection@StateQueryData@@I@Z": {
+      "rva": 11946880,
+      "size": 20
+    },
+    "?SelectBit_b65c70@StateQueries@@SAXPEAUShortSelection@StateQueryData@@I@Z": {
+      "rva": 11951216,
+      "size": 17
+    },
+    "?AdvanceState_bc4d70@StateQueries@@SAIPEAUTransitionRecord@StateQueryData@@@Z": {
+      "rva": 12340592,
+      "size": 25
+    },
+    "?GetIndirectValue_bdc7a0@StateQueries@@SAPEAUEntryValue@StateQueryData@@PEBUEntrySlot@3@@Z": {
+      "rva": 12437408,
+      "size": 18
+    },
+    "?FilterByMask_c12540@StateQueries@@SAPEAUFlagRecord@StateQueryData@@PEAU23@I@Z": {
+      "rva": 12657984,
+      "size": 13
+    },
+    "?IsEmpty_c5ae30@StateQueries@@SAHPEB_K@Z": {
+      "rva": 12955184,
+      "size": 9
+    },
+    "?GetIndexedValue_c5f770@StateQueries@@SA_JPEBUIndexedValues@StateQueryData@@H@Z": {
+      "rva": 12973936,
+      "size": 45
+    },
+    "?SelectEntry_c60e50@StateQueries@@SAPEAUEntrySelection@StateQueryData@@PEAUEntryOwner@3@PEAU23@H@Z": {
+      "rva": 12979792,
+      "size": 29
+    },
+    "?ApplyPending_cefb50@StateQueries@@SAXPEAUPendingValue@StateQueryData@@@Z": {
+      "rva": 13564752,
+      "size": 30
+    },
+    "?CountCharacters_cfc570@StateQueries@@SA_KPEB_W@Z": {
+      "rva": 13616496,
+      "size": 27
+    },
+    "?SetNestedFlag_d2b1f0@StateQueries@@SAXPEBQEAUFlagOwner@StateQueryData@@@Z": {
+      "rva": 13808112,
+      "size": 26
+    },
+    "?EnableChild_e4f7f0@StateQueries@@SAXPEBUChildLink@StateQueryData@@@Z": {
+      "rva": 15005680,
+      "size": 14
+    },
+    "?SetBounds_e9f780@StateQueries@@SAXPEAUBoundsState@StateQueryData@@_K@Z": {
+      "rva": 15333248,
+      "size": 15
+    },
+    "?PublishState_ecd430@StateQueries@@SAXPEAUPublicationState@StateQueryData@@@Z": {
+      "rva": 15520816,
+      "size": 11
+    },
+    "?Accumulate_1065f30@StateQueries@@SAXPEAUScalarState@StateQueryData@@@Z": {
+      "rva": 17194800,
+      "size": 25
+    },
+    "?EqualKeys_1085cd0@StateQueries@@SA_N_K0@Z": {
+      "rva": 17325264,
+      "size": 7
+    },
+    "?GetHighByteEntry_1086910@StateQueries@@SAIPEBULookupOwner@StateQueryData@@I@Z": {
+      "rva": 17328400,
+      "size": 31
+    },
+    "?AddToAll_10d4610@StateQueries@@SAXPEBUScalarOwner@StateQueryData@@M@Z": {
+      "rva": 17647120,
+      "size": 51
+    },
+    "?PackCoordinates_11111b0@StateQueries@@SA_KPEBUCoordinates@StateQueryData@@@Z": {
+      "rva": 17895856,
+      "size": 40
+    },
+    "?ReplaceValues_114cbd0@StateQueries@@SAXPEBUValueList@StateQueryData@@II@Z": {
+      "rva": 18140112,
+      "size": 37
+    },
+    "?WriteByte_11eb8e0@StateQueries@@SA_NPEAUWriteBuffer@StateQueryData@@E@Z": {
+      "rva": 18790624,
+      "size": 34
+    },
+    "?WriteWord_11eba60@StateQueries@@SA_NPEAUWriteBuffer@StateQueryData@@_K@Z": {
+      "rva": 18791008,
+      "size": 36
+    },
+    "?GetModeOrDefault_12536b0@StateQueries@@SAEPEBUModeLink@StateQueryData@@@Z": {
+      "rva": 19216048,
+      "size": 20
+    },
+    "?NormalizeCode_1301fe0@StateQueries@@SAHH@Z": {
+      "rva": 19931104,
+      "size": 46
+    },
+    "?GetEnd_1350cd0@StateQueries@@SAPEAIPEAUWordBuffer@StateQueryData@@@Z": {
+      "rva": 20253904,
+      "size": 29
+    },
+    "?ReadTaggedFloat_14a21e0@StateQueries@@SAXPEBUTaggedFloat@StateQueryData@@PEAM@Z": {
+      "rva": 21635552,
+      "size": 23
+    },
+    "?InFinalRange_15aebb0@StateQueries@@SAH_K@Z": {
+      "rva": 22735792,
+      "size": 10
+    },
+    "?SetInCommandState6f50f0@ActorProcess@@QEAAX_N@Z": {
+      "rva": 7295216,
+      "size": 40
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?CopyScalar_2591c0@StateQueries@@SAPEAUScalarCopy@StateQueryData@@PEAU23@PEBU23@@Z",
+        "rva": "0x2591c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HasChildFlag_3a4b80@StateQueries@@SA_NPEBUFlagLink@StateQueryData@@@Z",
+        "rva": "0x3a4b80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyTaggedValue_3ae7d0@StateQueries@@SAXPEAUVariantRecord@StateQueryData@@PEBU23@@Z",
+        "rva": "0x3ae7d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetIndexOrValue_3fdd50@StateQueries@@SAIPEBUAssignmentLink@StateQueryData@@@Z",
+        "rva": "0x3fdd50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConsumeCount_576400@StateQueries@@SAXPEAUCountState@StateQueryData@@@Z",
+        "rva": "0x576400",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetType71_6767c0@StateQueries@@SAPEAUTypedEntry@StateQueryData@@PEBUTypedLink@3@@Z",
+        "rva": "0x6767c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseCount_6efb60@StateQueries@@SAXPEBQEAUCountedRecord@StateQueryData@@@Z",
+        "rva": "0x6efb60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyTriple_7023e0@StateQueries@@SAXPEBUTripleLink@StateQueryData@@PEBUWordTriple@3@@Z",
+        "rva": "0x7023e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SubmitValue_702600@StateQueries@@SAXPEBUSubmissionLink@StateQueryData@@E_K@Z",
+        "rva": "0x702600",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ClearPair_729da0@StateQueries@@SAXPEBUPairLink@StateQueryData@@@Z",
+        "rva": "0x729da0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWithFallback_acae70@StateQueries@@SAPEAUFallbackValue@StateQueryData@@PEBUFallbackLink@3@@Z",
+        "rva": "0xacae70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AlignedByteCount_aedb60@StateQueries@@SAHH@Z",
+        "rva": "0xaedb60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SelectBit_b64b80@StateQueries@@SAXPEAULongSelection@StateQueryData@@I@Z",
+        "rva": "0xb64b80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SelectBit_b65c70@StateQueries@@SAXPEAUShortSelection@StateQueryData@@I@Z",
+        "rva": "0xb65c70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AdvanceState_bc4d70@StateQueries@@SAIPEAUTransitionRecord@StateQueryData@@@Z",
+        "rva": "0xbc4d70",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetIndirectValue_bdc7a0@StateQueries@@SAPEAUEntryValue@StateQueryData@@PEBUEntrySlot@3@@Z",
+        "rva": "0xbdc7a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FilterByMask_c12540@StateQueries@@SAPEAUFlagRecord@StateQueryData@@PEAU23@I@Z",
+        "rva": "0xc12540",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsEmpty_c5ae30@StateQueries@@SAHPEB_K@Z",
+        "rva": "0xc5ae30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetIndexedValue_c5f770@StateQueries@@SA_JPEBUIndexedValues@StateQueryData@@H@Z",
+        "rva": "0xc5f770",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SelectEntry_c60e50@StateQueries@@SAPEAUEntrySelection@StateQueryData@@PEAUEntryOwner@3@PEAU23@H@Z",
+        "rva": "0xc60e50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ApplyPending_cefb50@StateQueries@@SAXPEAUPendingValue@StateQueryData@@@Z",
+        "rva": "0xcefb50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CountCharacters_cfc570@StateQueries@@SA_KPEB_W@Z",
+        "rva": "0xcfc570",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetNestedFlag_d2b1f0@StateQueries@@SAXPEBQEAUFlagOwner@StateQueryData@@@Z",
+        "rva": "0xd2b1f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EnableChild_e4f7f0@StateQueries@@SAXPEBUChildLink@StateQueryData@@@Z",
+        "rva": "0xe4f7f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetBounds_e9f780@StateQueries@@SAXPEAUBoundsState@StateQueryData@@_K@Z",
+        "rva": "0xe9f780",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PublishState_ecd430@StateQueries@@SAXPEAUPublicationState@StateQueryData@@@Z",
+        "rva": "0xecd430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Accumulate_1065f30@StateQueries@@SAXPEAUScalarState@StateQueryData@@@Z",
+        "rva": "0x1065f30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EqualKeys_1085cd0@StateQueries@@SA_N_K0@Z",
+        "rva": "0x1085cd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHighByteEntry_1086910@StateQueries@@SAIPEBULookupOwner@StateQueryData@@I@Z",
+        "rva": "0x1086910",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddToAll_10d4610@StateQueries@@SAXPEBUScalarOwner@StateQueryData@@M@Z",
+        "rva": "0x10d4610",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PackCoordinates_11111b0@StateQueries@@SA_KPEBUCoordinates@StateQueryData@@@Z",
+        "rva": "0x11111b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReplaceValues_114cbd0@StateQueries@@SAXPEBUValueList@StateQueryData@@II@Z",
+        "rva": "0x114cbd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteByte_11eb8e0@StateQueries@@SA_NPEAUWriteBuffer@StateQueryData@@E@Z",
+        "rva": "0x11eb8e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteWord_11eba60@StateQueries@@SA_NPEAUWriteBuffer@StateQueryData@@_K@Z",
+        "rva": "0x11eba60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetModeOrDefault_12536b0@StateQueries@@SAEPEBUModeLink@StateQueryData@@@Z",
+        "rva": "0x12536b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?NormalizeCode_1301fe0@StateQueries@@SAHH@Z",
+        "rva": "0x1301fe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetEnd_1350cd0@StateQueries@@SAPEAIPEAUWordBuffer@StateQueryData@@@Z",
+        "rva": "0x1350cd0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadTaggedFloat_14a21e0@StateQueries@@SAXPEBUTaggedFloat@StateQueryData@@PEAM@Z",
+        "rva": "0x14a21e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InFinalRange_15aebb0@StateQueries@@SAH_K@Z",
+        "rva": "0x15aebb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetInCommandState6f50f0@ActorProcess@@QEAAX_N@Z",
+        "rva": "0x6f50f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

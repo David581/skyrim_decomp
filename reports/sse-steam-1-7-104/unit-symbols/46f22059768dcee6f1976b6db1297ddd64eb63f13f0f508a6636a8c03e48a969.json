@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?AddToSnapshot@TimelineTag_d5ce20@@QEAAXPEAUTimelineSnapshot_d5ce20@@I@Z": {
+      "rva": 14011936,
+      "size": 213
+    },
+    "?g_tag_d5f4c0@@3QBDB": {
+      "rva": 28672196,
+      "size": null
+    },
+    "?Functiond483a0@TimelineTag_d5ce20@@QEBAGXZ": {
+      "rva": 13927328,
+      "size": null
+    },
+    "?CreateEntry@TimelineSnapshot_d5ce20@@QEAAPEAUSnapshotEntry_d5ce20@@H@Z": {
+      "rva": 14006192,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?AddToSnapshot@TimelineTag_d5ce20@@QEAAXPEAUTimelineSnapshot_d5ce20@@I@Z",
+        "rva": "0xd5ce20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_tag_d5f4c0@@3QBDB",
+        "rva": "0x1b580c4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functiond483a0@TimelineTag_d5ce20@@QEBAGXZ",
+        "rva": "0xd483a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateEntry@TimelineSnapshot_d5ce20@@QEAAPEAUSnapshotEntry_d5ce20@@H@Z",
+        "rva": "0xd5b7b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

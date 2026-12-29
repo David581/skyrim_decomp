@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9145d0f8c25f7427d3ed4ed63771babbdfa89c8e5ba465116f869879e2c4d2f6.json",
+  "versions": [
+    {
+      "sha256": "9145d0f8c25f7427d3ed4ed63771babbdfa89c8e5ba465116f869879e2c4d2f6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function109ddb0@bhkRagdollTemplate@@QEAA_NPEAVNiAVObject@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Visit109dfb0@NiAVObject@@SA?AW4WalkResult109dfb0@@PEAV1@AEAUSceneVisitor109dfb0@@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

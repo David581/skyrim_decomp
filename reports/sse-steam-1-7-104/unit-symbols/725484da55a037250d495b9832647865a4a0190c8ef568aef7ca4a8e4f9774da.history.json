@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/725484da55a037250d495b9832647865a4a0190c8ef568aef7ca4a8e4f9774da.json",
+  "versions": [
+    {
+      "sha256": "725484da55a037250d495b9832647865a4a0190c8ef568aef7ca4a8e4f9774da",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ScanForDeletedNodes@LockFreeQueueInterface@?$SynchronizedQueue@V?$NiPointer@VAttachDistant3DTask@@@@@@QEAAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "memcpy",
+        "??3@YAXPEAX_K@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

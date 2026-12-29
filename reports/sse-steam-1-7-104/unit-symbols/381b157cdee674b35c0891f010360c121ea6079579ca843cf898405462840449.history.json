@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/381b157cdee674b35c0891f010360c121ea6079579ca843cf898405462840449.json",
+  "versions": [
+    {
+      "sha256": "381b157cdee674b35c0891f010360c121ea6079579ca843cf898405462840449",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@TESObjectACTI@@UEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?LoadGame@TESForm@@UEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?LoadString@BGSLoadGameBuffer@@QEAAXPEAD@Z",
+        "?Set@BSFixedString@@QEAAXPEBD@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 // Source exposure: mixed (the pinned image listing and its run-time type information; through CombatActorRef.h, CommonLibSSE-NG declarations; through CombatBehaviorThread.h and CombatBehaviorTreeNode.h, GPL-3.0 CommonLibSSE fork declarations and sibling decompilation code; CrashLogger PDB declarations).
 // Code origin: the behavior's Update is written from the pinned image listing as a twin of 0x8b9770 (skyrim/ai/combat/CombatBehaviorAttack_8b9770): source copied, the name replaced; the node template's Slot04 follows the merged header CombatBehaviorTreeNodeObjectBase_879640.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x8bad30 CombatBehaviorTreeNodeObjectBase_8bad30<CombatBehaviorAttack_8bad30>::Slot04
 // CI hash: 0x8bad30 ?Slot04@?$CombatBehaviorTreeNodeObjectBase_8bad30@VCombatBehaviorAttack_8bad30@@@@UEAAXPEAVCombatBehaviorThread@@@Z
 // Adapted bodies: CombatBehaviorAttack_8b9770::Update, reconstruction/skyrim/ai/combat/CombatBehaviorAttack_8b9770.cpp, same change, MIT; CombatBehaviorTreeNodeObjectBase::Slot04, reconstruction/skyrim/ai/combat/CombatBehaviorTreeNodeObjectBase_879640.h, CC0-1.0.

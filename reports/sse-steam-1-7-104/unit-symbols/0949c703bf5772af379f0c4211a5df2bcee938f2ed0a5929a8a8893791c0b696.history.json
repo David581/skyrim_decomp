@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0949c703bf5772af379f0c4211a5df2bcee938f2ed0a5929a8a8893791c0b696.json",
+  "versions": [
+    {
+      "sha256": "0949c703bf5772af379f0c4211a5df2bcee938f2ed0a5929a8a8893791c0b696",
+      "base": null,
+      "added": [
+        "?Unk_2D@bhkSimpleShapePhantom@@UEAAIAEAVNiStream@@@Z"
+      ]
+    }
+  ]
+}

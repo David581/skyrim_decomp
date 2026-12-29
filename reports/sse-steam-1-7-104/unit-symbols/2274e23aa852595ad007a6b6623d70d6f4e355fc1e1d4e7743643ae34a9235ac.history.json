@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2274e23aa852595ad007a6b6623d70d6f4e355fc1e1d4e7743643ae34a9235ac.json",
+  "versions": [
+    {
+      "sha256": "2274e23aa852595ad007a6b6623d70d6f4e355fc1e1d4e7743643ae34a9235ac",
+      "base": null,
+      "added": [
+        "?GetEffectPassMacros@@YAPEAUShaderMacro@@IPEAU1@@Z",
+        "?kEmptyMacroValue@@3QBDB",
+        "?kSecondPassMacro@@3QBDB",
+        "?kFirstPassMacro@@3QBDB"
+      ]
+    }
+  ]
+}

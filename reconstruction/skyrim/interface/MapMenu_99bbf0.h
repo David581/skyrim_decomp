@@ -3,10 +3,9 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // MapMenu, MapInputHandler, MapMoveHandler, MapLookHandler, MapZoomHandler, IMapCameraCallbacks: EXE_RTTI; MapMenu is a partial view, the members after the three input handlers are left out
 // RUNTIME_DATA::moveHandler, RUNTIME_DATA::lookHandler, RUNTIME_DATA::zoomHandler, MapLookHandler::unk18, MenuOpenCloseEvent, IMapCameraCallbacks::Unk_00, IMapCameraCallbacks::Unk_01: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// UI_MESSAGE_TYPE, UI_MESSAGE_TYPE::kShow, IUIMessageData, UIMessageQueue, UIMessageQueue::AddMessage, a_menuName, a_type, a_data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // MapMenu::sub_1408E4360: CRASHLOGGER_PDB(59818@2026.10.24)
-// a_enable, a_handlerMask, kHandlerCount, handlers, handler, context, g_uiMessageQueue21a05c0, unk10, unk19: GUESS(low)
-// IMenu, kUsesCursor: from skyrim/interface/IMenu_99bbf0.h; MenuControls, MenuEventHandler, InterfaceStrings, kMenuMemoryContext: from skyrim/interface/MenuControls_99bbf0.h; BSTSmartPointer: from bscore/BSTSmartPointer_8f9eb0.h; AutoMemContext: from bscore/AutoMemContext.h; labelled there
+// a_enable, a_handlerMask, kHandlerCount, handlers, handler, context, unk10, unk19: GUESS(low)
+// IMenu, kUsesCursor: from skyrim/interface/IMenu_99bbf0.h; MenuControls, MenuEventHandler, kMenuMemoryContext: from skyrim/interface/MenuControls_99bbf0.h; InterfaceStrings, UIMessageQueue, UI_MESSAGE_TYPE: from skyrim/interface/UIMessageQueue.h; BSTSmartPointer: from bscore/BSTSmartPointer_8f9eb0.h; AutoMemContext: from bscore/AutoMemContext.h; labelled there
 #pragma once
 
 #include <cstddef>
@@ -17,6 +16,7 @@
 #include "declarations/BSTEventSink.h"
 #include "skyrim/interface/IMenu_99bbf0.h"
 #include "skyrim/interface/MenuControls_99bbf0.h"
+#include "skyrim/interface/UIMessageQueue.h"
 
 class MenuOpenCloseEvent;
 
@@ -42,21 +42,6 @@ static_assert(sizeof(MapLookHandler) == 0x20, "MapLookHandler size");
 class MapZoomHandler : public MapInputHandler
 {
 };
-
-class IUIMessageData;
-
-enum class UI_MESSAGE_TYPE : std::uint32_t
-{
-    kShow = 1
-};
-
-class UIMessageQueue
-{
-public:
-    void AddMessage(const BSFixedString& a_menuName, UI_MESSAGE_TYPE a_type, IUIMessageData* a_data);  // callee at 0x1b47f0
-};
-
-extern UIMessageQueue* g_uiMessageQueue21a05c0;  // rva: 0x21a05c0
 
 // None of its virtual functions is called here.
 struct IMapCameraCallbacks

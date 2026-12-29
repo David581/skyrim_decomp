@@ -1,6 +1,7 @@
 // Source exposure: mixed (the pinned image listing; through the included headers, community headers and sibling symbol-file names).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x399c40 Owner399c40::Add
 // CI hash: 0x399c40 ?Add@Owner399c40@@QEAAXPEAVSource399c40@@I@Z
 // Adapted bodies: none

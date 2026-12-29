@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ece542aa722ea2fbf7c7fbca430170c4d9e22eedf9dd01c9f0a6c1387f51783a.json",
+  "versions": [
+    {
+      "sha256": "ece542aa722ea2fbf7c7fbca430170c4d9e22eedf9dd01c9f0a6c1387f51783a",
+      "base": null,
+      "added": [
+        "?Unk_0B@BGSSceneAction@@UEAAXXZ",
+        "?Unk_10@BGSSceneAction@@UEAAXXZ",
+        "?ClearFlags@BGSSceneAction@@UEAAXXZ",
+        "?Unk_11@BGSSceneAction@@UEAAXXZ",
+        "?Unk_02@BGSSceneAction@@UEAAXPEAVBGSScene@@@Z",
+        "?GetAlias@TESQuest@@QEBAPEAVBGSBaseAlias@@I@Z"
+      ]
+    }
+  ]
+}

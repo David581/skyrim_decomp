@@ -1,23 +1,19 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Source exposure: mixed (the pinned image listing; community headers and CrashLogger PDB names through BSPathingSolution_11d70c0.h).
 // Code origin: original reconstruction from the pinned image listing.
-// Function11d95d0, Sample_11d95d0, Track_11d95d0, UsePrevious_11d95d0, data, reserved, storage, local, heap, count: GUESS(low)
+// BSVirtualPathingNode: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); completes the element type BSPathingSolution_11d70c0.h only names
+// Function11d95d0, a_solution, a_position, a_lower, a_upper: GUESS(low)
 #pragma once
 
-struct Sample_11d95d0 {
-    unsigned char data[56];
+#include <cstdint>
+
+#include "../../skyrim_shared/pathfinding/BSPathingSolution_11d70c0.h"
+#include "FreeFunction_1203bc0.h"
+
+// A coarse node of a path; the merged view of it holds the object that marks special nodes.
+struct BSVirtualPathingNode : public Obj_1203bc0
+{
 };
+static_assert(sizeof(BSVirtualPathingNode) == 0x38, "BSVirtualPathingNode size");
 
-struct Track_11d95d0 {
-    unsigned long long reserved;
-    int storage;
-    union {
-        Sample_11d95d0 local[2];
-        Sample_11d95d0* heap;
-    };
-    unsigned count;
-};
-
-extern "C" bool UsePrevious_11d95d0(Sample_11d95d0*);
-
-void Function11d95d0(Track_11d95d0* track, float position, unsigned* lower, unsigned* upper);
+void Function11d95d0(BSPathingSolution* a_solution, float a_position, std::uint32_t* a_lower, std::uint32_t* a_upper);  // compared: 0x11d95d0

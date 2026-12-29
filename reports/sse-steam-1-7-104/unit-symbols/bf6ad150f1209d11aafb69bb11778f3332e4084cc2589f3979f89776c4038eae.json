@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??RStopStartEquipabilityFunctor@@UEAA?AW4ForEachResult@@PEAVEffect@@@Z": {
+      "rva": 7186800,
+      "size": 150
+    },
+    "?CastAbility@MagicCaster@@QEAAXPEAVMagicItem@@_N@Z": {
+      "rva": 6071424,
+      "size": null
+    },
+    "??_7DispelFirstOnlyFunctor@@6B@": {
+      "rva": 26337168,
+      "size": null
+    },
+    "?Function151d10@MagicItem@@QEAAXAEAVMagicItemTraversalFunctor@@@Z": {
+      "rva": 1383696,
+      "size": null
+    },
+    "??1DispelFirstOnlyFunctor@@UEAA@XZ": {
+      "rva": 7185600,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??RStopStartEquipabilityFunctor@@UEAA?AW4ForEachResult@@PEAVEffect@@@Z",
+        "rva": "0x6da970",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CastAbility@MagicCaster@@QEAAXPEAVMagicItem@@_N@Z",
+        "rva": "0x5ca480",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7DispelFirstOnlyFunctor@@6B@",
+        "rva": "0x191df90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function151d10@MagicItem@@QEAAXAEAVMagicItemTraversalFunctor@@@Z",
+        "rva": "0x151d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1DispelFirstOnlyFunctor@@UEAA@XZ",
+        "rva": "0x6da4c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

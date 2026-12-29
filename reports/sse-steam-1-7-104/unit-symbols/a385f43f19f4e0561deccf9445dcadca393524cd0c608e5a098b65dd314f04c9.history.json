@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a385f43f19f4e0561deccf9445dcadca393524cd0c608e5a098b65dd314f04c9.json",
+  "versions": [
+    {
+      "sha256": "a385f43f19f4e0561deccf9445dcadca393524cd0c608e5a098b65dd314f04c9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GRawFuncCallQuery@Internal@BSScript@@UEAAPEAXI@Z",
+        "??1?$BSTArray@VVariable@BSScript@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "?Cleanup@Variable@BSScript@@QEAAXXZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1ObjectTypeInfo@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??_7IFuncCallQuery@Internal@BSScript@@6B@"
+      ]
+    }
+  ]
+}

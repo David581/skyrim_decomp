@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x677a60",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "heading rotation as a matrix",
+        "helper returning by value",
+        "locals",
+        "in place on a copy"
+      ],
+      "still_differs": "load order, operand order and registers inside the rotate-and-scale block; the rest lines up",
+      "suspected_cause": "the original inline vector or matrix operator has another form",
+      "best_similarity": 81.74,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

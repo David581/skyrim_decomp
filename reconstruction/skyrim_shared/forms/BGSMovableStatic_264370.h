@@ -1,8 +1,12 @@
-// Source exposure: mixed (community declarations and the contributor-owned pack).
+// Source exposure: mixed (community declarations and the contributor-owned pack; sibling source).
+// Code origin: original reconstruction from the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSMovableStatic, BGSMovableStatic::InitItemImpl, TESFullName, BGSDestructibleObjectForm, TESBoundObject, TESObjectSTAT, TESModelTextureSwap: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSMovableStatic::soundLoop, BGSMovableStatic::InitItemImpl: CRASHLOGGER_PDB(59818@2026.10.24)
-// unk08, unk30, unkA8: GUESS(low)
+// model, textures, addons, numTextures, numAddons, alternateTextures, numAlternateTextures: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared as in unmapped/support/TESObjectSTAT_287140.h
+// unk08, unk24, unk34, unk68, unkA8, ResolveSound, a_owner, a_sound: GUESS(low)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 holds the same helper as TestBit (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 holds the same helper as TestBit (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstdint>
@@ -44,19 +48,36 @@ public:
 };
 static_assert(sizeof(TESBoundObject) == 0x30, "TESBoundObject size");
 
-class TESModelTextureSwap {
+class TESModelTextureSwap : public BaseFormComponent {
 public:
-    void InitItem(TESForm* a_form);
-};
+    struct AlternateTexture;
 
-class TESObjectSTAT : public TESBoundObject {
+    ~TESModelTextureSwap() override;                       // 00
+    void InitializeDataComponent() override;               // 01
+    void ClearDataComponent() override;                    // 02
+    void CopyComponent(BaseFormComponent* a_rhs) override;  // 03
+
+    void InitItem(TESForm* a_form);
+
+    const char*       model;                 // 08
+    void*             textures;              // 10
+    std::uint32_t*    addons;                // 18
+    std::uint16_t     numTextures;           // 20
+    std::uint16_t     numAddons;             // 22
+    std::uint32_t     unk24;                 // 24
+    AlternateTexture* alternateTextures;     // 28
+    std::uint32_t     numAlternateTextures;  // 30
+    std::uint32_t     unk34;                 // 34
+};
+static_assert(sizeof(TESModelTextureSwap) == 0x38, "TESModelTextureSwap size");
+
+class TESObjectSTAT : public TESBoundObject, public TESModelTextureSwap {
 public:
     ~TESObjectSTAT() override;  // 00
 
     void PostInitForm(bool a_flag);
 
-    TESModelTextureSwap model;  // 30
-    std::uint8_t unk31[0x4F];   // 31
+    std::uint8_t unk68[0x18];  // 68
 };
 static_assert(sizeof(TESObjectSTAT) == 0x80, "TESObjectSTAT size");
 

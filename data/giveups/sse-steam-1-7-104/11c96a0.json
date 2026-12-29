@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x11c96a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "node helper whose constructor takes the state",
+        "placement new",
+        "by-value key and node parameters"
+      ],
+      "still_differs": "prologue and frame shape: the target keeps more values live and uses the caller's home area for locals",
+      "suspected_cause": "a source shape that keeps more values live, not found",
+      "best_similarity": 19.05,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

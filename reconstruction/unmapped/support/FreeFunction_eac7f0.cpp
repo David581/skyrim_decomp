@@ -2,6 +2,7 @@
 // Code origin: the body is that of the merged bscore/Unlockeac790.cpp, with the alignment of the caller and another request kind
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nisystem/nimemorydefines.cpp:151
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0xeac7f0 Functioneac7f0
 // CI hash: 0xeac7f0 ?Functioneac7f0@@YAPEAX_K0@Z
 // Adapted bodies: Functioneac7f0 from Unlockeac790::Functioneac790, which adapts the sibling's InlMalloc

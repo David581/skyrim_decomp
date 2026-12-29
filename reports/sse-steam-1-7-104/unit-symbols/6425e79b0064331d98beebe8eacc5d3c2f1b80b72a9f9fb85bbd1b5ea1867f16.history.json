@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6425e79b0064331d98beebe8eacc5d3c2f1b80b72a9f9fb85bbd1b5ea1867f16.json",
+  "versions": [
+    {
+      "sha256": "6425e79b0064331d98beebe8eacc5d3c2f1b80b72a9f9fb85bbd1b5ea1867f16",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0SandBoxActorPackageData@@QEAA@XZ",
+        "??_7SandBoxActorPackageData@@6B@",
+        "??0BSTArrayAllocator@@QEAA@XZ",
+        "??0BSTArraySize@@QEAA@XZ",
+        "?kNullHandle@@3IA",
+        "??1ActorPackageData@@UEAA@XZ",
+        "??1BSTArrayAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

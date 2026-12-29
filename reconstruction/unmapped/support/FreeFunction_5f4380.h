@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: CC0-1.0
 // Function5f4380, SysUtil_5f4380, Manager_5f4380, String_5f4380, RequestData_5f4380, BaseA_5f4380, BaseB_5f4380, Platform_5f4380, AuthCallback_5f4380, PlatformMethod_5f4380, GetSysUtil_1598ef0, OnError_5f6f50, Register_5f72e0, OnResult_5f9ea0, g_platform_31e0138, g_emptyStr_1b58020: GUESS(low)
 // Read125ad40, IsValid125b1d0, Report1255450, a_data, a_number, a_text, a_callback: GUESS(low); called by 0x5f5350
+// Report1256730, Report1254ab0: GUESS(low); called by 0x5f4ee0
 #pragma once
 
 #include <cstddef>
@@ -84,6 +85,8 @@ struct Platform_5f4380 : BaseA_5f4380, BaseB_5f4380
 {
     // Reports a piece of content.
     std::int64_t Report1255450(RequestData_5f4380 a_data, std::uint32_t a_number, const char* a_text, AuthCallback_5f4380 a_callback);  // callee at 0x1255450, declared only
+    std::int64_t Report1256730(RequestData_5f4380 a_data, AuthCallback_5f4380 a_callback);  // callee at 0x1256730, declared only
+    std::int64_t Report1254ab0(RequestData_5f4380 a_data, AuthCallback_5f4380 a_callback);  // callee at 0x1254ab0, declared only
 };
 
 using PlatformMethod_5f4380 = std::int64_t (Platform_5f4380::*)(RequestData_5f4380, AuthCallback_5f4380);

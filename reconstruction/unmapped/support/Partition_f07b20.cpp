@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
+// Source exposure: mixed (CrashLogger PDB names; sibling sources through the origin check; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // 0xf07b20 Partition::SaveBinary
+// CI hash: 0xf07b20 ?SaveBinary@Partition@@QEAAXAEAUPartitionStream@@@Z
 // Adapted bodies: none.
 #include "Partition_f07b20.h"
 
@@ -52,13 +53,7 @@ void Partition::SaveBinary(PartitionStream& stream)
     stream.output->write(&globalBuffer);
     stream.output->write(&format);
 
-    auto* source = triangles;
-    if (PartitionHeapState != 2) {
-        PartitionInitialize(&PartitionStorage, &PartitionHeapState);
-    }
-    auto* copy = PartitionAllocate(&PartitionStorage, sizeof(PartitionBuffer), 0, false);
-    copy->format = source->format;
-    copy->data = source->data;
-    stream.output->write(copy->data, triangleCount * 3);
-    PartitionRelease(copy, sizeof(PartitionBuffer));
+    PartitionBuffer* const view = PartitionBuffer::Open(*triangles);
+    stream.output->write(view->data, triangleCount * 3);
+    view->Close();
 }

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7935c03b3cbc066afb0f595cddd3be6e7609f5dc8b5ee2c3b82cc53be0986953.json",
+  "versions": [
+    {
+      "sha256": "7935c03b3cbc066afb0f595cddd3be6e7609f5dc8b5ee2c3b82cc53be0986953",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Revert@Explosion@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?Revert@TESObjectREFR@@QEAAXPEAVBGSLoadFormBuffer@@@Z",
+        "?DecRef@ActorCause@@QEAAXXZ",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??1?$BSSimpleList@PEAUExplodedLimb@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?RemoveAll@?$BSSimpleList@PEAUExplosionTarget@@@@QEAAXP6AXPEAV1@PEAX@Z1@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

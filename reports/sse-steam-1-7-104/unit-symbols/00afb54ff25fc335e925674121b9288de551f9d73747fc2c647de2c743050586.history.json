@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/00afb54ff25fc335e925674121b9288de551f9d73747fc2c647de2c743050586.json",
+  "versions": [
+    {
+      "sha256": "00afb54ff25fc335e925674121b9288de551f9d73747fc2c647de2c743050586",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function75ddc0@PlayerCharacter@@QEAAXAEBV?$NiPointer@VActor@@@@@Z",
+        "?Function673b40@Actor@@QEBA_NXZ",
+        "?IsAnOwner@TESObjectREFR@@QEAA_NPEBVActor@@_N1@Z",
+        "?Function6e1530@ActorState@@QEBA_NG@Z",
+        "?Function6ae890@Actor@@QEAAXI@Z",
+        "?Function675310@Actor@@QEBAPEAVbhkCharacterController@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?g_persistence219e5b8@@3PEAVBGSDynamicPersistenceManager@@EA",
+        "?DemoteReference@BGSDynamicPersistenceManager@@QEAA_NPEAVTESObjectREFR@@PEAVTESForm@@_N@Z",
+        "?PromoteReference@BGSDynamicPersistenceManager@@QEAAXPEAVTESObjectREFR@@PEAVTESForm@@@Z",
+        "?Function687400@Actor@@QEAA?AV?$BSPointerHandle@VActor@@@@XZ",
+        "?GetDefaultObject@@YAPEAVTESForm@@I@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?GetWorldSpace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ",
+        "?Function320140@@YAHPEBVTESForm@@PEBVTESWorldSpace@@@Z",
+        "?g_flag3244a83@@3_NA",
+        "?g_position3244c90@@3UNiPoint3@@A",
+        "?g_setting20b75f8@@3MA",
+        "?g_time3244a8c@@3MA",
+        "?g_camera31a5478@@3PEAVPlayerCamera@@EA",
+        "?Function8f9aa0@PlayerCamera@@QEAAXAEBV?$NiPointer@VActor@@@@@Z",
+        "?g_controls31a5690@@3PEAVInputControls31a5690@@EA",
+        "?Functioncefb30@InputControls31a5690@@QEAAXXZ",
+        "?Function6a51b0@Actor@@QEBAAEBQEAVMovementControllerNPC@@XZ",
+        "?Function6ab930@@YA_NPEAVActor@@@Z",
+        "?gInterfaceType324fd88@@3VBSFixedString@@B",
+        "?g_setting20b7710@@3MA",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

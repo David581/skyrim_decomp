@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/539d63727e588249dfa6d0c0f5745b5539c7d3520be541a177909c92edecc13b.json",
+  "versions": [
+    {
+      "sha256": "539d63727e588249dfa6d0c0f5745b5539c7d3520be541a177909c92edecc13b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@CombatNavmeshSearchT_CombatPathingGoalPolicyFindTargetLocation_CombatPathingSearchPolicyStandard_@@SAPEAV1@PEBUCombatNavmeshSearchCreateParams@@@Z",
+        "?gCombatNavmeshPoolInitState@@3IA",
+        "?gCombatNavmeshPool@@3UCombatNavmeshSearchPool@@A",
+        "?InitCombatNavmeshPool@@YAXPEAUCombatNavmeshSearchPool@@PEAI@Z",
+        "?AllocateCombatNavmeshPool@@YAPEAXPEAUCombatNavmeshSearchPool@@_KII@Z",
+        "??0FindAttackNavmeshSearchBase@@QEAA@PEBUCombatNavmeshSearchCreateParams@@PEBX@Z",
+        "??_7CombatNavmeshSearchT_CombatPathingGoalPolicyFindTargetLocation_CombatPathingSearchPolicyStandard_@@6B@",
+        "?InitGoal@FindTargetGoalPolicy@@QEAAXPEAVFindAttackNavmeshSearchBase@@@Z",
+        "?RegisterSearch@CombatNavmeshSearchGoalState@@QEAAXPEAVFindAttackNavmeshSearchBase@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1FindAttackNavmeshSearchBase@@UEAA@XZ",
+        "??1FindTargetGoalPolicy@@QEAA@XZ"
+      ]
+    }
+  ]
+}

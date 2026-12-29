@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a83897bfc02e24e5152be4b3eba17b636602a266cec72d58c043b6b8807394c0.json",
+  "versions": [
+    {
+      "sha256": "a83897bfc02e24e5152be4b3eba17b636602a266cec72d58c043b6b8807394c0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?GetDescription@ActiveEffect@@QEAAXAEAVBSString@@PEBD1@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?data@BSFixedString@@QEBAPEBDXZ",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??$ReplaceTagsWithText@VActiveEffectReplaceTagsFunc@@@@YAXAEAVBSString@@AEAVActiveEffectReplaceTagsFunc@@@Z",
+        "??1BSString@@QEAA@XZ",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1ActiveEffectReplaceTagsFunc@@QEAA@XZ"
+      ]
+    }
+  ]
+}

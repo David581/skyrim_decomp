@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2829637e332030b6ba8a4a4285826d957342fa315878b47317dcde93b4be1e2.json",
+  "versions": [
+    {
+      "sha256": "c2829637e332030b6ba8a4a4285826d957342fa315878b47317dcde93b4be1e2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$SetAtImpl@UNoOpPreviousValueFunctor_14a7c40@@@ScatterTable_14a7c40@@QEAA_NAEBUBSFixedString@@0AEAUNoOpPreviousValueFunctor_14a7c40@@@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?Function14a9310@@YAXPEAUScatterTable14a9310@@@Z",
+        "??0BSFixedString@@QEAA@AEBU0@@Z",
+        "?Copy@BSFixedString@@QEAAXAEBU1@@Z",
+        "??1TableString_14a7c40@@QEAA@XZ"
+      ]
+    }
+  ]
+}

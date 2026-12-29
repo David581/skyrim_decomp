@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing and its run-time type information; 2013 map symbol names; community declarations).
+// Source exposure: mixed (the pinned image listing and its run-time type information; 2013 map symbol names; community declarations; sibling source).
 // Code origin: written from the pinned image listing; the growth step follows InsertSorted in the merged gamebryo/nimain/BSBoneLODExtraData_fffbf0.h (0xfffbf0), whose array types it uses.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: InsertUninitialized, after the growth step of InsertSorted in reconstruction/gamebryo/nimain/BSBoneLODExtraData_fffbf0.h
@@ -9,6 +9,8 @@
 // BSTTuple<float, CombatInventoryItem*> as the element: GUESS(low); the 2013 map has this insertion for these pairs with room for 128 of them, as here
 // InlineBytes, unk04, grower: GUESS(low)
 // BSTArrayBase, BSTArrayAllocatorFunctor, InsertSlotce0ab0: declared and labelled in the included header
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141bb0000_c_f4_mbstarray.cpp:123 holds the same helper as BSTSmallArrayHeapAllocator::QBuffer (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400cd6e0.cpp:23 holds the same helper as BSTSmallArrayHeapAllocator::QAllocSize (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

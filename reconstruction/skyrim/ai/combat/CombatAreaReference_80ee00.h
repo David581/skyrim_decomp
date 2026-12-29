@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the image's run-time type information; the pinned image listing; the Fallout 3 sibling, named by the origin check only).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the image's run-time type information; the pinned image listing; the Fallout 3 and Fallout 4 siblings, named by the origin check only).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // CombatAreaReference, CombatAreaRadius, CombatArea, CombatObject: EXE_RTTI
@@ -9,6 +9,8 @@
 // CombatObject, CombatArea, CombatAreaRadius, AITimer: STANDIN GUESS(low); the classes of CombatAreaStandard_80f1f0.h, but the timer has a constructor that clears it
 // CombatAreaReference::reference, CombatAreaReference::unk54, AreaReferenceHandle, AreaReferenceHandle::handle, g_clock324430c, kUpdateInterval, a_owner, a_location, a_radius: GUESS(low); the two members carry the names of the merged unit CombatAreaReference_80ef80.h
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 resembles NiPoint3::operator= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 resembles NiPoint3::operator= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_141b5cbe0.cpp:35 resembles NiRefObject::NiRefObject (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>

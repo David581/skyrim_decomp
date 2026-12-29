@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bec8c1fbf6a1cf3f44c0b99daf4159c4d9181a4160f52dea52015e5e8a37f7dc.json",
+  "versions": [
+    {
+      "sha256": "bec8c1fbf6a1cf3f44c0b99daf4159c4d9181a4160f52dea52015e5e8a37f7dc",
+      "base": null,
+      "added": [
+        "?SetCentreOfMassLocal@@YAXAEBUQuadVector@@AEAUMotionState_c02910@@@Z",
+        "?RotateVector@@YAXAEAUQuadVector@@AEBUQuadTransform@@AEBU1@@Z",
+        "?g_xyzMask19bb0f0@@3UQuadVector@@B"
+      ]
+    }
+  ]
+}

@@ -1,10 +1,14 @@
-// Source exposure: mixed (community headers; the pinned image listing; the Fallout 3 sibling, named by the origin check only).
+// Source exposure: mixed (community headers; the pinned image listing; the Fallout 3 and Fallout 4 siblings, named by the origin check only).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// NiRefObject, NiRefObject::DeleteThis, NiRefObject::IncRefCount, NiRefObject::DecRefCount, NiPointer, NiPoint3, x, y, z: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Record860ba0, Record860ba0::unk00, Record860ba0::unk08, Record860ba0::unk0C, Record860ba0::unk10, Record860ba0::unk20, Record860ba0::unk28, NiRefObject::refCount, NiPointer::ptr, next, old, count, a_rhs: GUESS(low); the path request copy at 0x85ee50 keeps one at offset 0x118
+// NiRefObject, NiRefObject::DeleteThis, NiRefObject::IncRefCount, NiRefObject::DecRefCount, NiPointer, NiPointer::a_rhs, NiPoint3, x, y, z: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Record860ba0, TriangleHandle, TriangleHandle::navMesh, TriangleHandle::triIndex, Record860ba0::unk00, Record860ba0::unk10, Record860ba0::unk20, Record860ba0::unk28, NiRefObject::refCount, NiPointer::ptr, next, old, count: GUESS(low); the path request copy at 0x85ee50 keeps one at offset 0x118
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 resembles NiPoint3::operator= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp:15 resembles NiRefObject::IncRefCount (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 resembles NiPoint3::operator= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1405e0000_e_f4.cpp:35 resembles NiPointer::operator= (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141cb0000_c_o2.cpp:255 resembles NiRefObject::DecRefCount (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140070000_f_o2.cpp:116 resembles NiRefObject::IncRefCount (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
@@ -76,15 +80,31 @@ struct NiPoint3
     float z;  // 08
 };
 
+// A goal of a combat path search. The merged CombatPathingGoalPolicyFindTargetLocation.h takes this function for the assignment
+// of that policy; the parts here are the ones it copies.
 struct Record860ba0
 {
+    // Guess: a navigation mesh and the number of one of its triangles, as NavmeshTriangleHandle of the merged CombatPathingGoalPolicy.h.
+    struct TriangleHandle
+    {
+        // Copies one member at a time.
+        TriangleHandle& operator=(const TriangleHandle& a_rhs)
+        {
+            navMesh = a_rhs.navMesh;
+            triIndex = a_rhs.triIndex;
+            return *this;
+        }
+
+        void*         navMesh;   // 00
+        std::uint16_t triIndex;  // 08
+    };
+
     Record860ba0& operator=(const Record860ba0& a_rhs);  // compared: 0x860ba0
 
-    void*                  unk00;  // 00
-    std::uint16_t          unk08;  // 08
-    std::uint32_t          unk0C;  // 0C
+    TriangleHandle         unk00;  // 00
     NiPoint3               unk10;  // 10
     NiPointer<NiRefObject> unk20;  // 20
     void*                  unk28;  // 28
 };
 static_assert(offsetof(Record860ba0, unk20) == 0x20, "Record860ba0::unk20 offset");
+static_assert(sizeof(Record860ba0) == 0x30, "Record860ba0 size");

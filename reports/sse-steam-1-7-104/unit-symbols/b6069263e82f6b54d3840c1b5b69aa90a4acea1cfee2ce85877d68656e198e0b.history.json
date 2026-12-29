@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b6069263e82f6b54d3840c1b5b69aa90a4acea1cfee2ce85877d68656e198e0b.json",
+  "versions": [
+    {
+      "sha256": "b6069263e82f6b54d3840c1b5b69aa90a4acea1cfee2ce85877d68656e198e0b",
+      "base": null,
+      "added": [
+        "?Functiondafaa0@@YAXAEBUFnCall_dafaa0@@@Z",
+        "?Arg_d0c7f0@FnCall_dafaa0@@QEBAAEAUValue_dafaa0@@H@Z",
+        "??0Value_dafaa0@@QEAA@AEBU0@@Z",
+        "?ToObject_d0e3b0@Value_dafaa0@@QEBAPEAUObject_dafaa0@@PEAUEnv_dafaa0@@@Z",
+        "?ToNumber_d0e090@Value_dafaa0@@QEBANPEAUEnv_dafaa0@@@Z",
+        "?GetTarget_d27d70@Env_dafaa0@@QEAAPEAUTarget_dafaa0@@XZ",
+        "?g_identity_20cce50@@3UMatrix_dafaa0@@B",
+        "?CreateObject_d2c5e0@Env_dafaa0@@QEAAPEAUObject_dafaa0@@PEAU2@AEB_KHH@Z",
+        "?SetPoint_daf960@@YAXPEAUObject_dafaa0@@PEAUEnv_dafaa0@@AEBUPointD_dafaa0@@@Z",
+        "?SetObject_d0d6d0@Value_dafaa0@@QEAAXPEAUObject_dafaa0@@@Z",
+        "?ReleaseSlow_cf6c80@ObjectBase_dafaa0@@QEAAXXZ",
+        "??1Value_dafaa0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

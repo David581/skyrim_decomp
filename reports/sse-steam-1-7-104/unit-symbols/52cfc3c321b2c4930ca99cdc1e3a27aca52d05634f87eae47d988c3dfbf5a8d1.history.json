@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/52cfc3c321b2c4930ca99cdc1e3a27aca52d05634f87eae47d988c3dfbf5a8d1.json",
+  "versions": [
+    {
+      "sha256": "52cfc3c321b2c4930ca99cdc1e3a27aca52d05634f87eae47d988c3dfbf5a8d1",
+      "base": null,
+      "added": [
+        "?Functiond44ae0@@YAXPEBUEvent_d44ae0@@PEAUCharacter_d44ae0@@@Z",
+        "??0ActionBuffer_d44ae0@@QEAA@PEAUStringContext_d44ae0@@PEAUActionData_d44ae0@@@Z",
+        "??0FunctionObject_d44ae0@@QEAA@PEAUEnvironment_d44ae0@@PEAUActionBuffer_d44ae0@@IIPEBXW4ExecuteType_d44ae0@@@Z",
+        "??0Value_d44ae0@@QEAA@AEBUFunctionRef_d44ae0@@@Z",
+        "?ReleaseInternal@Collected_d44ae0@@QEAAXXZ",
+        "?SetEventHandler@Character_d44ae0@@QEAAXAEBUEvent_d44ae0@@AEBUValue_d44ae0@@@Z",
+        "??1Value_d44ae0@@QEAA@XZ",
+        "?Release@RefCounted_d44ae0@@QEAAXXZ"
+      ]
+    }
+  ]
+}

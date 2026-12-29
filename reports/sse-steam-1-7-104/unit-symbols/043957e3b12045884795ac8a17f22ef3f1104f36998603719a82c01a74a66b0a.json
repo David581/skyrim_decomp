@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?SampleIndividualFloatTracks@hkaSplineCompressedAnimation_c4cfe0@@UEBAXMPEBGIPEAM@Z": {
+      "rva": 12898272,
+      "size": 497
+    },
+    "?Functionc52bd0@@YAPEAXPEADPEBIII@Z": {
+      "rva": 12921808,
+      "size": null
+    },
+    "?SampleFloat_c4d880@hkaSplineCompressedAnimation_c4cfe0@@QEBAXMEEHAEAPEBEAEAM@Z": {
+      "rva": 12900480,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SampleIndividualFloatTracks@hkaSplineCompressedAnimation_c4cfe0@@UEBAXMPEBGIPEAM@Z",
+        "rva": "0xc4cfe0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionc52bd0@@YAPEAXPEADPEBIII@Z",
+        "rva": "0xc52bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SampleFloat_c4d880@hkaSplineCompressedAnimation_c4cfe0@@QEBAXMEEHAEAPEBEAEAM@Z",
+        "rva": "0xc4d880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

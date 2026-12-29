@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b19f019a0208e50cfc56445341c563ecdeb4d075b0c1c6e91419fe4161657644.json",
+  "versions": [
+    {
+      "sha256": "b19f019a0208e50cfc56445341c563ecdeb4d075b0c1c6e91419fe4161657644",
+      "base": null,
+      "added": [
+        "__xmm@3f8000003f8000003f8000003f800000",
+        "??0hkaSkeletonMapperData@@QEAA@XZ",
+        "?g_default19ba510@@3UVectorb06c90@@B"
+      ]
+    }
+  ]
+}

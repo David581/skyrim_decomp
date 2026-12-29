@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bda1b3ab8190605878cd258e9a0c86713032f96a904fc0afe3f94a52b362c5eb.json",
+  "versions": [
+    {
+      "sha256": "bda1b3ab8190605878cd258e9a0c86713032f96a904fc0afe3f94a52b362c5eb",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?Unk_01@MovementMessageActivateDoor@@UEAA_NPEAUFollower12175d0@@MPEAM@Z",
+        "?g_origin331c458@@3UPoint12175d0@@B",
+        "?Function11d8c20@Path11d8c20@@QEAA_NMM_NPEAMPEBUPoint12175d0@@M@Z"
+      ]
+    }
+  ]
+}

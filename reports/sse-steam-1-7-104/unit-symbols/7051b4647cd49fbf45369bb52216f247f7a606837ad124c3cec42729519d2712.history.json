@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7051b4647cd49fbf45369bb52216f247f7a606837ad124c3cec42729519d2712.json",
+  "versions": [
+    {
+      "sha256": "7051b4647cd49fbf45369bb52216f247f7a606837ad124c3cec42729519d2712",
+      "base": null,
+      "added": [
+        "?SetWorldSpace@TES@@QEAAXPEAVTESWorldSpace@@_N@Z",
+        "?Function30f620@TESWorldSpace@@QEAAXXZ",
+        "?Function99fae0@@YAXXZ",
+        "?Function312140@TESWorldSpace@@QEAAXXZ",
+        "?Function311fb0@TESWorldSpace@@QEAAXXZ",
+        "?g_useExteriorBuffers2077738@@3_NA",
+        "?singleton@TESDataHandler@@2PEAV1@EA",
+        "?Function1ab800@TES@@QEAAI_NPEAVTESWorldSpace@@@Z",
+        "?g_interiorBufferSize2077750@@3IA",
+        "?IsReferenceListLocked@TESObjectCELL@@QEBA_NXZ",
+        "?UnloadCell@TESDataHandler@@QEAAXPEAVTESObjectCELL@@@Z",
+        "?Functionfd6590@@YAXE@Z",
+        "?Function291f50@BGSLargeRefData@@QEAAXXZ",
+        "?GetSkyCell@TESWorldSpace@@QEAAPEAVTESObjectCELL@@XZ",
+        "?Function2c73b0@TESObjectCELL@@QEAAX_N@Z",
+        "?Function2c52d0@TESObjectCELL@@QEAAXXZ",
+        "?SetWorldSpace@TESObjectCELL@@QEAAXPEAVTESWorldSpace@@@Z",
+        "?Function2bcef0@TESObjectCELL@@QEAAXPEAVNiNode@@@Z",
+        "?GetPortalGraph@TESWorldSpace@@QEBAPEAVBSPortalGraph@@XZ",
+        "?Function2caf00@TESObjectCELL@@QEAAXPEAVBSPortalGraph@@@Z",
+        "?RegisterWithPortalGraph@TESObjectCELL@@QEAAXXZ",
+        "?Function28fa70@BGSEncounterZone@@QEAAXXZ"
+      ]
+    }
+  ]
+}

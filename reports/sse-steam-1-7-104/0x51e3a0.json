@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "1d3f59d6499cd273bc638558316cd035f4b1ffa563715cd0b991fd01dd911b09",
+        "object_sha256": "c3be1a0e19e282552ff9c3e65375b42772c4f615ff37a5858a66fa94f5ad2a72",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTSingletonSDM.h",
@@ -47,7 +47,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "67d8c917c5521e92ef8523a9cebdd64cff821959",
+    "base_sha": "f51814978ddc90915ce8e97a99a831b8023d85c1",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -58,7 +58,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "72168d5219af202327a998270cc476bb08b05cc8",
+    "head_sha": "fee602a1414b88d41247834070b167d13dbf4250",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -71,10 +71,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52311203521,
+    "run_id": 52380954605,
     "rva": "0x51e3a0",
     "schema": 2,
-    "source_sha256": "c6dc27828528691db43f708fb02728db8de81b3c350de3136191b48e1673bcac",
+    "source_sha256": "6118b7e12763ad084224a4992155f24765dd73712428200618301b7716e77e61",
     "status": "pass",
     "symbols": [
       "??1?$EntryDBBase@U?$EntryDBTraits@UDBTraits@BGSTerrainVisibilityDataDB@@V?$EntryDB@UDBTraits@BGSTerrainVisibilityDataDB@@@BSResource@@@BSResource@@@BSResource@@QEAA@XZ"
@@ -90,7 +90,7 @@
     "unit": "reconstruction/bssystem/EntryDBBase_42ab00.cpp",
     "workflow": ".github/workflows/pr-check.yml"
   },
-  "drafter_model": "claude-opus-5-6 and claude-sonnet-5-6",
+  "drafter_model": "claude-sonnet-5-6",
   "function_id": "sse-steam-1-7-104-0x51e3a0",
   "match_record_schema": 2,
   "notes": [
@@ -110,7 +110,7 @@
         "candidate": {
           "code_section_sha256": "bced289329ad6fd16a074bebc6e9580524a06afbba84f2752037b122cb36745b",
           "code_sections": 1,
-          "object_sha256": "1d3f59d6499cd273bc638558316cd035f4b1ffa563715cd0b991fd01dd911b09"
+          "object_sha256": "c3be1a0e19e282552ff9c3e65375b42772c4f615ff37a5858a66fa94f5ad2a72"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -189,9 +189,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bssystem/EntryDBBase_42ab00.cpp",
-          "source_revision": "c6dc27828528691db43f708fb02728db8de81b3c350de3136191b48e1673bcac"
+          "source_revision": "6118b7e12763ad084224a4992155f24765dd73712428200618301b7716e77e61"
         },
-        "symbol_map_sha256": "1e52a16f19542ebbb03bcd2e0f3405e548b0a10f4a5eb1516052c4b58e8252fa",
+        "symbol_map_sha256": "88e940878f219164ac41e989b0d03d1185ca53b13858935266ebbfc5090a0f7d",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -202,7 +202,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bssystem/EntryDBBase_42ab00.cpp",
-    "digest": "c6dc27828528691db43f708fb02728db8de81b3c350de3136191b48e1673bcac",
+    "digest": "6118b7e12763ad084224a4992155f24765dd73712428200618301b7716e77e61",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTSingletonSDM.h",
@@ -222,8 +222,8 @@
   },
   "submitter": "schmuck176",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/1e52a16f19542ebbb03bcd2e0f3405e548b0a10f4a5eb1516052c4b58e8252fa.json",
-    "sha256": "1e52a16f19542ebbb03bcd2e0f3405e548b0a10f4a5eb1516052c4b58e8252fa"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/88e940878f219164ac41e989b0d03d1185ca53b13858935266ebbfc5090a0f7d.json",
+    "sha256": "88e940878f219164ac41e989b0d03d1185ca53b13858935266ebbfc5090a0f7d"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

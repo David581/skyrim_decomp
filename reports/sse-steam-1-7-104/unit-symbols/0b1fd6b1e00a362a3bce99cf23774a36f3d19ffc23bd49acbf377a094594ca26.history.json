@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0b1fd6b1e00a362a3bce99cf23774a36f3d19ffc23bd49acbf377a094594ca26.json",
+  "versions": [
+    {
+      "sha256": "0b1fd6b1e00a362a3bce99cf23774a36f3d19ffc23bd49acbf377a094594ca26",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?NormalizePointsToBox_11194e0@@YAXAEAUPointArray_11194e0@@AEAUhkVector4@@1@Z",
+        "?ComputePointsAabb_11193e0@@YAXAEBUPointArray_11194e0@@AEAUhkAabb@@@Z",
+        "?g_half19ba490@@3T__m128@@B",
+        "?g_epsilon1829400@@3MB",
+        "?g_zeroTriplet_11194e0@@3PAMA",
+        "?Matrix3Mul_11194e0@@YAXPEAUMatrix3_11194e0@@PEBU1@@Z"
+      ]
+    }
+  ]
+}

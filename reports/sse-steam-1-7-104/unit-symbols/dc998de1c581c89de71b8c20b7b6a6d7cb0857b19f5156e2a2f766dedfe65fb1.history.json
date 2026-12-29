@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dc998de1c581c89de71b8c20b7b6a6d7cb0857b19f5156e2a2f766dedfe65fb1.json",
+  "versions": [
+    {
+      "sha256": "dc998de1c581c89de71b8c20b7b6a6d7cb0857b19f5156e2a2f766dedfe65fb1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?DamageObject_a45250@@YA_NPEAVVM@@IPEAVTESObjectREFR@@M@Z",
+        "?g_memoryManagerState369ac98@@3IA",
+        "?g_memoryManager369a810@@3VMemoryManager@@A",
+        "?EnsureInit@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAXII_N@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAAPEAUObjectRefHandle@@PEAU2@@Z",
+        "??_7DamageObjectFunctor@SkyrimScript@@6B@",
+        "?g_skyrimVM21a36e0@@3PEAVSkyrimVM@@EA",
+        "?QueuePostRenderCall@SkyrimVM@@QEAA_NAEBV?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

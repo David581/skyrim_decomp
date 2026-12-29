@@ -6,11 +6,11 @@
 // Adapted bodies: none
 #include "CombatBehaviorCastImmediateSpell_8b53a0.h"
 
-// Calls 0x8b4780 on the magic context when the word at 30 of its item is set.
+// guess: stops the magic context (0x8b4780) unless its caster is already idle.
 void CombatBehaviorCastImmediateSpell_8b53a0::Exit()
 {
     CombatBehaviorContextMagic* const context = g_currentThread_tls_0x6a0->GetContext<CombatBehaviorContextMagic>();
-    if (context->item->unk30 != 0) {
+    if (context->magicCaster->state != MagicCaster::kNone) {
         context->Function8b4780();
     }
 }

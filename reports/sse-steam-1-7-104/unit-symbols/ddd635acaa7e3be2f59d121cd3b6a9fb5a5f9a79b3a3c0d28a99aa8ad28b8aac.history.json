@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ddd635acaa7e3be2f59d121cd3b6a9fb5a5f9a79b3a3c0d28a99aa8ad28b8aac.json",
+  "versions": [
+    {
+      "sha256": "ddd635acaa7e3be2f59d121cd3b6a9fb5a5f9a79b3a3c0d28a99aa8ad28b8aac",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?UpdateAnimation2fdeb0@TESObjectREFR@@QEAAXM@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?QueryUpdateFlag@TESObjectREFR@@QEAA_NXZ",
+        "?UpdateAnimationGraphManager@IAnimationGraphManagerHolder@@QEAA_NAEBUBSAnimationUpdateData@@@Z",
+        "??0UpdateAnimationBIPObjectVisitor@@QEAA@PEAUBSAnimationUpdateData@@@Z",
+        "??RUpdateAnimationBIPObjectVisitor@@QEAA_NPEAUBIPOBJECT@@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

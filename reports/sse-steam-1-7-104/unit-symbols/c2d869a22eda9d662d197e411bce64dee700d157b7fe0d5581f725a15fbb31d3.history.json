@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2d869a22eda9d662d197e411bce64dee700d157b7fe0d5581f725a15fbb31d3.json",
+  "versions": [
+    {
+      "sha256": "c2d869a22eda9d662d197e411bce64dee700d157b7fe0d5581f725a15fbb31d3",
+      "base": null,
+      "added": [
+        "?SetHorseActor@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?g_invalidHandle219e55c@@3IB",
+        "?GetHandle@BSPointerHandleManagerInterface@@SA?AVObjectRefHandle@@PEAVTESObjectREFR@@@Z",
+        "?Function172010@ExtraDataList@@QEAAXVObjectRefHandle@@@Z",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AVObjectRefHandle@@XZ",
+        "?Function6abc00@Actor@@QEAAXVObjectRefHandle@@@Z"
+      ]
+    }
+  ]
+}

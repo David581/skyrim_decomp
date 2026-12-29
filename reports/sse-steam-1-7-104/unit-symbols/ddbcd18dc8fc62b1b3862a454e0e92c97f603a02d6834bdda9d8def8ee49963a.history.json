@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ddbcd18dc8fc62b1b3862a454e0e92c97f603a02d6834bdda9d8def8ee49963a.json",
+  "versions": [
+    {
+      "sha256": "ddbcd18dc8fc62b1b3862a454e0e92c97f603a02d6834bdda9d8def8ee49963a",
+      "base": null,
+      "added": [
+        "?GetTotalWidth@ButtonRow_160f4c0@@QEBAMXZ",
+        "__real@42200000"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7394b0971b0c5a3641ae5065fecb65645b7caf1c733168060a0ebfcd8e865079.json",
+  "versions": [
+    {
+      "sha256": "7394b0971b0c5a3641ae5065fecb65645b7caf1c733168060a0ebfcd8e865079",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?Forget@RecordOwner@@QEAAXPEBURecord_61a4a0@@@Z",
+        "?SizeOf32@CRC32Calculator_61a4a0@@SAXAEAII@Z"
+      ]
+    }
+  ]
+}

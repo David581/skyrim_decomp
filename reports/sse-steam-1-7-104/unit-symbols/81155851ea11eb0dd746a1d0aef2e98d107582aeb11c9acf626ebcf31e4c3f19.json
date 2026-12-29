@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?UpdateMorphs@TESNPC@@QEAAXPEAX0@Z": {
+      "rva": 3932656,
+      "size": 482
+    },
+    "?g_TESNPCDefaultMorph@@3QBDB": {
+      "rva": 25555624,
+      "size": null
+    },
+    "TESNPCFormatMorph": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?g_TESNPCPresets@@3QBUTESNPCPreset@@B": {
+      "rva": 34195552,
+      "size": null
+    },
+    "?g_TESNPCMorphFormat@@3QBDB": {
+      "rva": 25555976,
+      "size": null
+    },
+    "??0TESNPCMorphName@@QEAA@PEBD@Z": {
+      "rva": 15404944,
+      "size": null
+    },
+    "?g_TESNPCMorphManager@@3PEAUTESNPCMorphManager@@EA": {
+      "rva": 35251680,
+      "size": null
+    },
+    "?TESNPCApplyMorph@@YAXPEAUTESNPCMorphManager@@PEAX1PEAVTESNPC@@AEBUTESNPCMorphName@@M@Z": {
+      "rva": 4401632,
+      "size": null
+    },
+    "??1TESNPCMorphName@@QEAA@XZ": {
+      "rva": 15405312,
+      "size": null
+    },
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25089728,
+      "size": null
+    },
+    "?g_TESNPCSliders@@3QBUTESNPCSlider@@B": {
+      "rva": 34195088,
+      "size": null
+    },
+    "?TESNPCUseSpecialMorph@@YA_NPEAUTESNPCMorphRace@@@Z": {
+      "rva": 4098512,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UpdateMorphs@TESNPC@@QEAAXPEAX0@Z",
+        "rva": "0x3c01f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_TESNPCDefaultMorph@@3QBDB",
+        "rva": "0x185f2a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "TESNPCFormatMorph",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_TESNPCPresets@@3QBUTESNPCPreset@@B",
+        "rva": "0x209c860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_TESNPCMorphFormat@@3QBDB",
+        "rva": "0x185f408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0TESNPCMorphName@@QEAA@PEBD@Z",
+        "rva": "0xeb0f90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_TESNPCMorphManager@@3PEAUTESNPCMorphManager@@EA",
+        "rva": "0x219e5e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TESNPCApplyMorph@@YAXPEAUTESNPCMorphManager@@PEAX1PEAVTESNPC@@AEBUTESNPCMorphName@@M@Z",
+        "rva": "0x4329e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1TESNPCMorphName@@QEAA@XZ",
+        "rva": "0xeb1100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17ed6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_TESNPCSliders@@3QBUTESNPCSlider@@B",
+        "rva": "0x209c690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TESNPCUseSpecialMorph@@YA_NPEAUTESNPCMorphRace@@@Z",
+        "rva": "0x3e89d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

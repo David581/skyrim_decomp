@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e0d756bcb1dfb1e07778deaf60dc3060e91ce5c583a640de921057e8912ee773.json",
+  "versions": [
+    {
+      "sha256": "e0d756bcb1dfb1e07778deaf60dc3060e91ce5c583a640de921057e8912ee773",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VMessageBoxData@@VIUIMessageData@@@@UEBAPEAVIUIMessageData@@XZ",
+        "?Create@?$BSTDerivedCreator@VInventoryUpdateData@@VIUIMessageData@@@@UEBAPEAVIUIMessageData@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7MessageBoxData@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1IUIMessageData@@UEAA@XZ",
+        "??1BSString@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??_7InventoryUpdateData@@6B@",
+        "?g_invalidHandle219e55c@@3IB"
+      ]
+    }
+  ]
+}

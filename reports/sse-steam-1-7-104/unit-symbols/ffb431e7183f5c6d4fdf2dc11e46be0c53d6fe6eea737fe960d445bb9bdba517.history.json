@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ffb431e7183f5c6d4fdf2dc11e46be0c53d6fe6eea737fe960d445bb9bdba517.json",
+  "versions": [
+    {
+      "sha256": "ffb431e7183f5c6d4fdf2dc11e46be0c53d6fe6eea737fe960d445bb9bdba517",
+      "base": null,
+      "added": [
+        "??0MovementMessageActorCollision@@QEAA@XZ",
+        "??_7MovementMessageActorCollision@@6B@"
+      ]
+    }
+  ]
+}

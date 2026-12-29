@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/62d738af1002633e8da4c42bfabf31a0b5e0446bee4785143b1aa9423436ba26.json",
+  "versions": [
+    {
+      "sha256": "62d738af1002633e8da4c42bfabf31a0b5e0446bee4785143b1aa9423436ba26",
+      "base": null,
+      "added": [
+        "__imp_GlobalMemoryStatusEx",
+        "__imp_exit",
+        "__CxxFrameHandler3",
+        "??0MemoryManager@@QEAA@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?kMemoryError_1a218e0@@3QBDB",
+        "?kNotEnoughMemory_1a218f0@@3QBDB",
+        "ShowMessage_cdec50",
+        "?SpecifyMemoryLayout@MemoryManager@@QEAAXXZ",
+        "?SpecifyPools@MemoryManager@@QEAAXXZ",
+        "?g_storeBuffer_3273b88@@3PAEA",
+        "?g_store_3273b78@@3PEAXEA",
+        "?RegisterMemoryManager@MemoryManager@@QEAAXXZ",
+        "?InitSDM@BSThreadEvent@@SAXXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

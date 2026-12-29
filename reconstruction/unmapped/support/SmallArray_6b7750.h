@@ -1,9 +1,11 @@
-// Source exposure: mixed (community declarations; the image's run-time type information; the pinned image listing).
+// Source exposure: mixed (community declarations; the image's run-time type information; the pinned image listing; sibling source).
 // Code origin: original reconstruction from the pinned image listing; the shape follows the matched twin 0x61ff20.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BSTArrayAllocatorFunctor, BSTSmallArrayHeapAllocator: EXE_RTTI; the functor's type information spells both
 // BSTArrayBase, BSTArrayBase::IAllocatorFunctor, Allocate, Reallocate, Deallocate, local, capacity: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTArrayBase::Reserve, QAllocSize, SmallArray_6b7750, SmallArray_6b7750::ReserveMore, unk04, size, storage, a_count, a_itemSize, a_newCount, a_oldCount, a_copyFrom, a_copyCount, a_allocator, a_capacity, a_wanted, a_extra: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140a80000_3_f4_mbstarrayheap-bstarray.cpp:90 holds the same helper as BSTSmallArrayHeapAllocator::QAllocSize (found by the origin check; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1400b3df0.cpp:27 holds the same helper as BSTArrayAllocatorFunctor::Reallocate (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

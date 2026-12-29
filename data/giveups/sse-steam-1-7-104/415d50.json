@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x415d50",
+  "records": [
+    {
+      "category": "layout-unknown",
+      "tried": [
+        "the noeh and fast float recipes",
+        "default colour built by member and by assignment",
+        "current colours copied from a default colour"
+      ],
+      "still_differs": "the frame of the target is 16 bytes larger; it copies four colours as whole structs where ours go member by member, and reads the transition value again for each colour",
+      "suspected_cause": "the constructors and operators of the real colour class; all callees are known",
+      "best_similarity": 27.06,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

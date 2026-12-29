@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c3e28d49b2a240665545fc69357d43c1184b758cdb0a5aa922d19aad43ed9595.json",
+  "versions": [
+    {
+      "sha256": "c3e28d49b2a240665545fc69357d43c1184b758cdb0a5aa922d19aad43ed9595",
+      "base": null,
+      "added": [
+        "local-mcu4wwsb-pyicntvl-zdkakxkm-weqcfswq-5bbim2yd-by7cbm5p-ba6q",
+        "?live@?$InstanceCounted@UCounted3351408@@@@2VInstanceCounter@@A"
+      ]
+    }
+  ]
+}

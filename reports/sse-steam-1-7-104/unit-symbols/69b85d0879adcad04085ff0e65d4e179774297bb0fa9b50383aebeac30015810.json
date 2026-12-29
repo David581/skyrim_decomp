@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?InitItemImpl@BGSMovableStatic@@UEAAXXZ": {
+      "rva": 2507632,
+      "size": 146
+    },
+    "?InitItem@BGSDestructibleObjectForm@@QEAAXPEAVTESForm@@@Z": {
+      "rva": 1912256,
+      "size": null
+    },
+    "?InitItem@TESModelTextureSwap@@QEAAXPEAVTESForm@@@Z": {
+      "rva": 2019600,
+      "size": null
+    },
+    "?GetFormFile@@YAPEAVTESFile@@PEAVTESForm@@H@Z": {
+      "rva": 1989344,
+      "size": null
+    },
+    "?ResolveFormID@@YAXAEAIPEAVTESFile@@@Z": {
+      "rva": 1993984,
+      "size": null
+    },
+    "?LookupFormByID@@YAPEAVTESForm@@I@Z": {
+      "rva": 5610000,
+      "size": null
+    },
+    "?PostInitForm@TESObjectSTAT@@QEAAX_N@Z": {
+      "rva": 1990832,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?InitItemImpl@BGSMovableStatic@@UEAAXXZ",
+        "rva": "0x264370",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitItem@BGSDestructibleObjectForm@@QEAAXPEAVTESForm@@@Z",
+        "rva": "0x1d2dc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?InitItem@TESModelTextureSwap@@QEAAXPEAVTESForm@@@Z",
+        "rva": "0x1ed110",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFormFile@@YAPEAVTESFile@@PEAVTESForm@@H@Z",
+        "rva": "0x1e5ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ResolveFormID@@YAXAEAIPEAVTESFile@@@Z",
+        "rva": "0x1e6d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LookupFormByID@@YAPEAVTESForm@@I@Z",
+        "rva": "0x559a10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PostInitForm@TESObjectSTAT@@QEAAX_N@Z",
+        "rva": "0x1e60b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

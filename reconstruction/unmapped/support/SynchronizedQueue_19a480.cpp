@@ -2,6 +2,7 @@
 // Code origin: another instantiation of the queue template in SynchronizedQueue_19a310.h, which is written from the pinned image listing.
 // SPDX-License-Identifier: GPL-3.0-or-later
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x19a480 SynchronizedQueue_19a310<NiPointer<IOTask>>::SynchronizedQueue_19a310
 // CI hash: 0x19a480 ??0?$SynchronizedQueue_19a310@V?$NiPointer@VIOTask@@@@@@QEAA@II@Z
 // Adapted bodies: none.

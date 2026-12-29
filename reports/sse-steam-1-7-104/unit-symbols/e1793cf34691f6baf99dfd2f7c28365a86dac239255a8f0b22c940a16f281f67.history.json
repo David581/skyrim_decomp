@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e1793cf34691f6baf99dfd2f7c28365a86dac239255a8f0b22c940a16f281f67.json",
+  "versions": [
+    {
+      "sha256": "e1793cf34691f6baf99dfd2f7c28365a86dac239255a8f0b22c940a16f281f67",
+      "base": null,
+      "added": [
+        "__real@4000000000000000",
+        "__real@4010000000000000",
+        "__real@4020000000000000",
+        "__real@4030000000000000",
+        "__real@4040000000000000",
+        "__real@4050000000000000",
+        "__real@4060000000000000",
+        "__real@4070000000000000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function96cfe0@RaceSexMenu@@QEAAXXZ",
+        "?g_flag3258470@@3_NA",
+        "?g_limitedMenuPath197f078@@3QBDB",
+        "??_7FxResponseArgsList@@6B@",
+        "?PushBack@?$GArray@VGFxValue@@@@QEAAXAEBVGFxValue@@@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_emptyText1b58020@@3QBDB",
+        "?g_textSetting20ae1f0@@3VSetting@@A",
+        "?g_textSetting20ae208@@3VSetting@@A",
+        "?g_textSetting20ae220@@3VSetting@@A",
+        "?g_textSetting20ae238@@3VSetting@@A",
+        "?g_textSetting20ae250@@3VSetting@@A",
+        "?g_textSetting20ae268@@3VSetting@@A",
+        "?g_textSetting20ae280@@3VSetting@@A",
+        "?g_textSetting20ae298@@3VSetting@@A",
+        "?g_methodName196f5b8@@3QBDB",
+        "?Invoke@FxDelegate@@SAXPEAVGFxMovieView@@PEBDAEAVFxResponseArgsBase@@@Z",
+        "??$DestructItems@VGFxValue@@@@YAXPEAVGFxValue@@_K@Z",
+        "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "??_7FxResponseArgsBase@@6B@",
+        "??1GFxValue@@QEAA@XZ",
+        "??1FxResponseArgsList@@UEAA@XZ",
+        "??1FxResponseArgsBase@@UEAA@XZ",
+        "??1?$GArray@VGFxValue@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

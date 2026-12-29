@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/81cbb2d6bc4350576f8e7575e723232742dd68d3ef3c30fa61e0aeb09abc24e9.json",
+  "versions": [
+    {
+      "sha256": "81cbb2d6bc4350576f8e7575e723232742dd68d3ef3c30fa61e0aeb09abc24e9",
+      "base": null,
+      "added": [
+        "?CopyScalar_2591c0@StateQueries@@SAPEAUScalarCopy@StateQueryData@@PEAU23@PEBU23@@Z",
+        "?HasChildFlag_3a4b80@StateQueries@@SA_NPEBUFlagLink@StateQueryData@@@Z",
+        "?CopyTaggedValue_3ae7d0@StateQueries@@SAXPEAUVariantRecord@StateQueryData@@PEBU23@@Z",
+        "?GetIndexOrValue_3fdd50@StateQueries@@SAIPEBUAssignmentLink@StateQueryData@@@Z",
+        "?ConsumeCount_576400@StateQueries@@SAXPEAUCountState@StateQueryData@@@Z",
+        "?GetType71_6767c0@StateQueries@@SAPEAUTypedEntry@StateQueryData@@PEBUTypedLink@3@@Z",
+        "?ReleaseCount_6efb60@StateQueries@@SAXPEBQEAUCountedRecord@StateQueryData@@@Z",
+        "?CopyTriple_7023e0@StateQueries@@SAXPEBUTripleLink@StateQueryData@@PEBUWordTriple@3@@Z",
+        "?SubmitValue_702600@StateQueries@@SAXPEBUSubmissionLink@StateQueryData@@E_K@Z",
+        "?ClearPair_729da0@StateQueries@@SAXPEBUPairLink@StateQueryData@@@Z",
+        "?GetWithFallback_acae70@StateQueries@@SAPEAUFallbackValue@StateQueryData@@PEBUFallbackLink@3@@Z",
+        "?AlignedByteCount_aedb60@StateQueries@@SAHH@Z",
+        "?SelectBit_b64b80@StateQueries@@SAXPEAULongSelection@StateQueryData@@I@Z",
+        "?SelectBit_b65c70@StateQueries@@SAXPEAUShortSelection@StateQueryData@@I@Z",
+        "?AdvanceState_bc4d70@StateQueries@@SAIPEAUTransitionRecord@StateQueryData@@@Z",
+        "?GetIndirectValue_bdc7a0@StateQueries@@SAPEAUEntryValue@StateQueryData@@PEBUEntrySlot@3@@Z",
+        "?FilterByMask_c12540@StateQueries@@SAPEAUFlagRecord@StateQueryData@@PEAU23@I@Z",
+        "?IsEmpty_c5ae30@StateQueries@@SAHPEB_K@Z",
+        "?GetIndexedValue_c5f770@StateQueries@@SA_JPEBUIndexedValues@StateQueryData@@H@Z",
+        "?SelectEntry_c60e50@StateQueries@@SAPEAUEntrySelection@StateQueryData@@PEAUEntryOwner@3@PEAU23@H@Z",
+        "?ApplyPending_cefb50@StateQueries@@SAXPEAUPendingValue@StateQueryData@@@Z",
+        "?CountCharacters_cfc570@StateQueries@@SA_KPEB_W@Z",
+        "?SetNestedFlag_d2b1f0@StateQueries@@SAXPEBQEAUFlagOwner@StateQueryData@@@Z",
+        "?EnableChild_e4f7f0@StateQueries@@SAXPEBUChildLink@StateQueryData@@@Z",
+        "?SetBounds_e9f780@StateQueries@@SAXPEAUBoundsState@StateQueryData@@_K@Z",
+        "?PublishState_ecd430@StateQueries@@SAXPEAUPublicationState@StateQueryData@@@Z",
+        "?Accumulate_1065f30@StateQueries@@SAXPEAUScalarState@StateQueryData@@@Z",
+        "?EqualKeys_1085cd0@StateQueries@@SA_N_K0@Z",
+        "?GetHighByteEntry_1086910@StateQueries@@SAIPEBULookupOwner@StateQueryData@@I@Z",
+        "?AddToAll_10d4610@StateQueries@@SAXPEBUScalarOwner@StateQueryData@@M@Z",
+        "?PackCoordinates_11111b0@StateQueries@@SA_KPEBUCoordinates@StateQueryData@@@Z",
+        "?ReplaceValues_114cbd0@StateQueries@@SAXPEBUValueList@StateQueryData@@II@Z",
+        "?WriteByte_11eb8e0@StateQueries@@SA_NPEAUWriteBuffer@StateQueryData@@E@Z",
+        "?WriteWord_11eba60@StateQueries@@SA_NPEAUWriteBuffer@StateQueryData@@_K@Z",
+        "?GetModeOrDefault_12536b0@StateQueries@@SAEPEBUModeLink@StateQueryData@@@Z",
+        "?NormalizeCode_1301fe0@StateQueries@@SAHH@Z",
+        "?GetEnd_1350cd0@StateQueries@@SAPEAIPEAUWordBuffer@StateQueryData@@@Z",
+        "?ReadTaggedFloat_14a21e0@StateQueries@@SAXPEBUTaggedFloat@StateQueryData@@PEAM@Z",
+        "?InFinalRange_15aebb0@StateQueries@@SAH_K@Z",
+        "?SetInCommandState6f50f0@ActorProcess@@QEAAX_N@Z"
+      ]
+    }
+  ]
+}

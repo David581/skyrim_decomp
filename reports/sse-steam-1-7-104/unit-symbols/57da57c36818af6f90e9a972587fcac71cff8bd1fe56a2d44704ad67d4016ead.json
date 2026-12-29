@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3eaaaaab": {
+      "rva": 25776996,
+      "size": null
+    },
+    "?LocateIntersection@NiTriIntersect@@QEAAXXZ": {
+      "rva": 15914528,
+      "size": 799
+    },
+    "?IntersectEdges@NiTriIntersect@@QEAAXAEBVNiPoint3@@000@Z": {
+      "rva": 15908672,
+      "size": null
+    },
+    "?IntersectSecondEdge@NiTriIntersect@@QEAAXAEBVNiPoint3@@0@Z": {
+      "rva": 15910960,
+      "size": null
+    },
+    "?IntersectFirstEdge@NiTriIntersect@@QEAAXAEBVNiPoint3@@0@Z": {
+      "rva": 15909520,
+      "size": null
+    },
+    "?PFaceQFaceIntersect@NiTriIntersect@@QEAAXXZ": {
+      "rva": 15912400,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3eaaaaab",
+        "rva": "0x1895364",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LocateIntersection@NiTriIntersect@@QEAAXXZ",
+        "rva": "0xf2d620",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IntersectEdges@NiTriIntersect@@QEAAXAEBVNiPoint3@@000@Z",
+        "rva": "0xf2bf40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IntersectSecondEdge@NiTriIntersect@@QEAAXAEBVNiPoint3@@0@Z",
+        "rva": "0xf2c830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IntersectFirstEdge@NiTriIntersect@@QEAAXAEBVNiPoint3@@0@Z",
+        "rva": "0xf2c290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PFaceQFaceIntersect@NiTriIntersect@@QEAAXXZ",
+        "rva": "0xf2cdd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

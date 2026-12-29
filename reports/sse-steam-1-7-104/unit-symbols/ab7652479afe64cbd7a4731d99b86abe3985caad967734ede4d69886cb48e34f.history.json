@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ab7652479afe64cbd7a4731d99b86abe3985caad967734ede4d69886cb48e34f.json",
+  "versions": [
+    {
+      "sha256": "ab7652479afe64cbd7a4731d99b86abe3985caad967734ede4d69886cb48e34f",
+      "base": null,
+      "added": [
+        "?Function89ed80@@YAXXZ",
+        "?g_currentThread_tls_0x6a0@@3PEAVCombatBehaviorThread@@EA"
+      ]
+    }
+  ]
+}

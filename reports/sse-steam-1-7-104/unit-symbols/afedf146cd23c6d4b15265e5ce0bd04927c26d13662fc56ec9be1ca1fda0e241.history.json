@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/afedf146cd23c6d4b15265e5ce0bd04927c26d13662fc56ec9be1ca1fda0e241.json",
+  "versions": [
+    {
+      "sha256": "afedf146cd23c6d4b15265e5ce0bd04927c26d13662fc56ec9be1ca1fda0e241",
+      "base": null,
+      "added": [
+        "?DualCast@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?g_actor31df300@@3PEAVActor@@EA",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?InterruptCast_140631C80@Actor@@QEAAX_N@Z",
+        "?Function6d6d40@Actor@@QEAAXHPEAVSpellItem@@@Z",
+        "?Function6d6930@Actor@@QEAAXPEAVTESObjectREFR@@@Z"
+      ]
+    }
+  ]
+}

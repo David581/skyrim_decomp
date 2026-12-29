@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/715edaad352b40ab0110bd7a009a76a9e4166469901caf3b14afeee3a753c479.json",
+  "versions": [
+    {
+      "sha256": "715edaad352b40ab0110bd7a009a76a9e4166469901caf3b14afeee3a753c479",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?AddMesh@NiPSysMeshEmitter@@QEAAXPEAVNiGeometry@@@Z",
+        "?AddFirstEmpty@?$NiTArray@V?$NiPointer@VNiGeometry@@@@V?$NiTNewInterface@V?$NiPointer@VNiGeometry@@@@@@@@QEAAIAEBV?$NiPointer@VNiGeometry@@@@@Z",
+        "??1?$NiPointer@VNiGeometry@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

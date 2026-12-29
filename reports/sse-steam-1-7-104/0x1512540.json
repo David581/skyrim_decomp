@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "96b361fe1f4c7e3a675e139598604cc52497c707fca99a712a48f3bad31bc5e0",
+        "object_sha256": "52701d28da0910a29448857fa2e8c100965d21b7be338e4f1e574383939ebf5b",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsshader/ShadowSceneNode_1512540.cpp",
@@ -36,7 +36,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "0805ba50161d64d52830a2c3e8c8c73522dc57d8",
+    "base_sha": "379d93bfecd2e6dfe42848b46faaad3a739e45e5",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -47,7 +47,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "d87627dbaf2dd1d562577a747ca004a0310d4008",
+    "head_sha": "3edfc54e877ce7e5d0280237a13ae4ce37b7c236",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -60,10 +60,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52208204017,
+    "run_id": 52372856292,
     "rva": "0x1512540",
     "schema": 2,
-    "source_sha256": "1b1faeb7cb1de101c16bf6156bcecbbd7f69ee7cafe007ffb0c8c19726ce0bc1",
+    "source_sha256": "833526450ffef054457ebe5dd4d4a16cb3237700ff2e82b9f182e580cea9b0e2",
     "status": "pass",
     "symbols": [
       "?AccumulateLight@ShadowSceneNode@@QEAAXPEAVBSLight@@PEAUShadowObjectArray@@_N@Z"
@@ -99,7 +99,7 @@
         "candidate": {
           "code_section_sha256": "2469b513caaa1758ca1f7715c7496c131e01d57071abb7d125f521917d26ae8a",
           "code_sections": 11,
-          "object_sha256": "96b361fe1f4c7e3a675e139598604cc52497c707fca99a712a48f3bad31bc5e0"
+          "object_sha256": "52701d28da0910a29448857fa2e8c100965d21b7be338e4f1e574383939ebf5b"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -224,7 +224,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsshader/ShadowSceneNode_1512540.cpp",
-          "source_revision": "1b1faeb7cb1de101c16bf6156bcecbbd7f69ee7cafe007ffb0c8c19726ce0bc1"
+          "source_revision": "833526450ffef054457ebe5dd4d4a16cb3237700ff2e82b9f182e580cea9b0e2"
         },
         "symbol_map_sha256": "00084d1b6a014b4ba3367d7a852d6c7e38d88930f5d567555b224b5511412744",
         "target": {
@@ -237,7 +237,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bsshader/ShadowSceneNode_1512540.cpp",
-    "digest": "1b1faeb7cb1de101c16bf6156bcecbbd7f69ee7cafe007ffb0c8c19726ce0bc1",
+    "digest": "833526450ffef054457ebe5dd4d4a16cb3237700ff2e82b9f182e580cea9b0e2",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsshader/ShadowSceneNode_1512540.cpp",

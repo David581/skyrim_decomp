@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/def405cfed65b3165de9b9e57a2db08c63d27fe9a32fc67698beb8f6bcd6afbc.json",
+  "versions": [
+    {
+      "sha256": "def405cfed65b3165de9b9e57a2db08c63d27fe9a32fc67698beb8f6bcd6afbc",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@3e800000",
+        "__real@3c23d70b",
+        "?CanDeactivate@FreeFunction_b869c0@@YA_NPEBXPEBQEAVhkpEntity@@HH@Z"
+      ]
+    }
+  ]
+}

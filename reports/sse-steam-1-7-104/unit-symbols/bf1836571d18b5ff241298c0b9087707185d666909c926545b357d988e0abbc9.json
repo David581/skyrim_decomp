@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functiona6de20@@YAPEAURecorda6de20@@PEAU1@PEBU1@@Z": {
+      "rva": 10935840,
+      "size": 139
+    },
+    "CopyBasea6de20": {
+      "rva": 5828432,
+      "size": null
+    },
+    "g_emptya6de20": {
+      "rva": 28672032,
+      "size": null
+    },
+    "SetTexta6de20": {
+      "rva": 1103632,
+      "size": null
+    },
+    "CopyContentsa6de20": {
+      "rva": 5774352,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functiona6de20@@YAPEAURecorda6de20@@PEAU1@PEBU1@@Z",
+        "rva": "0xa6de20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "CopyBasea6de20",
+        "rva": "0x58ef50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "g_emptya6de20",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "SetTexta6de20",
+        "rva": "0x10d710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "CopyContentsa6de20",
+        "rva": "0x581c10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

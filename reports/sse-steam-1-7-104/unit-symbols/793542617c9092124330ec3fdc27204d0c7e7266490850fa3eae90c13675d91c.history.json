@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/793542617c9092124330ec3fdc27204d0c7e7266490850fa3eae90c13675d91c.json",
+  "versions": [
+    {
+      "sha256": "793542617c9092124330ec3fdc27204d0c7e7266490850fa3eae90c13675d91c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?AdvanceMovie@HUDMenu@@UEAAXMI@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_currentTime1976be0@@3QBDB",
+        "?g_maxAdvance1976e9c@@3MB",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "?g_ui219e5c0@@3PEAVUI@@EA",
+        "?GetDefaultObject@BGSDefaultObjectManager@@SAPEAVTESForm@@I@Z",
+        "?g_lastValueB20bac40@@3HA",
+        "?g_lastValueC20bac44@@3HA",
+        "?g_lastValueD20bac48@@3HA",
+        "?g_lastValueE20bac4c@@3HA",
+        "?g_lastValueA20bac3c@@3HA",
+        "?g_interfaceStrings21a05c8@@3PEBVInterfaceStrings@@EB",
+        "?g_uiMessageQueue21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?CreateUIMessageData@UIMessageQueue@@QEAAPEAVIUIMessageData@@AEBVBSFixedString@@@Z",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBVBSFixedString@@W4UI_MESSAGE_TYPE@@PEAVIUIMessageData@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??1GFxValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

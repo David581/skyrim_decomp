@@ -1,17 +1,23 @@
-// Source exposure: mixed (pinned image, community declarations and published reconstruction references).
+// Source exposure: mixed (pinned image, CrashLogger PDB names, community declarations and published FNV, Fallout 3 sibling reconstructions).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: declarations adapted from pinned CommonLibSSE-NG and existing material units; allocation and ownership bodies reconstructed from the pinned image; independently written helpers overlap the sibling bodies listed below.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140080000_8_f4.cpp:39 resembles MemoryContextGuard::MemoryContextGuard (found by the origin check after the unit was written; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140380000_2_f4.cpp:14 resembles MemoryContextGuard::~MemoryContextGuard (found by the origin check after the unit was written; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140070000_f_o2.cpp:116 resembles NiRefObject::IncRefCount (found by the origin check after the unit was written; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140880000_5_o2.cpp:1367 resembles NiRefObject::DecRefCount (found by the origin check after the unit was written; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14008cf20.cpp:27 resembles NiPointer::~NiPointer (found by the origin check after the unit was written; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14008cf20.cpp:33 resembles NiPointer::operator= (found by the origin check after the unit was written; CC0-1.0)
 // Adapted bodies: NiColor default constructor, CommonLibSSE-NG include/RE/N/NiColor.h at b93280e.
 // BSShaderMaterial, BSLightingShaderMaterialBase, NiPoint2, NiColor, NiRefObject, NiPointer, Create, CopyMembers, DoIsCopy, ComputeCRC32, GetDefault, GetFeature, GetType, OnLoadTextureSet, ClearTextures, ReceiveValuesFromRootMaterial, GetTextures, SaveBinary, LoadBinary, IncRefCount, DecRefCount, DeleteThis, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ShaderMemoryManager, shaderMemoryManager, Initialize, Allocate, state, SnowParameters, snowDefaults, hairTintDefaults, fields: GUESS(low) STANDIN
+// SnowParameters, snowDefaults, hairTintDefaults, fields: GUESS(low) STANDIN
 // CRC seed argument, accessed member offsets and allocation-state field: OBSERVED
 // NiObject, BSTextureSet, Texture, kDiffuse, GetTexturePath, SetTexture, SetTexturePath: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// Sibling source: momusdigital/fnv_decomp@91e1b6e8 src/bshavok/bhkrigidbody_h_unit.cpp -- MemoryContextGuard destructor; independently reconstructed overlap, CC0-1.0.
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/bshavok/bhkrigidbody_h_unit.cpp -- MemoryContextGuard destructor; independently reconstructed overlap, CC0-1.0.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bshavok/bhkrigidbody_h_unit.cpp -- MemoryContextGuard destructor; independently reconstructed overlap, CC0-1.0.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/bsshader/imagespaceshadermenuunpack.cpp -- NiRefObject::IncRefCount; independently reconstructed overlap, CC0-1.0.
-// Sibling source: momusdigital/fnv_decomp@91e1b6e8 src/staging/blk_00a40000_o2.cpp -- NiPointer destructor; independently reconstructed overlap, CC0-1.0.
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/staging/blk_00a40000_o2.cpp -- NiPointer destructor; independently reconstructed overlap, CC0-1.0.
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 include/layout_support.h -- NiPointer destructor; independently reconstructed overlap, CC0-1.0.
-// Sibling source: momusdigital/fnv_decomp@91e1b6e8 src/gamebryo2.2/corelibs/niconsolerenderer/nid3dshaderconstantmap.cpp -- NiPointer::operator=; independently reconstructed overlap, CC0-1.0.
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/niconsolerenderer/nid3dshaderconstantmap.cpp -- NiPointer::operator=; independently reconstructed overlap, CC0-1.0.
 /*
 MIT License
 
@@ -35,11 +41,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 */
+// textureClampMode, materialAlpha, refractionPower, specularPower, specularColorScale, subSurfaceLightRolloff, rimLightPower, textureSetLock: CRASHLOGGER_PDB(59818@2026.10.24)
+// unk38, unk40, unk74, unk9C: GUESS(low); unknown fields, named by their offsets
+// MemoryManager: from bscore/MemoryManager.h, labelled there
 #pragma once
 #include <cstddef>
 #include <cstdint>
 #include <intrin.h>
 #include "BSShaderMaterial_15757c0.h"
+#include "../bscore/MemoryManager.h"
 
 class NiStream;
 class BSTextureSet;
@@ -54,16 +64,6 @@ public:
 struct SnowParameters { float first; float second; float third; float fourth; };
 extern SnowParameters snowDefaults;
 extern NiColor hairTintDefaults;
-
-class ShaderMemoryManager
-{
-public:
-    void Initialize(unsigned int* state);
-    void* Allocate(std::size_t size, int alignment, bool aligned);
-    unsigned char unrecovered000[0x488];
-    unsigned int state;
-};
-extern ShaderMemoryManager shaderMemoryManager;
 
 extern __declspec(thread) unsigned int g_memoryContext;
 class MemoryContextGuard
@@ -122,10 +122,7 @@ public:
 
 inline void* BSShaderMaterial::operator new(std::size_t size)
 {
-    if (shaderMemoryManager.state != 2) {
-        shaderMemoryManager.Initialize(&shaderMemoryManager.state);
-    }
-    return shaderMemoryManager.Allocate(size, 0, false);
+    return MemoryManager::Instance().Allocate(size, 0, false);
 }
 
 class BSDynamicTriShape;
@@ -236,15 +233,24 @@ public:
     }
     virtual void SaveBinary(NiStream&);
     virtual void LoadBinary(NiStream&);
-    unsigned char unrecovered38[0x10];
+    std::uint64_t unk38;
+    std::uint64_t unk40;
     NiPointer<NiRefObject> texture48;
     std::uint64_t unrecovered50;
     NiPointer<NiRefObject> texture58;
     NiPointer<NiRefObject> texture60;
     NiPointer<NiRefObject> texture68;
-    unsigned char unrecovered70[8];
+    std::int32_t textureClampMode;
+    std::uint32_t unk74;
     NiPointer<BSTextureSet> textureSet;
-    unsigned char unrecovered80[0x20];
+    float materialAlpha;
+    float refractionPower;
+    float specularPower;
+    float specularColorScale;
+    float subSurfaceLightRolloff;
+    float rimLightPower;
+    std::uint32_t textureSetLock;
+    std::uint32_t unk9C;
 };
 static_assert(sizeof(BSLightingShaderMaterialBase) == 0xA0, "lighting material layout");
 

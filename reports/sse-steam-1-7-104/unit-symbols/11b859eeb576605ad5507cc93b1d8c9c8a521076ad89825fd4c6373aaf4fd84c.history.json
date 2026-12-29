@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/11b859eeb576605ad5507cc93b1d8c9c8a521076ad89825fd4c6373aaf4fd84c.json",
+  "versions": [
+    {
+      "sha256": "11b859eeb576605ad5507cc93b1d8c9c8a521076ad89825fd4c6373aaf4fd84c",
+      "base": null,
+      "added": [
+        "?InitItem@TESResponse@@QEAAXPEAVTESForm@@@Z",
+        "?GetFormFile_1e5ae0@@YAPEAVTESFile@@PEBVTESForm@@H@Z",
+        "?AddCompileIndex_1e6d00@@YAXAEAIPEAVTESFile@@@Z",
+        "?LookupByID_1e5860@@YAPEAVTESForm@@I@Z",
+        "??_R0?AVTESTopic@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?g_string18623f0@@3QBDB",
+        "?ReportMissing_3ed530@@YAXPEBDPEAVTESForm@@I@Z",
+        "?GetSoundDescriptor_559a10@@YAPEAVBGSSoundDescriptorForm@@I@Z",
+        "?g_string1845468@@3QBDB",
+        "??_R0?AVTESIdleForm@@@8",
+        "?g_string1862400@@3QBDB",
+        "?g_string1862410@@3QBDB",
+        "?g_209cdb8@@3HA"
+      ]
+    }
+  ]
+}

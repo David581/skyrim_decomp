@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ab9a4ac3a0544439264459aadad952dd78ae7247870b66cedd8f64d88e530576.json",
+  "versions": [
+    {
+      "sha256": "ab9a4ac3a0544439264459aadad952dd78ae7247870b66cedd8f64d88e530576",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSUserContent@BSPlatform@@QEAA@XZ",
+        "??_7BSUserContent@BSPlatform@@6B@",
+        "??0PartCE7930@@QEAA@I@Z",
+        "??0Part125AC80@@QEAA@XZ",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_C@_00CNPNBAHC@@",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "?ClearContent@BSUserContent@BSPlatform@@QEAAXXZ",
+        "??1BSString@@QEAA@XZ",
+        "??1PartCE7930@@QEAA@XZ",
+        "??1Part125AC80@@QEAA@XZ",
+        "??1SharedPart@@QEAA@XZ",
+        "??1?$BSTArray@UItem1B0@@@@QEAA@XZ",
+        "??1?$BSTArray@UItem1C8@@@@QEAA@XZ",
+        "??1?$BSTArray@UItem1E0@@@@QEAA@XZ",
+        "??1?$BSTArray@UItem1F8@@@@QEAA@XZ",
+        "??1?$BSTArray@UItem210@@@@QEAA@XZ",
+        "??1?$BSTArray@UItem228@@@@QEAA@XZ",
+        "??1ReleaseNote@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

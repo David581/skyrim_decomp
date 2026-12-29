@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp__strnicmp": {
+      "rva": 24940912,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?ReadConsoleFile@@YAIPEBD_N@Z": {
+      "rva": 9496720,
+      "size": 699
+    },
+    "??0BSFile@@QEAA@PEBDW4OpenMode@0@I_N@Z": {
+      "rva": 15460144,
+      "size": null
+    },
+    "?g_allowConsoleFile20ba958@@3_NA": {
+      "rva": 34318680,
+      "size": null
+    },
+    "?Open@BSFile@@QEAA_N_N0@Z": {
+      "rva": 15461600,
+      "size": null
+    },
+    "?GetLine@BSFile@@QEAAIPEADII@Z": {
+      "rva": 15463824,
+      "size": null
+    },
+    "strchr": {
+      "rva": 22714336,
+      "size": null
+    },
+    "?Rstrip@BSStringUtilities@@YAPEADPEAD@Z": {
+      "rva": 13530928,
+      "size": null
+    },
+    "?FindMacro@@YAIPEBD@Z": {
+      "rva": 9491712,
+      "size": null
+    },
+    "?g_consoleMacros3256038@@3V?$ConsoleArray@VConsoleMacro@@@@A": {
+      "rva": 52781112,
+      "size": null
+    },
+    "?Add@?$ConsoleArray@VConsoleMacro@@@@QEAAIXZ": {
+      "rva": 9490848,
+      "size": null
+    },
+    "??0ConsoleMacro@@QEAA@PEBD0_N@Z": {
+      "rva": 9489408,
+      "size": null
+    },
+    "??4ConsoleMacro@@QEAAAEAV0@AEBV0@@Z": {
+      "rva": 9490000,
+      "size": null
+    },
+    "?FindHotkey@@YAIPEBD@Z": {
+      "rva": 9491568,
+      "size": null
+    },
+    "?g_consoleHotkeys3256050@@3V?$ConsoleArray@VConsoleHotkey@@@@A": {
+      "rva": 52781136,
+      "size": null
+    },
+    "?Add@?$ConsoleArray@VConsoleHotkey@@@@QEAAIXZ": {
+      "rva": 9490720,
+      "size": null
+    },
+    "??0ConsoleHotkey@@QEAA@PEBD0_N@Z": {
+      "rva": 9489088,
+      "size": null
+    },
+    "??_C@_00CNPNBAHC@@": {
+      "rva": 28672032,
+      "size": null
+    },
+    "?Set@BSString@@QEAA_NPEBDI@Z": {
+      "rva": 1103632,
+      "size": null
+    },
+    "??1BSString@@QEAA@XZ": {
+      "rva": 1103520,
+      "size": null
+    },
+    "?kText1970b30@@3QBDB": {
+      "rva": 26676016,
+      "size": null
+    },
+    "?SortRange@?$ConsoleArray@VConsoleMacro@@@@QEAAXAEBUSortByName@@II@Z": {
+      "rva": 9486672,
+      "size": null
+    },
+    "?SortRange@?$ConsoleArray@VConsoleHotkey@@@@QEAAXAEBUSortByName@@II@Z": {
+      "rva": 9485376,
+      "size": null
+    },
+    "??1BSFile@@UEAA@XZ": {
+      "rva": 15461200,
+      "size": null
+    },
+    "??1ConsoleMacro@@QEAA@XZ": {
+      "rva": 9489952,
+      "size": null
+    },
+    "??1ConsoleHotkey@@QEAA@XZ": {
+      "rva": 9489904,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp__strnicmp",
+        "rva": "0x17c9170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadConsoleFile@@YAIPEBD_N@Z",
+        "rva": "0x90e890",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSFile@@QEAA@PEBDW4OpenMode@0@I_N@Z",
+        "rva": "0xebe730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_allowConsoleFile20ba958@@3_NA",
+        "rva": "0x20ba958",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Open@BSFile@@QEAA_N_N0@Z",
+        "rva": "0xebece0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetLine@BSFile@@QEAAIPEADII@Z",
+        "rva": "0xebf590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "strchr",
+        "rva": "0x15a97e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Rstrip@BSStringUtilities@@YAPEADPEAD@Z",
+        "rva": "0xce7730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindMacro@@YAIPEBD@Z",
+        "rva": "0x90d500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_consoleMacros3256038@@3V?$ConsoleArray@VConsoleMacro@@@@A",
+        "rva": "0x3256038",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$ConsoleArray@VConsoleMacro@@@@QEAAIXZ",
+        "rva": "0x90d1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ConsoleMacro@@QEAA@PEBD0_N@Z",
+        "rva": "0x90cc00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4ConsoleMacro@@QEAAAEAV0@AEBV0@@Z",
+        "rva": "0x90ce50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindHotkey@@YAIPEBD@Z",
+        "rva": "0x90d470",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_consoleHotkeys3256050@@3V?$ConsoleArray@VConsoleHotkey@@@@A",
+        "rva": "0x3256050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$ConsoleArray@VConsoleHotkey@@@@QEAAIXZ",
+        "rva": "0x90d120",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ConsoleHotkey@@QEAA@PEBD0_N@Z",
+        "rva": "0x90cac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_C@_00CNPNBAHC@@",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Set@BSString@@QEAA_NPEBDI@Z",
+        "rva": "0x10d710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSString@@QEAA@XZ",
+        "rva": "0x10d6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kText1970b30@@3QBDB",
+        "rva": "0x1970b30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SortRange@?$ConsoleArray@VConsoleMacro@@@@QEAAXAEBUSortByName@@II@Z",
+        "rva": "0x90c150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SortRange@?$ConsoleArray@VConsoleHotkey@@@@QEAAXAEBUSortByName@@II@Z",
+        "rva": "0x90bc40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSFile@@UEAA@XZ",
+        "rva": "0xebeb50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ConsoleMacro@@QEAA@XZ",
+        "rva": "0x90ce20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ConsoleHotkey@@QEAA@XZ",
+        "rva": "0x90cdf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

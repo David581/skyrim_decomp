@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/09e8523a0e4bc24aeb5123412d44c94b3b407a4d863d549a96f3a2f35846fb3b.json",
+  "versions": [
+    {
+      "sha256": "09e8523a0e4bc24aeb5123412d44c94b3b407a4d863d549a96f3a2f35846fb3b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??$Submit@VOperation137c5d0@@UResponse12f11d0@@UArgument137c5d0@@@EmptySessionCall12f1380@@SA?AVServiceResult@@_KAEBUArgument137c5d0@@AEAV?$ResponseFactory@UResponse12f11d0@@@@@Z",
+        "??$Submit@VOperation13c3f20@@UResponse131f6e0@@UArgument13c3f20@@@EmptySessionCall12f1380@@SA?AVServiceResult@@_KAEBUArgument13c3f20@@AEAV?$ResponseFactory@UResponse131f6e0@@@@@Z",
+        "??$Submit@VOperation13acdd0@@UResponse131f4d0@@UArgument13acdd0@@@EmptySessionCall12f1380@@SA?AVServiceResult@@_KAEBUArgument13acdd0@@AEAV?$ResponseFactory@UResponse131f4d0@@@@@Z",
+        "??$Submit@VOperation13c4f90@@UResponse131f580@@UArgument13c4f90@@@EmptySessionCall12f1380@@SA?AVServiceResult@@_KAEBUArgument13c4f90@@AEAV?$ResponseFactory@UResponse131f580@@@@@Z",
+        "??$Submit@VOperation13beb60@@UResponse131f370@@UArgument13beb60@@@EmptySessionCall12f1380@@SA?AVServiceResult@@_KAEBUArgument13beb60@@AEAV?$ResponseFactory@UResponse131f370@@@@@Z",
+        "??$Submit@VOperation13be580@@UResponse131f840@@UArgument13be580@@@EmptySessionCall12f1380@@SA?AVServiceResult@@_KAEBUArgument13be580@@AEAV?$ResponseFactory@UResponse131f840@@@@@Z",
+        "?IsServiceReady12fce70@@YA_NXZ",
+        "?Fail@Response12f11d0@@SA?AVServiceResult@@W4ServiceError@@$$QEAV?$ServiceHolder@UResponse12f11d0@@@@@Z",
+        "?FindSession13050d0@@YA?AV?$shared_ptr@VServiceSession@@@std@@_K@Z",
+        "?noSession@Service33565b0@@2V?$shared_ptr@VServiceSession@@@std@@A",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??0Operation137c5d0@@QEAA@V?$shared_ptr@VServiceSession@@@std@@AEBUArgument137c5d0@@$$QEAV?$ServiceHolder@UResponse12f11d0@@@@@Z",
+        "?Destroy12ede90@ServiceOperation@@SAXPEAX@Z",
+        "?GetServiceState12fc5f0@@YAPEAUServiceState@@XZ",
+        "?PostRequest13485b0@ServiceQueue@@QEAA?AVServiceResult@@$$QEAV?$ServiceHolder@VWebRequestBase@@@@@Z",
+        "??1?$ServiceHolder@UResponse12f11d0@@@@QEAA@XZ",
+        "??1?$shared_ptr@VServiceSession@@@std@@QEAA@XZ",
+        "??1?$ServiceHolder@VWebRequestBase@@@@QEAA@XZ",
+        "?Fail@Response131f6e0@@SA?AVServiceResult@@W4ServiceError@@$$QEAV?$ServiceHolder@UResponse131f6e0@@@@@Z",
+        "?noSession@Service3358f98@@2V?$shared_ptr@VServiceSession@@@std@@A",
+        "??0Operation13c3f20@@QEAA@V?$shared_ptr@VServiceSession@@@std@@AEBUArgument13c3f20@@$$QEAV?$ServiceHolder@UResponse131f6e0@@@@@Z",
+        "??1?$ServiceHolder@UResponse131f6e0@@@@QEAA@XZ",
+        "?Fail@Response131f4d0@@SA?AVServiceResult@@W4ServiceError@@$$QEAV?$ServiceHolder@UResponse131f4d0@@@@@Z",
+        "??0Operation13acdd0@@QEAA@V?$shared_ptr@VServiceSession@@@std@@AEBUArgument13acdd0@@$$QEAV?$ServiceHolder@UResponse131f4d0@@@@@Z",
+        "??1?$ServiceHolder@UResponse131f4d0@@@@QEAA@XZ",
+        "?Fail@Response131f580@@SA?AVServiceResult@@W4ServiceError@@$$QEAV?$ServiceHolder@UResponse131f580@@@@@Z",
+        "??0Operation13c4f90@@QEAA@V?$shared_ptr@VServiceSession@@@std@@AEBUArgument13c4f90@@$$QEAV?$ServiceHolder@UResponse131f580@@@@@Z",
+        "??1?$ServiceHolder@UResponse131f580@@@@QEAA@XZ",
+        "?Fail@Response131f370@@SA?AVServiceResult@@W4ServiceError@@$$QEAV?$ServiceHolder@UResponse131f370@@@@@Z",
+        "??0Operation13beb60@@QEAA@V?$shared_ptr@VServiceSession@@@std@@AEBUArgument13beb60@@$$QEAV?$ServiceHolder@UResponse131f370@@@@@Z",
+        "??1?$ServiceHolder@UResponse131f370@@@@QEAA@XZ",
+        "?Fail@Response131f840@@SA?AVServiceResult@@W4ServiceError@@$$QEAV?$ServiceHolder@UResponse131f840@@@@@Z",
+        "??0Operation13be580@@QEAA@V?$shared_ptr@VServiceSession@@@std@@AEBUArgument13be580@@$$QEAV?$ServiceHolder@UResponse131f840@@@@@Z",
+        "??1?$ServiceHolder@UResponse131f840@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

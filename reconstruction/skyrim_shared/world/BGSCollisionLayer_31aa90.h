@@ -1,10 +1,11 @@
-// Source exposure: mixed (community headers, sibling symbol names, and the pinned image listing).
+// Source exposure: mixed (community headers; sibling symbol names; Fallout 4 sibling, named by the origin check only; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; declarations as labelled below.
 // Adapted bodies: none
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSCollisionLayer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BGSCollisionLayer::GetCollisionLayerFromIndex: SYMBOLS(tesv-2013-map)
-// BSCRC32, BSCRC32::hashValue, CollisionLayerEntry, CollisionLayerEntry::key, CollisionLayerEntry::value, CollisionLayerEntry::next, CollisionLayerTable, CollisionLayerTable::Find, CollisionLayerTable::reserved, CollisionLayerTable::capacity, CollisionLayerTable::freeCount, CollisionLayerTable::lastFree, CollisionLayerTable::sentinel, CollisionLayerTable::allocator, CollisionLayerTable::entries, collisionLayerTable: GUESS(low)
+// BSCRC32, BSCRC32::hashValue, CollisionLayerEntry, CollisionLayerEntry::key, CollisionLayerEntry::value, CollisionLayerEntry::next, CollisionLayerTable, CollisionLayerTable::Find, CollisionLayerTable::unk00, CollisionLayerTable::capacity, CollisionLayerTable::unk08, CollisionLayerTable::unk0C, CollisionLayerTable::sentinel, CollisionLayerTable::unk18, CollisionLayerTable::entries, collisionLayerTable: GUESS(low)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1404a0000_7_o2.cpp:163 resembles BGSCollisionLayer::GetCollisionLayerFromIndex (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
@@ -52,12 +53,12 @@ struct CollisionLayerTable
         return found;
     }
 
-    std::uint32_t        reserved;   // 00
+    std::uint32_t        unk00;      // 00
     std::uint32_t        capacity;   // 04
-    std::uint32_t        freeCount;  // 08
-    std::uint32_t        lastFree;   // 0C
+    std::uint32_t        unk08;      // 08
+    std::uint32_t        unk0C;      // 0C
     CollisionLayerEntry* sentinel;   // 10
-    void*                allocator;  // 18
+    void*                unk18;      // 18
     CollisionLayerEntry* entries;    // 20
 };
 static_assert(offsetof(CollisionLayerTable, entries) == 0x20, "CollisionLayerTable::entries offset");

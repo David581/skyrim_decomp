@@ -8,6 +8,8 @@
 // ReturnValuesd00200, StringArrayd00200, ResetReturnValues, TakeReturnValue, Resize, ResizeForCount, data, size, capacity, defaultValue, strings, count, unk00: GUESS(low) STANDIN
 // a_method, a_format, a_name, a_target, a_result, a_arguments, a_sprite, a_newSize, a_count, index, Max, a_first, a_second: GUESS(low)
 // Slot00, Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot09, Slot0A, Slot0B, Slot0C, Slot0D, Slot0E, Slot0F, Slot10, Slot11, Slot12, Slot13, Slot14, Slot15, Slot16, Slot17, Slot18, Slot19, Slot1A, Slot1B: GUESS(low)
+// GFxValued00200, objectInterface, type, value: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ToScriptValue, FromScriptValue, CallMethod, a_value, a_environment: GUESS(low)
 // Environmentd85f20, Stringd85f20, GASValuecf69d0: from Environmentd85f20.h and the header it includes, labelled there
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/speedtree/treeengine_ob1_variant.cpp:1728 resembles Max (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00b00000_o2.cpp:7381 resembles Max (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
@@ -26,6 +28,15 @@ inline const T& Max(const T& a_first, const T& a_second)
 {
     return a_first < a_second ? a_second : a_first;
 }
+
+// A value of the game's side of the interface. Only its size is used here.
+struct GFxValued00200
+{
+    void*         objectInterface;  // 00
+    std::uint32_t type;             // 08
+    void*         value;            // 10
+};
+static_assert(sizeof(GFxValued00200) == 0x18, "GFxValued00200 size");
 
 // A method that the game has registered under a name. Declared only.
 struct RegisteredMethodd00200;
@@ -66,6 +77,9 @@ public:
 
     // Calls a method with the sprite as its object.
     static bool CallInSprite(Sprited00200* a_sprite, const char* a_method, GASValuecf69d0* a_result, const char* a_format, char* a_arguments);  // callee at 0xd62fb0
+
+    // The same with a number of arguments that are on the stack of the environment.
+    static bool CallInSprite(Sprited00200* a_sprite, const char* a_method, GASValuecf69d0* a_result, std::uint32_t a_count);  // callee at 0xd62f20
 };
 
 struct StringArrayd00200
@@ -97,6 +111,13 @@ class GFxMovieRoot_d00200
 public:
     // Calls a method of the movie with arguments described by a format; returns the result as text, or null when the call failed.
     const char* Invoke(const char* a_method, const char* a_format, ...);  // compared: 0xd00200
+
+    // Calls a method of the movie with a number of values; returns the result as text, or null when the call failed.
+    const char* Invoke(const char* a_method, const GFxValued00200* a_arguments, std::uint32_t a_count);  // compared: 0xd00380
+
+    void ToScriptValue(const GFxValued00200* a_value, GASValuecf69d0* a_result);                                             // callee at 0xcf4ee0
+    void FromScriptValue(Environmentd85f20* a_environment, const GASValuecf69d0& a_value, GFxValued00200* a_result);  // callee at 0xcf3700
+    bool CallMethod(const char* a_name, RegisteredMethodd00200* a_target, GASValuecf69d0* a_result, std::uint32_t a_count);  // callee at 0xd4b180
 
     RegisteredMethodd00200* FindRegisteredMethod(const char* a_name);  // callee at 0xd50f80, compared as Functiond50f80
     bool CallMethodFormatted(const char* a_name, RegisteredMethodd00200* a_target, GASValuecf69d0* a_result, const char* a_format, char* a_arguments);  // callee at 0xd4b2e0

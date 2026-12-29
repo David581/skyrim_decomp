@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0LOADED_CELL_DATA@@QEAA@XZ": {
+      "rva": 2950848,
+      "size": 595
+    },
+    "??0BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13503664,
+      "size": null
+    },
+    "??0BSTArrayBase@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "??_7?$NiTMapBase@V?$NiTDefaultAllocator@U?$NiTMapItem@PEAVTESForm@@UObjectRefHandle@@@@@@PEAVTESForm@@UObjectRefHandle@@@@6B@": {
+      "rva": 25314016,
+      "size": null
+    },
+    "?Functioneac790@@YAPEAX_K@Z": {
+      "rva": 15386512,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    },
+    "??_7?$NiTMap@PEAVTESForm@@UObjectRefHandle@@@@6B@": {
+      "rva": 25314080,
+      "size": null
+    },
+    "??_7?$NiTMapBase@V?$NiTDefaultAllocator@U?$NiTMapItem@UObjectRefHandle@@PEAVNiNode@@@@@@UObjectRefHandle@@PEAVNiNode@@@@6B@": {
+      "rva": 25314144,
+      "size": null
+    },
+    "??_7?$NiTMap@UObjectRefHandle@@PEAVNiNode@@@@6B@": {
+      "rva": 25314208,
+      "size": null
+    },
+    "??_7?$NiTMapBase@V?$NiTDefaultAllocator@U?$NiTMapItem@UObjectRefHandle@@V?$NiPointer@VBSMultiBoundNode@@@@@@@@UObjectRefHandle@@V?$NiPointer@VBSMultiBoundNode@@@@@@6B@": {
+      "rva": 25314272,
+      "size": null
+    },
+    "??_7?$NiTMap@UObjectRefHandle@@V?$NiPointer@VBSMultiBoundNode@@@@@@6B@": {
+      "rva": 25314336,
+      "size": null
+    },
+    "??_7?$NiTMapBase@V?$NiTDefaultAllocator@U?$NiTMapItem@PEAVBSMultiBoundNode@@UObjectRefHandle@@@@@@PEAVBSMultiBoundNode@@UObjectRefHandle@@@@6B@": {
+      "rva": 25314400,
+      "size": null
+    },
+    "??_7?$NiTMap@PEAVBSMultiBoundNode@@UObjectRefHandle@@@@6B@": {
+      "rva": 25314464,
+      "size": null
+    },
+    "??1?$NiPointer@VBSPortalGraph@@@@QEAA@XZ": {
+      "rva": 2954288,
+      "size": null
+    },
+    "??1?$NiPointer@VNiNode@@@@QEAA@XZ": {
+      "rva": 1340400,
+      "size": null
+    },
+    "??1?$BSSimpleList@UObjectRefHandle@@@@QEAA@XZ": {
+      "rva": 1554656,
+      "size": null
+    },
+    "??1?$BSTArray@PEAX@@QEAA@XZ": {
+      "rva": 2738256,
+      "size": null
+    },
+    "??1?$NiTMap@PEAVTESForm@@UObjectRefHandle@@@@UEAA@XZ": {
+      "rva": 2954416,
+      "size": null
+    },
+    "??1?$NiTMap@UObjectRefHandle@@PEAVNiNode@@@@UEAA@XZ": {
+      "rva": 2954496,
+      "size": null
+    },
+    "??1?$NiTMap@UObjectRefHandle@@V?$NiPointer@VBSMultiBoundNode@@@@@@UEAA@XZ": {
+      "rva": 2954576,
+      "size": null
+    },
+    "??1?$NiTMap@PEAVBSMultiBoundNode@@UObjectRefHandle@@@@UEAA@XZ": {
+      "rva": 2954336,
+      "size": null
+    },
+    "??1?$NiPointer@VQueuedFile@@@@QEAA@XZ": {
+      "rva": 2415232,
+      "size": null
+    },
+    "??1BSTArrayHeapAllocator@@QEAA@XZ": {
+      "rva": 13504304,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0LOADED_CELL_DATA@@QEAA@XZ",
+        "rva": "0x2d06c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NiTMapBase@V?$NiTDefaultAllocator@U?$NiTMapItem@PEAVTESForm@@UObjectRefHandle@@@@@@PEAVTESForm@@UObjectRefHandle@@@@6B@",
+        "rva": "0x18242e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioneac790@@YAPEAX_K@Z",
+        "rva": "0xeac790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NiTMap@PEAVTESForm@@UObjectRefHandle@@@@6B@",
+        "rva": "0x1824320",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NiTMapBase@V?$NiTDefaultAllocator@U?$NiTMapItem@UObjectRefHandle@@PEAVNiNode@@@@@@UObjectRefHandle@@PEAVNiNode@@@@6B@",
+        "rva": "0x1824360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NiTMap@UObjectRefHandle@@PEAVNiNode@@@@6B@",
+        "rva": "0x18243a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NiTMapBase@V?$NiTDefaultAllocator@U?$NiTMapItem@UObjectRefHandle@@V?$NiPointer@VBSMultiBoundNode@@@@@@@@UObjectRefHandle@@V?$NiPointer@VBSMultiBoundNode@@@@@@6B@",
+        "rva": "0x18243e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NiTMap@UObjectRefHandle@@V?$NiPointer@VBSMultiBoundNode@@@@@@6B@",
+        "rva": "0x1824420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NiTMapBase@V?$NiTDefaultAllocator@U?$NiTMapItem@PEAVBSMultiBoundNode@@UObjectRefHandle@@@@@@PEAVBSMultiBoundNode@@UObjectRefHandle@@@@6B@",
+        "rva": "0x1824460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$NiTMap@PEAVBSMultiBoundNode@@UObjectRefHandle@@@@6B@",
+        "rva": "0x18244a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VBSPortalGraph@@@@QEAA@XZ",
+        "rva": "0x2d1430",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VNiNode@@@@QEAA@XZ",
+        "rva": "0x1473f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSSimpleList@UObjectRefHandle@@@@QEAA@XZ",
+        "rva": "0x17b8e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSTArray@PEAX@@QEAA@XZ",
+        "rva": "0x29c850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiTMap@PEAVTESForm@@UObjectRefHandle@@@@UEAA@XZ",
+        "rva": "0x2d14b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiTMap@UObjectRefHandle@@PEAVNiNode@@@@UEAA@XZ",
+        "rva": "0x2d1500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiTMap@UObjectRefHandle@@V?$NiPointer@VBSMultiBoundNode@@@@@@UEAA@XZ",
+        "rva": "0x2d1550",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiTMap@PEAVBSMultiBoundNode@@UObjectRefHandle@@@@UEAA@XZ",
+        "rva": "0x2d1460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VQueuedFile@@@@QEAA@XZ",
+        "rva": "0x24da80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "rva": "0xce0f30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

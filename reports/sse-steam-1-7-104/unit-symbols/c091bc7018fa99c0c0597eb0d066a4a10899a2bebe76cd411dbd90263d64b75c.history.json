@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c091bc7018fa99c0c0597eb0d066a4a10899a2bebe76cd411dbd90263d64b75c.json",
+  "versions": [
+    {
+      "sha256": "c091bc7018fa99c0c0597eb0d066a4a10899a2bebe76cd411dbd90263d64b75c",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@3a83126f",
+        "?AddTexturePercent@TESObjectLAND@@QEAAXEGPEAVTESLandTexture@@M@Z",
+        "?LoadLand@TESObjectLAND@@QEAA_N_N0@Z",
+        "?GetTexturePercent@TESObjectLAND@@QEBAMEGG@Z",
+        "?Function2aaf70@TESObjectLAND@@QEAAXEGGM@Z",
+        "?Function2aad90@TESObjectLAND@@QEBAHE@Z",
+        "?ReadWeight@TESObjectLAND@@QEAAMEG@Z",
+        "?ClearWeight2ac140@@YAXEGPEAX@Z",
+        "?Refresh@TESObjectLAND@@QEAAXXZ"
+      ]
+    }
+  ]
+}

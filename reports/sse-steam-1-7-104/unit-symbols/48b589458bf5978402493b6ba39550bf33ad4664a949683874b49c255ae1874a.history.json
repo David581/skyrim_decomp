@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/48b589458bf5978402493b6ba39550bf33ad4664a949683874b49c255ae1874a.json",
+  "versions": [
+    {
+      "sha256": "48b589458bf5978402493b6ba39550bf33ad4664a949683874b49c255ae1874a",
+      "base": null,
+      "added": [
+        "?GetString@BSEffectShaderPixelConstants@@SAPEBDI@Z",
+        "__ImageBase",
+        "?kBaseColorName@@3QBDB",
+        "?kBaseColorScaleName@@3QBDB",
+        "?kPropertyColorName@@3QBDB",
+        "?kAlphaTestRefName@@3QBDB",
+        "?kMembraneRimColorName@@3QBDB",
+        "?kMembraneVarsName@@3QBDB",
+        "?kPLightPositionXName@@3QBDB",
+        "?kPLightPositionYName@@3QBDB",
+        "?kPLightPositionZName@@3QBDB",
+        "?kPLightingRadiusInverseSquaredName@@3QBDB",
+        "?kPLightColorRName@@3QBDB",
+        "?kPLightColorGName@@3QBDB",
+        "?kPLightColorBName@@3QBDB",
+        "?kDLightColorName@@3QBDB",
+        "?kCameraDataName@@3QBDB",
+        "?kLightingInfluenceName@@3QBDB",
+        "?kVPOSOffsetName@@3QBDB",
+        "?kFilteringParamName@@3QBDB",
+        "?kNoEffectPixelConstantName@@3QBDB"
+      ]
+    }
+  ]
+}

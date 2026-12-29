@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c2e76d249223af86e5ddc6eb92091c2c8a6b9efae5efb6a009ea7e0b29c395cc.json",
+  "versions": [
+    {
+      "sha256": "c2e76d249223af86e5ddc6eb92091c2c8a6b9efae5efb6a009ea7e0b29c395cc",
+      "base": null,
+      "added": [
+        "?PlayImpactDataSounds@BGSImpactManager@@QEAA_NAEAUImpactSoundData@1@@Z",
+        "?PlaySound@BGSImpactManager@@SA_NPEAVBSSoundHandle@@PEAVBGSSoundDescriptorForm@@AEBVNiPoint3@@PEAVNiAVObject@@_N@Z",
+        "?PlayFromPool@SoundHandlePool@BGSImpactManager@@QEAA_NPEAVBGSSoundDescriptorForm@@AEBVNiPoint3@@PEAVNiAVObject@@@Z"
+      ]
+    }
+  ]
+}

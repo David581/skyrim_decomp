@@ -15,10 +15,11 @@
 // EnchantmentItem, TESEnchantableForm, TESEnchantableForm::formEnchanting, TESValueForm, TESValueForm::value, MagicItem, MagicItem::CalculateCost, AlchemyItem: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESEnchantableForm, TESValueForm, MagicItem, AlchemyItem: EXE_RTTI; the names of the type descriptors the casts use, read from the image RTTI
 // BGSSaveGameBuffer, BGSSaveFormBuffer, BGSSaveGameBuffer::SaveDataEndian, BGSSaveFormBuffer::unk18: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) OBSERVED; SaveDataEndian takes more parameters than NG declares
-// BGSSaveFormBuffer::unk1B: GUESS(low); a byte at offset 0x1B whose bit 0 SaveGame tests; NG declares the region only as unk18
+// BGSSaveFormBuffer::IsChanged, a_bit, BGSSaveFormBuffer::changeFlags, BGSSaveFormBuffer::unk1F, BGSSaveGameBuffer::SaveForm, a_form, a_flag: GUESS(low); changeFlags says which parts of the form have changed; NG declares the region only as unk18
 // BGSLoadGameBuffer, BGSLoadFormBuffer, BGSLoadGameBuffer::LoadDataEndian, BGSLoadFormData::changeFlags: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 
 enum class FormType : std::uint8_t {
@@ -186,6 +187,7 @@ class BGSSaveGameBuffer {
 public:
     virtual ~BGSSaveGameBuffer();  // 00
 
+    void SaveForm(TESForm* a_form, bool a_flag);  // callee at 0x639b00
     void SaveDataEndian(const void* a_data, std::uint32_t a_size, std::uint32_t a_count, std::uint32_t a_arg4);
 
     void*         buffer;          // 08
@@ -193,14 +195,21 @@ public:
     std::uint32_t bufferPosition;  // 14
 };
 
+#pragma pack(push, 1)
+// The record header follows the buffer base without padding: three bytes of unknown use, then the change flags.
 class BGSSaveFormBuffer : public BGSSaveGameBuffer {
 public:
-    std::uint8_t  unk18[3];  // 18
-    std::uint8_t  unk1B;     // 1B, bit 0 tested by SaveGame (seen in the listing)
-    std::uint32_t unk1C;     // 1C
-    std::uint64_t unk20;  // 20
-    TESForm*      form;   // 28
+    // Says whether the change flag with the given bit number is set.
+    bool IsChanged(std::uint32_t a_bit) const { return (changeFlags >> a_bit) & 1; }
+
+    std::uint8_t  unk18[3];     // 18
+    std::uint32_t changeFlags;  // 1B
+    std::uint8_t  unk1F;        // 1F
+    std::uint64_t unk20;        // 20
+    TESForm*      form;         // 28
 };
+#pragma pack(pop)
+static_assert(offsetof(BGSSaveFormBuffer, changeFlags) == 0x1B, "BGSSaveFormBuffer::changeFlags offset");
 
 class BGSLoadGameBuffer {
 public:

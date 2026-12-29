@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4b4240",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Real RTTI types, GetVersion slot 1, non-volatile refCount, ObjectRefHandlePtr constructor for the unwind boundary, separate temp handle"
+      ],
+      "still_differs": "4 bytes short inside the smart pointer assignment helper (one missing reload of the handle pointer after the interlocked increment) and a swapped pair of saved registers plus argument setup order on one call",
+      "suspected_cause": "Compiler barrier reload inside the smart pointer assignment helper and register allocation tie",
+      "best_similarity": 75.7,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "Gemini Helium",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

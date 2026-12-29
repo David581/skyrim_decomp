@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetGrassShaderMacros@@YAPEAUShaderMacro@@IPEAU1@@Z": {
+      "rva": 22159952,
+      "size": 428
+    },
+    "?kEmptyMacroValue@@3QBDB": {
+      "rva": 28672032,
+      "size": null
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?kVertexLitMacroName@@3QBDB": {
+      "rva": 28570824,
+      "size": null
+    },
+    "?kSlopeMacroName@@3QBDB": {
+      "rva": 28570832,
+      "size": null
+    },
+    "?kBillboardMacroName@@3QBDB": {
+      "rva": 28570840,
+      "size": null
+    },
+    "?kRenderDepthMacroName@@3QBDB": {
+      "rva": 28570856,
+      "size": null
+    },
+    "?kAlphaTestMacroName@@3QBDB": {
+      "rva": 28570872,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetGrassShaderMacros@@YAPEAUShaderMacro@@IPEAU1@@Z",
+        "rva": "0x1522250",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kEmptyMacroValue@@3QBDB",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVertexLitMacroName@@3QBDB",
+        "rva": "0x1b3f4c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSlopeMacroName@@3QBDB",
+        "rva": "0x1b3f4d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBillboardMacroName@@3QBDB",
+        "rva": "0x1b3f4d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kRenderDepthMacroName@@3QBDB",
+        "rva": "0x1b3f4e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kAlphaTestMacroName@@3QBDB",
+        "rva": "0x1b3f4f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f1c0e4ade3f99450e5cf66778599d60af63d479776da00375e5eb16f0e0d78ff.json",
+  "versions": [
+    {
+      "sha256": "f1c0e4ade3f99450e5cf66778599d60af63d479776da00375e5eb16f0e0d78ff",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?HealthModifiedCallback@Actor@@SAXPEAV1@W4ActorValue@@MM0@Z",
+        "?CheckActorValueDamaged@Actor@@SAXPEAV1@W4ActorValue@@MM@Z",
+        "?HandleBleedoutHealthModification@Actor@@QEAAXMM@Z",
+        "?GetEssentialDownTimer@ActorProcess@@QEBAMXZ",
+        "?SetEssentialDownTimer@ActorProcess@@QEAAXM@Z",
+        "?Function693940@Actor@@QEAAX_N@Z",
+        "?Function693200@Actor@@QEAAX_N@Z",
+        "?g_player@@3PEAVPlayerCharacter@@EA",
+        "?Function6abb90@Actor@@QEBA_NPEBVPlayerCharacter@@@Z",
+        "?Function6ab8e0@Actor@@QEBA_NXZ",
+        "?Function75e0d0@PlayerCharacter@@QEAAX_N@Z",
+        "?SetInjured@Actor@@QEAAX_N@Z",
+        "?g_playerActor@@3PEAVActor@@EA",
+        "?UpdatePlayerHeartbeatSound@@YAXM@Z",
+        "?UpdateLowHealthIMod@PlayerCharacter@@QEAAXM@Z",
+        "?g_nullHandle@@3IB",
+        "?CreateActorHandle@@YA?AVActorHandle@@PEAVActor@@@Z",
+        "?Function98db30@@YAXAEBVActorHandle@@@Z"
+      ]
+    }
+  ]
+}

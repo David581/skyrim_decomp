@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0BSPathSmootherPOVSearch@@QEAA@AEBVBSPathingRequest@@AEAV?$BSScrapArray@UBSFastNavmeshEdgeHandle@@@@AEBV?$BSScrapArray@UBSFastNavmeshTriLocation@@@@AEBV2@AEAUIPathSmootherRayCast@@PEAUISmoothingRayValidator@@PEAUIPathingNodeGenerator@@@Z": {
+      "rva": 19103568,
+      "size": 643
+    },
+    "??_7?$AStarSearch@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@6B@": {
+      "rva": 28093128,
+      "size": null
+    },
+    "?endOfChain@?$SearchClosedTable@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@2IA": {
+      "rva": 34425760,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    },
+    "??0SearchSmallArrayBase@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "??_7BSPathSmootherPOVSearch@@6B@": {
+      "rva": 28093160,
+      "size": null
+    },
+    "?g_zeroPoint331c458@@3UNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "??0BSTArrayBase@@QEAA@XZ": {
+      "rva": 13502832,
+      "size": null
+    },
+    "??1?$AStarSearch@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@UEAA@XZ": {
+      "rva": 19126960,
+      "size": null
+    },
+    "??1?$BSScrapArray@PEAX@@QEAA@XZ": {
+      "rva": 19127104,
+      "size": null
+    },
+    "??1?$SearchStateQueue@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@QEAA@XZ": {
+      "rva": 19126928,
+      "size": null
+    },
+    "??1?$SearchClosedTable@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@QEAA@XZ": {
+      "rva": 19127600,
+      "size": null
+    }
+  },
+  "folds": [
+    [
+      "??0SearchSmallArrayBase@@QEAA@XZ",
+      "??0BSTArrayBase@@QEAA@XZ"
+    ]
+  ],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSPathSmootherPOVSearch@@QEAA@AEBVBSPathingRequest@@AEAV?$BSScrapArray@UBSFastNavmeshEdgeHandle@@@@AEBV?$BSScrapArray@UBSFastNavmeshTriLocation@@@@AEBV2@AEAUIPathSmootherRayCast@@PEAUISmoothingRayValidator@@PEAUIPathingNodeGenerator@@@Z",
+        "rva": "0x1237f50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$AStarSearch@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@6B@",
+        "rva": "0x1acaac8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?endOfChain@?$SearchClosedTable@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@2IA",
+        "rva": "0x20d4ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SearchSmallArrayBase@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSPathSmootherPOVSearch@@6B@",
+        "rva": "0x1acaae8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSTArrayBase@@QEAA@XZ",
+        "rva": "0xce0970",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$AStarSearch@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@UEAA@XZ",
+        "rva": "0x123dab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSScrapArray@PEAX@@QEAA@XZ",
+        "rva": "0x123db40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SearchStateQueue@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@QEAA@XZ",
+        "rva": "0x123da90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$SearchClosedTable@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@QEAA@XZ",
+        "rva": "0x123dd30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strcpy_s": {
+      "rva": 24941040,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?UnitTestBSSystemFile@@YAXXZ": {
+      "rva": 15466320,
+      "size": 513
+    },
+    "?g_memoryManagerState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?g_memoryManager@@3VMemoryManager@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?GetThreadScrapHeap@MemoryManager@@QEAAPEAVScrapHeap@@_N@Z": {
+      "rva": 13490144,
+      "size": null
+    },
+    "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z": {
+      "rva": 13497952,
+      "size": null
+    },
+    "?kTestText_1a42c80@@3QBDB": {
+      "rva": 27536512,
+      "size": null
+    },
+    "?kTestName_1a42c98@@3QBDB": {
+      "rva": 27536536,
+      "size": null
+    },
+    "?DoOpen@BSSystemFile@@AEAA?AW4ErrorCode@1@PEBDW4AccessMode@1@W4OpenMode@1@_K@Z": {
+      "rva": 15467536,
+      "size": null
+    },
+    "??_7BSSystemFileAsyncFunctor@@6B@": {
+      "rva": 27536496,
+      "size": null
+    },
+    "?DoWriteAsync@BSSystemFile@@AEBA?AW4ErrorCode@1@PEBX_K1AEAVBSSystemFileAsyncFunctor@@@Z": {
+      "rva": 15468608,
+      "size": null
+    },
+    "?Wait@BSSystemFileAsyncFunctor@@QEAA_N_N@Z": {
+      "rva": 15469008,
+      "size": null
+    },
+    "memset": {
+      "rva": 22714360,
+      "size": null
+    },
+    "?DoReadAsync@BSSystemFile@@AEBA?AW4ErrorCode@1@PEAX_K1AEAVBSSystemFileAsyncFunctor@@@Z": {
+      "rva": 15468432,
+      "size": null
+    },
+    "?Deallocate@ScrapHeap@@QEAAXPEAX@Z": {
+      "rva": 13499488,
+      "size": null
+    },
+    "?DoGetInfo@BSSystemFile@@AEBA?AW4ErrorCode@1@AEAUInfo@1@@Z": {
+      "rva": 15468784,
+      "size": null
+    },
+    "??0BSSystemFile@@QEAA@XZ": {
+      "rva": 15466896,
+      "size": null
+    },
+    "??4BSSystemFile@@QEAAAEAV0@$$QEAV0@@Z": {
+      "rva": 15466976,
+      "size": null
+    },
+    "?DoClose@BSSystemFile@@AEAAXXZ": {
+      "rva": 15468896,
+      "size": null
+    },
+    "?SetTime@BSSystemFile@@SA?AW4ErrorCode@1@PEBDPEBU_FILETIME@@11@Z": {
+      "rva": 15467376,
+      "size": null
+    },
+    "?DeleteFileA@BSSystemFile@@SA?AW4ErrorCode@1@PEBD@Z": {
+      "rva": 15467088,
+      "size": null
+    },
+    "??1BSSystemFile@@QEAA@XZ": {
+      "rva": 15465920,
+      "size": null
+    },
+    "??1BSSystemFileAsyncFunctor@@UEAA@XZ": {
+      "rva": 15466272,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strcpy_s",
+        "rva": "0x17c91f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnitTestBSSystemFile@@YAXXZ",
+        "rva": "0xebff50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManagerState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryManager@@3VMemoryManager@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetThreadScrapHeap@MemoryManager@@QEAAPEAVScrapHeap@@_N@Z",
+        "rva": "0xcdd7e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "rva": "0xcdf660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTestText_1a42c80@@3QBDB",
+        "rva": "0x1a42c80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTestName_1a42c98@@3QBDB",
+        "rva": "0x1a42c98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoOpen@BSSystemFile@@AEAA?AW4ErrorCode@1@PEBDW4AccessMode@1@W4OpenMode@1@_K@Z",
+        "rva": "0xec0410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7BSSystemFileAsyncFunctor@@6B@",
+        "rva": "0x1a42c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoWriteAsync@BSSystemFile@@AEBA?AW4ErrorCode@1@PEBX_K1AEAVBSSystemFileAsyncFunctor@@@Z",
+        "rva": "0xec0840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Wait@BSSystemFileAsyncFunctor@@QEAA_N_N@Z",
+        "rva": "0xec09d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memset",
+        "rva": "0x15a97f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoReadAsync@BSSystemFile@@AEBA?AW4ErrorCode@1@PEAX_K1AEAVBSSystemFileAsyncFunctor@@@Z",
+        "rva": "0xec0790",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "rva": "0xcdfc60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoGetInfo@BSSystemFile@@AEBA?AW4ErrorCode@1@AEAUInfo@1@@Z",
+        "rva": "0xec08f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0BSSystemFile@@QEAA@XZ",
+        "rva": "0xec0190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4BSSystemFile@@QEAAAEAV0@$$QEAV0@@Z",
+        "rva": "0xec01e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DoClose@BSSystemFile@@AEAAXXZ",
+        "rva": "0xec0960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetTime@BSSystemFile@@SA?AW4ErrorCode@1@PEBDPEBU_FILETIME@@11@Z",
+        "rva": "0xec0370",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DeleteFileA@BSSystemFile@@SA?AW4ErrorCode@1@PEBD@Z",
+        "rva": "0xec0250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSSystemFile@@QEAA@XZ",
+        "rva": "0xebfdc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSSystemFileAsyncFunctor@@UEAA@XZ",
+        "rva": "0xebff20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

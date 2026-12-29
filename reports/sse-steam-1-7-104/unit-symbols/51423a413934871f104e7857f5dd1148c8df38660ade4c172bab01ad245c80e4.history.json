@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/51423a413934871f104e7857f5dd1148c8df38660ade4c172bab01ad245c80e4.json",
+  "versions": [
+    {
+      "sha256": "51423a413934871f104e7857f5dd1148c8df38660ade4c172bab01ad245c80e4",
+      "base": null,
+      "added": [
+        "??0Character110_dd66e0@@QEAA@PEAUDefinition_dd66e0@@PEAX1UResourceId_dd66e0@@@Z",
+        "??0CharacterBase_dd66e0@@QEAA@PEAX0UResourceId_dd66e0@@@Z",
+        "??_7Character110_dd66e0@@6BBase00_dd66e0@@@",
+        "??_7Character110_dd66e0@@6BBase18_dd66e0@@@",
+        "??_7Character110_dd66e0@@6BBase98_dd66e0@@@",
+        "?Loadddb2d0_dd66e0@Character110_dd66e0@@QEAAXPEAX@Z",
+        "?ReleaseCharacter_dd66e0@@YAXPEAUCharacter_dd66e0@@@Z",
+        "?Reserve@CharacterArrayStorage_dd66e0@@QEAAXPEBX_K@Z",
+        "?GetEnvironment@CharacterBase_dd66e0@@QEAAPEAUEnvironment_dd66e0@@XZ",
+        "?GetPrototypeStore@CharacterBase_dd66e0@@QEAAPEAUPrototypeStore_dd66e0@@XZ",
+        "?GetPrototype@PrototypeStore_dd66e0@@QEAAPEAUObject_dd66e0@@PEAUEnvironment_dd66e0@@H@Z",
+        "?ReleaseInternal@Object_dd66e0@@QEAAXXZ",
+        "?Finishdda760_dd66e0@Character110_dd66e0@@QEAAXXZ"
+      ]
+    }
+  ]
+}

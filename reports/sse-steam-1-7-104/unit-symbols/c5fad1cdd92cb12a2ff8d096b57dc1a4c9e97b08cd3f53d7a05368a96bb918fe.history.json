@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c5fad1cdd92cb12a2ff8d096b57dc1a4c9e97b08cd3f53d7a05368a96bb918fe.json",
+  "versions": [
+    {
+      "sha256": "c5fad1cdd92cb12a2ff8d096b57dc1a4c9e97b08cd3f53d7a05368a96bb918fe",
+      "base": null,
+      "added": [
+        "?ProjectConstraints@bhkConstraintProjector_10507c0@@QEAAXXZ",
+        "?Initialise@Owner10a20d0@@QEAAXH@Z",
+        "?Project_10a2190@@YAXAEBVOwner10a20d0@@PEAU?$hkArray@PEAVhkpConstraintInstance@@@@PEAXM@Z",
+        "?RemoveReferences@@YAXPEBQEAVhkpConstraintInstance@@HH@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/eb6caf47efd041b8eb082fb54f32b078bde0ad037e6998b5b2a6d0c47ff77761.json",
+  "versions": [
+    {
+      "sha256": "eb6caf47efd041b8eb082fb54f32b078bde0ad037e6998b5b2a6d0c47ff77761",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "?IsFlagSet@TESFaction@@QEBA_NH@Z"
+      ]
+    }
+  ]
+}

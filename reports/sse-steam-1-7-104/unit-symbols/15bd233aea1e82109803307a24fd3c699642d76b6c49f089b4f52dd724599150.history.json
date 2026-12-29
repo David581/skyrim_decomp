@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/15bd233aea1e82109803307a24fd3c699642d76b6c49f089b4f52dd724599150.json",
+  "versions": [
+    {
+      "sha256": "15bd233aea1e82109803307a24fd3c699642d76b6c49f089b4f52dd724599150",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CheckShouldEquip@CombatInventoryItemTorch@@UEAA_NPEAVCombatController@@@Z",
+        "?IsFleeing@CombatController_82e640@@QEBA_NXZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetEquippedLeftHand@AIProcess@@QEAAPEAVTESForm@@XZ",
+        "?CalculateDarkEnoughForTorch@Actor_82e640@@QEAA_NXZ",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

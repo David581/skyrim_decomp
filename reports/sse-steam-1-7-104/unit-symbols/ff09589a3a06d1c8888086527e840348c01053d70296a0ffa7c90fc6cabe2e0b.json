@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?CalcMeleeAttackChance@CombatAIFormulas@@SAMPEBVActor@@0@Z": {
+      "rva": 9381664,
+      "size": 264
+    },
+    "?CalcOffensiveMult@CombatAIFormulas@@SAMPEBVActor@@@Z": {
+      "rva": 9378512,
+      "size": null
+    },
+    "?g_chanceMax20a1750@@3MA": {
+      "rva": 34215760,
+      "size": null
+    },
+    "?g_chanceMin20a1738@@3MA": {
+      "rva": 34215736,
+      "size": null
+    },
+    "?Interpolate@CombatAIFormulas@@SAMMMM@Z": {
+      "rva": 9378672,
+      "size": null
+    },
+    "?IsTargetIncapacitated@CombatUtilities@@SA_NPEBVActor@@@Z": {
+      "rva": 8825392,
+      "size": null
+    },
+    "?GetCombatStyle@Actor@@QEBAPEAVTESCombatStyle@@XZ": {
+      "rva": 7110656,
+      "size": null
+    },
+    "?g_blockingSwingMult20a1918@@3MA": {
+      "rva": 34216216,
+      "size": null
+    },
+    "?Function868e80@CombatUtilities@@SA_NPEBVActor@@@Z": {
+      "rva": 8818304,
+      "size": null
+    },
+    "?CalcDefensiveMult@CombatAIFormulas@@SAMPEBVActor@@@Z": {
+      "rva": 9378640,
+      "size": null
+    },
+    "?g_blockingMultMin20a18e8@@3MA": {
+      "rva": 34216168,
+      "size": null
+    },
+    "?g_blockingMultMax20a1900@@3MA": {
+      "rva": 34216192,
+      "size": null
+    },
+    "?g_lastAttackBonus20a17e0@@3MA": {
+      "rva": 34215904,
+      "size": null
+    },
+    "?gFloat324430c@@3MA": {
+      "rva": 52708108,
+      "size": null
+    },
+    "?g_lastAttackBonusTime20a17f8@@3MA": {
+      "rva": 34215928,
+      "size": null
+    },
+    "?MapRangeClamped@CombatAIFormulas@@SAMMMMMM@Z": {
+      "rva": 9378704,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalcMeleeAttackChance@CombatAIFormulas@@SAMPEBVActor@@0@Z",
+        "rva": "0x8f2720",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalcOffensiveMult@CombatAIFormulas@@SAMPEBVActor@@@Z",
+        "rva": "0x8f1ad0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_chanceMax20a1750@@3MA",
+        "rva": "0x20a1750",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_chanceMin20a1738@@3MA",
+        "rva": "0x20a1738",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Interpolate@CombatAIFormulas@@SAMMMM@Z",
+        "rva": "0x8f1b70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsTargetIncapacitated@CombatUtilities@@SA_NPEBVActor@@@Z",
+        "rva": "0x86aa30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCombatStyle@Actor@@QEBAPEAVTESCombatStyle@@XZ",
+        "rva": "0x6c8000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_blockingSwingMult20a1918@@3MA",
+        "rva": "0x20a1918",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function868e80@CombatUtilities@@SA_NPEBVActor@@@Z",
+        "rva": "0x868e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalcDefensiveMult@CombatAIFormulas@@SAMPEBVActor@@@Z",
+        "rva": "0x8f1b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_blockingMultMin20a18e8@@3MA",
+        "rva": "0x20a18e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_blockingMultMax20a1900@@3MA",
+        "rva": "0x20a1900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lastAttackBonus20a17e0@@3MA",
+        "rva": "0x20a17e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?gFloat324430c@@3MA",
+        "rva": "0x324430c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_lastAttackBonusTime20a17f8@@3MA",
+        "rva": "0x20a17f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MapRangeClamped@CombatAIFormulas@@SAMMMMMM@Z",
+        "rva": "0x8f1b90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

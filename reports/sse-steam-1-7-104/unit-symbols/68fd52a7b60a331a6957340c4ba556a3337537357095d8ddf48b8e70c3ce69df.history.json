@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/68fd52a7b60a331a6957340c4ba556a3337537357095d8ddf48b8e70c3ce69df.json",
+  "versions": [
+    {
+      "sha256": "68fd52a7b60a331a6957340c4ba556a3337537357095d8ddf48b8e70c3ce69df",
+      "base": null,
+      "added": [
+        "?ForceLocIntoAlias@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?Script_tls_0x620@@3PEAVTESQuest@@EA",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?ForceLocIntoAlias@TESQuest@@QEAAXIPEAVBGSLocation@@@Z"
+      ]
+    }
+  ]
+}

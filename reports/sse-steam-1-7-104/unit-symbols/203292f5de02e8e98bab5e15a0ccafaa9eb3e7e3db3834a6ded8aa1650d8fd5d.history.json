@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/203292f5de02e8e98bab5e15a0ccafaa9eb3e7e3db3834a6ded8aa1650d8fd5d.json",
+  "versions": [
+    {
+      "sha256": "203292f5de02e8e98bab5e15a0ccafaa9eb3e7e3db3834a6ded8aa1650d8fd5d",
+      "base": null,
+      "added": [
+        "?Insert@PointerKeyMap_c786c0@@QEAAHAEAVhkMemoryAllocator@@_KUValue@1@@Z",
+        "?ResizeTable@PointerKeyMap_c786c0@@QEAAXAEAVhkMemoryAllocator@@H@Z"
+      ]
+    }
+  ]
+}

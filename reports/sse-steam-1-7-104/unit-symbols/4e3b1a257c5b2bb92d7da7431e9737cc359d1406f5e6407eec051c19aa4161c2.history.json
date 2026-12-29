@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4e3b1a257c5b2bb92d7da7431e9737cc359d1406f5e6407eec051c19aa4161c2.json",
+  "versions": [
+    {
+      "sha256": "4e3b1a257c5b2bb92d7da7431e9737cc359d1406f5e6407eec051c19aa4161c2",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?AddOrRemoveLODWater@@YAXPEAUSub_511630@@PEBQEAE@Z",
+        "?g_tombstone20b3360@@3IA",
+        "?g_waterLODNode@@3V?$NiPointer@VNiNode@@@@A",
+        "?g_waterSystem21a05e8@@3PEAVTESWaterSystem@@EA",
+        "?AddLODWater52d0d0@TESWaterSystem@@QEAAXPEAVBSTriShape@@PEAVTESWorldSpace@@PEAVNiNode@@2_N@Z",
+        "?RemoveLODWater@TESWaterSystem@@QEAAXPEAVNiAVObject@@PEAVNiNode@@@Z",
+        "?g_queuedTaskManager31fd0e8@@3PEAVQueuedTaskManager51c340@@EA",
+        "?Function514ca0@QueuedTaskQueue51c340@@QEAAXPEAVQueuedTaskEntry51c340@@H@Z",
+        "??1TerrainHandle511c20@@QEAA@XZ"
+      ]
+    }
+  ]
+}

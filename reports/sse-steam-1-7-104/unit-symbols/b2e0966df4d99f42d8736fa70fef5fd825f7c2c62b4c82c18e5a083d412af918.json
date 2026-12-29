@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetMemoryBlocks@hkaMirroredSkeleton@@QEBAXPEAUMemoryBlockbfca40@@@Z": {
+      "rva": 12569152,
+      "size": 100
+    },
+    "?GetNumBones@hkaMirroredSkeleton@@QEBAHXZ": {
+      "rva": 12571056,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetMemoryBlocks@hkaMirroredSkeleton@@QEBAXPEAUMemoryBlockbfca40@@@Z",
+        "rva": "0xbfca40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetNumBones@hkaMirroredSkeleton@@QEBAHXZ",
+        "rva": "0xbfd1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

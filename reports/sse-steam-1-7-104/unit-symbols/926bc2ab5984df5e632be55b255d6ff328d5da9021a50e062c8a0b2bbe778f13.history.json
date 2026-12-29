@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/926bc2ab5984df5e632be55b255d6ff328d5da9021a50e062c8a0b2bbe778f13.json",
+  "versions": [
+    {
+      "sha256": "926bc2ab5984df5e632be55b255d6ff328d5da9021a50e062c8a0b2bbe778f13",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateDynamicTriShape@Utility@BSGraphics@@YAPEAVBSDynamicTriShape_1017ee0@@IIPEBGIPEBVNiPoint3@@PEBUNiPoint2@@PEBUNiColorA@@11133PEBE33PEBM@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?PackVertexData@Utility@BSGraphics@@YA_KIPEBVNiPoint3@@PEBUNiPoint2@@PEBUNiColorA@@00022PEBE22PEBMPEADAEAIPEBGIPEAMI@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSDynamicTriShape_1017ee0@@QEAA@_KIII@Z",
+        "?LockDynamicData@BSDynamicTriShape_1017ee0@@QEAAPEAXXZ",
+        "?g_renderer@@3VRenderer@BSGraphics@@A",
+        "?CreateDynamicTriShape@Renderer@BSGraphics@@QEAAPEAUDynamicLineShape@2@PEBXI_KIPEBGI@Z",
+        "?ComputeFromData@NiBound@@QEAAXHPEBVNiPoint3@@@Z",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "?UnlockDynamicData@BSDynamicTriShape_1017ee0@@QEAAXXZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

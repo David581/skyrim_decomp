@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/23e6393f15833c26d166dead3c8c44633b233368bb8980f69ed6bc3d6af513b7.json",
+  "versions": [
+    {
+      "sha256": "23e6393f15833c26d166dead3c8c44633b233368bb8980f69ed6bc3d6af513b7",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0?$BSTStaticFreeList@V?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@UBSTSmartPointerIntrusiveRefCount@@@@$0CAA@@@QEAA@XZ",
+        "??_7?$BSTStaticFreeList@V?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@UBSTSmartPointerIntrusiveRefCount@@@@$0CAA@@@6B@",
+        "??1FreeListElement9ec060@@QEAA@XZ",
+        "??0FreeListElement9ec060@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "??1?$BSTFreeList@V?$BSTSmartPointer@VDelayFunctor@SkyrimScript@@UBSTSmartPointerIntrusiveRefCount@@@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

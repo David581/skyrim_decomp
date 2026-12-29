@@ -1,115 +1,85 @@
-// Source exposure: mixed (CrashLogger PDB names and the pinned image listing).
-// Code origin: original reconstruction written from the pinned image listing; names from CrashLogger PDB as labelled.
-// SPDX-License-Identifier: CC0-1.0
-// BSTDerivedCreator_CombatAreaStandard_CombatObject_, BSTDerivedCreator_CombatAreaStandard_CombatObject_::Func2, NiRefObject, CombatAreaStandard: CRASHLOGGER_PDB(59818@2026.10.24)
-// AreaHeapManager, AreaPoint3, AreaRefPtr, CombatObject, CombatArea, InitHeap, GetMem, g_areaHeapManager, g_areaHeapInitState, g_defaultCenterX, g_defaultCenterY, g_defaultCenterZ, ms_totalObjects, refCount, field20, center, x, y, z, ptr, field40, unk0C, unk10, unk28, unk3C, unk48: GUESS(low)
+// Source exposure: mixed (the image's run-time type information; CrashLogger PDB names; the creator template from fo4-private through BSTDerivedCreator.h; community declarations through the included headers; the pinned image listing).
+// Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations follow the merged unit skyrim/ai/combat/CombatAreaStandard_80f1f0.h and the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// CombatArea_80fcc0, CombatAreaRadius_80fcc0, CombatAreaStandard_80fcc0: STANDIN EXE_RTTI; the classes are CombatArea, CombatAreaRadius and CombatAreaStandard
+// AreaLocation_80fcc0, unk10, areaForm, unk28, unk2C, unk2D, location, radius, g_zeroPoint331c458, a_size: GUESS(low); the member names of the merged unit skyrim/ai/combat/CombatAreaStandard_80f1f0.h
+// BSTDerivedCreator_CombatAreaStandard_CombatObject_: CRASHLOGGER_PDB(59818@2026.10.24); its spelling of the creator the type information names
+// BSTDerivedCreator::Create: SIBLING(fo4-private@1b765c70, author-permission); adapted body, through BSTDerivedCreator.h
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
-#include <intrin.h>
 
-class AreaHeapManager
+#include "bscore/MemoryManager.h"
+#include "bssystem/BSTDerivedCreator.h"
+#include "skyrim/ai/combat/CombatAreaStandard_80f1f0.h"
+
+// The point a location starts with.
+extern const NiPoint3 g_zeroPoint331c458;
+
+// The merged CombatArea has no default constructor.
+class CombatArea_80fcc0 : public CombatObject
 {
 public:
-    void  InitHeap(std::uint32_t* a_state);                                         // external: 0xcde810
-    void* GetMem(std::size_t a_size, std::uint32_t a_align, bool a_alignRequested); // external: 0xcde250
-};
-
-extern AreaHeapManager g_areaHeapManager;   // external: 0x369a810
-extern std::uint32_t   g_areaHeapInitState; // external: 0x369ac98
-extern float           g_defaultCenterX;    // external: 0x331c458
-extern float           g_defaultCenterY;    // external: 0x331c45c
-extern float           g_defaultCenterZ;    // external: 0x331c460
-
-class NiRefObject
-{
-public:
-    NiRefObject() : refCount(0)
+    // Starts with a cleared timer. The owner, the form and the flags are left as they are.
+    CombatArea_80fcc0()
     {
-        // Atomically increment the global live NiRefObject counter.
-        _InterlockedIncrement(reinterpret_cast<volatile long*>(&ms_totalObjects));  // volatile: interlocked intrinsic requires volatile long pointer
+        unk20.aiTimer = 0.0f;
+        unk20.timer = 0.0f;
     }
 
-    virtual ~NiRefObject();  // 00
-
-    static long ms_totalObjects;  // external: 0x331c620
-
-    std::uint32_t refCount;  // 08
-    std::uint32_t unk0C;     // 0C
-};
-static_assert(offsetof(NiRefObject, refCount) == 0x08, "NiRefObject::refCount offset");
-static_assert(sizeof(NiRefObject) == 0x10, "NiRefObject size");
-
-class CombatObject : public NiRefObject
-{
-public:
-    CombatObject() : field20(0) {}
-
-    ~CombatObject() override;  // 00
-
-    std::uint64_t unk10[2];  // 10
-    std::uint64_t field20;   // 20
-    std::uint64_t unk28;     // 28
-};
-static_assert(offsetof(CombatObject, field20) == 0x20, "CombatObject::field20 offset");
-static_assert(sizeof(CombatObject) == 0x30, "CombatObject size");
-
-struct AreaPoint3
-{
-    AreaPoint3() : x(g_defaultCenterX), y(g_defaultCenterY), z(g_defaultCenterZ) {}
-
-    float x;  // 00
-    float y;  // 04
-    float z;  // 08
-};
-static_assert(sizeof(AreaPoint3) == 0x0C, "AreaPoint3 size");
-
-struct AreaRefPtr
-{
-    AreaRefPtr() : ptr(nullptr) {}
-
-    void* ptr;  // 00
-};
-static_assert(sizeof(AreaRefPtr) == 0x08, "AreaRefPtr size");
-
-class CombatArea : public CombatObject
-{
-public:
-    CombatArea() {}
-
-    ~CombatArea() override;  // 00
-
-    AreaPoint3    center;   // 30
-    std::uint32_t unk3C;    // 3C
-    AreaRefPtr    field40;  // 40
-    std::uint64_t unk48;    // 48
-};
-static_assert(offsetof(CombatArea, center) == 0x30, "CombatArea::center offset");
-static_assert(offsetof(CombatArea, field40) == 0x40, "CombatArea::field40 offset");
-static_assert(sizeof(CombatArea) == 0x50, "CombatArea size");
-
-class CombatAreaStandard : public CombatArea
-{
-public:
-    CombatAreaStandard() {}
-
-    ~CombatAreaStandard() override;  // 00
-
-    static void* operator new(std::size_t a_size)
+    // The engine heap. The specification is throw() because the caller tests the result before it constructs.
+    static void* operator new(std::size_t a_size) throw()
     {
-        if (g_areaHeapInitState != 2)
-        {
-            g_areaHeapManager.InitHeap(&g_areaHeapInitState);
-        }
-        return g_areaHeapManager.GetMem(a_size, 0, false);
+        return MemoryManager::Instance().Allocate(a_size, 0, false);
+    }
+
+    void*         unk10;     // 10
+    TESForm*      areaForm;  // 18
+    AITimer       unk20;     // 20
+    std::uint32_t unk28;     // 28
+    std::uint8_t  unk2C;     // 2C
+    std::uint8_t  unk2D;     // 2D
+};
+static_assert(sizeof(CombatArea_80fcc0) == 0x30, "CombatArea size");
+
+// The merged AreaLocation has no default constructor.
+struct AreaLocation_80fcc0 : public AreaLocation
+{
+    // Starts at the zero point, in no space.
+    AreaLocation_80fcc0()
+    {
+        position = g_zeroPoint331c458;
+        space = nullptr;
     }
 };
-static_assert(sizeof(CombatAreaStandard) == 0x50, "CombatAreaStandard size");
+static_assert(sizeof(AreaLocation_80fcc0) == 0x18, "AreaLocation size");
 
-// Factory creator that constructs a default-initialized CombatAreaStandard from the engine heap.
-class BSTDerivedCreator_CombatAreaStandard_CombatObject_
+// The merged CombatAreaRadius has no default constructor.
+class CombatAreaRadius_80fcc0 : public CombatArea_80fcc0
 {
 public:
-    CombatAreaStandard* Func2();  // compared: 0x80fcc0
+    // The radius is left as it is.
+    CombatAreaRadius_80fcc0() {}
+
+    std::uint32_t GetObjectType() override;  // 02
+
+    AreaLocation_80fcc0 location;  // 30
+    float               radius;    // 48
+};
+static_assert(offsetof(CombatAreaRadius_80fcc0, radius) == 0x48, "CombatAreaRadius::radius offset");
+
+// The merged CombatAreaStandard has no default constructor.
+class CombatAreaStandard_80fcc0 : public CombatAreaRadius_80fcc0
+{
+public:
+    CombatAreaStandard_80fcc0() {}
+
+    std::uint32_t GetObjectType() override;  // 02
+};
+static_assert(sizeof(CombatAreaStandard_80fcc0) == 0x50, "the size the creator requests");
+
+// The creator of standard areas.
+class BSTDerivedCreator_CombatAreaStandard_CombatObject_ : public BSTDerivedCreator<CombatAreaStandard_80fcc0, CombatObject>
+{
 };

@@ -1,6 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (the pinned image listing; declarations of bssystem/WebRequest_1353b50.h, unmapped/support/FreeFunction_1305bc0.h and unmapped/support/ServiceQueue_13485b0.h, labelled there).
 // SPDX-License-Identifier: CC0-1.0
+// Code origin: original reconstruction from the pinned image listing.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x12de2b0 SessionCall12de2b0::Submit<Operation12d6e00>
 // CI hash: 0x12de2b0 ??$Submit@VOperation12d6e00@@UResponse12da290@@UArgument134a090@@@SessionCall12de2b0@@SA?AVServiceResult@@_KAEBUArgument134a090@@AEAV?$ResponseFactory@UResponse12da290@@@@@Z
@@ -31,7 +31,7 @@
 // Adapted bodies: none.
 #include "SessionCall12de2b0.h"
 
-// The calls that only need a session.
+// The calls that need nothing but a session.
 template ServiceResult SessionCall12de2b0::Submit<Operation12d6e00>(std::uint64_t, const Argument134a090&, ResponseFactory<Response12da290>&);
 template ServiceResult SessionCall12de2b0::Submit<Operation12d6e80>(std::uint64_t, const Argument134c460&, ResponseFactory<Response12da290>&);
 template ServiceResult SessionCall12de2b0::Submit<Operation12d6f00>(std::uint64_t, const Argument134dc00&, ResponseFactory<Response12da550>&);

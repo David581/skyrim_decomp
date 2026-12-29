@@ -1,8 +1,8 @@
 // Source exposure: mixed (pinned image listing; CrashLogger PDB names; Fallout 4 PDB layout hint).
-// Code origin: original, from the pinned image listing; names also from the PDB facts.
+// Code origin: original, from the pinned image listing; names also from the PDB facts. The smart pointer's copy constructor follows NiPointer in bsshader/ShadowSceneNode.h.
 // CombatBehaviorFollowPath, CombatBehaviorFollowPath::CombatBehaviorFollowPath: CRASHLOGGER_PDB(59818@2026.10.24)
 // spPath: SYMBOLS(fo4-pdb)
-// NiRefObjectStandIn, NiPointerStandIn, NiPointerStandIn::Attach, refCount, ptr: GUESS(low)
+// NiRefObjectStandIn, NiPointerStandIn, NiPointerStandIn::Acquire, refCount, ptr: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -25,17 +25,17 @@ public:
     NiPointerStandIn(const NiPointerStandIn& a_rhs) :
         ptr(a_rhs.ptr)
     {
-        Attach(a_rhs.ptr);
+        ptr = Acquire(a_rhs.ptr);
     }
 
-    // Takes a reference on a_target and holds it; shared with assignment.
-    void Attach(T* a_target)
+    // Takes a reference on the target, if there is one, and hands it back.
+    static T* Acquire(T* a_target)
     {
         if (a_target) {
             // Interlocked increment: the reference count is shared between threads.
             _InterlockedIncrement(&a_target->refCount);
         }
-        ptr = a_target;
+        return a_target;
     }
 
     T* ptr;  // offset 00

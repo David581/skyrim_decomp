@@ -1,5 +1,5 @@
-// Source exposure: mixed (the public sibling momusdigital/f4_decomp; CommonLibSSE-NG declarations; other repository units; the pinned image listing).
-// Code origin: adapted from the public sibling; the second exit-edge search, the steps toward the centre of the triangle and the edge information follow the pinned image listing; the operators of NiPoint3 are plain member-by-member arithmetic written for this unit, independently of the point classes listed below as similar (only the names are the community ones).
+// Source exposure: mixed (the public sibling momusdigital/f4_decomp; CommonLibSSE-NG declarations; other repository units, among them bscore/BSTSmartPointer_73cb60.h; the pinned image listing).
+// Code origin: adapted from the public sibling; the second exit-edge search, the steps toward the centre of the triangle and the edge information follow the pinned image listing; the reference count of the navmesh is the one of bscore/BSTSmartPointer_73cb60.h; the operators of NiPoint3 are plain member-by-member arithmetic written for this unit, independently of the point classes listed below as similar (only the names are the community ones).
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140010000_c_o2.cpp:268
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140010000_c_o2.cpp:241 is the source of FindMatchingEdgeFunctorUseHandles::operator() (adapted; CC0-1.0)
@@ -24,7 +24,8 @@
 // The origin check also reports NiPoint3::operator+= as similar to CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiPoint3.cpp:58 (MIT); that file was not opened while drafting.
 // BSNavmeshRaycast, Cast, matchEdge, canTraverse, result, BSFastNavmeshTriHandle, BSFastNavmeshEdgeHandle, BSFastNavmeshEdgeLocation, navmesh, triangle, edge, FindMatchingEdgeFunctorUseHandles, NullEdgeTraversalFunctor, CombatNavmeshUtilities, CheckNavmeshLineOfSightFilter, CheckPathingLineOfSightFilter, GetCenter, FindExitEdge, ComputeTriangleZForLocation: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // NiPoint3, x, y, z, BSNavmesh, BSNavmeshVertex, BSNavmeshTriangle, BSNavmeshEdgeExtraInfo, BSNavmeshTriangleEdgePortal, EDGE_EXTRA_INFO_TYPE, kLedgeUp, kLedgeDown, location, vertices, triangles, extraEdgeInfo, type, portal, otherMeshID, edgeIndex: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GetEdgeExtraInfo, GetTriangle, fEpsilonSC, MoveToward, Set, a_navmesh, a_triangle, a_edge, data, capacity, unk0C, count, unk14, unk07, size, flags, unk00, unk08, start, end, SearchNodeFunctor8e3530, EdgeFilter, point, goal, fraction, other, scale, index, from, to, exitPoint, fromOnEdge, toOnEdge, a_triIndex, a_edgeIndex, a_outV0, a_outV1, a_otherEdge, a_fraction, matchingEdge, info, success, position, target, current, steps, targetOnEdge, positionOnEdge, next, edgeStart, edgeEnd, centre, edgeDirection, toTarget, corners, sum, difference, product, t: GUESS(low)
+// GetEdgeExtraInfo, GetTriangle, fEpsilonSC, MoveToward, Set, a_navmesh, a_triangle, a_edge, data, capacity, unk0C, count, unk14, unk07, size, flags, start, end, SearchNodeFunctor8e3530, EdgeFilter, point, goal, fraction, other, scale, index, from, to, exitPoint, fromOnEdge, toOnEdge, a_triIndex, a_edgeIndex, a_outV0, a_outV1, a_otherEdge, a_fraction, matchingEdge, info, success, position, target, current, steps, targetOnEdge, positionOnEdge, next, edgeStart, edgeEnd, centre, edgeDirection, side, corners, sum, t, Function11dfcf0, a_otherNavmesh, a_otherTriangle, a_x, a_y, a_z: GUESS(low)
+// BSIntrusiveRefCounted, BSTSmartPointer: from bscore/BSTSmartPointer_73cb60.h, labelled there
 // NavmeshArray: GUESS(low) STANDIN
 // Function11df7f0, Function11e0100, Function11fb290: GUESS(low) STANDIN; the names of the units that define them
 #pragma once
@@ -32,11 +33,15 @@
 #include <cstddef>
 #include <cstdint>
 
+#include "../../bscore/BSTSmartPointer_73cb60.h"
+
 // A point or a direction in the world.
 struct NiPoint3
 {
     // The origin.
     NiPoint3() : x(0.0f), y(0.0f), z(0.0f) {}
+    // A point from its components.
+    NiPoint3(float a_x, float a_y, float a_z) : x(a_x), y(a_y), z(a_z) {}
     // Copies the three components.
     NiPoint3(const NiPoint3& other) : x(other.x), y(other.y), z(other.z) {}
     // Assigns the three components.
@@ -150,9 +155,11 @@ struct BSFastNavmeshEdgeHandle;
 
 // The walkable surface of a cell, reduced to what the ray uses. A stand-in (reconstruction/README.md, "Stand-ins"): the
 // shared BSNavmesh.h does not declare these arrays, so this unit does not include it.
-class BSNavmesh
+class BSNavmesh : public BSIntrusiveRefCounted
 {
 public:
+    virtual ~BSNavmesh();  // 00
+
     // Finds the edge through which the way between two points leaves a triangle; -1 when it ends inside.
     int FindExitEdge(std::uint16_t triangle, int edge, const NiPoint3& from, const NiPoint3& to, NiPoint3& exitPoint, bool* fromOnEdge, bool* toOnEdge) const;
     // Gives the two ends of an edge.
@@ -162,6 +169,8 @@ public:
     // Finds the same edge in the neighbouring triangle and tells whether there is one. Callee at 0x11e0100; the merged unit that
     // has it, BSNavmesh.cpp, reads and fills the two handles through records of its own.
     static bool Function11e0100(const BSFastNavmeshEdgeHandle* a_edge, BSFastNavmeshEdgeHandle* a_otherEdge);
+    // Finds the same edge in the neighbouring triangle, with the navmesh there held by a smart pointer.
+    bool Function11dfcf0(std::uint16_t a_triangle, int a_edge, BSTSmartPointer<BSNavmesh>& a_otherNavmesh, std::uint16_t& a_otherTriangle, int& a_otherEdge) const;  // callee at 0x11dfcf0
 
     // The extra information of an edge, or null when it has none.
     const BSNavmeshEdgeExtraInfo* GetEdgeExtraInfo(std::uint16_t triangle, int edge) const
@@ -192,8 +201,6 @@ public:
         return centre * 0.333333f;  // one third, as the sibling writes it
     }
 
-    std::uint64_t unk00;  // 00
-    std::uint64_t unk08;  // 08
     NavmeshArray<BSNavmeshVertex> vertices;  // 10
     NavmeshArray<BSNavmeshTriangle> triangles;  // 28
     NavmeshArray<BSNavmeshEdgeExtraInfo> extraEdgeInfo;  // 40

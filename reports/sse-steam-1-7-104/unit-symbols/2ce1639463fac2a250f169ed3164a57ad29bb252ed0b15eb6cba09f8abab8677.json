@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?SaveBinary@Partition@@QEAAXAEAUPartitionStream@@@Z": {
+      "rva": 15760160,
+      "size": 1086
+    },
+    "?indexCount@Partition@@QEBAIXZ": {
+      "rva": 15761760,
+      "size": null
+    },
+    "?PartitionHeapState@@3IA": {
+      "rva": 57257112,
+      "size": null
+    },
+    "?PartitionStorage@@3UPartitionHeap@@A": {
+      "rva": 57255952,
+      "size": null
+    },
+    "?PartitionInitialize@@YAXPEAUPartitionHeap@@PEAI@Z": {
+      "rva": 13494288,
+      "size": null
+    },
+    "?PartitionAllocate@@YAPEAXPEAUPartitionHeap@@_KI_N@Z": {
+      "rva": 13492816,
+      "size": null
+    },
+    "?PartitionRelease@@YAXPEAX_K@Z": {
+      "rva": 22705212,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?SaveBinary@Partition@@QEAAXAEAUPartitionStream@@@Z",
+        "rva": "0xf07b20",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?indexCount@Partition@@QEBAIXZ",
+        "rva": "0xf08160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PartitionHeapState@@3IA",
+        "rva": "0x369ac98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PartitionStorage@@3UPartitionHeap@@A",
+        "rva": "0x369a810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PartitionInitialize@@YAXPEAUPartitionHeap@@PEAI@Z",
+        "rva": "0xcde810",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PartitionAllocate@@YAPEAXPEAUPartitionHeap@@_KI_N@Z",
+        "rva": "0xcde250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PartitionRelease@@YAXPEAX_K@Z",
+        "rva": "0x15a743c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -228,6 +228,7 @@ public:
 
     BSPathingLocation();                                                                          // callee at 0x11b65c0
     BSPathingLocation(const NiPoint3& a_location, const BSTSmartPointer<BSPathingCell>& a_cell);  // callee at 0x11b6810
+    BSPathingLocation(const NiPoint3& a_location, BSNavmeshInfo* a_navMeshInfo, std::uint16_t a_triangle);  // callee at 0x11b6900
     ~BSPathingLocation();                                                                         // callee at 0x11b6ab0
     BSPathingLocation& operator=(const BSPathingLocation& a_rhs);                                 // callee at 0x11b6ae0
 

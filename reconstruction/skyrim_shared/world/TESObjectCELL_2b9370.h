@@ -1,4 +1,4 @@
-// Source exposure: mixed (community headers and CrashLogger PDB names; compared functions from the pinned image).
+// Source exposure: mixed (community headers and CrashLogger PDB names; compared functions from the pinned image; sibling game code named by the origin check only).
 // Code origin: declarations after CommonLibSSE-NG and the CrashLogger names; members at the offsets the compared function reads
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BaseFormComponent, TESForm, TESWorldSpace, TESObjectCELL, FORM: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -9,6 +9,8 @@
 // GroupType: GUESS(medium); the group kinds of the plugin file format, in their numeric order
 // TESObjectCELL::GetWorldSpace: GUESS(low); inline accessor, the world space of an exterior cell
 // g_tes4RecordType: GUESS; global at RVA 0x2078250, the record type a group header carries (name kept from TESFile.h)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403a0000_0_f5_mnipoint2.cpp:98 resembles TESObjectCELL::IsInteriorCell (found by a later origin check; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403f0000_4_o2.cpp:1231 resembles TESObjectCELL::GetWorldSpace (found by a later origin check; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstdint>

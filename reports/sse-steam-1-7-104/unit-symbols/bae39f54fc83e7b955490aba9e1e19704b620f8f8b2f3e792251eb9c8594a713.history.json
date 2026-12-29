@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bae39f54fc83e7b955490aba9e1e19704b620f8f8b2f3e792251eb9c8594a713.json",
+  "versions": [
+    {
+      "sha256": "bae39f54fc83e7b955490aba9e1e19704b620f8f8b2f3e792251eb9c8594a713",
+      "base": null,
+      "added": [
+        "?addRayHit@RotateNormalHitCollector@@UEAAXAEBUBody_b48430@@AEBURayHit_b48430@@@Z"
+      ]
+    }
+  ]
+}

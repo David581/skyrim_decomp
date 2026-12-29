@@ -1,0 +1,197 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "77eebc395d92d690626b738fad4e59979dc8444a2ef26abee2932b5c800446df",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bsinput/BSDirectInputManager.h",
+          "reconstruction/bsinput/BSWin32KeyboardDevice_e127c0.cpp",
+          "reconstruction/bsinput/BSWin32KeyboardDevice_e127c0.h",
+          "reconstruction/unmapped/support/BSInputEventQueue_cfb3f0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "0803f0def5cd38b72552590661e4e25d3c500115",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "6116f26c07c18d2b0f9774a507ee98509bab1fd0",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "33788bbd057dc871ba4fbc483dbd5b8c4f011206dba645e81f63e079b6e5e55f",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "fa12e815aaf65ae8ce02f4737257acf833a7e80782aa5fdd6fa007666f310530",
+    "os": "windows",
+    "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52434054320,
+    "rva": "0xe127c0",
+    "schema": 2,
+    "source_sha256": "377c22867d5041caab9785dc707d919967bdb3852659e0f7b53ddd019325594b",
+    "status": "pass",
+    "symbols": [
+      "?Process@BSWin32KeyboardDevice@@UEAAXM@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "33788bbd057dc871ba4fbc483dbd5b8c4f011206dba645e81f63e079b6e5e55f",
+      "normalized_sha256": "fa12e815aaf65ae8ce02f4737257acf833a7e80782aa5fdd6fa007666f310530",
+      "rva": 14755776,
+      "size": 1027
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/bsinput/BSWin32KeyboardDevice_e127c0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0xe127c0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-noeh.json",
+    "sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "052a903892492fd8d6903fe50c218089198cd6b19af5021c5c8d78e75346d9ee",
+          "code_sections": 1,
+          "object_sha256": "77eebc395d92d690626b738fad4e59979dc8444a2ef26abee2932b5c800446df"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 116,
+          "code_bytes_exact": 911,
+          "code_bytes_total": 1027,
+          "eh": {
+            "bytes": 100,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 12,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "ADDR32NB": 15,
+            "REL32": 14
+          },
+          "self_rva_fields": 15,
+          "unwind": "covered",
+          "unwind_bytes_exact": 52,
+          "unwind_chained_entries": 4,
+          "unwind_entries": 5
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 14755776,
+          "size": 1027,
+          "symbol": "?Process@BSWin32KeyboardDevice@@UEAAXM@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "2d2e80cb1fbe24617771a680f7cc57ee8bc35e8e5f3ba4aa4028efbec0de121e"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/bsinput/BSWin32KeyboardDevice_e127c0.cpp",
+          "source_revision": "377c22867d5041caab9785dc707d919967bdb3852659e0f7b53ddd019325594b"
+        },
+        "symbol_map_sha256": "aca6475f8f63c32994a884880488cd8dc1cad1d148e1d0dfa0e34ec57870f5c6",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xe127c0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/bsinput/BSWin32KeyboardDevice_e127c0.cpp",
+    "digest": "377c22867d5041caab9785dc707d919967bdb3852659e0f7b53ddd019325594b",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bsinput/BSDirectInputManager.h",
+      "reconstruction/bsinput/BSWin32KeyboardDevice_e127c0.cpp",
+      "reconstruction/bsinput/BSWin32KeyboardDevice_e127c0.h",
+      "reconstruction/unmapped/support/BSInputEventQueue_cfb3f0.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/aca6475f8f63c32994a884880488cd8dc1cad1d148e1d0dfa0e34ec57870f5c6.json",
+    "sha256": "aca6475f8f63c32994a884880488cd8dc1cad1d148e1d0dfa0e34ec57870f5c6"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

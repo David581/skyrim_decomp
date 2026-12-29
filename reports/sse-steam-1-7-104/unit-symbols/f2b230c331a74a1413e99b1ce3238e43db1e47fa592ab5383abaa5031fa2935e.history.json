@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f2b230c331a74a1413e99b1ce3238e43db1e47fa592ab5383abaa5031fa2935e.json",
+  "versions": [
+    {
+      "sha256": "f2b230c331a74a1413e99b1ce3238e43db1e47fa592ab5383abaa5031fa2935e",
+      "base": null,
+      "added": [
+        "?SetMul@MotionPair_cb9b40@@QEAAXAEBUMotionMatrix_cb9b40@@AEBU1@@Z"
+      ]
+    }
+  ]
+}

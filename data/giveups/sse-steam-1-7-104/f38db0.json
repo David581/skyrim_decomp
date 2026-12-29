@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xf38db0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two forms of the triangle"
+      ],
+      "still_differs": "53 bytes short after two compares; the branches match well",
+      "suspected_cause": "the types of the capsule and the triangle",
+      "best_similarity": 31.14,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

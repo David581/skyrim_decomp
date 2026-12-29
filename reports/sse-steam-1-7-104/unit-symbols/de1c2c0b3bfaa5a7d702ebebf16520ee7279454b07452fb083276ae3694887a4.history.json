@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/de1c2c0b3bfaa5a7d702ebebf16520ee7279454b07452fb083276ae3694887a4.json",
+  "versions": [
+    {
+      "sha256": "de1c2c0b3bfaa5a7d702ebebf16520ee7279454b07452fb083276ae3694887a4",
+      "base": null,
+      "added": [
+        "__real@ff7fffff",
+        "__real@7f7fffff",
+        "?ComputeScaledTime@NiTimeController_ef86d0@@QEAAMM@Z",
+        "?g_lastHiKeyTime_tls_0x9d0@@3MA",
+        "?g_lastLoKeyTime_tls_0x9d4@@3MA",
+        "?g_lastCycleType_tls_0x9cc@@3IA",
+        "?g_lastTime_tls_0x9d8@@3MA",
+        "?g_lastScaledTime_tls_0x9dc@@3MA",
+        "fmodf"
+      ]
+    }
+  ]
+}

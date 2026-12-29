@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0beefb9f0275fbab03be3e322183b1f0f2bb757da25afcac4a5e375eca32de1e.json",
+  "versions": [
+    {
+      "sha256": "0beefb9f0275fbab03be3e322183b1f0f2bb757da25afcac4a5e375eca32de1e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1BSAnimNoteReceiver@@UEAA@XZ",
+        "??_7BSAnimNoteReceiver@@6B@",
+        "??3@YAXPEAX_K@Z",
+        "??_7Array221580@@6B@",
+        "?Functioneaca30@@YAXPEAX@Z",
+        "??_7AnimNoteReceiverBase221470@@6B@"
+      ]
+    }
+  ]
+}

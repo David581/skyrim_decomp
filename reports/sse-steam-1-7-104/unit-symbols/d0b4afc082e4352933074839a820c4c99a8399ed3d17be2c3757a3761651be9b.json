@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Function122edf0@@YAXPEAU?$BSTSmallArray@UObstaclePolygon@VelocityObstacle@@$03@@II@Z": {
+      "rva": 19066352,
+      "size": 80
+    },
+    "??0ObstaclePolygon@VelocityObstacle@@QEAA@XZ": {
+      "rva": 19168512,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Function122edf0@@YAXPEAU?$BSTSmallArray@UObstaclePolygon@VelocityObstacle@@$03@@II@Z",
+        "rva": "0x122edf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ObstaclePolygon@VelocityObstacle@@QEAA@XZ",
+        "rva": "0x1247d00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

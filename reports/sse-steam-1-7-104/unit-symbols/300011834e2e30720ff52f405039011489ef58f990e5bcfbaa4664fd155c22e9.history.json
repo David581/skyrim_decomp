@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/300011834e2e30720ff52f405039011489ef58f990e5bcfbaa4664fd155c22e9.json",
+  "versions": [
+    {
+      "sha256": "300011834e2e30720ff52f405039011489ef58f990e5bcfbaa4664fd155c22e9",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ToggleMapMarkers@ConsoleFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?Script_tls_0x600@@3_NA",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?g_219ded8@@3PEAVTESDataHandler@@EA",
+        "?Function36ce90@TESDataHandler@@QEAAXW4FormType@@AEAVModifyMapMarkerFunctor@@@Z",
+        "?g_21a05c8@@3PEAVInterfaceStrings@@EA",
+        "?g_21a05c0@@3PEAVUIMessageQueue@@EA",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "?g_369ac98@@3IA",
+        "?g_369a810@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetBlock@MemoryManager@@QEAAPEAX_KI_N@Z",
+        "?GetEmptyString_17eed0@@YAAEBVBSFixedString@@XZ",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_string183f218@@3QBDB",
+        "?g_string183f220@@3QBDB",
+        "?g_format183f228@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?Free@BSScrapArrayAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1ModifyMapMarkerFunctor@@QEAA@XZ"
+      ]
+    }
+  ]
+}

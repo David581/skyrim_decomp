@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1535e70",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "early return",
+        "nested skip test",
+        "fully nested ifs"
+      ],
+      "still_differs": "the depth counter and the skip callback swap saved registers; control flow identical",
+      "suspected_cause": "register allocation priority between the callback and the counter",
+      "best_similarity": 81.44,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "named 16-bit child depth local in the early-return form (improves the draft)",
+        "the same local in the nested form",
+        "inline depth plus one",
+        "incrementing the parameter"
+      ],
+      "still_differs": "the child depth is computed before the loop entry test in the draft and after it in the target",
+      "suspected_cause": "the original computes the depth inside the loop in a form that keeps the same registers",
+      "best_similarity": 97.35,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "opus",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

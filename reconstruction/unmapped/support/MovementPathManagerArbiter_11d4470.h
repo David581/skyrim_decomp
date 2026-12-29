@@ -5,10 +5,15 @@
 // BSReadWriteLock, BSReadLockGuard, BSTSmartPointer: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); from the included headers
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424f0000_f_f4.cpp:117 MovementPathManagerArbiter::SetGoal (the class's members, BSPathManager and the data tracker; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424f0000_f_f4.cpp:401 MovementPathManagerArbiter::ClearGoal (the class's members and ClearPath; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424f0000_f_o2.cpp:826 MovementPathManagerArbiter::PATH_MANAGER_STATE (the names of the states 2 and 3; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1424f0000_f_o2.cpp:536 MovementPathManagerArbiter::SetRequestRestrictions (that the array holds agents and which slot is called; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142540000_4_f4_mbstarrayheap-bstarray-nipoint3copy.cpp:275 IMovementPathManagerAgent::AddRestrictionsForRepath (the name of the slot; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_1406cf600.cpp:166 resembles BSActorPathingMessageQueue::operator new (operatornew in the origin check, which reported it after the draft; CC0-1.0)
-// agents, registerInterface, request, path, messageQueue, id, dataTracker, ClearPath, SetGoal, SetCurrentRequest, ClearGoal, kState_Building, BSActorPathingMessageQueue, IMovementPathManagerDataTracker, ProcessAgentUpdate, SetRequest, BSPathManager, BuildPath: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the member names without the sibling's prefixes
+// agents, registerInterface, request, path, messageQueue, id, dataTracker, ClearPath, SetGoal, SetCurrentRequest, ClearGoal, kState_None, kState_Building, SetStaticPathState, AddRestrictionsForRepath, IMovementPathManagerAgent, BSActorPathingMessageQueue, IMovementPathManagerDataTracker, ProcessAgentUpdate, SetRequest, BSPathManager, BuildPath: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); the member names without the sibling's prefixes
 // LoadGame: CRASHLOGGER_PDB(59818@2026.10.24); from the included header
 // BSIntrusiveRefCounted_11d3ad0: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); BSIntrusiveRefCounted with its constructor
+// kState_Processing, kState_Completed: GUESS(low); after STATE_PROCESSING and STATE_COMPLETED of the sibling's enumeration
+// GetAgent, a_index, a_static: GUESS(low)
 // messages, unk28, unk2C, GetSingleton, a_size, a_messageQueue, a_unk, a_request, a_clear, a_stream: GUESS(low)
 // MovementPathManagerArbiter_11d4470, IMovementQueryPathingState_11d4470: EXE_RTTI STANDIN
 // Slot01, Slot02, Slot03, Slot04, Slot05, Slot06, Slot07, Slot08, Slot0B, HasRequestInState0, HasRequestInState3, HasRequestInState2, HasRequestInState1: GUESS(low)
@@ -82,6 +87,17 @@ public:
     virtual void SetRequest(const PathingRequestPointer& a_request) = 0;  // 02
 };
 
+// One of the movers that take their path from the arbiter.
+class IMovementPathManagerAgent
+{
+public:
+    virtual ~IMovementPathManagerAgent();                                               // 00
+    virtual void Slot01();                                                              // 01
+    virtual void Slot02();                                                              // 02
+    virtual void Slot03();                                                              // 03
+    virtual void AddRestrictionsForRepath(const PathingRequestPointer& a_request) = 0;  // 04
+};
+
 // Builds paths on behalf of everything that moves.
 class BSPathManager
 {
@@ -118,12 +134,12 @@ public:
     bool HasRequestInState2() override;  // compared: 0x11d4590
     bool HasRequestInState1() override;  // compared: 0x11d45f0
 
-    bool SetGoal(const PathingRequestPointer& a_request) override;            // at 0x11d3920, declared only
+    bool SetGoal(const PathingRequestPointer& a_request) override;            // compared: 0x11d3920
     void SetCurrentRequest(const PathingRequestPointer& a_request) override;  // declared only
     void ClearGoal() override;                                                // compared: 0x11d3ad0
     void LoadGame(BSPathingStreamRead* a_stream) override;                    // compared: 0x11d4310
 
-    BSTArray<void*, BSTArrayHeapAllocator>            agents;             // 28
+    BSTArray<IMovementPathManagerAgent*, BSTArrayHeapAllocator> agents;   // 28
     void*                                             registerInterface;  // 40
     std::int32_t                                      pathingState;       // 48
     std::uint32_t                                     unk4C;              // 4C
@@ -136,10 +152,23 @@ public:
     IMovementPathManagerDataTracker*                  dataTracker;        // 78
 
 private:
+    // Nothing is asked for.
+    static constexpr std::int32_t kState_None = 0;
     // The state in which a path is being built.
     static constexpr std::int32_t kState_Building = 1;
+    // The path has arrived; the merged SolutionPublisher::Publish sets this state.
+    static constexpr std::int32_t kState_Processing = 2;
+    // What leads to this state is not known; a new goal treats it like kState_None.
+    static constexpr std::int32_t kState_Completed = 3;
 
-    void ClearPath(bool a_clear);  // callee at 0x11d50c0
+    void ClearPath(bool a_clear);            // callee at 0x11d50c0
+    void SetStaticPathState(bool a_static);  // callee at 0x11d4e50, which the merged Owner11d4e50::Function11d4e50 holds
+
+    // The agent at a place of the array; the merged array has no element access of its own.
+    IMovementPathManagerAgent* GetAgent(std::uint32_t a_index)
+    {
+        return static_cast<IMovementPathManagerAgent**>(agents.QBuffer())[a_index];
+    }
 };
 static_assert(offsetof(MovementPathManagerArbiter_11d4470, pathingState) == 0x48, "pathingState offset");
 static_assert(offsetof(MovementPathManagerArbiter_11d4470, request) == 0x50, "request offset");

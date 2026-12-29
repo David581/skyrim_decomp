@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Functionec68f0@@YAPEAXPEBVArchiveStream@BSResource@@@Z": {
+      "rva": 15493360,
+      "size": 72
+    },
+    "?CopyArchiveSource@@YAXPEBVArchiveStream@BSResource@@AEAUArchiveSourcePtr@2@@Z": {
+      "rva": 15493168,
+      "size": null
+    },
+    "?DeleteArchiveSource@BSResource@@YAXPEAUArchiveSource@1@I@Z": {
+      "rva": 15508768,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Functionec68f0@@YAPEAXPEBVArchiveStream@BSResource@@@Z",
+        "rva": "0xec68f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CopyArchiveSource@@YAXPEBVArchiveStream@BSResource@@AEAUArchiveSourcePtr@2@@Z",
+        "rva": "0xec6830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DeleteArchiveSource@BSResource@@YAXPEAUArchiveSource@1@I@Z",
+        "rva": "0xeca520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

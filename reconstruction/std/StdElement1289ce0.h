@@ -77,6 +77,7 @@ struct Block1288d20
 struct Part1288d20
 {
     Part1288d20(const Part1288d20& a_other);  // callee at 0x1288d20
+    Part1288d20(Part1288d20&& a_other);       // compared: 0x1288a20
     ~Part1288d20();                           // callee at 0x12893f0
 
     std::uint64_t            unk000;   // 000

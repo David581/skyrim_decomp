@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8fcd584441728e690e9b738390b40981eb8294ccbe0f172d5907e037210b53c9.json",
+  "versions": [
+    {
+      "sha256": "8fcd584441728e690e9b738390b40981eb8294ccbe0f172d5907e037210b53c9",
+      "base": null,
+      "added": [
+        "?Functione92990@@YAXPEAUOwnere92990@@@Z",
+        "?Resizee92990@@YAXPEAUArraye92990@@_KI@Z",
+        "memcpy"
+      ]
+    }
+  ]
+}

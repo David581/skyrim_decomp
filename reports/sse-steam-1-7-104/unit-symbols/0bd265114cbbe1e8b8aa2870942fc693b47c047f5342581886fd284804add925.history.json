@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0bd265114cbbe1e8b8aa2870942fc693b47c047f5342581886fd284804add925.json",
+  "versions": [
+    {
+      "sha256": "0bd265114cbbe1e8b8aa2870942fc693b47c047f5342581886fd284804add925",
+      "base": null,
+      "added": [
+        "__imp_TlsGetValue",
+        "?Functionb5ded0@hkpWorld@@QEAAXPEAVhkpEntity@@@Z",
+        "?g_hkMemoryRouterTlsSlot@@3IA",
+        "?AllocateFromNewSlab@hkLifoAllocator@@QEAAPEAXH@Z",
+        "?removePairs@hkpTypedBroadPhaseDispatcher@@QEBAXPEAVhkpBroadPhaseHandlePair@@H@Z",
+        "?BlockFree@hkLifoAllocator@@UEAAXPEAXH@Z",
+        "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A"
+      ]
+    }
+  ]
+}

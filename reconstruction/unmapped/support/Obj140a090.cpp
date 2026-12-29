@@ -11,6 +11,7 @@
 // Copies the object into memory the caller provides.
 Base140a090* Obj140a090::CopyInto(void* a_memory) const
 {
-    GetSize();  // guess: left over from a debug check of the size; the result is not used
+    // NOTE: original quirk, the size is asked for but not used. guess: a check of the size was left out of the release build.
+    GetSize();
     return new (a_memory) Obj140a090(*this);
 }

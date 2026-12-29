@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc4cd50",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed spline compressed animation individual transform track sampler reusing shared animation headers",
+        "Matched core frame-time quantization and block lookup at 674 versus 635 bytes"
+      ],
+      "still_differs": "Candidate is 39 bytes larger than the 635-byte target with unwind mismatch, five general register renames, and extra track-mask decode steps",
+      "suspected_cause": "Per-track translation, rotation, and scale bitmask unpacking and default-value fallback branches differ from target",
+      "best_similarity": 31.81,
+      "similarity_basis": "exact byte match (69.61 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c4cd50.cpp"
+      }
+    }
+  ]
+}

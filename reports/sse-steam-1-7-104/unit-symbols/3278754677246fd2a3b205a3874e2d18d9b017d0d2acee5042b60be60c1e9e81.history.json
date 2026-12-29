@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3278754677246fd2a3b205a3874e2d18d9b017d0d2acee5042b60be60c1e9e81.json",
+  "versions": [
+    {
+      "sha256": "3278754677246fd2a3b205a3874e2d18d9b017d0d2acee5042b60be60c1e9e81",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VMovementTweenerAgentFixedDelta@@VMovementAgent@@@@UEBAPEAVMovementAgent@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MovementTweenerAgent@@QEAA@XZ",
+        "??_7MovementTweenerAgentFixedDelta@@6BMovementAgent@@@",
+        "??_7MovementTweenerAgentFixedDelta@@6BIMovementTweenerAgent@@@",
+        "??_7MovementTweenerAgentFixedDelta@@6B@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

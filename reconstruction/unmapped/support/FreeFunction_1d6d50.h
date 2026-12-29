@@ -10,6 +10,7 @@
 // _handle: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ReferenceHandle1d6d50, kMemoryContext1d6d50, a_hashSize: GUESS(low)
 // Destructible, QDestructibleObjects, DestructibleObjects: SYMBOLS(tesv-2013-map)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140490000_0_f4.cpp:630 holds the same helper as NiTMap::~NiTMap (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstdint>

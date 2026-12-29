@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5972c525155a0b7df1971c99575eac6a50755d0c46708da3d4f219bede826987.json",
+  "versions": [
+    {
+      "sha256": "5972c525155a0b7df1971c99575eac6a50755d0c46708da3d4f219bede826987",
+      "base": null,
+      "added": [
+        "__imp___acrt_iob_func",
+        "??0hkStdioStreamWriter_aad0b0@@QEAA@W4StandardStream@@@Z",
+        "??_7hkStdioStreamWriter_aad0b0@@6B@"
+      ]
+    }
+  ]
+}

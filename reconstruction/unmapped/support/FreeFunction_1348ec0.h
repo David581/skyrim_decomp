@@ -1,15 +1,20 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
-// Function1348ec0, Element_1348ec0, Holder_1348ec0, DestroyElement_1348ec0, AllocateElements_1348ec0, gAllocator_1348ec0, gFree_1348ec0, unk00, count, elements: GUESS(low)
+// Function1348ec0, Element_1348ec0, Holder_1348ec0, DestroyElement_1348ec0, AllocateElements_1348ec0, gAllocator_1348ec0, gFree_1348ec0, unk00, unk08, unk10, unk18, count, elements: GUESS(low)
+// DestroyIfPresent_1348ec0, a_element: GUESS(low)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+// Only the size is known; the members divide it into words and nothing here reads them.
 struct Element_1348ec0
 {
-    std::uint8_t unk00[32];  // 0x00
+    std::uint64_t unk00;  // 0x00
+    std::uint64_t unk08;  // 0x08
+    std::uint64_t unk10;  // 0x10
+    std::uint64_t unk18;  // 0x18
 };
 static_assert(sizeof(Element_1348ec0) == 32, "Element_1348ec0 size");
 

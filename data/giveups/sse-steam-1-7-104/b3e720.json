@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb3e720",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed ray-triangle intersection returning barycentric parameters and optional face normal",
+        "Matched zero general register renames at 476 versus 496 bytes"
+      ],
+      "still_differs": "Candidate is 20 bytes shorter than the 496-byte target with unwind mismatch and different early-reject branch ordering for barycentric bounds",
+      "suspected_cause": "Determinant sign handling and optional normal output check differ from the original Havok triangle intersector",
+      "best_similarity": 45.97,
+      "similarity_basis": "exact byte match (67.54 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b3e720.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e57e924dcc2ad5c151d4bd0d094b60b105f69f76237a587eca0e9bdecbd2faef.json",
+  "versions": [
+    {
+      "sha256": "e57e924dcc2ad5c151d4bd0d094b60b105f69f76237a587eca0e9bdecbd2faef",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateClone@BSLightingShaderProperty@@UEAAPEAVNiObject@@AEAVNiCloningProcess@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSLightingShaderProperty@@QEAA@XZ",
+        "?CopyMembers@BSShaderProperty_15185b0@@QEAAXPEAVBSShaderProperty@@AEAVNiCloningProcess@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "?SetFlags@BSShaderProperty@@QEAAXW4EShaderPropertyFlag8@@_N@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

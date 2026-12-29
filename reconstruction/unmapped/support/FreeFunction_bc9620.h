@@ -1,32 +1,49 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (the pinned image listing; the image's run-time type information; CrashLogger PDB names; community declarations through the included shared headers and for the error code).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
-// 0xbc9620 Functionbc9620
-// Adapted bodies: none
-// Functionbc9620, InnerStream_bc9620, StreamWrapper_bc9620, flags_10, stream_10, total_18, vfn_00, vfn_01, vfn_02, vfn_03, vfn_04, vfn_05, vfn_06: GUESS(low) STANDIN
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// BShkbHkxDB::StreamAdaptor, hkStreamReader: EXE_RTTI
+// BShkbHkxDB::StreamAdaptor::read: CRASHLOGGER_PDB(59818@2026.10.24)
+// kUnsupported: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// hkStreamReader::isOk, hkStreamReader::read, BShkbHkxDB::StreamAdaptor::stream, BShkbHkxDB::StreamAdaptor::position, ReadStream: GUESS(medium)
 #pragma once
 
+#include <cstddef>
 #include <cstdint>
 
-struct InnerStream_bc9620
-{
-    virtual void vfn_00();
-    virtual void vfn_01();
-    virtual void vfn_02();
-    virtual void vfn_03();
-    virtual void vfn_04();
-    virtual void vfn_05();
-    virtual void vfn_06(void* a_buffer, std::int64_t a_size, std::uint64_t* a_outWritten);
+#include "bshavok/hkReferencedObject.h"
+#include "bssystem/BSIOStreamTraits.h"
 
-    std::uint8_t unk_08[0x8];
-    std::uint8_t flags_10;
+// The merged hkStreamReader.h declares neither the shared base nor the two slots that follow it,
+// so the interface is declared here as the type information and the adaptor's table show it.
+class hkStreamReader : public hkReferencedObject
+{
+public:
+    ~hkStreamReader() override;
+
+    virtual bool isOk() const = 0;                       // 03
+    virtual int read(void* a_buffer, int a_size) = 0;    // 04
 };
 
-struct StreamWrapper_bc9620
-{
-    std::uint8_t unk_00[0x10];
-    InnerStream_bc9620* stream_10;
-    std::uint64_t total_18;
-};
+constexpr BSResource::ErrorCode kUnsupported = static_cast<BSResource::ErrorCode>(8);
 
-void Functionbc9620(StreamWrapper_bc9620* a_wrapper, void* a_buffer, std::int32_t a_size);
+// Reads from a stream unless it is open for writing. Defined in the unit.
+BSResource::ErrorCode ReadStream(
+    const BSResource::Stream& a_stream, void* a_buffer, std::uint64_t a_toRead, std::uint64_t& a_read);
+
+namespace BShkbHkxDB
+{
+    // Lets the Havok loaders read from one of the game's resource streams.
+    class StreamAdaptor : public hkStreamReader
+    {
+    public:
+        ~StreamAdaptor() override;
+
+        bool isOk() const override;
+        int read(void* a_buffer, int a_size) override;  // compared: 0xbc9620
+
+        BSResource::Stream* stream;  // 10
+        std::uint64_t position;      // 18
+    };
+    static_assert(offsetof(StreamAdaptor, stream) == 0x10, "StreamAdaptor::stream offset");
+    static_assert(offsetof(StreamAdaptor, position) == 0x18, "StreamAdaptor::position offset");
+}

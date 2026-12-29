@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: mixed (the pinned image listing; CrashLogger PDB names).
-// Code origin: original reconstruction from pinned-image listing.
+// Source exposure: mixed (the pinned image listing; the executable's run-time type information; CrashLogger PDB names).
+// Code origin: original reconstruction from pinned-image listing; changed after the first review: the setting and the collection have their members and virtual functions in place of byte arrays.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0xffada0 RegSettingCollection::WriteSetting
+// CI hash: 0xffada0 ?WriteSetting@RegSettingCollection@@UEAA_NPEAVRegSetting@@@Z
 // Adapted bodies: none.
 #include "RegSettingCollection_ffada0.h"
 
@@ -25,7 +26,7 @@ bool RegSettingCollection::WriteSetting(RegSetting* a_setting)
                 nameBuf[0] = 's';
                 valueName = nameBuf;
             }
-            written = (RegSetValueExA(regHandle, valueName, 0u, regType, &a_setting->data, dataSize) == 0);
+            written = (RegSetValueExA(regHandle, valueName, 0u, regType, reinterpret_cast<const std::uint8_t*>(&a_setting->value), dataSize) == 0);
         }
         if (existingHandle == nullptr) {
             CloseHandle();

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b9361173e893453133ac796aac50dd7b95084789cc040ac69cafcdcc6ad94155.json",
+  "versions": [
+    {
+      "sha256": "b9361173e893453133ac796aac50dd7b95084789cc040ac69cafcdcc6ad94155",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?RegisterMagicEffectNatives@@YAXAEAV?$BSTSmartPointer@VIVirtualMachine@BSScript@@@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Data_199e4c0@@3QBDB",
+        "?kGetAssociatedSkillName_199e650@@3QBDB",
+        "??0NativeFunctionBase_a22a80@@QEAA@PEBD0_NI@Z",
+        "??_7?$NativeFunction0_a22a80@VEffectSetting@@_N@@6B@",
+        "?MagicEffectGetAssociatedSkill_a229b0@@YA_NPEAVIVirtualMachine@BSScript@@IPEAVEffectSetting@@@Z",
+        "??_7?$NativeLatentFunction0_a22a80@VEffectSetting@@AEBVBSFixedString@@@@6B@",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

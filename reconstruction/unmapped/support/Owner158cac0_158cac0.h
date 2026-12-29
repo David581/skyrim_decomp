@@ -1,29 +1,32 @@
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the public Fallout 4 decompilation momusdigital/f4_decomp@ac7151ed; the pinned image listing).
 // SPDX-License-Identifier: CC0-1.0
-// Code origin: original, from the pinned image listing.
-// Owner158cac0, Owner158cac0::NameFor158cac0, g_name1b3f318, g_name1914400, g_name1b3f338, g_name1b4fe70, g_name1b4fe80, g_name1b4fe90, g_name1b4fea0, g_name1b4feb0, g_name1b4fec0, g_name1b4fed0, g_name1b4fee0, g_name1b4fef0, g_name1b4ff08: GUESS(low) STANDIN; placeholders named for their addresses, only what the code uses is declared
-// a_index: GUESS(low) STANDIN; placeholder names
+// Code origin: original, from the pinned image listing; GetString is named after the reminder text it returns for an unknown index.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1428d0000_f_o2.cpp:691 resembles GetString (opened while the names were corrected; nothing was adapted from it; CC0-1.0)
+// GetString: OBSERVED; the reminder text names this function
+// Owner158cac0: GUESS(low) STANDIN; the reminder text calls the owner BSWaterShaderVertexConstants, the name here follows the file
+// a_index, kWorldViewProjName, kWorldName, kPreviousWorldName, kQPosAdjustName, kObjectUVName, kNormalsScroll0Name, kNormalsScroll1Name, kNormalsScaleName, kVSFogParamName, kVSFogNearColorName, kVSFogFarColorName, kCellTexCoordOffsetName, kNoWaterVertexConstantName: GUESS(low)
 #pragma once
 
-// Twelve text constants of the image, indexed by the selector; their contents are not shown by this unit.
-extern const char g_name1b3f318[];
-extern const char g_name1914400[];
-extern const char g_name1b3f338[];
-extern const char g_name1b4fe70[];
-extern const char g_name1b4fe80[];
-extern const char g_name1b4fe90[];
-extern const char g_name1b4fea0[];
-extern const char g_name1b4feb0[];
-extern const char g_name1b4fec0[];
-extern const char g_name1b4fed0[];
-extern const char g_name1b4fee0[];
-extern const char g_name1b4fef0[];
-// Returned for every selector above 11.
-extern const char g_name1b4ff08[];
+// The names of the constants.
+extern const char kWorldViewProjName[];
+extern const char kWorldName[];
+extern const char kPreviousWorldName[];
+extern const char kQPosAdjustName[];
+extern const char kObjectUVName[];
+extern const char kNormalsScroll0Name[];
+extern const char kNormalsScroll1Name[];
+extern const char kNormalsScaleName[];
+extern const char kVSFogParamName[];
+extern const char kVSFogNearColorName[];
+extern const char kVSFogFarColorName[];
+extern const char kCellTexCoordOffsetName[];
+// The reminder text that stands for an index without a name.
+extern const char kNoWaterVertexConstantName[];
 
+// Stands for BSWaterShaderVertexConstants, the vertex constants of the water shader.
 class Owner158cac0
 {
 public:
-    // Returns the text constant for selector 0..11, and a final constant for any larger selector.
-    static const char* NameFor158cac0(unsigned int a_index);
+    // Returns the name of a shader constant, or a reminder text for an index that has none.
+    static const char* GetString(unsigned int a_index);
 };

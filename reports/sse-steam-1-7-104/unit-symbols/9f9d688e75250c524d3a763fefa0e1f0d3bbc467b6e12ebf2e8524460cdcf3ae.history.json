@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/9f9d688e75250c524d3a763fefa0e1f0d3bbc467b6e12ebf2e8524460cdcf3ae.json",
+  "versions": [
+    {
+      "sha256": "9f9d688e75250c524d3a763fefa0e1f0d3bbc467b6e12ebf2e8524460cdcf3ae",
+      "base": null,
+      "added": [
+        "__real@3a83126f",
+        "?SetRadius@TESObjectREFR_2ffe90@@QEAAXM@Z",
+        "?g_static31df280@@3PEAVTESBoundObject_2ffe90@@EA",
+        "?g_defaultRadius20a8588@@3HA",
+        "?SetRadius@BSExtraDataList@@QEAAXM@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/showIncludes"
+        ],
+        "object_sha256": "94e7d8879df50527eb8a62194a58804f77f7a9f33a7849bd6d782ba497af30e4",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bssystem/BSTDerivedCreator.h",
+          "reconstruction/skyrim/ai/BGSProcedureAcquireExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureActivateExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureDialogueActivateExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureEscortExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureFleeExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureFlightGrabExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureFollowExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureHoverExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureLockUnlockExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureOrbitExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedurePatrolExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureSandboxExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureShoutExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureSitSleepExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureTravelExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureUseIdleMarkerExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureUseMagicExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureUseWeaponExecState.h",
+          "reconstruction/skyrim/ai/BGSProcedureWanderExecState.h",
+          "reconstruction/skyrim/ai/IProcedureTreeExecState.cpp",
+          "reconstruction/skyrim/ai/IProcedureTreeExecState.h",
+          "reconstruction/skyrim_shared/refs/BSHandleRefObject.h",
+          "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "700f597949f57891bd74778055c8941b6451db92",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "94996d76eac9c8d10f912409dfc0141cff5dbc91",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "8cef73d724239067f4fca97d1722a91370f7574526d5fe6a9d3416b56d34c0ab",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "ea18074fa6f1bb364592fb5baf9e508cbb6f528de1bc711ecb38f6805e63f704",
+    "os": "windows",
+    "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52389816928,
+    "rva": "0x4599f0",
+    "schema": 2,
+    "source_sha256": "e88f4bebd25adab8bbe32ff15e5d0fb68a5e329d841e5bdfe867d057f41da36d",
+    "status": "pass",
+    "symbols": [
+      "?Create@?$BSTDerivedCreator@VBGSProcedureFleeExecState@@VIProcedureTreeExecState@@@@UEBAPEAVIProcedureTreeExecState@@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "8cef73d724239067f4fca97d1722a91370f7574526d5fe6a9d3416b56d34c0ab",
+      "normalized_sha256": "ea18074fa6f1bb364592fb5baf9e508cbb6f528de1bc711ecb38f6805e63f704",
+      "rva": 4561392,
+      "size": 94
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/ai/IProcedureTreeExecState.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "function_id": "sse-steam-1-7-104-0x4599f0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2.json",
+    "sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "7f89e87c7b73e9b2c2807d2e0ed07f19379268d991714b10b1644b43c57e937c",
+          "code_sections": 2,
+          "object_sha256": "94e7d8879df50527eb8a62194a58804f77f7a9f33a7849bd6d782ba497af30e4"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 28,
+          "code_bytes_exact": 66,
+          "code_bytes_total": 94,
+          "eh": {
+            "bytes": 96,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 10,
+            "ref_fields": 10,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 3,
+              "unwind_map_entry": 1
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 4,
+          "funclet_bytes_exact": 25,
+          "funclet_bytes_total": 29,
+          "funclet_end_evidence": {
+            "pdata-end": 1
+          },
+          "funclet_ranges": [
+            [
+              23506496,
+              29
+            ]
+          ],
+          "funclet_sections": 1,
+          "relocations_by_type": {
+            "REL32": 7,
+            "REL32_1": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 2
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4561392,
+          "size": 94,
+          "symbol": "?Create@?$BSTDerivedCreator@VBGSProcedureFleeExecState@@VIProcedureTreeExecState@@@@UEBAPEAVIProcedureTreeExecState@@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy"
+          ],
+          "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/ai/IProcedureTreeExecState.cpp",
+          "source_revision": "e88f4bebd25adab8bbe32ff15e5d0fb68a5e329d841e5bdfe867d057f41da36d"
+        },
+        "symbol_map_sha256": "6c58f2a968137d8101d80a325e8324f8b6deea6b04f6d0622d695b2e1fb73e33",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x4599f0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/ai/IProcedureTreeExecState.cpp",
+    "digest": "e88f4bebd25adab8bbe32ff15e5d0fb68a5e329d841e5bdfe867d057f41da36d",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bssystem/BSTDerivedCreator.h",
+      "reconstruction/skyrim/ai/BGSProcedureAcquireExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureActivateExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureDialogueActivateExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureEscortExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureFleeExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureFlightGrabExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureFollowExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureHoverExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureLockUnlockExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureOrbitExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedurePatrolExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureSandboxExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureShoutExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureSitSleepExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureTravelExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureUseIdleMarkerExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureUseMagicExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureUseWeaponExecState.h",
+      "reconstruction/skyrim/ai/BGSProcedureWanderExecState.h",
+      "reconstruction/skyrim/ai/IProcedureTreeExecState.cpp",
+      "reconstruction/skyrim/ai/IProcedureTreeExecState.h",
+      "reconstruction/skyrim_shared/refs/BSHandleRefObject.h",
+      "reconstruction/skyrim_shared/refs/BSPointerHandleLookup.h"
+    ]
+  },
+  "submitter": "staff-member",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/6c58f2a968137d8101d80a325e8324f8b6deea6b04f6d0622d695b2e1fb73e33.json",
+    "sha256": "6c58f2a968137d8101d80a325e8324f8b6deea6b04f6d0622d695b2e1fb73e33"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

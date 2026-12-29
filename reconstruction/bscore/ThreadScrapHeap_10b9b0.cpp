@@ -1,17 +1,18 @@
-// Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (community headers; the FO4 sibling; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x10b9b0 ThreadScrapHeap::Instance
 // CI hash: 0x10b9b0 ?Instance@ThreadScrapHeap@@SAAEAV1@XZ
 // Sibling source: fo4-private@1b765c70 src/BSCore/MemoryManager.h:5
+// Adapted bodies: none
 #include "ThreadScrapHeap_10b9b0.h"
 
+// Returns the memory manager, and sets it up first when that has not been done.
 ThreadScrapHeap& ThreadScrapHeap::Instance()
 {
-    static char cbuffer[sizeof(ThreadScrapHeap)];
-    static unsigned int uiinitFence;
-    if (uiinitFence != 2)
-        UpdateInitState(cbuffer, &uiinitFence);
-    return *reinterpret_cast<ThreadScrapHeap*>(cbuffer);
+    if (g_memoryManagerState != kReady) {
+        g_memoryManager.SetUpOnce(&g_memoryManagerState);
+    }
+    return static_cast<ThreadScrapHeap&>(g_memoryManager);
 }

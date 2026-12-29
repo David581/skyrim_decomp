@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3c6a161e": {
+      "rva": 25157212,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0bhkSphereShape@@QEAA@M_N@Z": {
+      "rva": 8406832,
+      "size": 176
+    },
+    "??0bhkRefObject@@QEAA@XZ": {
+      "rva": 17310992,
+      "size": null
+    },
+    "??_7bhkShape@@6B@": {
+      "rva": 25325256,
+      "size": null
+    },
+    "?sInstanceCount@bhkShape@@2HA": {
+      "rva": 53704792,
+      "size": null
+    },
+    "??_7bhkSphereRepShape@@6B@": {
+      "rva": 25329192,
+      "size": null
+    },
+    "?sInstanceCount@bhkSphereRepShape@@2HA": {
+      "rva": 53704904,
+      "size": null
+    },
+    "??_7bhkConvexShape@@6B@": {
+      "rva": 25329632,
+      "size": null
+    },
+    "?sInstanceCount@bhkConvexShape@@2HA": {
+      "rva": 53704928,
+      "size": null
+    },
+    "??_7bhkSphereShape@@6B@": {
+      "rva": 25333504,
+      "size": null
+    },
+    "?sInstanceCount@bhkSphereShape@@2HA": {
+      "rva": 53705080,
+      "size": null
+    },
+    "??1bhkConvexShape@@UEAA@XZ": {
+      "rva": 17316816,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3c6a161e",
+        "rva": "0x17fde5c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkSphereShape@@QEAA@M_N@Z",
+        "rva": "0x804730",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0bhkRefObject@@QEAA@XZ",
+        "rva": "0x1082510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkShape@@6B@",
+        "rva": "0x1826ec8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sInstanceCount@bhkShape@@2HA",
+        "rva": "0x3337858",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkSphereRepShape@@6B@",
+        "rva": "0x1827e28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sInstanceCount@bhkSphereRepShape@@2HA",
+        "rva": "0x33378c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkConvexShape@@6B@",
+        "rva": "0x1827fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sInstanceCount@bhkConvexShape@@2HA",
+        "rva": "0x33378e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7bhkSphereShape@@6B@",
+        "rva": "0x1828f00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?sInstanceCount@bhkSphereShape@@2HA",
+        "rva": "0x3337978",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1bhkConvexShape@@UEAA@XZ",
+        "rva": "0x1083bd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

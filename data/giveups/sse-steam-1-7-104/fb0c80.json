@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xfb0c80",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "block-scoped transform copies",
+        "result written into the first copy",
+        "constant transform"
+      ],
+      "still_differs": "the target shares one stack slot between a transform copy and the product",
+      "suspected_cause": "the compiler's slot sharing between a copy and the later product",
+      "best_similarity": 23.76,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

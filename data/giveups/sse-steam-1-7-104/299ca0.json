@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x299ca0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the body of the Fallout 4 sibling",
+        "a field by field copy",
+        "a helper that releases the array",
+        "two ways to reach the scrap heap"
+      ],
+      "still_differs": "13 bytes short with the same control flow in the first form; registers and one saved value differ",
+      "suspected_cause": "the array class: the merged one lacks its release",
+      "best_similarity": 28.76,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

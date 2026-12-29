@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2ce1639463fac2a250f169ed3164a57ad29bb252ed0b15eb6cba09f8abab8677.json",
+  "versions": [
+    {
+      "sha256": "2ce1639463fac2a250f169ed3164a57ad29bb252ed0b15eb6cba09f8abab8677",
+      "base": null,
+      "added": [
+        "?SaveBinary@Partition@@QEAAXAEAUPartitionStream@@@Z",
+        "?indexCount@Partition@@QEBAIXZ",
+        "?PartitionHeapState@@3IA",
+        "?PartitionStorage@@3UPartitionHeap@@A",
+        "?PartitionInitialize@@YAXPEAUPartitionHeap@@PEAI@Z",
+        "?PartitionAllocate@@YAPEAXPEAUPartitionHeap@@_KI_N@Z",
+        "?PartitionRelease@@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

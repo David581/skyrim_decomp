@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dcc79147238f078cc4d60a95a3ad8d6736d28ef2d1174b72df6df3f94147e169.json",
+  "versions": [
+    {
+      "sha256": "dcc79147238f078cc4d60a95a3ad8d6736d28ef2d1174b72df6df3f94147e169",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@PathingLockData@@UEAAXPEAVBSPathingStreamRead@@@Z",
+        "?g_nullRefHandle219e55c@@3IB",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "?CreateRefHandle@Actor@@QEAA?AV?$BSPointerHandle@VActor@@@@XZ",
+        "??0ActorLockData@@QEAA@XZ",
+        "??4ActorLockData@@QEAAAEAV0@AEBV0@@Z",
+        "??1ActorLockData@@QEAA@XZ"
+      ]
+    }
+  ]
+}

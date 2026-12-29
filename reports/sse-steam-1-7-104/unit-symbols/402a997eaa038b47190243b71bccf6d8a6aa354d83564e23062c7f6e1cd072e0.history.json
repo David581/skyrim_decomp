@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/402a997eaa038b47190243b71bccf6d8a6aa354d83564e23062c7f6e1cd072e0.json",
+  "versions": [
+    {
+      "sha256": "402a997eaa038b47190243b71bccf6d8a6aa354d83564e23062c7f6e1cd072e0",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "__CxxFrameHandler3",
+        "?InitiateEscortFollowerPackage@Actor@@QEAAPEAVTESPackage@@AEAV1@PEBVIPackageDataAIWorldLocationHandle@@PEBV2@MM_N3@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?CreatePackage@TESPackage@@SAPEAV1@I@Z",
+        "?SetPackType@TESPackage@@QEAAXI@Z",
+        "?GetCustomPackageData@TESPackage@@QEAAPEAVTESCustomPackageData@@XZ",
+        "?CreateEscortFollowerPackage@TESCustomPackageData@@QEAAXAEAVActor@@PEBVIPackageDataAIWorldLocationHandle@@MM_N2@Z",
+        "?CopyAllFlags@TESPackage@@QEAAXPEBV1@@Z",
+        "?ComputeLastTimeProcessed@ActorProcess@@QEAAXXZ",
+        "?SavePackageToExtraData@ActorProcess@@QEAAXPEAVActor@@@Z",
+        "?g_nullHandle@@3VRefHandle@@B",
+        "?CreateActorHandle@@YA?AVRefHandle@@PEAVActor@@@Z",
+        "?AddFollower@ExtraDataList@@QEAAXAEBVRefHandle@@M@Z",
+        "?GetRefHandle@TESObjectREFR@@QEAA?AVRefHandle@@XZ",
+        "?SetTarget@ActorProcess@@QEAAXPEAVActor@@AEBVRefHandle@@@Z",
+        "?SetActionHeadTrackTarget@ActorProcess@@QEAAXPEAVActor@@@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

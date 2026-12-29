@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetRenderPasses@BSSkyShaderProperty@@QEAAPEAURenderPassArray@BSShaderProperty@@PEAVBSGeometry@@IPEAVBSShaderAccumulator@@@Z": {
+      "rva": 22361424,
+      "size": 494
+    },
+    "?Clear@RenderPassArray@BSShaderProperty@@QEAAXXZ": {
+      "rva": 21919728,
+      "size": null
+    },
+    "?g_skyShader@@3PEAVBSShader@@EA": {
+      "rva": 54748400,
+      "size": null
+    },
+    "?g_defaultSkyTexture@@3PEAVNiSourceTexture@@EA": {
+      "rva": 53699648,
+      "size": null
+    },
+    "?AppendNew@RenderPassArray@BSShaderProperty@@QEAAPEAUBSRenderPass@@PEAVBSShader@@PEAV2@PEAVBSGeometry@@IEPEAVBSLight@@333@Z": {
+      "rva": 21919968,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetRenderPasses@BSSkyShaderProperty@@QEAAPEAURenderPassArray@BSShaderProperty@@PEAVBSGeometry@@IPEAVBSShaderAccumulator@@@Z",
+        "rva": "0x1553550",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@RenderPassArray@BSShaderProperty@@QEAAXXZ",
+        "rva": "0x14e77f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_skyShader@@3PEAVBSShader@@EA",
+        "rva": "0x34364f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_defaultSkyTexture@@3PEAVNiSourceTexture@@EA",
+        "rva": "0x3336440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AppendNew@RenderPassArray@BSShaderProperty@@QEAAPEAUBSRenderPass@@PEAVBSShader@@PEAV2@PEAVBSGeometry@@IEPEAVBSLight@@333@Z",
+        "rva": "0x14e78e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

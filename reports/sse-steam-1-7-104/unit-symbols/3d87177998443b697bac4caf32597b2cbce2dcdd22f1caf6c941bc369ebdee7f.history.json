@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3d87177998443b697bac4caf32597b2cbce2dcdd22f1caf6c941bc369ebdee7f.json",
+  "versions": [
+    {
+      "sha256": "3d87177998443b697bac4caf32597b2cbce2dcdd22f1caf6c941bc369ebdee7f",
+      "base": null,
+      "added": [
+        "?attachActionToEntity@hkpWorld_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@PEAUhkpEntity_b5b0b0@@@Z",
+        "?_reserveMore@hkSmallArrayUtil_c02080@@SAXPEAXH@Z",
+        "?removeAction_b7be10@hkpSimulationIsland_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@@Z",
+        "?addAction_b7bda0@hkpSimulationIsland_b5b0b0@@QEAAXPEAUhkpAction_b5b0b0@@@Z",
+        "?mergeIslands@hkpWorldOperationUtil@@SAXPEAVhkpWorld_b5b0b0@@PEAUhkpEntity_b5b0b0@@1@Z"
+      ]
+    }
+  ]
+}

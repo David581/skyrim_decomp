@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/dd3f4f97dcc4b5911febcecf11e4fdf3912e9215a27a82b82ba90cd5e6fd8606.json",
+  "versions": [
+    {
+      "sha256": "dd3f4f97dcc4b5911febcecf11e4fdf3912e9215a27a82b82ba90cd5e6fd8606",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0NiLookAtInterpolator@@QEAA@PEAVNiAVObject@@W4Axis@0@_N@Z",
+        "??0NiInterpolator@@QEAA@XZ",
+        "??_7NiLookAtInterpolator@@6B@",
+        "?g_unsetTranslate20cf250@@3VNiPoint3@@B",
+        "?g_identityRotation331dde8@@3UNiQuaternion@@B",
+        "?g_unsetScale1a53380@@3MB",
+        "??1?$NiPointer@VNiInterpolator@@@@QEAA@XZ",
+        "??0?$NiPointer@VNiInterpolator@@@@QEAA@XZ",
+        "??_L@YAXPEAX_K1P6AX0@Z2@Z",
+        "??1NiInterpolator@@UEAA@XZ",
+        "??1BSFixedString@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1e9ff0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct draft",
+        "narrow inner counter with advancing output reference",
+        "found flag declared before the entry pointer (best)",
+        "outer counter declared first"
+      ],
+      "still_differs": "register choice only for the outer counter and the cached limit",
+      "suspected_cause": "allocation order between the outer counter and the output cursor; a candidate for the permuter",
+      "best_similarity": 88.81,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

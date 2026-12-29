@@ -1,6 +1,6 @@
-// Source exposure: mixed (CrashLogger PDB names; the executable's RTTI; the pinned image listing).
+// Source exposure: mixed (CommonLibSSE-NG declarations; CrashLogger PDB names; the executable's RTTI; the pinned image listing).
 // Code origin: adapted from the matched 0x44f310 (reconstruction/unmapped/support/IPackageData_44f310.cpp); names as labelled in the header
-// SPDX-License-Identifier: CC0-1.0
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x4537c0 PackageTargetAssignView::Assign
 // CI hash: 0x4537c0 ?Assign@PackageTargetAssignView@@UEAAXPEAVIPackageData@@@Z
 // Adapted bodies: the compared body, from its twin 0x44f310 (reconstruction/unmapped/support/IPackageData_44f310.cpp)

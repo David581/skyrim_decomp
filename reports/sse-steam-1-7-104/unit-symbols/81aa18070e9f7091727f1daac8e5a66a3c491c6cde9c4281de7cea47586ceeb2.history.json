@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/81aa18070e9f7091727f1daac8e5a66a3c491c6cde9c4281de7cea47586ceeb2.json",
+  "versions": [
+    {
+      "sha256": "81aa18070e9f7091727f1daac8e5a66a3c491c6cde9c4281de7cea47586ceeb2",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__imp_GetCurrentThreadId",
+        "__CxxFrameHandler3",
+        "?Release@UpdateTarget11f3a00@@QEAA_NXZ",
+        "?Lock@BSSpinLock@@QEAAXI@Z",
+        "?Update@UpdateTarget11f3a00@@QEAAXI@Z",
+        "??1BSSpinLockGuard@@QEAA@XZ"
+      ]
+    }
+  ]
+}

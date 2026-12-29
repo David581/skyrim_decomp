@@ -16,7 +16,7 @@
 // Community source: Variable::~Variable resembles powerof3/CommonLibSSE@654e55f src/RE/V/Variable.cpp:44 (not opened while drafting; nothing was adapted from it; GPL-3.0)
 // Fallout 4 units that were opened for the natives have a destructor of Variable and one of BSTSmartPointer of the same shape; the bodies here follow the merged headers named above
 // SkyrimScript::DelayFunctor: EXE_RTTI
-// SkyrimVM::QueuePostRenderCall, WritePapyrusLog, MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate: CRASHLOGGER_PDB(59818@2026.10.24)
+// SkyrimVM::QueuePostRenderCall, WritePapyrusLog, MemoryManager, MemoryManager::EnsureInit, MemoryManager::Allocate, MemoryManager::Deallocate: CRASHLOGGER_PDB(59818@2026.10.24)
 // SkyrimScript::DelayFunctor::operator(), SkyrimScript::DelayFunctor::stackID, BSTSmartPointer, SkyrimVM, ObjectRefHandle, FormType, FormType::LeveledItem, FormType::ActorCharacter, FormType::Explosion, TESForm, TESForm::formFlags, TESForm::formID, TESForm::formType, TESForm::LookupByID: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the members the compared code uses are declared
 // TESForm::AddChange, TESForm::SetDelete, TESForm::IsBoundObject, TESForm::AsReference2, TESForm::GetFormEditorID, TESBoundObject, TESObjectREFR, TESObjectREFR::extraList, TESObjectREFR::parentCell, NiPoint3: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR::DoTrap1, TESObjectREFR::GetMagicCaster, TESObjectREFR::Get3D2, TESObjectREFR::Disable, TESObjectREFR::ResetInventory, TESObjectREFR::IsDead, TrapData, MagicCaster, NiAVObject, AIProcess, Actor, Actor::currentProcess, Actor::SetPosition, Actor::Resurrect, ExtraDataList, TESObjectCELL: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -46,6 +46,7 @@ class MemoryManager
 public:
     void  EnsureInit(std::uint32_t* a_state);                                                   // compared callee: 0xcde810
     void* Allocate(std::uint32_t a_size, std::uint32_t a_alignment, bool a_alignmentRequired);  // compared callee: 0xcde250
+    void  Deallocate(void* a_block, bool a_alignmentRequired);                                  // callee at 0xcde6a0
 };
 
 extern MemoryManager g_memoryManager369a810;

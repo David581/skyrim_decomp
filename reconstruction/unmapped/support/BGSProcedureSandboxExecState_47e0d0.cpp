@@ -1,36 +1,14 @@
-// Source exposure: mixed (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing
-// SPDX-License-Identifier: CC0-1.0
-// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
-// 0x47e0d0 BGSProcedureSandboxExecState::Func3
+// Source exposure: mixed (the image's run-time type information; the pinned image listing; adapted from the Fallout 4 sibling decompilation; community declarations through BSTArray.h and BSTSmartPointer.h).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// 0x47e0d0 BGSProcedureSandboxExecState::RecycleChildren
+// CI hash: 0x47e0d0 ?RecycleChildren@BGSProcedureSandboxExecState@@UEAAXXZ
 // Adapted bodies: none
 #include "BGSProcedureSandboxExecState_47e0d0.h"
 
-// Releases the sandbox execution state array, notifies and clears item40, and notifies and clears item28.
-void BGSProcedureSandboxExecState::Func3()
+// Empties the state's list and hands its location and execution state back to their pools.
+void BGSProcedureSandboxExecState::RecycleChildren()
 {
-    Function482320(this);
-    array10.Clear();
-    Item40_47e0d0* i40 = item40;
-    if (i40 != nullptr)
-    {
-        void* key = i40->vtbl->slot05(i40);
-        Handler_47e0d0* handler = Function45adc0()->Function45d070(key);
-        if (handler != nullptr)
-        {
-            handler->vtbl->slot02(handler, i40);
-        }
-    }
-    item40 = nullptr;
-    Item28_47e0d0* i28 = item28;
-    if (i28 != nullptr)
-    {
-        void* key = i28->vtbl->slot13(i28);
-        Handler_47e0d0* handler = Function449860()->Function461a70(key);
-        if (handler != nullptr)
-        {
-            handler->vtbl->slot02(handler, i28);
-        }
-    }
-    item28 = nullptr;
+    Recycle();
 }

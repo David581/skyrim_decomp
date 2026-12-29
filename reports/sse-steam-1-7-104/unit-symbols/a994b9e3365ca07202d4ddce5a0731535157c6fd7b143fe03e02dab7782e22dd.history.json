@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a994b9e3365ca07202d4ddce5a0731535157c6fd7b143fe03e02dab7782e22dd.json",
+  "versions": [
+    {
+      "sha256": "a994b9e3365ca07202d4ddce5a0731535157c6fd7b143fe03e02dab7782e22dd",
+      "base": null,
+      "added": [
+        "?activateClipGenerator@BSSynchronizedClipGenerator_bb1980@@QEAAXAEBVhkbContext@@AEAVhkbClipGenerator_bb1980@@@Z",
+        "?setAnimationBinding@hkaAnimationControl_bfd590@@QEAAXPEBUhkaAnimationBinding@@@Z"
+      ]
+    }
+  ]
+}

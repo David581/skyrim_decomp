@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0f770262497173a09e3e25645853c5e8d3f883b4898b5c7aefe42218e8adb8f2.json",
+  "versions": [
+    {
+      "sha256": "0f770262497173a09e3e25645853c5e8d3f883b4898b5c7aefe42218e8adb8f2",
+      "base": null,
+      "added": [
+        "?SetLocalMapExtents@LocalMapMenu_994580@@SAXAEBVFxDelegateArgs@@@Z",
+        "?g_identityMatrix20cce50@@3VGMatrix2D@@B"
+      ]
+    }
+  ]
+}

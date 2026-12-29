@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetOrientedBoxCorners@BSMultiBoundOBB_fcf840@@QEBAXPEAUBoxPoint_fcf840@@@Z": {
+      "rva": 16578624,
+      "size": 723
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetOrientedBoxCorners@BSMultiBoundOBB_fcf840@@QEBAXPEAUBoxPoint_fcf840@@@Z",
+        "rva": "0xfcf840",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

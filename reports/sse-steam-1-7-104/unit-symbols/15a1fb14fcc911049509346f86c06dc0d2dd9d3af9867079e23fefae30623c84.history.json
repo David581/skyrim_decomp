@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/15a1fb14fcc911049509346f86c06dc0d2dd9d3af9867079e23fefae30623c84.json",
+  "versions": [
+    {
+      "sha256": "15a1fb14fcc911049509346f86c06dc0d2dd9d3af9867079e23fefae30623c84",
+      "base": null,
+      "added": [
+        "__real@7f7fffff",
+        "__real@ff7fffff",
+        "?IsPotentiallyVisible@BSOcclusionBox@@QEAA_NAEBVNiCamera@@AEBUNiFrustumPlanes@@@Z",
+        "?UpdateCorners@BSOcclusionBox@@QEAAXXZ",
+        "__xmm@80000000800000008000000080000000"
+      ]
+    }
+  ]
+}

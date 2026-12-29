@@ -1,10 +1,16 @@
-// Source exposure: binary-analysis (pinned image listing).
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Code origin: original reconstruction.
 // StateQueries, StateQueryData: GUESS(low); names and partial layouts inferred from field access and control flow.
+// ActorProcess::high: CRASHLOGGER_PDB(59818@2026.10.24); the caller at 0x687d44 passes the process of an actor
+// HighProcessData::unk358, HighProcessData::inCommandState: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// ActorProcess::SetInCommandState6f50f0, ActorProcess::ClearUnk358, a_inCommandState: GUESS(low)
+// ActorProcess: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); partial view, only what this function reads
+// HighProcessData: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view, only what this function reads
 // Adapted bodies: none
 #pragma once
 
+#include <cstddef>
 #include <intrin.h>
 
 namespace StateQueryData
@@ -312,19 +318,7 @@ namespace StateQueryData
         TripleState* state;  // 10
     };
 
-    struct ActivityState
-    {
-        unsigned char unk00[856];  // 00-357
-        unsigned long long value;  // 358
-        unsigned char unk360[249];  // 360-458
-        bool active;  // 459
-    };
-
-    struct ActivityLink
-    {
-        unsigned char unk00[16];  // 00-0F
-        ActivityState* state;  // 10
-    };
+    struct ActivityLink;  // only the merged headers Owner11eba30.h, Owner3fdf60.h and Ownerbc4ee0.h still name it
 
     struct Coordinates
     {
@@ -387,6 +381,36 @@ namespace StateQueryData
     };
 }
 
+// The part of an actor's process that only a fully processed actor has.
+struct HighProcessData
+{
+    unsigned char      unk000[0x358];   // 000
+    unsigned long long unk358;          // 358
+    unsigned char      unk360[0xF9];    // 360
+    bool               inCommandState;  // 459
+};
+static_assert(offsetof(HighProcessData, unk358) == 0x358, "HighProcessData::unk358 offset");
+static_assert(offsetof(HighProcessData, inCommandState) == 0x459, "HighProcessData::inCommandState offset");
+
+// The process of an actor.
+class ActorProcess
+{
+public:
+    void SetInCommandState6f50f0(bool a_inCommandState);  // compared: 0x6f50f0
+
+    // Clears the value kept while the actor is under command; an actor without this part of its process has none.
+    void ClearUnk358()
+    {
+        if (high) {
+            high->unk358 = 0;
+        }
+    }
+
+    unsigned char    unk00[0x10];  // 00
+    HighProcessData* high;         // 10
+};
+static_assert(offsetof(ActorProcess, high) == 0x10, "ActorProcess::high offset");
+
 class StateQueries
 {
 public:
@@ -422,7 +446,6 @@ public:
     static void ReplaceValues_114cbd0(const StateQueryData::ValueList* list, unsigned oldValue, unsigned newValue);
     static void SubmitValue_702600(const StateQueryData::SubmissionLink* link, unsigned char mode, unsigned long long value);
     static void CopyTriple_7023e0(const StateQueryData::TripleLink* link, const StateQueryData::WordTriple* value);
-    static void SetActive_6f50f0(const StateQueryData::ActivityLink* link, bool active);
     static unsigned long long PackCoordinates_11111b0(const StateQueryData::Coordinates* point);
     static long long GetIndexedValue_c5f770(const StateQueryData::IndexedValues* values, int index);
     static void AddToAll_10d4610(const StateQueryData::ScalarOwner* owner, float delta);

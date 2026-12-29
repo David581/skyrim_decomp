@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1c25707ee42f765564e2ec20df2ca7a6f8308d192128a7deab96582eea43c302.json",
+  "versions": [
+    {
+      "sha256": "1c25707ee42f765564e2ec20df2ca7a6f8308d192128a7deab96582eea43c302",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__CxxFrameHandler3",
+        "?Function1e35d0@TESForm@@QEAAXXZ",
+        "?InitializeDataComponent@TESFullName@@UEAAXXZ",
+        "??0FormComponentCollection@@QEAA@XZ",
+        "?InitFormComponentArray@FormComponentCollection@@QEAAXPEAVTESForm@@@Z",
+        "?InitializeDataAllComponents@FormComponentCollection@@QEAAXXZ",
+        "??1FormComponentCollection@@QEAA@XZ"
+      ]
+    }
+  ]
+}

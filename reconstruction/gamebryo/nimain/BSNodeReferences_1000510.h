@@ -8,6 +8,7 @@
 // Create: GUESS(low); a second copy of the same factory
 // refNodes, slots, allotted, used, filled, step, Obtain, a_count, a_capacity, a_step, a_size: GUESS(low)
 // Partial declarations for this unit: other units of these classes still keep their own (open R1 work).
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141ce0000_0_f4.cpp:105 holds the same helper as BSNodeReferences::operatornew (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstddef>

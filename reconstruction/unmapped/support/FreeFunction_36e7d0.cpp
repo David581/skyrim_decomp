@@ -1,7 +1,9 @@
 // Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // 0x36e7d0 ToggleWireframe
+// CI hash: 0x36e7d0 ?ToggleWireframe@@YA_NXZ
 // Adapted bodies: none
+// state, prevB, prevA, nextB, both, label: GUESS(low)
 #include "FreeFunction_36e7d0.h"
 
 // Cycles the renderer wireframe mode across three states and logs the new mode when console output is active.

@@ -96,7 +96,7 @@ public:
     }
 
     // Takes the object out of this owner and releases it.
-    // The release function runs a second time, with nullptr, when `held` is destroyed. Whether it accepts that is not known.
+    // NOTE: original: the release function runs a second time, with nullptr, when `held` is destroyed; whether it accepts that is not known.
     void ReleaseHeld()
     {
         const Release heldRelease = release;

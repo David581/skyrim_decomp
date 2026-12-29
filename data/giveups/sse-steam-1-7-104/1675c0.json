@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1675c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "append helper that takes values",
+        "const buffer access",
+        "remove helper",
+        "local array reference"
+      ],
+      "still_differs": "register choice and reuse of the buffer address in the remove loop; two bytes shorter",
+      "suspected_cause": "the accessors of the real array type",
+      "best_similarity": 80.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

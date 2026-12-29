@@ -1,6 +1,8 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations; sibling-build symbol names through the included shared header).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations through BSTDerivedCreator.h; community declarations; sibling-build symbol names through the included shared header; the public Fallout 4 sibling only as similar bodies the origin check reports, not opened; BSTArray_73c7e0.h and MemoryManager.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_142500000_0_f4.cpp:524 resembles MovementMessage::operator new (operatornew) (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Allocate, Instance: from bscore/MemoryManager.h, labelled there
 // MovementMessageNewPath, MovementMessagePathComplete, MovementMessagePathFailed, MovementMessagePathEvent: EXE_RTTI STANDIN; named by the type descriptors of the creators and of the classes' virtual tables
 // MovementMessageActivateDoor, MovementMessageDoor, IPathFollowerAction, MovementMessageWarpToLocation, MovementMessageWarpToMultiple: EXE_RTTI STANDIN; named by the same type descriptors
 // MovementMessage: EXE_RTTI STANDIN; the base every one of these type descriptors lists, a partial view that declares only the destructor slot

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/082c568f43c0c4505bcee2089f0fb0d8959dbfe0221389da3f6f3d75200f55cd.json",
+  "versions": [
+    {
+      "sha256": "082c568f43c0c4505bcee2089f0fb0d8959dbfe0221389da3f6f3d75200f55cd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateNewPotion@MagicItemCreationHelpers@@YAPEAVAlchemyItem@@AEBV?$BSTArray@UEffect@@@@_N@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0AlchemyItem@@QEAA@XZ",
+        "?GetDefaultObject@@YAPEAVTESForm@@H@Z",
+        "?CopyObjectBounds@TESBoundObject@@QEAAXPEAV1@@Z",
+        "?SetEffectItemData@@YAXAEBV?$BSTArray@UEffect@@@@AEAVMagicItem@@@Z",
+        "?sCreatedPotionNamePrefix@@3USetting@@A",
+        "?sCreatedPoisonNamePrefix@@3USetting@@A",
+        "?g_createdNameFormat@@3QBDB",
+        "?FormatText@@YAHPEAD_KPEBDZZ",
+        "?SetString@BSFixedString@@QEAAXPEBD@Z",
+        "?g_dataHandler@@3PEAVTESDataHandler@@EA",
+        "?AddFormToDataHandler@TESDataHandler@@QEAA_NPEAVTESForm@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

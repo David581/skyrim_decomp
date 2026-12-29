@@ -9,6 +9,7 @@
 // BSTEventSource, ProcessEvent, BSTSDMTraits::Allocator: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // RegisterSink, PathingCallbackMgr::PathingCallbackMgr: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // PathingCallbackMap_9c1c40, PathingCallbackEntry_9c1c40, PathEventOwner_9c1c40, g_pathEventOwner32309f0, g_tableEnd20bca28: GUESS(low)
+// Function9c2120, PathingCallbackMap_9c1c40::Clear, PathingCallbackMap_9c1c40::Discard, DiscardFunction, a_discard, a_freeStorage, a_key, a_callback: GUESS(low)
 // requestID, success, instance, capacity, freeCount, lastFree, end, entries, callbacks, lock, pathEvents, unk00, unk08, unk20: GUESS(low)
 #pragma once
 
@@ -70,6 +71,7 @@ struct BSTSingletonSDM : BSTSingletonSDMBase<BSTSDMTraits<T, Alloc<T>>>
     static T* instance;
 };
 
+struct LatentPathingCallback;
 struct PathingCallbackEntry_9c1c40;
 
 extern const PathingCallbackEntry_9c1c40 g_tableEnd20bca28;  // the end mark of an empty table
@@ -86,6 +88,15 @@ public:
         entries(nullptr)
     {}
     ~PathingCallbackMap_9c1c40();  // callee at 0x9c2a10
+
+    using DiscardFunction = void (*)(std::uint32_t*, LatentPathingCallback*);
+
+    // What the table does with the content of an entry that goes away.
+    // noexcept: the exception data of 0x9c2120 has no entry for the call
+    static void Discard(std::uint32_t* a_key, LatentPathingCallback* a_callback) noexcept;  // callee at 0x9c2bf0
+
+    // Empties the table, and gives its block back when that is asked for; 0x9c2720 is a separate copy. The body is in PathingCallbackMgr_9c2120.h.
+    void Clear(DiscardFunction a_discard, bool a_freeStorage);
 
     std::uint64_t                      unk00;      // 00
     std::uint32_t                      unk08;      // 08
@@ -106,6 +117,10 @@ class PathingCallbackMgr :
 {
 public:
     PathingCallbackMgr();  // compared: 0x9c1c40
+
+    // Drops all callbacks.
+    void Function9c2120();  // compared: 0x9c2120
+
     ~PathingCallbackMgr() override;  // 00
 
     std::uint32_t ProcessEvent(const BSPathEvent* a_event, BSTEventSource<BSPathEvent>* a_source) override;  // 01

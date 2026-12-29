@@ -8,7 +8,7 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14149e6f0.cpp:1947 resembles Value::removeMember (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141480000_8_o2.cpp:1455 resembles Path::makePath, Path::addPathInArg (:1497), Path::Path (:1527) (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141480000_9_o2.cpp:340 resembles Value::Value (not opened while drafting; nothing was adapted from it; CC0-1.0)
-// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141480000_a_o2.cpp:1248 resembles Value::operator== (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141480000_a_o2.cpp:1248 resembles Value::operator==, CommentInfo::~CommentInfo (:506) (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141480000_b_o2.cpp:410 resembles Value::operator[] (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141480000_c_o2.cpp:286 resembles Value::operator< (not opened while drafting; nothing was adapted from it; CC0-1.0)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141490000_0_o2.cpp:55 resembles Value::asBool, Value::asDouble (:197), Value::asFloat (:265) (not opened while drafting; nothing was adapted from it; CC0-1.0)

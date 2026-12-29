@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Function1c3330@@YAXPEAXAEBVBSFixedString@@@Z": {
+      "rva": 1848112,
+      "size": 70
+    },
+    "??_7ArchiveRegistrationListener@@6B@": {
+      "rva": 25125872,
+      "size": null
+    },
+    "?RegisterArchiveRegisteredEventSink@BSResource@@YAXPEAV?$BSTEventSink@UArchiveRegisteredEvent@BSResource@@@@@Z": {
+      "rva": 15528512,
+      "size": null
+    },
+    "?PrepareStreamForBSAFile@@YAXPEBDPEAX1@Z": {
+      "rva": 15528672,
+      "size": null
+    },
+    "?UnregisterArchiveRegisteredEventSink@BSResource@@YAXPEAV?$BSTEventSink@UArchiveRegisteredEvent@BSResource@@@@@Z": {
+      "rva": 15528544,
+      "size": null
+    },
+    "??1ArchiveRegistrationListener@@UEAA@XZ": {
+      "rva": 1861984,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1c3330@@YAXPEAXAEBVBSFixedString@@@Z",
+        "rva": "0x1c3330",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ArchiveRegistrationListener@@6B@",
+        "rva": "0x17f63f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterArchiveRegisteredEventSink@BSResource@@YAXPEAV?$BSTEventSink@UArchiveRegisteredEvent@BSResource@@@@@Z",
+        "rva": "0xecf240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PrepareStreamForBSAFile@@YAXPEBDPEAX1@Z",
+        "rva": "0xecf2e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnregisterArchiveRegisteredEventSink@BSResource@@YAXPEAV?$BSTEventSink@UArchiveRegisteredEvent@BSResource@@@@@Z",
+        "rva": "0xecf260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1ArchiveRegistrationListener@@UEAA@XZ",
+        "rva": "0x1c6960",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

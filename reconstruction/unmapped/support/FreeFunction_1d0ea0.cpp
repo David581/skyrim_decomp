@@ -2,6 +2,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // 0x1d0ea0 Function1d0ea0
+// CI hash: 0x1d0ea0 ?Function1d0ea0@@YA_NPEBD@Z
 // Adapted bodies: none.
 #include "FreeFunction_1d0ea0.h"
 
@@ -9,10 +10,9 @@
 bool Function1d0ea0(const char* key)
 {
     if (!g_table_1d0ea0.count && std::strlen(g_text_1d0ea0)) {
-// NOTE: The count reset is redundant for an empty table.
-        if (g_table_1d0ea0.entries)
-            g_table_1d0ea0.count = 0;
-// NOTE: The loader receives result as an output parameter.
+        // NOTE: original clears the table before loading, although it has just been found empty
+        g_table_1d0ea0.Clear_1d0ea0();
+        // NOTE: The loader receives result as an output parameter.
         unsigned result;
         Load_1d0ea0(g_text_1d0ea0, &result);
     }

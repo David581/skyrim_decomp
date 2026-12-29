@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4c1753eb7ef1710096ac95db7c3a9a8c29d063e2fe520c38a5b86ca85fce2f2c.json",
+  "versions": [
+    {
+      "sha256": "4c1753eb7ef1710096ac95db7c3a9a8c29d063e2fe520c38a5b86ca85fce2f2c",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateAnimationJob@@YAXPEAX@Z",
+        "?g_array31df150@@3V?$BSTArray@UAnimationJob2cd200@@VBSTArrayHeapAllocator@@@@A",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?IsFadeInProgress@BSFadeNode@@QEBA_NXZ",
+        "?Function2fdba0@@YAXPEAVTESObjectREFR@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

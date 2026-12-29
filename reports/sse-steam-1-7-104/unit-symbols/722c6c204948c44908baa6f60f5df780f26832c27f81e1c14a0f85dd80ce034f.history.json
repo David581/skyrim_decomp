@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/722c6c204948c44908baa6f60f5df780f26832c27f81e1c14a0f85dd80ce034f.json",
+  "versions": [
+    {
+      "sha256": "722c6c204948c44908baa6f60f5df780f26832c27f81e1c14a0f85dd80ce034f",
+      "base": null,
+      "added": [
+        "?RegisterTransformAgent@@YAXPEAUhkpCollisionDispatcher@@@Z",
+        "?CreateTransformAgentSwapped_c8a820@@YAPEAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "?TransformGetPenetrationsSwapped_c8ae70@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "?TransformGetClosestPointsSwapped_c8ae30@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "?TransformLinearCastSwapped_c8aeb0@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX2@Z",
+        "?RegisterCollisionAgent_b34770@@YAXPEAUhkpCollisionDispatcher@@AEAUAgentFuncs@1@HH@Z",
+        "?CreateTransformAgent_c8a670@@YAPEAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "?TransformGetPenetrations_c8a400@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "?TransformGetClosestPoints_c8a290@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "?TransformLinearCast_c8a110@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX2@Z"
+      ]
+    }
+  ]
+}

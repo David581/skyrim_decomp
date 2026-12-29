@@ -4,8 +4,8 @@
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141620000_e_o2.cpp:568 (names only; CC0-1.0)
 // BSIRagdollDriver, BShkbAnimationGraph: EXE_RTTI; BShkbAnimationGraph is a partial view
 // HasRagdoll, AddRagdollToWorld, RemoveRagdollFromWorld, SetWorld, ResetRagdoll, Unk_06, SetRagdollConstraintsFromBhkConstraints, SetMotionType, Unk_09, ToggleSyncOnUpdate, Unk_0B, ToggleConstraints, Unk_0D, a_disable, a_world, a_motionType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// characterInstance, physicsWorld, hkbCharacter, ragdollDriver, hkbRagdollDriver, hkaRagdollInstance, bhkWorld, BSTransformDeltaEvent, BSAnimationGraphEvent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
-// BShkbAnimationGraph::Functionbd2ff0, BShkbAnimationGraph::Functionbd0690, BShkbAnimationGraph::GetRagdoll, arWriteTo, abSaveClipInfo, unk00, unk38, unk160, unk210: GUESS(low)
+// eventQueue, hkbEventQueue, characterInstance, physicsWorld, hkbCharacter, ragdollDriver, hkbRagdollDriver, hkaRagdollInstance, bhkWorld, BSTransformDeltaEvent, BSAnimationGraphEvent: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial views
+// BShkbAnimationGraph::Functionbd2ff0, BShkbAnimationGraph::Functionbd0690, BShkbAnimationGraph::GetRagdoll, arWriteTo, abSaveClipInfo, unk00, unk38, unk88, unk160, unk210: GUESS(low)
 // SetGraphVariableBool, SetGraphVariableFloat, SetGraphVariableInt, GetGraphVariableBool: CRASHLOGGER_PDB(59818@2026.10.24)
 // a_variableName, a_in, a_out, projectDBData, behaviorGraph, hkbBehaviorGraph: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // SetWordVariableImplHelper: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
@@ -24,6 +24,7 @@ class IAnimationStreamWrite;
 class bhkWorld;
 class hkaRagdollInstance;
 class hkbBehaviorGraph;
+class hkbEventQueue;
 class hkbRagdollDriver;
 struct BSAnimationGraphEvent;
 struct BSTransformDeltaEvent;
@@ -59,8 +60,11 @@ class hkbCharacter
 public:
     std::uint64_t     unk00[6];       // 00
     hkbRagdollDriver* ragdollDriver;  // 30
-    std::uint64_t     unk38[13];      // 38
+    std::uint64_t     unk38[9];       // 38
+    hkbEventQueue*    eventQueue;     // 80
+    std::uint64_t     unk88[3];       // 88
 };
+static_assert(offsetof(hkbCharacter, eventQueue) == 0x80, "hkbCharacter::eventQueue offset");
 static_assert(sizeof(hkbCharacter) == 0xA0, "hkbCharacter size");
 
 // One behavior graph and the character it moves.

@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b174c6323366f8fe72516f012e5a7789bd80c1ce8ba57aa93c797d138bfae757.json",
+  "versions": [
+    {
+      "sha256": "b174c6323366f8fe72516f012e5a7789bd80c1ce8ba57aa93c797d138bfae757",
+      "base": null,
+      "added": [
+        "__xmm@80000000800000008000000080000000",
+        "?UpdateSprint6b5520@Actor@@QEAAXXZ",
+        "?DoGetMoveModeBits@ActorState@@QEBA_NI@Z",
+        "?IsOnMount@Actor@@QEBA_NXZ",
+        "?g_player31df300@@3PEAVActor@@EA",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Function6d3120@Actor@@QEAA?AUObjectRefHandle@@XZ",
+        "?CreateRefHandle@TESObjectREFR@@QEAA?AUObjectRefHandle@@XZ",
+        "?g_scale3275608@@3MA",
+        "?Function6bdda0@Actor@@QEAAMXZ",
+        "?GetSprintStaminaDrain@@YAMMM@Z",
+        "?Function6f4820@ActorProcess@@QEAAXPEAVActor@@IIPEAX@Z",
+        "?Function98dbe0@@YAXW4ActorValue@@@Z",
+        "?g_regenDelay_20a8b88@@3MA",
+        "?SetActorValueRegenDelay@ActorProcess@@QEAAXW4ActorValue@@M@Z",
+        "?GetSingleton@FixedStrings1544f0@@SAPEAV1@XZ",
+        "?DoSetMoveModeBits@ActorState@@QEAAXI@Z",
+        "?Function692580@Actor@@QEAAXXZ",
+        "?DoClearMoveModeBits@ActorState@@QEAAXI@Z"
+      ]
+    }
+  ]
+}

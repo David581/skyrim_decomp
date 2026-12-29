@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@7f7fffff": {
+      "rva": 25089704,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?FindParentMultiBoundNode@TESObjectCELL@@QEAAPEAVBSMultiBoundNode@@PEAVTESObjectREFR@@@Z": {
+      "rva": 2992768,
+      "size": 508
+    },
+    "?GetMultiBoundRef@TESObjectREFR@@QEBAPEAV1@XZ": {
+      "rva": 3153312,
+      "size": null
+    },
+    "?g_nullHandle219e55c@@3V?$BSPointerHandle@VTESObjectREFR@@@@B": {
+      "rva": 35251548,
+      "size": null
+    },
+    "?Create@?$RefHandleCreator@VTESObjectREFR@@@@SA?AV?$BSPointerHandle@VTESObjectREFR@@@@PEAVTESObjectREFR@@@Z": {
+      "rva": 1566272,
+      "size": null
+    },
+    "?GetMultiBoundNode@TESObjectCELL@@QEAAPEAVBSMultiBoundNode@@V?$BSPointerHandle@VTESObjectREFR@@@@@Z": {
+      "rva": 2992336,
+      "size": null
+    },
+    "?Function2cb160@TESObjectCELL@@QEBAPEAV?$NiTMap@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@@XZ": {
+      "rva": 2928992,
+      "size": null
+    },
+    "??1?$NiPointer@VBSMultiBoundNode@@@@QEAA@XZ": {
+      "rva": 2954240,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@7f7fffff",
+        "rva": "0x17ed6a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindParentMultiBoundNode@TESObjectCELL@@QEAAPEAVBSMultiBoundNode@@PEAVTESObjectREFR@@@Z",
+        "rva": "0x2daa80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMultiBoundRef@TESObjectREFR@@QEBAPEAV1@XZ",
+        "rva": "0x301da0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_nullHandle219e55c@@3V?$BSPointerHandle@VTESObjectREFR@@@@B",
+        "rva": "0x219e55c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@?$RefHandleCreator@VTESObjectREFR@@@@SA?AV?$BSPointerHandle@VTESObjectREFR@@@@PEAVTESObjectREFR@@@Z",
+        "rva": "0x17e640",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMultiBoundNode@TESObjectCELL@@QEAAPEAVBSMultiBoundNode@@V?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "rva": "0x2da8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function2cb160@TESObjectCELL@@QEBAPEAV?$NiTMap@V?$BSPointerHandle@VTESObjectREFR@@@@V?$NiPointer@VBSMultiBoundNode@@@@@@XZ",
+        "rva": "0x2cb160",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$NiPointer@VBSMultiBoundNode@@@@QEAA@XZ",
+        "rva": "0x2d1400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

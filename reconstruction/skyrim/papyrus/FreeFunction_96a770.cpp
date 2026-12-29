@@ -1,25 +1,19 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; through the included headers, community declarations and a sibling source).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x96a770 ShowRaceMenu_1409797C0_0
+// CI hash: 0x96a770 ?ShowRaceMenu_1409797C0_0@@YAXXZ
 // Adapted bodies: none
 #include "FreeFunction_96a770.h"
 
-namespace {
-// Restores the thread priority value when the scope ends.
-struct ScopedMenuPriority {
-    ScopedMenuPriority()
-        : saved(g_menuPriority)
-    {
-        g_menuPriority = 0x46;
-    }
-    ~ScopedMenuPriority() { g_menuPriority = saved; }
-    std::uint32_t saved;
-};
+namespace
+{
+    constexpr std::uint32_t kRaceMenuContext = 0x46;
 }
 
-// Shows the race menu with a raised priority for the duration of the call.
+// Asks for the race menu to be shown; what this allocates belongs to a context of its own.
 void ShowRaceMenu_1409797C0_0()
 {
-    ScopedMenuPriority priority;
-    SubmitMenuMessage(g_menuQueue, &g_raceMenuNames->raceMenu, 1, 0);
+    AutoMemContext context(kRaceMenuContext);
+    g_uiMessageQueue->AddMessage(g_interfaceStrings->raceSexMenu, 1, nullptr);
 }

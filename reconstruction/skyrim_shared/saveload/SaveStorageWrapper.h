@@ -6,9 +6,15 @@
 // GetFileSize: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission)
 // WriteBuffer, BSStorage, BSMemStorage, buffer, bWriteToBuffer, start, end: GUESS(low)
 // member, padding: GUESS(low); storage names invented for the measured member offset
+// a_context: GUESS(low)
+// sub_141233B70, Function148e6d0: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 #include <cstdint>
 #include <cstddef>
+#include <cstring>
+#include "../../bscore/ByteOrder.h"
+
+namespace BSScript { class IVMSaveLoadInterface; }
 
 struct WriteBuffer
 {
@@ -59,6 +65,7 @@ public:
     std::uint32_t GetFileSize() const override;
     // CI hash: 0x2fec00 ?Function2fec00@SaveStorageWrapper@@QEAAI_K@Z
     std::uint32_t Function2fec00(std::uint64_t a_size);
+    bool Function148e6d0(const BSScript::IVMSaveLoadInterface& a_context);
 
 private:
     // FlushBuffer: GUESS(low); name invented for the flush step the caller performs inline

@@ -1,19 +1,20 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: mixed (the pinned image listing; through FreeFunction_1186a0.h, community names and sibling game-code declarations).
 // Code origin: original reconstruction from the pinned image listing.
 // 0x117db0 Function117db0
+// CI hash: 0x117db0 ?Function117db0@@YAXPEAUVector117db0@@PEAV?$BSStringT@D$0?0VDynamicMemoryManagementPol@@@@_K2@Z
 // Adapted bodies: none.
 #include "FreeFunction_117db0.h"
 
-// Destroy and release the old range before adopting replacement storage.
-void Function117db0(Vector117db0* items, Item117db0* replacement, std::size_t size, std::size_t capacity)
+// Destroys the strings and releases the old storage before taking over the replacement.
+void Function117db0(Vector117db0* items, BSString* replacement, std::size_t size, std::size_t capacity)
 {
     auto& first = items->first;
     auto& last = items->last;
     auto& limit = items->limit;
     if (first) {
-        Destroy117db0(first, last);
-        std::allocator<Item117db0> allocator;
+        Callee117ce0(first, last);
+        std::allocator<BSString> allocator;
         allocator.deallocate(first, limit - first);
     }
     first = replacement;

@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_Sleep": {
+      "rva": 24937544,
+      "size": null
+    },
+    "?FindLoadedModel428a80@@YA_NPEBDAEAPEAV?$Entry@UTraits42b810@@@BSResource@@@Z": {
+      "rva": 4360832,
+      "size": 384
+    },
+    "?FindLoadedModelfc93d0@@YA_NPEBDAEAPEAV?$Entry@UTraits20b450@@@BSResource@@@Z": {
+      "rva": 16552912,
+      "size": 384
+    },
+    "?g_pathPrefix_17f75e0@@3QBDB": {
+      "rva": 25130464,
+      "size": null
+    },
+    "?FormatPathecdeb0@@YAPEBDPEADIPEBD1@Z": {
+      "rva": 15523504,
+      "size": null
+    },
+    "?unk@Global31e1178@@2PEAXEA": {
+      "rva": 52302200,
+      "size": null
+    },
+    "??0ModelFileID428a80@@QEAA@PEBD@Z": {
+      "rva": 15548032,
+      "size": null
+    },
+    "?tombstone@?$REntryCache@UTraits42b810@@@BSResource@@2IA": {
+      "rva": 34277024,
+      "size": null
+    },
+    "?FindSlot@?$REntryCache@UTraits42b810@@@BSResource@@QEAAPEAPEAV?$Entry@UTraits42b810@@@2@AEBUID@2@PEAV32@@Z": {
+      "rva": 4392192,
+      "size": null
+    },
+    "?Function42f150@@YAXPEAVEntry42f150@@@Z": {
+      "rva": 4387152,
+      "size": null
+    },
+    "?unk@Global219dee8@@2PEAXEA": {
+      "rva": 35249896,
+      "size": null
+    },
+    "?tombstone@?$REntryCache@UTraits20b450@@@BSResource@@2IA": {
+      "rva": 34043544,
+      "size": null
+    },
+    "?FindSlot@?$REntryCache@UTraits20b450@@@BSResource@@QEAAPEAPEAV?$Entry@UTraits20b450@@@2@AEBUID@2@PEAV32@@Z": {
+      "rva": 2149856,
+      "size": null
+    },
+    "?Callee20c650@@YAXPEAX@Z": {
+      "rva": 2147920,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_Sleep",
+        "rva": "0x17c8448",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindLoadedModel428a80@@YA_NPEBDAEAPEAV?$Entry@UTraits42b810@@@BSResource@@@Z",
+        "rva": "0x428a80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindLoadedModelfc93d0@@YA_NPEBDAEAPEAV?$Entry@UTraits20b450@@@BSResource@@@Z",
+        "rva": "0xfc93d0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pathPrefix_17f75e0@@3QBDB",
+        "rva": "0x17f75e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FormatPathecdeb0@@YAPEBDPEADIPEBD1@Z",
+        "rva": "0xecdeb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global31e1178@@2PEAXEA",
+        "rva": "0x31e1178",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0ModelFileID428a80@@QEAA@PEBD@Z",
+        "rva": "0xed3e80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?tombstone@?$REntryCache@UTraits42b810@@@BSResource@@2IA",
+        "rva": "0x20b06a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindSlot@?$REntryCache@UTraits42b810@@@BSResource@@QEAAPEAPEAV?$Entry@UTraits42b810@@@2@AEBUID@2@PEAV32@@Z",
+        "rva": "0x430500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function42f150@@YAXPEAVEntry42f150@@@Z",
+        "rva": "0x42f150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?unk@Global219dee8@@2PEAXEA",
+        "rva": "0x219dee8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?tombstone@?$REntryCache@UTraits20b450@@@BSResource@@2IA",
+        "rva": "0x2077698",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindSlot@?$REntryCache@UTraits20b450@@@BSResource@@QEAAPEAPEAV?$Entry@UTraits20b450@@@2@AEBUID@2@PEAV32@@Z",
+        "rva": "0x20cde0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Callee20c650@@YAXPEAX@Z",
+        "rva": "0x20c650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

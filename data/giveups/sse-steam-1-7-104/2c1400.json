@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2c1400",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "visitors for the walk, declared first and in blocks",
+        "inline helpers of the cell",
+        "lambdas",
+        "a lock guard"
+      ],
+      "still_differs": "the size agrees; the temporaries of the two walks lie in another order, and so do the exception data that name them",
+      "suspected_cause": "the order in which the two visitors are declared or inlined",
+      "best_similarity": 88.89,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

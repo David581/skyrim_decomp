@@ -20,17 +20,19 @@
           "/O2",
           "/MD",
           "/GS-",
-          "/EHsc",
           "/GR",
           "/fp:precise",
           "/Gy",
+          "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "1d51301e0fb1ef15f11d3b61e84a12469aa970b6d8ba9cf0b6284c9a65cc0b62",
+        "object_sha256": "d24fe2a4d26031b328c65bfd27787560c9166fede567ed3373250cd3504cc21a",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bshavok/hkBool.h",
+          "reconstruction/bshavok/hkContainerHeapAllocator.h",
           "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
-          "reconstruction/bshavok/hkbNode.h",
+          "reconstruction/bshavok/hkReferencedObject_af3a50.h",
           "reconstruction/bshavok/hkxSkinBinding_c479e0.cpp",
           "reconstruction/bshavok/hkxSkinBinding_c479e0.h"
         ]
@@ -38,7 +40,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "b5a5a14a70bf31fe9de7ecfc571cccbd99d05864",
+    "base_sha": "2b9ca50594d1b302cbcf86cf3f2b840e78087e1c",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
     "conclusion": "success",
@@ -49,7 +51,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "42ef99a7b2a548cb3b30a40f9579437c60ad757f",
+    "head_sha": "2dbf30a6285532708597597446cd5b2847dc1c4a",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -59,13 +61,13 @@
     "map_status": "pass",
     "normalized_sha256": "00ae01a824e4e924b00d904d74cac45645f4656f8ed9024e569ece11c5596045",
     "os": "windows",
-    "recipe_sha256": "e7477902a95bae4f1409c55b273398d7eff23e7a88a5f43e5687d0effb5bf54a",
+    "recipe_sha256": "5572f5fe875a414aa3a0948aa5afbd8d7acb71e5bcba2c0b9e01d79b0f42eb9f",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52243655131,
+    "run_id": 52382802627,
     "rva": "0xc479e0",
     "schema": 2,
-    "source_sha256": "5d88509bafe8b6ab24a91cf03f3842c856a4b6603854baeea6a08fef8c6ccd1e",
+    "source_sha256": "8f104f6ca918b28bc017d3c478ee09f388b028e0320fef1d84d4e1f6e5d2b2ff",
     "status": "pass",
     "symbols": [
       "?FinishLoadedObject@hkxSkinBinding@@SAXPEAXH@Z"
@@ -88,8 +90,8 @@
     "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
   ],
   "recipe": {
-    "path": "reconstruction/recipes/msvc-19.00.23918-o2.json",
-    "sha256": "e7477902a95bae4f1409c55b273398d7eff23e7a88a5f43e5687d0effb5bf54a"
+    "path": "reconstruction/recipes/msvc-19.00.23918-o2-noeh-root-includes.json",
+    "sha256": "5572f5fe875a414aa3a0948aa5afbd8d7acb71e5bcba2c0b9e01d79b0f42eb9f"
   },
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
@@ -101,7 +103,7 @@
         "candidate": {
           "code_section_sha256": "313ea1ce58daf629eefcf3af4525653e8219fb835834e41d2b295190d9f9f34b",
           "code_sections": 1,
-          "object_sha256": "1d51301e0fb1ef15f11d3b61e84a12469aa970b6d8ba9cf0b6284c9a65cc0b62"
+          "object_sha256": "d24fe2a4d26031b328c65bfd27787560c9166fede567ed3373250cd3504cc21a"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -153,20 +155,20 @@
             "/O2",
             "/MD",
             "/GS-",
-            "/EHsc",
             "/GR",
             "/fp:precise",
-            "/Gy"
+            "/Gy",
+            "/Ireconstruction"
           ],
-          "recipe_sha256": "e7477902a95bae4f1409c55b273398d7eff23e7a88a5f43e5687d0effb5bf54a"
+          "recipe_sha256": "5572f5fe875a414aa3a0948aa5afbd8d7acb71e5bcba2c0b9e01d79b0f42eb9f"
         },
         "report_schema": 1,
         "result": "pass",
         "source": {
           "path": "reconstruction/bshavok/hkxSkinBinding_c479e0.cpp",
-          "source_revision": "5d88509bafe8b6ab24a91cf03f3842c856a4b6603854baeea6a08fef8c6ccd1e"
+          "source_revision": "8f104f6ca918b28bc017d3c478ee09f388b028e0320fef1d84d4e1f6e5d2b2ff"
         },
-        "symbol_map_sha256": "88a3c38f9ef835d9170509cd4e2d276a9bbab466cb1ae7f336c31a1fa89e498a",
+        "symbol_map_sha256": "17ff8e74b33ae1569fa497b0aef32f7718743d2a33216ac45ce9b3324253ee3f",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -177,19 +179,21 @@
   ],
   "source": {
     "compiled": "reconstruction/bshavok/hkxSkinBinding_c479e0.cpp",
-    "digest": "5d88509bafe8b6ab24a91cf03f3842c856a4b6603854baeea6a08fef8c6ccd1e",
+    "digest": "8f104f6ca918b28bc017d3c478ee09f388b028e0320fef1d84d4e1f6e5d2b2ff",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bshavok/hkBool.h",
+      "reconstruction/bshavok/hkContainerHeapAllocator.h",
       "reconstruction/bshavok/hkMemoryAllocator_aaa830.h",
-      "reconstruction/bshavok/hkbNode.h",
+      "reconstruction/bshavok/hkReferencedObject_af3a50.h",
       "reconstruction/bshavok/hkxSkinBinding_c479e0.cpp",
       "reconstruction/bshavok/hkxSkinBinding_c479e0.h"
     ]
   },
   "submitter": "schmuck176",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/88a3c38f9ef835d9170509cd4e2d276a9bbab466cb1ae7f336c31a1fa89e498a.json",
-    "sha256": "88a3c38f9ef835d9170509cd4e2d276a9bbab466cb1ae7f336c31a1fa89e498a"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/17ff8e74b33ae1569fa497b0aef32f7718743d2a33216ac45ce9b3324253ee3f.json",
+    "sha256": "17ff8e74b33ae1569fa497b0aef32f7718743d2a33216ac45ce9b3324253ee3f"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned/19.00.23918.sha256",

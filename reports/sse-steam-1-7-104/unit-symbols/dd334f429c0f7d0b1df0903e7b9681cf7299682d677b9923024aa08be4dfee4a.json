@@ -1,0 +1,320 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetString@BSWaterShaderPixelConstants@@SAPEBDI@Z": {
+      "rva": 22596592,
+      "size": 340
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?kTextureProjName@@3QBDB": {
+      "rva": 28635832,
+      "size": null
+    },
+    "?kShallowColorName@@3QBDB": {
+      "rva": 28639048,
+      "size": null
+    },
+    "?kDeepColorName@@3QBDB": {
+      "rva": 28639064,
+      "size": null
+    },
+    "?kReflectionColorName@@3QBDB": {
+      "rva": 28639080,
+      "size": null
+    },
+    "?kFresnelRIName@@3QBDB": {
+      "rva": 28639096,
+      "size": null
+    },
+    "?kBlendRadiusName@@3QBDB": {
+      "rva": 28639112,
+      "size": null
+    },
+    "?kPosAdjustName@@3QBDB": {
+      "rva": 28639128,
+      "size": null
+    },
+    "?kReflectPlaneName@@3QBDB": {
+      "rva": 28639144,
+      "size": null
+    },
+    "?kCameraDataName@@3QBDB": {
+      "rva": 28639160,
+      "size": null
+    },
+    "?kProjDataName@@3QBDB": {
+      "rva": 28639176,
+      "size": null
+    },
+    "?kVarAmountsName@@3QBDB": {
+      "rva": 28639192,
+      "size": null
+    },
+    "?kFogParamName@@3QBDB": {
+      "rva": 28551264,
+      "size": null
+    },
+    "?kFogNearColorName@@3QBDB": {
+      "rva": 28551280,
+      "size": null
+    },
+    "?kFogFarColorName@@3QBDB": {
+      "rva": 28555872,
+      "size": null
+    },
+    "?kSunDirName@@3QBDB": {
+      "rva": 28639204,
+      "size": null
+    },
+    "?kSunColorName@@3QBDB": {
+      "rva": 28639216,
+      "size": null
+    },
+    "?kNumLightsName@@3QBDB": {
+      "rva": 28639232,
+      "size": null
+    },
+    "?kLightPosName@@3QBDB": {
+      "rva": 28639248,
+      "size": null
+    },
+    "?kLightColorName@@3QBDB": {
+      "rva": 28639264,
+      "size": null
+    },
+    "?kWaterParamsName@@3QBDB": {
+      "rva": 28639280,
+      "size": null
+    },
+    "?kDepthControlName@@3QBDB": {
+      "rva": 28639296,
+      "size": null
+    },
+    "?kSSRParamsName@@3QBDB": {
+      "rva": 28542608,
+      "size": null
+    },
+    "?kSSRParams2Name@@3QBDB": {
+      "rva": 28639312,
+      "size": null
+    },
+    "?kNormalsAmplitudeName@@3QBDB": {
+      "rva": 28639328,
+      "size": null
+    },
+    "?kVPOSOffsetName@@3QBDB": {
+      "rva": 28636552,
+      "size": null
+    },
+    "?kNoWaterPixelConstantName@@3QBDB": {
+      "rva": 28639352,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetString@BSWaterShaderPixelConstants@@SAPEBDI@Z",
+        "rva": "0x158cbf0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTextureProjName@@3QBDB",
+        "rva": "0x1b4f2b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kShallowColorName@@3QBDB",
+        "rva": "0x1b4ff48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDeepColorName@@3QBDB",
+        "rva": "0x1b4ff58",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReflectionColorName@@3QBDB",
+        "rva": "0x1b4ff68",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFresnelRIName@@3QBDB",
+        "rva": "0x1b4ff78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBlendRadiusName@@3QBDB",
+        "rva": "0x1b4ff88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPosAdjustName@@3QBDB",
+        "rva": "0x1b4ff98",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReflectPlaneName@@3QBDB",
+        "rva": "0x1b4ffa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCameraDataName@@3QBDB",
+        "rva": "0x1b4ffb8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kProjDataName@@3QBDB",
+        "rva": "0x1b4ffc8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVarAmountsName@@3QBDB",
+        "rva": "0x1b4ffd8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFogParamName@@3QBDB",
+        "rva": "0x1b3a860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFogNearColorName@@3QBDB",
+        "rva": "0x1b3a870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFogFarColorName@@3QBDB",
+        "rva": "0x1b3ba60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSunDirName@@3QBDB",
+        "rva": "0x1b4ffe4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSunColorName@@3QBDB",
+        "rva": "0x1b4fff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNumLightsName@@3QBDB",
+        "rva": "0x1b50000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kLightPosName@@3QBDB",
+        "rva": "0x1b50010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kLightColorName@@3QBDB",
+        "rva": "0x1b50020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterParamsName@@3QBDB",
+        "rva": "0x1b50030",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDepthControlName@@3QBDB",
+        "rva": "0x1b50040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSSRParamsName@@3QBDB",
+        "rva": "0x1b38690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSSRParams2Name@@3QBDB",
+        "rva": "0x1b50050",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNormalsAmplitudeName@@3QBDB",
+        "rva": "0x1b50060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVPOSOffsetName@@3QBDB",
+        "rva": "0x1b4f588",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoWaterPixelConstantName@@3QBDB",
+        "rva": "0x1b50078",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/846933c032ab0670f05f5aa357c8812bc83c341576d9eaa9cf00f139ceadd126.json",
+  "versions": [
+    {
+      "sha256": "846933c032ab0670f05f5aa357c8812bc83c341576d9eaa9cf00f139ceadd126",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0BSPathSmootherPOVSearch@@QEAA@AEBVBSPathingRequest@@AEAV?$BSScrapArray@UBSFastNavmeshEdgeHandle@@@@AEBV?$BSScrapArray@UBSFastNavmeshTriLocation@@@@AEBV2@AEAUIPathSmootherRayCast@@PEAUISmoothingRayValidator@@PEAUIPathingNodeGenerator@@@Z",
+        "??_7?$AStarSearch@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@6B@",
+        "?endOfChain@?$SearchClosedTable@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@2IA",
+        "memset",
+        "??0SearchSmallArrayBase@@QEAA@XZ",
+        "??_7BSPathSmootherPOVSearch@@6B@",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??1?$AStarSearch@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@UEAA@XZ",
+        "??1?$BSScrapArray@PEAX@@QEAA@XZ",
+        "??1?$SearchStateQueue@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@QEAA@XZ",
+        "??1?$SearchClosedTable@UBSPathSmootherPOVNode@@UBSPathSmootherPOVLink@@$0M@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

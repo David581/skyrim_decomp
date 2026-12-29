@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2197325acb9fe93881d074caef86f8364a20900ed23639eed7e7dc46315c0770.json",
+  "versions": [
+    {
+      "sha256": "2197325acb9fe93881d074caef86f8364a20900ed23639eed7e7dc46315c0770",
+      "base": null,
+      "added": [
+        "??0BSSaveDataEvent@@QEAA@AEBURequest@0@GG$$QEAV?$unique_ptr@VBSSaveDataSystemUtilityFile@@U?$default_delete@VBSSaveDataSystemUtilityFile@@@std@@@std@@@Z"
+      ]
+    }
+  ]
+}

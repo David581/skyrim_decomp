@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/42bf8eb109a07da9fc3b83812c88a2a341926661d7f57fb2334ad48b4f7e296d.json",
+  "versions": [
+    {
+      "sha256": "42bf8eb109a07da9fc3b83812c88a2a341926661d7f57fb2334ad48b4f7e296d",
+      "base": null,
+      "added": [
+        "__imp_VirtualAlloc",
+        "??0ScrapHeap@@QEAA@_K0@Z",
+        "??0IMemoryStore@@QEAA@XZ",
+        "??_7ScrapHeap@@6B@",
+        "?InsertFreeBlock@ScrapHeap@@QEAAXPEAUScrapBlock@@@Z"
+      ]
+    }
+  ]
+}

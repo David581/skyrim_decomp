@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aeb847519a9b3df8d7d7be0f7bce068bacfa350aaddf5074d2f39a5b22582da1.json",
+  "versions": [
+    {
+      "sha256": "aeb847519a9b3df8d7d7be0f7bce068bacfa350aaddf5074d2f39a5b22582da1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Activate_737a70@BSDoorHavokController@@SAXPEAVTESObjectREFR@@@Z",
+        "?g_rtti3244348@@3VNiRTTI@@B",
+        "?GetController@NiObjectNET@@QEBAPEAVNiTimeController@@PEBVNiRTTI@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiTimeController@@QEAA@XZ",
+        "??_7BSDoorHavokController@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

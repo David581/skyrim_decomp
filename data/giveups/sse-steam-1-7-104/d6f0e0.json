@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd6f0e0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "direct mapping pointer to the insert",
+        "separate local copy of the mapping pointer (better)"
+      ],
+      "still_differs": "how the memory context is reached, the order of the locals and the saved registers",
+      "suspected_cause": "the context scope object has another shape than the shared AutoMemContext; stopped while still improving",
+      "best_similarity": 37.21,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

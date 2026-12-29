@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b8c13a695537d31a9fe19bdef29e9449034d2d48b80225aabde86a213ed28537.json",
+  "versions": [
+    {
+      "sha256": "b8c13a695537d31a9fe19bdef29e9449034d2d48b80225aabde86a213ed28537",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?SetGraphVariableFunction@BGSEntryPointPerkEntry_38dec0@@SAXPEAXIEPEAPEAVBShkbAnimationGraph@@PEAVGraphVariableData_38dec0@@@Z",
+        "_Init_thread_epoch",
+        "?g_graphVariableArgCount_209a204@@3IA",
+        "??_C@_00CNPNBAHC@@",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?$TSS0@?1??QClassType@BSFixedStringCS@@SAAEBVBSFixedString@@XZ@4HA",
+        "?typeString@?1??QClassType@BSFixedStringCS@@SAAEBVBSFixedString@@XZ@4V3@A",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?SetGraphVariableBool@BShkbAnimationGraph@@QEAA_NAEBVBSFixedString@@_N@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "_Init_thread_header",
+        "??__FtypeString@?1??QClassType@BSFixedStringCS@@SAAEBVBSFixedString@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1BSFixedStringCS@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

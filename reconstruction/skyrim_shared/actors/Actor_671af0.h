@@ -1,7 +1,8 @@
-// Source exposure: mixed (binary-analysis of the pinned image, community-headers).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; fo4-pdb names; Fallout 4 and Fallout 3 sibling bodies named by the origin check only, not opened; the pinned image listing).
 // Code origin: original reconstruction from the pinned image and community declarations.
 // Adapted bodies: ActorState::IsUnconscious, from CharmedBaryon/CommonLibSSE-NG at b93280e (MIT), include/RE/A/ActorState.h.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// SPDX-License-Identifier: GPL-3.0-or-later (powerof3/CommonLibSSE names; full text: licenses/CommonLibSSE-GPL-3.0.txt)
 // Actor: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only the bases, members and virtual slots the functions use
 // TESObjectREFR MagicTarget ActorValueOwner: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); base subobjects at 0x00, 0xa0, 0xb8, sized only
 // ActorState: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); base subobject at 0xc0; its own vftable pointer is modelled as a word
@@ -44,6 +45,9 @@
 // AIProcess::GetVoiceRecoveryTime: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) GUESS(medium); NG declares it with an inline body and no address; that the callee at RVA 0x700100 is it is the guess
 // ActorValueStorage::GetModifiers: GUESS; callee at RVA 0x6e3500 that looks up the modifier block of one actor value
 // Licence: three member names come from powerof3/CommonLibSSE (GPL-3.0), so this file is GPL-3.0.
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140da0000_6_o2.cpp:859 resembles Actor::GetBodyPartData (found by the origin check; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_140d95240.cpp:1117 resembles TestBit (found by the origin check; not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_004e0000_o2.cpp:49422 resembles TestBit (found by the origin check; not opened while drafting; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
@@ -719,3 +723,22 @@ static_assert(offsetof(Actor, currentProcess) == 0xf8, "Actor::currentProcess of
 static_assert(offsetof(Actor, boolFlags) == 0x204, "Actor::boolFlags offset");
 static_assert(offsetof(Actor, avStorage) == 0x208, "Actor::avStorage offset");
 static_assert(offsetof(Actor, voicePointsModifiers) == 0x254, "Actor::voicePointsModifiers offset");
+
+// TESRace: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); partial view, only what this function reads
+// TESRace::GetBodyPartData: COMMUNITY(meh321/AddressLibraryDatabase@0379cb6, permission); callee at 0x3e6250, compared in another unit
+// bodyPartOverride, bodyPartOverrideActor, defaultBodyPartData: GUESS(low); globals at 0x31e0180, 0x31df300 and 0x31e0178; the first is body part data that only the second, an actor, uses
+// TestBit, a_flags, a_bit: GUESS(low); a flag-word bit test by bit index, taking the word by value
+class TESRace
+{
+public:
+    BGSBodyPartData* GetBodyPartData();
+};
+
+extern BGSBodyPartData* bodyPartOverride;
+extern Actor*           bodyPartOverrideActor;
+extern BGSBodyPartData* defaultBodyPartData;
+
+inline bool TestBit(std::uint32_t a_flags, std::uint32_t a_bit)
+{
+    return ((a_flags >> a_bit) & 1) != 0;
+}

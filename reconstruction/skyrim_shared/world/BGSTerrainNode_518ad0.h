@@ -5,12 +5,18 @@
 // BGSTerrainNode, BGSTerrainChunk, GetChunkForPoint, GetPointIsInNode, GetStateBit, GetChild, ChunkHandle, MapChunkHandle, pChildren, uiNodeState, BlockHandle, TreeHandle, MapBlockHandle, fFade, BSResource, BSResource::Entry, BSResource::RHandleType, STATE_MASK, STATE_LOADED, STATE_READY, uiFlags, pData, pEntry, IsLoaded, Get: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // BGSTerrainNode::manager, BGSTerrainNode::parent, BGSTerrainNode::nodeNumber, BGSTerrainNode::baseCellX, BGSTerrainNode::baseCellY: CRASHLOGGER_PDB(59818@2026.10.24)
 // SPDX-License-Identifier: CC0-1.0
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1407c0000_5_f4.cpp:977 (RHandleType::operator->, from ResourceHandle there)
+// BGSTerrainNode::UnloadData, BGSTerrainNode::CONTENT_TYPE: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); as in the merged skyrim_shared/world/BGSQueuedObjectUpgrade_51b040.h
+// BGSDistantObjectBlock, BGSDistantTreeBlock: EXE_RTTI; the resources of the block and tree databases, as in the merged bssystem/EntryDB_246390.h
+// BGSTerrainNode::NodeState, BGSTerrainNode::kObjects, kTerrain, kTrees, kMap, kTerrainUnloaded, kTerrainStateMask, kObjectsUnloaded, kObjectStateMask, kTreesUnloaded, kTreeStateMask, BGSTerrainNode::SetNodeState, BGSTerrainNode::GetLevel, a_type, a_mask, a_state: GUESS(low)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1407c0000_5_f4.cpp:437 resembles GetStateBit and GetChild (not opened; adapted accessors came from the cited GetChunkForPoint file).
 #pragma once
 #include <cstddef>
 #include <cstdint>
-#include "gamebryo/nimain/NiAVObject_ee05a0.h"
+struct NiPoint3;
 class BGSTerrainChunk;
+class BGSDistantObjectBlock;
+class BGSDistantTreeBlock;
 namespace BSResource
 {
 // Resource database entry: the load state is held in the high bits of the flags.
@@ -44,12 +50,40 @@ public:
     bool IsLoaded() const { return pEntry && pEntry->IsLoaded(); }
     // Returns the loaded resource; the caller has checked that it is loaded.
     T* Get() const { return pEntry->pData; }
+    Entry<T>* operator->() const { return pEntry; }
     Entry<T>* pEntry;
 };
 }
 class BGSTerrainNode
 {
 public:
+    // The kinds of data that UnloadData lets go; each is one bit.
+    enum CONTENT_TYPE
+    {
+        kTerrain = 1 << 0,
+        kObjects = 1 << 1,
+        kTrees = 1 << 2,
+        kMap = 1 << 4
+    };
+    // guess: the groups of state bits that say how far the data of each kind is; one bit of a group is set at a time.
+    enum NodeState : unsigned
+    {
+        kTerrainUnloaded = 1 << 1,
+        kTerrainStateMask = 0xF << 1,
+        kObjectsUnloaded = 1 << 5,
+        kObjectStateMask = 0xF << 5,
+        kTreesUnloaded = 1 << 9,
+        kTreeStateMask = 0x7 << 9
+    };
+    void UnloadData(CONTENT_TYPE a_type);  // compared: 0x5186a0
+    // Leaves only a_state set in one group of the state bits.
+    void SetNodeState(NodeState a_mask, NodeState a_state)
+    {
+        uiNodeState &= ~a_mask;
+        uiNodeState |= a_state;
+    }
+    // The side of the node, in cells.
+    unsigned GetLevel() const { return ((uiNodeState >> 23) & 0xFF) << 2; }
     bool GetPointIsInNode(const NiPoint3& point);
     BGSTerrainChunk* GetChunkForPoint(const NiPoint3& point, bool mapChunk);
     // Reads one bit of the node state.
@@ -58,10 +92,10 @@ public:
     BGSTerrainNode* GetChild(unsigned index) const { return pChildren ? &pChildren[index] : nullptr; }
     void* manager;
     BSResource::RHandleType<BGSTerrainChunk> ChunkHandle;
-    void* BlockHandle;
-    void* TreeHandle;
+    BSResource::RHandleType<BGSDistantObjectBlock> BlockHandle;
+    BSResource::RHandleType<BGSDistantTreeBlock> TreeHandle;
     BSResource::RHandleType<BGSTerrainChunk> MapChunkHandle;
-    void* MapBlockHandle;
+    BSResource::RHandleType<BGSDistantObjectBlock> MapBlockHandle;
     BGSTerrainNode* pChildren;
     BGSTerrainNode* parent;
     unsigned uiNodeState;

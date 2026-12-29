@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4612ac2ddc93b6afbfc16e5a101e43afc43b585b4204d2ee8ac0b5edf131b80d.json",
+  "versions": [
+    {
+      "sha256": "4612ac2ddc93b6afbfc16e5a101e43afc43b585b4204d2ee8ac0b5edf131b80d",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function6f6130@ActorProcess@@QEAAXPEAVActor@@@Z",
+        "?g_secondsSinceLastFrame3275608@@3MA",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?SetGraphVariableFloat@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedString@@M@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?Function246fe0@@YAXPEAULipTask@@@Z",
+        "??1GraphVariableName6f6130@@QEAA@XZ"
+      ]
+    }
+  ]
+}

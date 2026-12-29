@@ -1,9 +1,12 @@
-// Source exposure: mixed (community declarations and the contributor-owned pack).
+// Source exposure: mixed (community headers, CrashLogger PDB names, the pinned image listing; FO3 and FO4 sibling sources named only as resemblances).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// MultiBoundMarkerData, MultiBoundMarkerData::ctor, MultiBoundMarkerData::~MultiBoundMarkerData, MultiBoundMarkerData::GetType, MultiBoundMarkerData::IsNotEqual, BSExtraData, ExtraDataType, NiPoint3, halfExtents: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// MultiBoundMarkerData::ctor: CRASHLOGGER_PDB(59818@2026.10.24)
-// next, g_niPoint3Zero, x, y, z: GUESS(low)
+// MultiBoundMarkerData, MultiBoundMarkerData::~MultiBoundMarkerData, MultiBoundMarkerData::GetType, MultiBoundMarkerData::IsNotEqual, BSExtraData, ExtraDataType, NiPoint3, halfExtents: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// MultiBoundMarkerData::MultiBoundMarkerData: CRASHLOGGER_PDB(59818@2026.10.24)
+// next, x, y, z: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:22380 resembles NiPoint3::operator= (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed include/NiPoint3.h:54 resembles NiPoint3::operator= (not opened while drafting; nothing was adapted from it; CC0-1.0)
+// g_niPoint3Zero: GUESS(low); the three floats at 0x2077640, read as one point
 #pragma once
 
 #include <cstddef>

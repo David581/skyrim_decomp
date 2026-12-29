@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?GetTotalBuoyancy404540@@YAMPEBVbhkWorldObject_404540@@@Z": {
+      "rva": 4212032,
+      "size": 446
+    },
+    "?GetMaterialType_3226f0@@YAPEAVBGSMaterialType@@I@Z": {
+      "rva": 3286768,
+      "size": null
+    },
+    "?kDefaultMultiplier1b5be28@@3MB": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?g_buoyancyMultExtremity20a93b0@@3MA": {
+      "rva": 34247600,
+      "size": null
+    },
+    "?g_buoyancyMultBody20a9398@@3MA": {
+      "rva": 34247576,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTotalBuoyancy404540@@YAMPEBVbhkWorldObject_404540@@@Z",
+        "rva": "0x404540",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetMaterialType_3226f0@@YAPEAVBGSMaterialType@@I@Z",
+        "rva": "0x3226f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDefaultMultiplier1b5be28@@3MB",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_buoyancyMultExtremity20a93b0@@3MA",
+        "rva": "0x20a93b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_buoyancyMultBody20a9398@@3MA",
+        "rva": "0x20a9398",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

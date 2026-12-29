@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x95c2a0",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "a guard with a flag that is never set"
+      ],
+      "still_differs": "no form that does something",
+      "suspected_cause": "guess: a guard whose work was removed",
+      "best_similarity": 1.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

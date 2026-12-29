@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/92f74dfefdfd65d0ffcaba6c2438af94005f3db43fe33fb81a09a12d933d5438.json",
+  "versions": [
+    {
+      "sha256": "92f74dfefdfd65d0ffcaba6c2438af94005f3db43fe33fb81a09a12d933d5438",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Visit@UpdateConstellationAnims@@UEAA?AW4ForEachResult@BSContainer@@AEBQEAVStar983070@@@Z",
+        "?GetActorValueInfo@ActorValueList@@SAPEAUActorValueInfo@@H@Z",
+        "??0PerkTreeVisitor4469c0@@QEAA@XZ",
+        "?Visit9812b0@PerkTree9812b0@@QEAAXAEAVPerkFinder9812b0@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?Function69f920@PlayerCharacter@@QEAAEPEAVBGSPerk@@@Z",
+        "?g_event32589d0@@3VBSFixedString@@A",
+        "?g_event32589c8@@3VBSFixedString@@A",
+        "?GetLevel@PlayerCharacter@@QEBAGXZ",
+        "?IsTrue@TESCondition@@QEBA_NPEAVTESObjectREFR@@0@Z",
+        "?g_event32589e0@@3VBSFixedString@@A",
+        "?g_event32589f0@@3VBSFixedString@@A",
+        "??1ScrapSet446b20@@QEAA@XZ",
+        "??1PerkFinder9812b0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fdae449d0057c61bf40d20abfa1f96a8c7a60bc0b70e6bc13c52adbe3ade564b.json",
+  "versions": [
+    {
+      "sha256": "fdae449d0057c61bf40d20abfa1f96a8c7a60bc0b70e6bc13c52adbe3ade564b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?FindMeleeTarget@Actor@@QEAAPEAV1@XZ",
+        "?Function172410@ExtraDataList@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetAttackData@ActorProcess@@QEBAAEBUAttackDataPointer@@XZ",
+        "?g_noAttackData@@3UAttackDataPointer@@B",
+        "?GetAttackReach@Actor@@QEBAMXZ",
+        "?GetFacingTarget@CombatUtilities@@SAPEAVActor@@PEAV2@MPEAVBGSAttackData@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

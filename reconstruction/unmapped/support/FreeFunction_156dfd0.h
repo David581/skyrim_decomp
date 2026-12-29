@@ -2,6 +2,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // Header156dfd0, capacity, references, length, String156dfd0, data, Storage156dfd0, Free156dfd0, storage, Allocate156dfd0, size, Function156dfd0, text, value: GUESS(low)
+// FreeStorage156dfd0, UpdateLength156dfd0: GUESS(low)
 #pragma once
 
 struct Header156dfd0 {
@@ -16,6 +17,12 @@ struct String156dfd0 {
     {
         return reinterpret_cast<Header156dfd0*>(data) - 1;
     }
+
+    // Frees the storage, when there is any.
+    void FreeStorage156dfd0();
+
+    // Notes the length of the text, when there is any.
+    void UpdateLength156dfd0();
 };
 extern "C" void Free156dfd0(Header156dfd0* storage);
 extern "C" Header156dfd0* Allocate156dfd0(unsigned long long size);

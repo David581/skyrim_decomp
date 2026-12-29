@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@ff7fffff": {
+      "rva": 25117256,
+      "size": null
+    },
+    "?Deactivate@NiControllerSequence@@UEAA_NM_N@Z": {
+      "rva": 16088784,
+      "size": 233
+    },
+    "?SetState@NiControllerSequence@@QEAAXW4AnimState@1@@Z": {
+      "rva": 16103136,
+      "size": null
+    },
+    "?StopTransSourceSequence@NiControllerManager@@QEAA_NM@Z": {
+      "rva": 16066880,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@ff7fffff",
+        "rva": "0x17f4248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Deactivate@NiControllerSequence@@UEAA_NM_N@Z",
+        "rva": "0xf57ed0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetState@NiControllerSequence@@QEAAXW4AnimState@1@@Z",
+        "rva": "0xf5b6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?StopTransSourceSequence@NiControllerManager@@QEAA_NM@Z",
+        "rva": "0xf52940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

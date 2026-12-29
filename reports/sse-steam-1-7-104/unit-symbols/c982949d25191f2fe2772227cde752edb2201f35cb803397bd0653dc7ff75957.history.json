@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c982949d25191f2fe2772227cde752edb2201f35cb803397bd0653dc7ff75957.json",
+  "versions": [
+    {
+      "sha256": "c982949d25191f2fe2772227cde752edb2201f35cb803397bd0653dc7ff75957",
+      "base": null,
+      "added": [
+        "?FindCollisions@NiOBBLeaf@@UEAAHPEAVNiOBBNode@@PEAVNiOBBRoot@@1PEAVNiAVObject@@2HHHHAEA_N@Z",
+        "?Transform@NiOBBox@@QEAAXAEBVNiTransform@@@Z",
+        "?TestIntersection@NiOBBox@@QEAAHAEBV1@@Z",
+        "?Functionf40680@@YAHPEAVNiOBBNode@@0PEAVNiOBBRoot@@1PEAVNiAVObject@@2AEA_N@Z",
+        "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "?FindIntersection@NiOBBLeaf@@SAHPEAV1@0AEAMAEAVNiPoint3@@@Z",
+        "?ComputeNormal@NiOBBox@@QEBAXAEBVNiPoint3@@AEAV2@@Z",
+        "?CollisionCallback@NiOBBLeaf@@QEAAHAEAUIntersect_f41360@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/78f4c2a2f659f1a5aecf37342fea35f5a095dec97303ef88e2881446c4a1fde5.json",
+  "versions": [
+    {
+      "sha256": "78f4c2a2f659f1a5aecf37342fea35f5a095dec97303ef88e2881446c4a1fde5",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?EndInteractionImpl@MountInteraction@@UEAA_NAEAVTESActionData@@_N@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEAV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetTargetAsActor@RefrInteraction@@QEBA_NAEAV?$NiPointer@VActor@@@@@Z",
+        "?RemoveDependentManager@BSAnimationGraphManager@@QEAA_NAEBV?$BSTSmartPointer@VBSAnimationGraphManager@@UBSTSmartPointerIntrusiveRefCount@@@@AEBV?$BSTArray@V?$BSTSmartPointer@VBSAnimationGraphChannel@@UBSTSmartPointerIntrusiveRefCount@@@@VBSTArrayHeapAllocator@@@@@Z",
+        "?Function6a51b0@Actor@@QEBAAEBV?$BSTSmartPointer@VMovementControllerNPC@@UBSTSmartPointerIntrusiveRefCount@@@@XZ",
+        "?GetRotationX@Actor@@QEBAMXZ",
+        "?SetRotationX@Actor@@QEAAXM@Z",
+        "?g_nullHandle219e55c@@3IB",
+        "?Function7246a0@AIProcess@@QEAAXPEAVActor@@W4SIT_SLEEP_STATE@@AEBV?$BSPointerHandle@VTESObjectREFR@@@@I@Z",
+        "?Function6d25c0@Actor@@QEAAXXZ",
+        "?g_graphVariable1924568@@3QBDB",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?SetGraphVariableBool@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedStringCS@@_N@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?g_graphVariable1924580@@3QBDB",
+        "?SetGraphVariable@IAnimationGraphManagerHolder@@QEAA_NAEBVBSFixedStringCS@@H@Z",
+        "?Function701cf0@AIProcess@@QEAAXPEAVActor@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSAnimationGraphManager@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1BSFixedStringCS@@QEAA@XZ"
+      ]
+    }
+  ]
+}

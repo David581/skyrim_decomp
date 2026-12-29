@@ -1,7 +1,8 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names through the included headers; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; ConcreteFormFactory.h and TESForm_264530.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_264530.h and ConcreteFormFactory.h, labelled there
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// BSSimpleList, FormType, LandTexture, TESForm: from skyrim_shared/forms/TESForm_264530.h, labelled there
 // TESLandTexture: EXE_RTTI; the product named by the factory's type descriptor
 // textureSet, havokData, materialType, specularExponent, shaderTextureIndex, textureGrassList: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESLandTexture::TESLandTexture: GUESS(low); the inlined constructor
@@ -9,6 +10,8 @@
 // TEXTURE_HAVOK_DATA, friction, restitution: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the community header has two 32-bit values, but the constructor sets two bytes
 // TESLandTexture::unk2A, TESLandTexture::unk2C, TESLandTexture::unk39, TESLandTexture::unk3A: GUESS(low); bytes the constructor leaves alone
 #pragma once
+
+#include <cstddef>
 
 #include "ConcreteFormFactory.h"
 #include "TESForm_264530.h"

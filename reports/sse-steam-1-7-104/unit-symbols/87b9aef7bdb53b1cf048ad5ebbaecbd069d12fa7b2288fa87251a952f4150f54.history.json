@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/87b9aef7bdb53b1cf048ad5ebbaecbd069d12fa7b2288fa87251a952f4150f54.json",
+  "versions": [
+    {
+      "sha256": "87b9aef7bdb53b1cf048ad5ebbaecbd069d12fa7b2288fa87251a952f4150f54",
+      "base": null,
+      "added": [
+        "?GetString@Owner158cac0@@SAPEBDI@Z",
+        "__ImageBase",
+        "?kWorldViewProjName@@3QBDB",
+        "?kWorldName@@3QBDB",
+        "?kPreviousWorldName@@3QBDB",
+        "?kQPosAdjustName@@3QBDB",
+        "?kObjectUVName@@3QBDB",
+        "?kNormalsScroll0Name@@3QBDB",
+        "?kNormalsScroll1Name@@3QBDB",
+        "?kNormalsScaleName@@3QBDB",
+        "?kVSFogParamName@@3QBDB",
+        "?kVSFogNearColorName@@3QBDB",
+        "?kVSFogFarColorName@@3QBDB",
+        "?kCellTexCoordOffsetName@@3QBDB",
+        "?kNoWaterVertexConstantName@@3QBDB"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x6a6750",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "three scale helpers as separate inline members after matched units",
+        "fast-float recipe",
+        "precise-float recipe"
+      ],
+      "still_differs": "same instructions and calls; the scale, mask and epsilon sit in other registers or memory",
+      "suspected_cause": "float register allocation under fast math; the helpers may be written slightly differently in the original",
+      "best_similarity": 76.94,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

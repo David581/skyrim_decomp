@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_strcat_s": {
+      "rva": 24941016,
+      "size": null
+    },
+    "?GetWaterTechniqueName@@YAXIPEADI@Z": {
+      "rva": 22345136,
+      "size": 352
+    },
+    "?kWaterTechnique@@3QBDB": {
+      "rva": 28604440,
+      "size": null
+    },
+    "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ": {
+      "rva": 1149328,
+      "size": null
+    },
+    "?kVertexColorTag@@3QBDB": {
+      "rva": 28603588,
+      "size": null
+    },
+    "?kNormalTexcoordTag@@3QBDB": {
+      "rva": 28604448,
+      "size": null
+    },
+    "?kVertexAlphaTag@@3QBDB": {
+      "rva": 28604456,
+      "size": null
+    },
+    "?kInteriorTag@@3QBDB": {
+      "rva": 25450316,
+      "size": null
+    },
+    "?kDisplacementTag@@3QBDB": {
+      "rva": 28604460,
+      "size": null
+    },
+    "?kCubemapTag@@3QBDB": {
+      "rva": 28604468,
+      "size": null
+    },
+    "?kReflectionTag@@3QBDB": {
+      "rva": 28604476,
+      "size": null
+    },
+    "?kRefractionTag@@3QBDB": {
+      "rva": 28604484,
+      "size": null
+    },
+    "?kDepthTag@@3QBDB": {
+      "rva": 28604492,
+      "size": null
+    },
+    "?kSpecularTag@@3QBDB": {
+      "rva": 28551304,
+      "size": null
+    },
+    "?kSimpleTag@@3QBDB": {
+      "rva": 28604500,
+      "size": null
+    },
+    "?kStencilTag@@3QBDB": {
+      "rva": 28604512,
+      "size": null
+    },
+    "?kLodTag@@3QBDB": {
+      "rva": 28569172,
+      "size": null
+    },
+    "?kUnderwaterTag@@3QBDB": {
+      "rva": 25340336,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_strcat_s",
+        "rva": "0x17c91d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWaterTechniqueName@@YAXIPEADI@Z",
+        "rva": "0x154f5b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWaterTechnique@@3QBDB",
+        "rva": "0x1b47818",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ",
+        "rva": "0x118990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVertexColorTag@@3QBDB",
+        "rva": "0x1b474c4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNormalTexcoordTag@@3QBDB",
+        "rva": "0x1b47820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVertexAlphaTag@@3QBDB",
+        "rva": "0x1b47828",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kInteriorTag@@3QBDB",
+        "rva": "0x184574c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDisplacementTag@@3QBDB",
+        "rva": "0x1b4782c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCubemapTag@@3QBDB",
+        "rva": "0x1b47834",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kReflectionTag@@3QBDB",
+        "rva": "0x1b4783c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kRefractionTag@@3QBDB",
+        "rva": "0x1b47844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kDepthTag@@3QBDB",
+        "rva": "0x1b4784c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSpecularTag@@3QBDB",
+        "rva": "0x1b3a888",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSimpleTag@@3QBDB",
+        "rva": "0x1b47854",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kStencilTag@@3QBDB",
+        "rva": "0x1b47860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kLodTag@@3QBDB",
+        "rva": "0x1b3ee54",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kUnderwaterTag@@3QBDB",
+        "rva": "0x182a9b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

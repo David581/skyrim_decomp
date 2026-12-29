@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5f696f8b462c871a731a4029ff0535047ca46e3bbd1e4c7f26eac3436fe370b9.json",
+  "versions": [
+    {
+      "sha256": "5f696f8b462c871a731a4029ff0535047ca46e3bbd1e4c7f26eac3436fe370b9",
+      "base": null,
+      "added": [
+        "__imp_Sleep",
+        "__real@41f00000",
+        "__CxxFrameHandler3",
+        "?DoneAddingInstances@BSMultiStreamInstanceTriShape@@UEAAXAEAV?$BSTArray@IUBSTArrayHeapAllocator@@@@@Z",
+        "?g_queueGroups_20cf758@@3_NA",
+        "?g_groupLock332e210@@3JA",
+        "??_7?$BSTArrayAllocatorFunctor@UBSTArrayHeapAllocator@@@@6B@",
+        "?SetAllocSize@BSTArrayBase@@QEAA_NAEBVIAllocatorFunctor@1@III@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "?AddGroupQueued@BSMultiStreamInstanceTriShape@@QEAAXIPEAGIAEAV?$BSTArray@IUBSTArrayHeapAllocator@@@@M@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@I@Z",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "??1?$BSTArrayAllocatorFunctor@UBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

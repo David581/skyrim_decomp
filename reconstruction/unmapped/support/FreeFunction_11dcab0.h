@@ -1,30 +1,18 @@
-// SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis.
-// Code origin: original reconstruction from the pinned image listing.
-// Function11dcab0, Function1203660, Vec11dcab0, Elem11dcab0, len00, ptr08, buf08: GUESS(low)
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Source exposure: mixed (the pinned image listing; through the included header: community declarations, CrashLogger PDB names and the public Fallout 4 sibling decompilation).
+// Code origin: original reconstruction from the pinned image listing; the array and its node now come from the shared BSPathingSolution_11d9080.h.
+// BSVirtualPathingNode_11dcab0, Function11dcab0, a_array, a_start, a_count: GUESS(low)
 #pragma once
 
-#include <cstddef>
 #include <cstdint>
 
-struct Elem11dcab0
-{
-    std::uint8_t unk00[0x38];
-};
-static_assert(sizeof(Elem11dcab0) == 0x38, "Elem11dcab0 size");
+#include "skyrim_shared/pathfinding/BSPathingSolution_11d9080.h"
 
-struct Vec11dcab0
+// The node with its constructor, which the shared BSVirtualPathingNode lacks: an empty location and no action.
+struct BSVirtualPathingNode_11dcab0 : BSVirtualPathingNode
 {
-    std::int32_t len00;
-    std::uint8_t unk04[0x04];
-    union
-    {
-        Elem11dcab0* ptr08;
-        Elem11dcab0 buf08[1];
-    };
+    BSVirtualPathingNode_11dcab0();  // callee at 0x1203660
 };
-static_assert(offsetof(Vec11dcab0, len00) == 0x00, "Vec11dcab0::len00 offset");
-static_assert(offsetof(Vec11dcab0, ptr08) == 0x08, "Vec11dcab0::ptr08 offset");
+static_assert(sizeof(BSVirtualPathingNode_11dcab0) == 0x38, "BSVirtualPathingNode_11dcab0 size");
 
-void Function1203660(Elem11dcab0* a_elem);
-void Function11dcab0(Vec11dcab0* a_vec, std::uint32_t a_start, std::uint32_t a_count);
+void Function11dcab0(VirtualNodeArray* a_array, std::uint32_t a_start, std::uint32_t a_count);

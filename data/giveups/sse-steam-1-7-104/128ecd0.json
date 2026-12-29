@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x128ecd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "length helpers with counters and pointers, std::min, char_traits"
+      ],
+      "still_differs": "a zero register that ours keeps",
+      "suspected_cause": "guess: a library helper for the length",
+      "best_similarity": 0.86,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

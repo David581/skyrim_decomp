@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a34b772798221bbf0f5b147c0dc413c3c4a0af8f3d0096e6e39e6ec333ff2152.json",
+  "versions": [
+    {
+      "sha256": "a34b772798221bbf0f5b147c0dc413c3c4a0af8f3d0096e6e39e6ec333ff2152",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1BGSAddonNodeSoundHandleExtra@@UEAA@XZ",
+        "??_7BGSAddonNodeSoundHandleExtra@@6B@",
+        "?Stop@BSSoundHandle@@QEAA_NXZ",
+        "??1NiExtraData@@UEAA@XZ"
+      ]
+    }
+  ]
+}

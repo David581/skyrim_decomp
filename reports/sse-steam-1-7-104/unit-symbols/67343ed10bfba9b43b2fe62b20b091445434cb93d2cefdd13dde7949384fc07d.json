@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?FindPerPixelLighting@BSLightingShaderProperty@@SAPEAV1@PEAVNiNode@@@Z": {
+      "rva": 22124976,
+      "size": 212
+    },
+    "?g_bsLightingShaderPropertyRTTI@@3UNiRTTI@@B": {
+      "rva": 54348248,
+      "size": null
+    },
+    "?FindPerPixelLighting_Recurse@BSLightingShaderProperty@@SAPEAV1@PEAVNiNode@@@Z": {
+      "rva": 22125200,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?FindPerPixelLighting@BSLightingShaderProperty@@SAPEAV1@PEAVNiNode@@@Z",
+        "rva": "0x15199b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_bsLightingShaderPropertyRTTI@@3UNiRTTI@@B",
+        "rva": "0x33d49d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindPerPixelLighting_Recurse@BSLightingShaderProperty@@SAPEAV1@PEAVNiNode@@@Z",
+        "rva": "0x1519a90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

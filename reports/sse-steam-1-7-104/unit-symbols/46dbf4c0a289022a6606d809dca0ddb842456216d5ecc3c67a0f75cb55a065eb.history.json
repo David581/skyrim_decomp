@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/46dbf4c0a289022a6606d809dca0ddb842456216d5ecc3c67a0f75cb55a065eb.json",
+  "versions": [
+    {
+      "sha256": "46dbf4c0a289022a6606d809dca0ddb842456216d5ecc3c67a0f75cb55a065eb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function12c3b90@@YAXAEAUFixedVector_12c3b90@@$$QEAVElement13f49d0@@@Z",
+        "?push_back@?$vector@VElement13f49d0@@V?$GrowthAllocator@VElement13f49d0@@@@@std@@QEAAX$$QEAVElement13f49d0@@@Z",
+        "?g_logChannel_12c3b90@@3HA",
+        "?LogMuted_12c3b90@@YA_NHH@Z",
+        "?FileLogEnabled_12c3b90@@YA_NXZ",
+        "?FileLogLevel_12c3b90@@YAHH@Z",
+        "?g_message_12c3b90@@3QBDB",
+        "?g_format_12c3b90@@3QBDB",
+        "?WriteFileLog_12c3b90@@YAXHPEBD0@Z",
+        "?ConsoleLogEnabled_12c3b90@@YA_NHH@Z",
+        "?WriteConsoleLog_12c3b90@@YAXHPEBD0@Z",
+        "?_Reallocate_exactly@?$vector@VElement13f49d0@@V?$GrowthAllocator@VElement13f49d0@@@@@std@@AEAAX_K@Z",
+        "?Append@FixedText1271270@@QEAAXPEBD_K@Z",
+        "??$_Emplace_reallocate@VElement13f49d0@@@?$vector@VElement13f49d0@@V?$GrowthAllocator@VElement13f49d0@@@@@std@@QEAAPEAVElement13f49d0@@QEAV2@$$QEAV2@@Z",
+        "??0Element13f49d0@@QEAA@$$QEAV0@@Z",
+        "?_Xlength@?$vector@VElement13f49d0@@V?$GrowthAllocator@VElement13f49d0@@@@@std@@CAXXZ"
+      ]
+    }
+  ]
+}

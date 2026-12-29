@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f63af882fb7da405ecf1e9f6fe59eabcc6bb76426583f412924303afe9343cfe.json",
+  "versions": [
+    {
+      "sha256": "f63af882fb7da405ecf1e9f6fe59eabcc6bb76426583f412924303afe9343cfe",
+      "base": null,
+      "added": [
+        "?FindObjectNumber@@YAIAEBVPairMapc711d0@@AEBVDataObject_c71150@@@Z",
+        "?GetHandle@DataObject_c71150@@QEBA?AUKey@PairMapc711d0@@XZ",
+        "?Functionc711d0@PairMapc711d0@@QEBAIUKey@1@I@Z"
+      ]
+    }
+  ]
+}

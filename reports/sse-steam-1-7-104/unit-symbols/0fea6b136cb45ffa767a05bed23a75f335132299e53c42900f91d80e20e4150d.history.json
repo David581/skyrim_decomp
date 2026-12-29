@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0fea6b136cb45ffa767a05bed23a75f335132299e53c42900f91d80e20e4150d.json",
+  "versions": [
+    {
+      "sha256": "0fea6b136cb45ffa767a05bed23a75f335132299e53c42900f91d80e20e4150d",
+      "base": null,
+      "added": [
+        "??_GhkSolverAllocator@@UEAAPEAXI@Z",
+        "??1hkSolverAllocator@@UEAA@XZ",
+        "?__global_delete@@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

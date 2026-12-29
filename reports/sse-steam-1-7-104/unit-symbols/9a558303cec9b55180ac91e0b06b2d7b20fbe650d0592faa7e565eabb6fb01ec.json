@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@3f800000": {
+      "rva": 28687912,
+      "size": null
+    },
+    "?PoisonWeapon@PlayerCharacter@@SAXD@Z": {
+      "rva": 7639808,
+      "size": 436
+    },
+    "?g_player3230778@@3PEAVPlayerCharacter@@EA": {
+      "rva": 52627320,
+      "size": null
+    },
+    "?GetCurrentlyEquippedWeapon@AIProcess@@QEAAPEAVInventoryEntryData@@_N@Z": {
+      "rva": 7472736,
+      "size": null
+    },
+    "??_R0?AVTESObjectWEAP@@@8": {
+      "rva": 34469448,
+      "size": null
+    },
+    "??_R0?AVTESBoundObject@@@8": {
+      "rva": 34454144,
+      "size": null
+    },
+    "__RTDynamicCast": {
+      "rva": 22714330,
+      "size": null
+    },
+    "?HandleEntryPoint@BGSEntryPoint@@SAXIPEAVPlayerCharacter@@PEAVTESObjectWEAP@@PEAVAlchemyItem@@PEAM@Z": {
+      "rva": 3723248,
+      "size": null
+    },
+    "?PoisonObject@InventoryEntryData@@QEAAXPEAVAlchemyItem@@I@Z": {
+      "rva": 2269632,
+      "size": null
+    },
+    "?SendInventoryUpdateMessage@@YAXPEAVPlayerCharacter@@PEAVTESBoundObject@@@Z": {
+      "rva": 10018464,
+      "size": null
+    },
+    "?QEventSource@PoisonedWeapon@@SAPEAV?$BSTEventSource@UEvent@PoisonedWeapon@@@@XZ": {
+      "rva": 7794784,
+      "size": null
+    },
+    "?SendEvent@?$BSTEventSource@UEvent@PoisonedWeapon@@@@QEAAXPEBUEvent@PoisonedWeapon@@@Z": {
+      "rva": 7784656,
+      "size": null
+    },
+    "?g_poisonUseSound@@3QBDB": {
+      "rva": 26388000,
+      "size": null
+    },
+    "?PlaySound@@YAXPEBD@Z": {
+      "rva": 10035360,
+      "size": null
+    },
+    "?IsCreated@TESForm@@QEBA_NXZ": {
+      "rva": 1990672,
+      "size": null
+    },
+    "?g_createdObjectManager@@3PEAVBGSCreatedObjectManager@@EA": {
+      "rva": 35251592,
+      "size": null
+    },
+    "?DecrementRef@BGSCreatedObjectManager@@QEAAXPEAVAlchemyItem@@@Z": {
+      "rva": 6551120,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@3f800000",
+        "rva": "0x1b5be28",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PoisonWeapon@PlayerCharacter@@SAXD@Z",
+        "rva": "0x749300",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "rva": "0x3230778",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetCurrentlyEquippedWeapon@AIProcess@@QEAAPEAVInventoryEntryData@@_N@Z",
+        "rva": "0x720660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_R0?AVTESObjectWEAP@@@8",
+        "rva": "0x20df648",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_R0?AVTESBoundObject@@@8",
+        "rva": "0x20dba80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__RTDynamicCast",
+        "rva": "0x15a97da",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HandleEntryPoint@BGSEntryPoint@@SAXIPEAVPlayerCharacter@@PEAVTESObjectWEAP@@PEAVAlchemyItem@@PEAM@Z",
+        "rva": "0x38cff0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PoisonObject@InventoryEntryData@@QEAAXPEAVAlchemyItem@@I@Z",
+        "rva": "0x22a1c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendInventoryUpdateMessage@@YAXPEAVPlayerCharacter@@PEAVTESBoundObject@@@Z",
+        "rva": "0x98dea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QEventSource@PoisonedWeapon@@SAPEAV?$BSTEventSource@UEvent@PoisonedWeapon@@@@XZ",
+        "rva": "0x76f060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent@PoisonedWeapon@@@@QEAAXPEBUEvent@PoisonedWeapon@@@Z",
+        "rva": "0x76c8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_poisonUseSound@@3QBDB",
+        "rva": "0x192a620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?PlaySound@@YAXPEBD@Z",
+        "rva": "0x9920a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsCreated@TESForm@@QEBA_NXZ",
+        "rva": "0x1e6010",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_createdObjectManager@@3PEAVBGSCreatedObjectManager@@EA",
+        "rva": "0x219e588",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?DecrementRef@BGSCreatedObjectManager@@QEAAXPEAVAlchemyItem@@@Z",
+        "rva": "0x63f650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

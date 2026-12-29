@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1773e5338cb98d4bdb8af2fcce8e3991c2be126b3ad4d6d52101cd121a6d6892.json",
+  "versions": [
+    {
+      "sha256": "1773e5338cb98d4bdb8af2fcce8e3991c2be126b3ad4d6d52101cd121a6d6892",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@2f800000",
+        "?CheckForLockpickingCrime@LockpickingMenu@@QEAA_NXZ",
+        "?g_lockReference3257ff0@@3PEAVTESObjectREFR@@EA",
+        "?GetOwner@TESObjectREFR@@QEBAPEAVTESForm@@XZ",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?RequestHighestDetectionLevelAgainstActor@ProcessLists@@QEAAHPEAVPlayerCharacter@@AEAI@Z",
+        "?HandleEntryPoint@BGSEntryPoint@@YAXW4EntryPoint@1@PEAVPlayerCharacter@@PEAVTESObjectREFR@@PEAM@Z",
+        "?Get@BSRandom@@SAPEAV1@XZ",
+        "?Next@BSRandom@@QEAAII@Z",
+        "?SetEscaping@PlayerCharacter@@QEAAX_N0@Z",
+        "?TrespassAlarm@PlayerCharacter@@QEAAXPEAVTESObjectREFR@@PEAVTESForm@@H@Z"
+      ]
+    }
+  ]
+}

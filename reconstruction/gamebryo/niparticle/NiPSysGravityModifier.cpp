@@ -4,6 +4,8 @@
 // Adapted bodies: none
 // NiStreamSaveBinary, NiStreamLoadBinary, NiBinaryStreamLoad: GUESS(low); free 4-byte stream helpers named after Gamebryo's load and save helpers; the inventory files them under this class
 // 0xf9c400 NiPSysGravityModifier::LinkObject
+// 0xf9c450 NiPSysGravityModifier::SaveBinary
+// CI hash: 0xf9c450 ?SaveBinary@NiPSysGravityModifier@@UEAAXAEAVNiStream@@@Z
 // 0xf9d760 NiPSysGravityModifier::~NiPSysGravityModifier
 // 0xf9d720 NiStreamSaveBinary
 // 0xf9d650 NiBinaryStreamLoad
@@ -18,8 +20,8 @@ void NiPSysGravityModifier::LinkObject(NiStream& a_stream)
 
 // Saves the link, the gravity axis and the six tuning fields; each write passes the element count, so the
 // stream's helper multiplies by the element size (four bytes for a float, one for the bool).
-// 0xf9c450 NiPSysGravityModifier::SaveBinary
-// CI hash: 0xf9c450 ?SaveBinary@NiPSysGravityModifier@@UEAAXAEAVNiStream@@@Z
+// a_stream is the real NiStream. The merged helper that writes the axis is declared in Unlockedc070.h with
+// Contextedc070, its own view of the same stream; NiAVObject is only declared here, so the link is passed as its base.
 void NiPSysGravityModifier::SaveBinary(NiStream& a_stream)
 {
     NiPSysModifier::SaveBinary(a_stream);

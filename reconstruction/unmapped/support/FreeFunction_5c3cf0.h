@@ -1,24 +1,32 @@
-// Source exposure: binary-analysis
-// Code origin: original reconstruction from the pinned image listing; names as labelled below
-// SPDX-License-Identifier: CC0-1.0
-// 0x5c3cf0 Function5c3cf0
+// Source exposure: mixed (community declarations through Actor.h; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// IsTargetNotAttacking, ActiveEffect_5c3cf0::GetTargetActor, ActiveEffect_5c3cf0::unk00, MagicTarget_5c3cf0::GetOwnerActor, a_effect: GUESS(low); the callee has the name GetOwnerActor in merged units
+// ActiveEffect_5c3cf0, MagicTarget_5c3cf0: GUESS(low) STANDIN; views of ActiveEffect and MagicTarget with what this unit uses
+// ActiveEffect_5c3cf0::target: GUESS(low); ActiveEffect::target in the community headers
+// Actor, ATTACK_STATE_ENUM, GetAttackState: declared in the included skyrim_shared/actors/Actor.h, labelled there
 // Adapted bodies: none
-// Function5c3cf0, LookupResult_5c3cf0, LookupOwner_5c3cf0, value_c8, child_50, ResolveChild_5d26e0: GUESS(low) STANDIN
 #pragma once
 
-#include <cstdint>
+#include "../../skyrim_shared/actors/Actor.h"
 
-struct LookupResult_5c3cf0
+// The part of a magic target this unit calls.
+class MagicTarget_5c3cf0
 {
-    std::uint8_t unk_00[0xC8];
-    std::uint32_t value_c8;
+public:
+    Actor* GetOwnerActor() const;  // callee at 0x5d26e0
 };
 
-struct LookupOwner_5c3cf0
+// The part of an active effect this unit reads.
+class ActiveEffect_5c3cf0
 {
-    std::uint8_t unk_00[0x50];
-    void* child_50;
-};
+public:
+    // The actor the effect works on, or null while it has no target.
+    Actor* GetTargetActor() const { return target ? target->GetOwnerActor() : nullptr; }
 
-LookupResult_5c3cf0* ResolveChild_5d26e0(void* a_child);
-bool Function5c3cf0(LookupOwner_5c3cf0* a_owner);
+    std::uint8_t        unk00[0x50];  // 00
+    MagicTarget_5c3cf0* target;       // 50
+};
+static_assert(offsetof(ActiveEffect_5c3cf0, target) == 0x50, "ActiveEffect_5c3cf0::target offset");
+
+bool IsTargetNotAttacking(const ActiveEffect_5c3cf0* a_effect);  // compared: 0x5c3cf0

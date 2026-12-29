@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1f553527ab41bb9adb14a6f6986f716bc96793da8d0805723e8adaaab88348b2.json",
+  "versions": [
+    {
+      "sha256": "1f553527ab41bb9adb14a6f6986f716bc96793da8d0805723e8adaaab88348b2",
+      "base": null,
+      "added": [
+        "?EnsureQuestStarted@TESQuest_3d0cb0@@QEAA_NAEA_N_N@Z",
+        "?FillAliases@TESQuest_3d0cb0@@QEAA_NPEAX00@Z",
+        "?g_21a36e8@@3PEAVQuestStarter@@EA",
+        "?BeginStartUpQuest@QuestStarter@@QEAAXPEAVTESQuest_3d0cb0@@@Z",
+        "??0QuestStartEvent@@QEAA@PEAVTESQuest_3d0cb0@@@Z",
+        "?GetManager_36dc90@@YAPEAVBGSStoryEventManager@@XZ",
+        "?g_20b3ad8@@3IA",
+        "?AddEvent@BGSStoryEventManager@@QEAAXIAEBVQuestStartEvent@@@Z"
+      ]
+    }
+  ]
+}

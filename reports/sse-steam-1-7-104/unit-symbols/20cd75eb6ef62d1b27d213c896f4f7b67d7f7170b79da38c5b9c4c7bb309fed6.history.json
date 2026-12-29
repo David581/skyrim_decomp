@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/20cd75eb6ef62d1b27d213c896f4f7b67d7f7170b79da38c5b9c4c7bb309fed6.json",
+  "versions": [
+    {
+      "sha256": "20cd75eb6ef62d1b27d213c896f4f7b67d7f7170b79da38c5b9c4c7bb309fed6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??0CombatPathBuildRequest@@QEAA@XZ",
+        "??0BSPathingLocation@@QEAA@XZ",
+        "??0BSTArrayAllocator@@QEAA@XZ",
+        "??0BSTArraySize@@QEAA@XZ",
+        "??1CountedReference@@QEAA@XZ",
+        "??1BSPathingLocation@@QEAA@XZ",
+        "??1BSTArrayAllocator@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6bcf337aa41331e7fe7393eee5897dd1f9dbb8c0cb46da17954bab91400342f0.json",
+  "versions": [
+    {
+      "sha256": "6bcf337aa41331e7fe7393eee5897dd1f9dbb8c0cb46da17954bab91400342f0",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?CalculateScore@CombatInventoryItemMelee@@UEAAMPEAVCombatController@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?CalcCombatWeaponDPS@CombatFormulas@@SAMPEAVActor@@PEAVTESForm@@PEAVTESAmmo@@PEAVTESCombatStyle@@@Z",
+        "?GetLeftHandEquip@BGSDefaultObjectManager@@SAPEAVBGSEquipSlot@@XZ",
+        "?fCombatInventoryDualWieldScorePenalty@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "??1CombatActorLock@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

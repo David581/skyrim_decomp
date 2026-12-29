@@ -1,40 +1,36 @@
-// Source exposure: mixed (the pinned image listing; names from the sibling).
-// Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below
-// SPDX-License-Identifier: CC0-1.0
+// Source exposure: mixed (the pinned image listing; the run-time type information of the image; community declarations; names from the sibling).
+// Code origin: original reconstruction from the pinned image listing; names and prototypes as labelled below; the assignment is adapted from the sibling source named below
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: fo4-private@1b765c70 src/Shared/DistantTerrain/BGSTerrainChunk.cpp:46
-// BGSBtrDB, BGSBtrDB::DBTraits::ArgsType::operator=: SIBLING(fo4-private@1b765c70, author-permission)
-// BGSBtrDB::DBTraits, BGSBtrDB::DBTraits::ArgsType, BGSBtrDB::DBTraits::ArgsType::pNode, BGSBtrDB::DBTraits::ArgsType::iCellX, BGSBtrDB::DBTraits::ArgsType::iCellY, BGSBtrDB::DBTraits::ArgsType::Diffuse, BGSBtrDB::DBTraits::ArgsType::Normal, BSTextureDBHandle, BSTextureDBHandle::pEntry, BSTextureDBHandle::Release, BSTerrainNode: GUESS(medium); names from the sibling body, declared outside the permitted folders, layout read from the listing
-// unknown00, unknown08: GUESS(low)
+// BGSBtoDB, BGSBtoDB::DBTraits: EXE_RTTI; the code around this function belongs to the database of distant object blocks, whose table is at 0x18e1678, not to BGSBtrDB, the database the file is named for
+// BGSBtoDB::DBTraits::ArgsType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BGSBtoDB::DBTraits::ArgsType::operator=, BGSBtoDB::DBTraits::ArgsType::pNode, BGSBtoDB::DBTraits::ArgsType::iCellX, BGSBtoDB::DBTraits::ArgsType::iCellY, BGSBtoDB::DBTraits::ArgsType::Diffuse, BGSBtoDB::DBTraits::ArgsType::Normal: GUESS(low); the names the sibling gives the same members in BGSBtrDB
+// BSTextureDBHandle, BSTerrainNode, BGSBtrDB: from BGSBtrDB_510380.h, labelled there
 #pragma once
 
 #include <cstdint>
-#include <cstddef>
 
-struct BSTextureDBHandle
-{
-    static void Release(void* a_old);
+#include "BGSBtrDB_510380.h"
 
-    void* pEntry;  // 00
-};
-
-class BSTerrainNode;
-
-class BGSBtrDB
+// The database of distant object blocks.
+class BGSBtoDB
 {
 public:
     class DBTraits
     {
     public:
+        // What an object block is loaded for: its node and cell, with the textures it needs.
         class ArgsType
         {
         public:
-            const ArgsType& operator=(const ArgsType& a_rhs);
+            ArgsType& operator=(ArgsType&& a_rhs);  // compared: 0x5047f0
 
-            BSTerrainNode* pNode;       // 00
-            std::int32_t iCellX;        // 08
-            std::int32_t iCellY;        // 0C
+            BSTerrainNode*    pNode;    // 00
+            std::int32_t      iCellX;   // 08
+            std::int32_t      iCellY;   // 0C
             BSTextureDBHandle Diffuse;  // 10
             BSTextureDBHandle Normal;   // 18
         };
+        static_assert(sizeof(ArgsType) == 0x20, "BGSBtoDB::DBTraits::ArgsType size");
     };
 };

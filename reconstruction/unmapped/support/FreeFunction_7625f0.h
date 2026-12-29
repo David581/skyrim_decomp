@@ -49,11 +49,11 @@ inline const void* GetBinding7625f0(std::uint32_t a_index)
 {
     switch (a_index) {
     case 0x105:
-        return g_bindings762730->first;
+        return &g_bindings762730->first;
     case 0x106:
-        return g_bindings762730->second;
+        return &g_bindings762730->second;
     case 0x107:
-        return g_bindings762730->third;
+        return &g_bindings762730->third;
     default:
         return Default762730();
     }

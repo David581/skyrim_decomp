@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc53490",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed 24-bit compressed quaternion unpacker under the Update 1 Havok compiler recipe",
+        "Matched unwind metadata and one general register rename at 374 versus 377 bytes"
+      ],
+      "still_differs": "Candidate is 3 bytes shorter than the 377-byte target with vector register coloring and component-scatter scheduling differences",
+      "suspected_cause": "Bitfield shift extraction and reconstructed-axis insertion order differ slightly from the target encoder",
+      "best_similarity": 65.25,
+      "similarity_basis": "exact byte match (80.64 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/c53490.cpp"
+      }
+    }
+  ]
+}

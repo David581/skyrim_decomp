@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__real@c0490fdb": {
+      "rva": 25089712,
+      "size": null
+    },
+    "__real@40c90fdb": {
+      "rva": 25089696,
+      "size": null
+    },
+    "__real@40490fdb": {
+      "rva": 28687972,
+      "size": null
+    },
+    "__real@42652ee0": {
+      "rva": 25315340,
+      "size": null
+    },
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25089728,
+      "size": null
+    },
+    "__real@40a00000": {
+      "rva": 28687980,
+      "size": null
+    },
+    "?CalculateIsFacingActor@Actor@@QEBA_NPEAVTESObjectREFR@@@Z": {
+      "rva": 6770112,
+      "size": 454
+    },
+    "?GetHeadNode@ActorProcess@@QEBAPEAVNiAVObject@@XZ": {
+      "rva": 7500864,
+      "size": null
+    },
+    "?ToEulerAnglesXYZ@NiMatrix3@@QEBAXAEAM00@Z": {
+      "rva": 15595520,
+      "size": null
+    },
+    "?GetUnclampedZAngle@NiPoint3@@QEBAMXZ": {
+      "rva": 15580784,
+      "size": null
+    },
+    "?fAIMaxAngleRangeToStartSceneDialogue@@3USetting@@A": {
+      "rva": 34209632,
+      "size": null
+    },
+    "?g_movementQueryDeltasName@@3VBSFixedString@@B": {
+      "rva": 53807856,
+      "size": null
+    },
+    "?fAIMaxAngleRangeMovingToStartSceneDialogue@@3USetting@@A": {
+      "rva": 34209656,
+      "size": null
+    },
+    "?Function723560@ActorProcess@@QEBA_NXZ": {
+      "rva": 7484768,
+      "size": null
+    },
+    "?GetFixedStrings@@YAPEAUFixedStrings@@XZ": {
+      "rva": 1393904,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__real@c0490fdb",
+        "rva": "0x17ed6b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@40c90fdb",
+        "rva": "0x17ed6a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@40490fdb",
+        "rva": "0x1b5be64",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@42652ee0",
+        "rva": "0x182480c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17ed6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__real@40a00000",
+        "rva": "0x1b5be6c",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateIsFacingActor@Actor@@QEBA_NPEAVTESObjectREFR@@@Z",
+        "rva": "0x674dc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetHeadNode@ActorProcess@@QEBAPEAVNiAVObject@@XZ",
+        "rva": "0x727440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ToEulerAnglesXYZ@NiMatrix3@@QEBAXAEAM00@Z",
+        "rva": "0xedf800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetUnclampedZAngle@NiPoint3@@QEBAMXZ",
+        "rva": "0xedbe70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fAIMaxAngleRangeToStartSceneDialogue@@3USetting@@A",
+        "rva": "0x209ff60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_movementQueryDeltasName@@3VBSFixedString@@B",
+        "rva": "0x3350af0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?fAIMaxAngleRangeMovingToStartSceneDialogue@@3USetting@@A",
+        "rva": "0x209ff78",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function723560@ActorProcess@@QEBA_NXZ",
+        "rva": "0x723560",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetFixedStrings@@YAPEAUFixedStrings@@XZ",
+        "rva": "0x1544f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

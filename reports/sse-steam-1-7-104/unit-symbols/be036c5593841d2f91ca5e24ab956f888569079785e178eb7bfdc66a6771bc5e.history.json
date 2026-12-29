@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/be036c5593841d2f91ca5e24ab956f888569079785e178eb7bfdc66a6771bc5e.json",
+  "versions": [
+    {
+      "sha256": "be036c5593841d2f91ca5e24ab956f888569079785e178eb7bfdc66a6771bc5e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function975470@SleepWaitMenu@@QEAAXXZ",
+        "?g_calendar21a05d0@@3PEAVCalendar@@EA",
+        "?GetTimeDateString@Calendar@@QEBAXPEADI_N@Z",
+        "?kText197f5a0@@3QBDB",
+        "?Invoke@ObjectInterface@GFxValue@@QEAA_NPEAXPEAV2@PEBDPEBV2@_K_N@Z",
+        "?ObjectRelease@ObjectInterface@GFxValue@@QEAAXPEAV2@PEAX@Z",
+        "??1GFxValue@@QEAA@XZ"
+      ]
+    }
+  ]
+}

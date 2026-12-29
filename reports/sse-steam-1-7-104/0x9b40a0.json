@@ -26,18 +26,21 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "a24c9ab0a12ad8d6610085ec9abcca230360570c991284ea551243facca36655",
+        "object_sha256": "6d60b7190edac8c591682721680deedffe8eb345020dd01903a4d9db52e3d408",
         "opened_equals_closure": true,
         "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
           "reconstruction/bscore/BSFixedString.h",
           "reconstruction/bscore/BSFixedStringCS_14dd760.h",
           "reconstruction/bscore/BSReadWriteLock.h",
           "reconstruction/bscore/BSSpinLockGuard_14b8dd0.h",
+          "reconstruction/bscore/BSTHashMap4b6800.h",
           "reconstruction/bscore/MemoryContextScope.h",
           "reconstruction/bscore/MemoryManager.h",
           "reconstruction/bscore/ModelLoader_196d50.h",
+          "reconstruction/bscore/SynchronizedMap_fc41e0.h",
+          "reconstruction/skyrim_shared/perks/BGSEntryPointFunctionDataBooleanGraphVariable_38e5b0.h",
           "reconstruction/unmapped/leaves/ClassTypeLeaf545380.h",
-          "reconstruction/unmapped/support/NiPointer.h",
           "reconstruction/unmapped/support/Owner9b5c20_9b40a0.cpp",
           "reconstruction/unmapped/support/Owner9b5c20_9b40a0.h",
           "reconstruction/unmapped/support/Owner9b5c20_9b5c20.h"
@@ -46,7 +49,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "c44fdc00be55325ae90aa716dce37f93e51a3ba8",
+    "base_sha": "9bd851486086052303c4059adf68f328413d95e6",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -57,7 +60,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "528a5275246aa175d830e1e386b9aa23f78f8d51",
+    "head_sha": "afa4549395f088699001477e6af456513a28b5dc",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -70,10 +73,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52117162499,
+    "run_id": 52369980567,
     "rva": "0x9b40a0",
     "schema": 2,
-    "source_sha256": "a6e71825a0582efea30eca60ae76ef3d60716949723bf8b754c0ba56f0f1b924",
+    "source_sha256": "3041ffd3cbd1a1d95633823b44f2d3af320c548a6055f2810e80b978e95e7c81",
     "status": "pass",
     "symbols": [
       "?GetStrings9b40a0@Owner9b5c20@@QEAA_NIAEAVBSFixedString@@0@Z"
@@ -109,7 +112,7 @@
         "candidate": {
           "code_section_sha256": "328ecb9ef096deb550ab42f47cd1a45aaa411a81f624dd843528c99542c54c11",
           "code_sections": 3,
-          "object_sha256": "a24c9ab0a12ad8d6610085ec9abcca230360570c991284ea551243facca36655"
+          "object_sha256": "6d60b7190edac8c591682721680deedffe8eb345020dd01903a4d9db52e3d408"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -190,7 +193,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/Owner9b5c20_9b40a0.cpp",
-          "source_revision": "a6e71825a0582efea30eca60ae76ef3d60716949723bf8b754c0ba56f0f1b924"
+          "source_revision": "3041ffd3cbd1a1d95633823b44f2d3af320c548a6055f2810e80b978e95e7c81"
         },
         "symbol_map_sha256": "3ea01f24d54b8d9aa4beac47688be8d7b332fcbda64ac531649f4df4003edc9b",
         "target": {
@@ -203,18 +206,21 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/Owner9b5c20_9b40a0.cpp",
-    "digest": "a6e71825a0582efea30eca60ae76ef3d60716949723bf8b754c0ba56f0f1b924",
+    "digest": "3041ffd3cbd1a1d95633823b44f2d3af320c548a6055f2810e80b978e95e7c81",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
       "reconstruction/bscore/BSFixedString.h",
       "reconstruction/bscore/BSFixedStringCS_14dd760.h",
       "reconstruction/bscore/BSReadWriteLock.h",
       "reconstruction/bscore/BSSpinLockGuard_14b8dd0.h",
+      "reconstruction/bscore/BSTHashMap4b6800.h",
       "reconstruction/bscore/MemoryContextScope.h",
       "reconstruction/bscore/MemoryManager.h",
       "reconstruction/bscore/ModelLoader_196d50.h",
+      "reconstruction/bscore/SynchronizedMap_fc41e0.h",
+      "reconstruction/skyrim_shared/perks/BGSEntryPointFunctionDataBooleanGraphVariable_38e5b0.h",
       "reconstruction/unmapped/leaves/ClassTypeLeaf545380.h",
-      "reconstruction/unmapped/support/NiPointer.h",
       "reconstruction/unmapped/support/Owner9b5c20_9b40a0.cpp",
       "reconstruction/unmapped/support/Owner9b5c20_9b40a0.h",
       "reconstruction/unmapped/support/Owner9b5c20_9b5c20.h"

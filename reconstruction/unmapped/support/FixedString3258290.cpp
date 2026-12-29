@@ -6,5 +6,6 @@
 // Adapted bodies: none.
 #include "FixedString3258290.h"
 
-// Starts empty, so start-up only registers its destruction, which is the code at 0x17a8690.
+// Starts empty, so start-up only registers its destruction. The code registered, at 0x17a8690, does nothing but clear the pointer at 108,
+// which is what the destructor in the header is written from.
 FixedString3258290 g_fixedString3258290;

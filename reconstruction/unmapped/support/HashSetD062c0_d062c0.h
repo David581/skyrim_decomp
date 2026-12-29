@@ -1,7 +1,10 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
-// SPDX-License-Identifier: CC0-1.0
-// EntryD062c0, nextInChain, key, TableD062c0, entryCount, sizeMask, HashSetD062c0, table, GetEntry, FindIndexCore, Find: GUESS(low) STANDIN
+// Source exposure: mixed (community headers; the pinned image listing).
+// Code origin: adapted (GetEntry, FindIndexCore and the lookup in Find) from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GHashSetBase.h and checked against the pinned image listing.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// HashSetD062c0, EntryD062c0, TableD062c0, key: GUESS(low) STANDIN; what the set stores is not known
+// a_hash, cur, hash, idx, mask: GUESS(low)
+// nextInChain, entryCount, sizeMask, table, GetEntry, FindIndexCore, Find, a_index, a_key, entry, index: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// Adapted bodies: HashSetD062c0::GetEntry (E there), FindIndexCore and Find from CharmedBaryon/CommonLibSSE-NG@b93280e include/RE/G/GHashSetBase.h:570, :493 and :473 (MIT).
 #pragma once
 
 #include <cstdint>

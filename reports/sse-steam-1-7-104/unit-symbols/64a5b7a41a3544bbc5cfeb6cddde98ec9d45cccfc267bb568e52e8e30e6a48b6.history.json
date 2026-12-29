@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/64a5b7a41a3544bbc5cfeb6cddde98ec9d45cccfc267bb568e52e8e30e6a48b6.json",
+  "versions": [
+    {
+      "sha256": "64a5b7a41a3544bbc5cfeb6cddde98ec9d45cccfc267bb568e52e8e30e6a48b6",
+      "base": null,
+      "added": [
+        "__real@3eaaaa9f",
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?Cast@StraightWayRaycast11c2030@@QEAA_NAEBVFindMatchingEdgeFunctorUseSmartPointers@@AEBVStraightWayFilter11c2030@@AEAUBSFastNavmeshEdgeLocation@@@Z",
+        "?FindExitEdge@BSNavmesh@@QEBAHGHAEBUNiPoint3@@0AEAU2@PEA_N2@Z",
+        "?fEpsilonSC@BSNavmeshRaycast@@2MB",
+        "?Function11dfcf0@BSNavmesh@@QEBA_NGHAEAV?$BSTSmartPointer@VBSNavmesh@@UBSTSmartPointerIntrusiveRefCount@@@@AEAGAEAH@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "?Function11df7f0@BSNavmesh@@QEBA_NGHAEAUNiPoint3@@0@Z",
+        "?Function11fb290@@YA_NAEBUNiPoint3@@000AEAM@Z",
+        "?ComputeTriangleZForLocation@BSNavmesh@@QEBA_NGAEBUNiPoint3@@AEAM@Z",
+        "??1?$BSTSmartPointer@VBSNavmesh@@UBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSScrapArrayAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

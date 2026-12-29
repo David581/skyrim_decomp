@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/4ccca25aaa2641753d8e779f0d45abcd9e3c4ec0e48612452865d9b3d4451727.json",
+  "versions": [
+    {
+      "sha256": "4ccca25aaa2641753d8e779f0d45abcd9e3c4ec0e48612452865d9b3d4451727",
+      "base": null,
+      "added": [
+        "?IsItemTooHeavy@DisableHeavyItemsFunc@@QEBA_NPEBVTESForm@@I_NAEAI@Z",
+        "?GetFormWeight@TESWeightForm@@SAMPEBVTESForm@@@Z"
+      ]
+    }
+  ]
+}

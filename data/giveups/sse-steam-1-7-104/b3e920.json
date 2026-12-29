@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb3e920",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed triangle degeneracy check comparing squared cross-product magnitude against tolerance",
+        "Verified clean compilation under the Havok no-exception recipe with zero unresolved symbols"
+      ],
+      "still_differs": "Candidate is 130 bytes shorter than the 500-byte target with unwind mismatch and missing inlined edge-tolerance checks",
+      "suspected_cause": "Additional inlined triangle edge-length or vertex-welding checks are present in the target function body",
+      "best_similarity": 13.4,
+      "similarity_basis": "exact byte match (36.40 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b3e920.cpp"
+      }
+    }
+  ]
+}

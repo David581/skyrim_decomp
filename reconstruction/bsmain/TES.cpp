@@ -26,7 +26,7 @@
 // BSGeometry, BSShaderProperty, BSShaderProperty::SetFlags, BSShaderProperty::EShaderPropertyFlag8, TESObjectLAND::loadedData, BGSTerrainManager, ShadowSceneNode: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectLAND::HasVertices: SYMBOLS(tesv-2013-map); identification at this address is inferred
 // TESObjectLAND::Function2b2c60: GUESS(low)
-// ShadowSceneNode::Function150f340, BGSTerrainManager::Function516750, iTempExteriorBufferSize, g_grassGridRadius, g_shadowSceneNode, g_havokUpdateLock, g_unk219e5f5, kBlendMask, kLandLodBlendFlag, g_grassManager: GUESS(low)
+// ShadowSceneNode::Function150f340, BGSTerrainManager::Function516750, iTempExteriorBufferSize, g_grassGridRadius, g_shadowSceneNode, g_havokUpdateLock, g_unk219e5f5, kBlendMask, g_grassManager: GUESS(low)
 // 0x1a1830 TES::LockHavokUpdateMT
 // CI hash: 0x1a1830 ?LockHavokUpdateMT@TES@@QEAAX_N@Z
 // 0x1a1f10 TES::Function1a1f10
@@ -500,10 +500,12 @@ constexpr bool kBlendMask[5][5] = {
     { false, false, true, false, false },
     { false, false, false, false, false }
 };
-constexpr std::uint32_t kLandLodBlendFlag = 0x2E;
+// kNoLODLandBlend: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); bit 46 there
+constexpr std::uint32_t kNoLODLandBlend = 46;
 }
 
-// Sets one flag on the land geometry of each cell of the five by five grid.
+// Allows blending with the distant land in the inner cells of a five by five grid and turns it off in the others.
+// The terrain manager is used without a null check in the original as well.
 void TES::UpdateLandLODBlendFlags()
 {
     if (!worldSpace || !worldSpace->GetWorldTerrainManager()->hasLOD || g_uGridsToLoad != 5) {
@@ -512,13 +514,13 @@ void TES::UpdateLandLODBlendFlags()
 
     for (std::uint32_t x = 0; x < gridCells->length; ++x) {
         for (std::uint32_t y = 0; y < gridCells->length; ++y) {
-            bool disableBlend = false;
+            bool allowBlend = false;
             if (g_unk219e5f5) {
                 if (x == 2 && y == 2) {
-                    disableBlend = true;
+                    allowBlend = true;
                 }
             } else {
-                disableBlend = kBlendMask[x][y];
+                allowBlend = kBlendMask[x][y];
             }
 
             TESObjectCELL** cellSlot = gridCells->GetCellSlot(x, y);
@@ -527,8 +529,8 @@ void TES::UpdateLandLODBlendFlags()
                     BSGeometry* geom = (*cellSlot)->Function2bcbf0()->GetGeometry(i);
                     if (geom) {
                         geom->shaderProperty->SetFlags(
-                            static_cast<BSShaderProperty::EShaderPropertyFlag8>(kLandLodBlendFlag),
-                            disableBlend == false);
+                            static_cast<BSShaderProperty::EShaderPropertyFlag8>(kNoLODLandBlend),
+                            allowBlend == false);
                     }
                 }
             }

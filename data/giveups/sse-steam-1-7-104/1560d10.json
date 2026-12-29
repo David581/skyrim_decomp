@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1560d10",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "the maker outside the class, inside it and written out"
+      ],
+      "still_differs": "the target has it inlined at its three uses; the frame, the insert in the table and the sorted list look right",
+      "suspected_cause": "the inlining limit, or a pool class whose methods are smaller",
+      "best_similarity": 4.7,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

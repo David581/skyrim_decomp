@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Traits: GUESS(low)
-// BSResource, EntryDBBase, FailQueuedLoads, FailReleases, BGSTerrainVisibilityDataDB, BSFaceGenDB, BSTextureDB, DBTraits, EntryDB, EntryDBTraits, FG: from bssystem/EntryDB_246130.h
+// BSResource, EntryDBBase, FailQueuedLoads, FailReleases, BGSTerrainVisibilityDataDB, BSFaceGenDB, BSTextureDB, BGSBtoDB, BGSBtrDB, BGSBttDB, BSModelDB, BShkbHkxDB, LipSynchAnimDB, ScaleformFile, TRI, DBTraits, EntryDB, EntryDBTraits, FG: from bssystem/EntryDB_246130.h
 #pragma once
 
 #include "EntryDB_246130.h"

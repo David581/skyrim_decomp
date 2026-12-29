@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/79b24f354f7ddc3e3b5b6e0db43cd8fbc3463ac5d505c7e75db9c80d404f8496.json",
+  "versions": [
+    {
+      "sha256": "79b24f354f7ddc3e3b5b6e0db43cd8fbc3463ac5d505c7e75db9c80d404f8496",
+      "base": null,
+      "added": [
+        "??$Add@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAXAEBU?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@_K@Z",
+        "?Set@?$GHash@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@U?$AutoHashAllocator@$01@@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXAEBVLocalHeapString@@AEBUValue@HashTypes_e73df0@@@Z",
+        "?CheckExpand@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAX@Z",
+        "??0LocalHeapString@@QEAA@AEBV0@@Z",
+        "??0HeapString@@QEAA@AEBV0@@Z",
+        "??0?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@QEAA@AEBV0@@Z",
+        "??4HeapString@@QEAAXAEBV0@@Z",
+        "?BernsteinHashFunctionCIS@GString@@SA_KPEBX_K1@Z",
+        "??$Add@UNodeRef@?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@@?$GHashSetBase@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@U?$AutoHashAllocator@$01@@V?$GHashsetCachedEntry@U?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@UNodeHashF@1@@@@@QEAAXPEAXAEBUNodeRef@?$GHashNode@VLocalHeapString@@UValue@HashTypes_e73df0@@UNoCaseHashFunctor@3@@@_K@Z"
+      ]
+    }
+  ]
+}

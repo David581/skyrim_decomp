@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2eddcce06a329b8a8bcf559867e8c649e7abdda7d74af0c77433265e26db7981.json",
+  "versions": [
+    {
+      "sha256": "2eddcce06a329b8a8bcf559867e8c649e7abdda7d74af0c77433265e26db7981",
+      "base": null,
+      "added": [
+        "??8PathingCell@@QEBA_NAEBUBSPathingCellPtr@@@Z",
+        "?g_pathingCellType31ed2f8@@3IA",
+        "?kPathingCellName18dd180@@3QBDB",
+        "?GenerateCRC_ce2240@@YAXPEAIPEBDI@Z"
+      ]
+    }
+  ]
+}

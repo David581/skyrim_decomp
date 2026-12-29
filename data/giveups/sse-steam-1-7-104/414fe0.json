@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x414fe0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "a texture helper that returns a flag or a pointer",
+        "the two texture blocks written out",
+        "the shader property in a local"
+      ],
+      "still_differs": "9 bytes longer; the saved registers and the frame differ, and the target keeps the data of the path across later calls",
+      "suspected_cause": "an inline helper for one texture member",
+      "best_similarity": 50.36,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

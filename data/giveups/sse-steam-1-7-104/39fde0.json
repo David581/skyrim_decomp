@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x39fde0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two holders of the handle",
+        "two forms of the flag tests",
+        "two forms of the scope guard"
+      ],
+      "still_differs": "14 bytes short; the target keeps the place of the memory context in a register for the whole function, the draft keeps a constant there",
+      "suspected_cause": "the form of the memory context scope",
+      "best_similarity": 77.83,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

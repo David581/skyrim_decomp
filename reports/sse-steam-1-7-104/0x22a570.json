@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "27e3f52be3c8a80424a679de0332ef9083d8332f25575bb652590d5751613d72",
+        "object_sha256": "cfc9ec1ec68e9a6f7064e68b9e7e3a5f8f37df3bbaf4e9ee40fa168e056b1ade",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/skyrim_shared/inventory/InventoryEntryData_22a570.cpp",
@@ -37,7 +37,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "60f6de8299f00987675018e88a8a65185b673ef6",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -48,7 +48,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "d8d5059115f85266653964b43d80928b2a544d3b",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -61,10 +61,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52432752382,
     "rva": "0x22a570",
     "schema": 2,
-    "source_sha256": "cab4bdce9a090ed195a97d3dca8c760694aef163fa031a9426d93d5fbf3335d5",
+    "source_sha256": "a045d6a78997f60f32f1c272de39b86f23b03fc916b592f11317fed7d35de0b6",
     "status": "pass",
     "symbols": [
       "?Function22a570@InventoryEntryData_22a570@@QEBAXPEAVBGSSaveGameBuffer@@@Z"
@@ -100,7 +100,7 @@
         "candidate": {
           "code_section_sha256": "e338fbe579663b7783502b578c2581da1cd945b8239988738245ce38f988d93d",
           "code_sections": 1,
-          "object_sha256": "27e3f52be3c8a80424a679de0332ef9083d8332f25575bb652590d5751613d72"
+          "object_sha256": "cfc9ec1ec68e9a6f7064e68b9e7e3a5f8f37df3bbaf4e9ee40fa168e056b1ade"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -163,7 +163,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/inventory/InventoryEntryData_22a570.cpp",
-          "source_revision": "cab4bdce9a090ed195a97d3dca8c760694aef163fa031a9426d93d5fbf3335d5"
+          "source_revision": "a045d6a78997f60f32f1c272de39b86f23b03fc916b592f11317fed7d35de0b6"
         },
         "symbol_map_sha256": "f1d9abc2120ff9e67dfa417a835d70520d4b6fd8df97629b366405b1e77a99fc",
         "target": {
@@ -176,7 +176,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/inventory/InventoryEntryData_22a570.cpp",
-    "digest": "cab4bdce9a090ed195a97d3dca8c760694aef163fa031a9426d93d5fbf3335d5",
+    "digest": "a045d6a78997f60f32f1c272de39b86f23b03fc916b592f11317fed7d35de0b6",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/skyrim_shared/inventory/InventoryEntryData_22a570.cpp",

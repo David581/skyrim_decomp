@@ -1,0 +1,272 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "edeccab6e575fede323fb6cc34e260590a0dacfc2379c9cf38d436d05f5f2224",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSFixedString.h",
+          "reconstruction/gamebryo/nimain/NiObject.h",
+          "reconstruction/skyrim_shared/facegen/BSFaceGenAnimationData_4237c0.cpp",
+          "reconstruction/skyrim_shared/facegen/BSFaceGenAnimationData_4237c0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "f6dbc28cad23f56919b671fd28cf139ee891d462",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "fe28bccb823ed66c83cdb7016e9266a00fa6ece3",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "53d93fd679ecbaba2d0cc6b77489b81a6f71605e980312df30b9919b965e994c",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "61d70136dbd5aa9cb5ab42ff24e85f809bffec43a418dd9eb8515cc32a0e5f1d",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52416698296,
+    "rva": "0x4237c0",
+    "schema": 2,
+    "source_sha256": "3d383787e98486cdfd8ac23569c3441239af5896444d2d305775b41df333960a",
+    "status": "pass",
+    "symbols": [
+      "??0BSFaceGenAnimationData@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "53d93fd679ecbaba2d0cc6b77489b81a6f71605e980312df30b9919b965e994c",
+      "normalized_sha256": "61d70136dbd5aa9cb5ab42ff24e85f809bffec43a418dd9eb8515cc32a0e5f1d",
+      "rva": 4339648,
+      "size": 790
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/facegen/BSFaceGenAnimationData_4237c0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-sonnet-5-6 and claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x4237c0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "4d84b434f5cc2a6e9f62ed5849fb1e84ee0589474c87ceb77427356424ddd237",
+          "code_sections": 16,
+          "object_sha256": "edeccab6e575fede323fb6cc34e260590a0dacfc2379c9cf38d436d05f5f2224"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 156,
+          "code_bytes_exact": 634,
+          "code_bytes_total": 790,
+          "eh": {
+            "bytes": 312,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 37,
+            "ref_fields": 37,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 16,
+              "unwind_map_entry": 15
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 64,
+          "funclet_bytes_exact": 198,
+          "funclet_bytes_total": 262,
+          "funclet_end_evidence": {
+            "compared-code": 14,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23494176,
+              12
+            ],
+            [
+              23494188,
+              12
+            ],
+            [
+              23494200,
+              16
+            ],
+            [
+              23494216,
+              16
+            ],
+            [
+              23494232,
+              16
+            ],
+            [
+              23494248,
+              19
+            ],
+            [
+              23494267,
+              19
+            ],
+            [
+              23494286,
+              19
+            ],
+            [
+              23494305,
+              19
+            ],
+            [
+              23494324,
+              19
+            ],
+            [
+              23494343,
+              19
+            ],
+            [
+              23494362,
+              19
+            ],
+            [
+              23494381,
+              19
+            ],
+            [
+              23494400,
+              19
+            ],
+            [
+              23494419,
+              19
+            ]
+          ],
+          "funclet_sections": 15,
+          "relocations_by_type": {
+            "REL32": 53,
+            "REL32_1": 1,
+            "SECREL": 1
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 4339648,
+          "size": 790,
+          "symbol": "??0BSFaceGenAnimationData@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/facegen/BSFaceGenAnimationData_4237c0.cpp",
+          "source_revision": "3d383787e98486cdfd8ac23569c3441239af5896444d2d305775b41df333960a"
+        },
+        "symbol_map_sha256": "a89ceeb567edd2b7a00a9fd32a6179452a36d3e6d7a392a722fabe98a6e6f458",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x4237c0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/facegen/BSFaceGenAnimationData_4237c0.cpp",
+    "digest": "3d383787e98486cdfd8ac23569c3441239af5896444d2d305775b41df333960a",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSFixedString.h",
+      "reconstruction/gamebryo/nimain/NiObject.h",
+      "reconstruction/skyrim_shared/facegen/BSFaceGenAnimationData_4237c0.cpp",
+      "reconstruction/skyrim_shared/facegen/BSFaceGenAnimationData_4237c0.h"
+    ]
+  },
+  "submitter": "fullclogdestroyer",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/a89ceeb567edd2b7a00a9fd32a6179452a36d3e6d7a392a722fabe98a6e6f458.json",
+    "sha256": "a89ceeb567edd2b7a00a9fd32a6179452a36d3e6d7a392a722fabe98a6e6f458"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

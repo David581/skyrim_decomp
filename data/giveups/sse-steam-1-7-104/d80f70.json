@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xd80f70",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "plain lookup",
+        "split find-index, iterator struct and end check",
+        "two not-found iterator forms"
+      ],
+      "still_differs": "the target builds the not-found iterator in memory; the draft keeps it in registers or selects",
+      "suspected_cause": "the original find helper sends the not-found path through a stack temporary",
+      "best_similarity": 26.29,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

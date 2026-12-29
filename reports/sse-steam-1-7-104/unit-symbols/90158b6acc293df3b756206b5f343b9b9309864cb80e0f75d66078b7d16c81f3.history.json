@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/90158b6acc293df3b756206b5f343b9b9309864cb80e0f75d66078b7d16c81f3.json",
+  "versions": [
+    {
+      "sha256": "90158b6acc293df3b756206b5f343b9b9309864cb80e0f75d66078b7d16c81f3",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "??0BSTaskletManagerCallback@@QEAA@W4Phase@0@@Z",
+        "??_7BSTaskletManagerCallback@@6B@",
+        "?GetSingleton@BSTaskletManager@@SAPEAV1@XZ",
+        "?numExit@BSTaskletManagerCallback@@2HA",
+        "?exitCallbacks@BSTaskletManagerCallback@@2PAPEAV1@A",
+        "?numStartup@BSTaskletManagerCallback@@2HA",
+        "?startupCallbacks@BSTaskletManagerCallback@@2PAPEAV1@A"
+      ]
+    }
+  ]
+}

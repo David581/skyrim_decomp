@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1f2e20",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "string of bscore/BSString_60b4f0.h (best)",
+        "string of BSStringT_10d710.h",
+        "string of Actor_a00040.h"
+      ],
+      "still_differs": "the target inlines both the string setter and its block release, which gives an unwind state",
+      "suspected_cause": "the original string header has another inlining budget; the body itself looks right",
+      "best_similarity": 10.55,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

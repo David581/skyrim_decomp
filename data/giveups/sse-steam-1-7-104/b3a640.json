@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb3a640",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "several source forms in a local variant checker"
+      ],
+      "still_differs": "under a third of the instructions; the cause was not narrowed down",
+      "suspected_cause": "unknown",
+      "best_similarity": 70,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed plane shape sphere cast forwarding hits to the collector under the Havok no-exception recipe",
+        "Matched unwind metadata and 91.54 percent aligned shape at 274 versus 272 bytes"
+      ],
+      "still_differs": "Candidate is 2 bytes larger than the 272-byte target with four general register renames in the sphere-plane distance projection",
+      "suspected_cause": "Argument forwarding and dot-product temporary ordering shift register allocation and add one extra vector copy",
+      "best_similarity": 32.35,
+      "similarity_basis": "exact byte match (91.54 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b3a640.cpp"
+      }
+    }
+  ]
+}

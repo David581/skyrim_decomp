@@ -4,6 +4,7 @@
 // ConvertInternalAuthResult_142fb20: OBSERVED; the messages that the function writes carry its name
 // InternalAuthResult_142fb20, InternalAuthResult_142fb20::sessionToken, InternalAuthResult_142fb20::sessionType, InternalAuthResult_142fb20::timeToExpire, InternalAuthResult_142fb20::timeToRefresh, InternalAuthResult_142fb20::siteAddress, InternalAuthResult_142fb20::applicationID, InternalAuthResult_142fb20::buid, InternalAuthResult_142fb20::masterAccountID, InternalAuthResult_142fb20::userName, InternalAuthResult_142fb20::externalAccount, kSiteSession_142fb20, ReadText_142cd50, ReadDuration_1448790, ParseSessionType_142fe40, AccountConverter_142c680, ReadExternalAccount_142c680, ReadSiteAddress_14302d0, Text_1b14cd0, Text_1b06fb0, Text_1b06fd8, Text_1aed6d4, Text_1b04038, Text_1b14cf0, Text_1b14d00, Text_1b14d10, Text_1b03810, Text_1b06fc0: GUESS(low) STANDIN; the members are named after the keys of their fields
 // Adapted bodies: none.
+// ServiceText: from unmapped/support/ReplyRequest.h, labelled there
 #pragma once
 
 #include <cstddef>
@@ -12,20 +13,21 @@
 #include "FreeFunction_142c980.h"
 #include "FreeFunction_142ef70.h"
 #include "JsonText.h"
+#include "ReplyRequest.h"
 
 // What the service answers when the player signs in.
 class InternalAuthResult_142fb20
 {
 public:
-    InlineText<char, 0x7D0> sessionToken;         // 000
+    ServiceText<0x7D0>  sessionToken;         // 000
     unsigned sessionType;                         // 7F0
-    std::int64_t timeToExpire;                    // 7F8
-    std::int64_t timeToRefresh;                   // 800
-    InlineText<char, 0x60> siteAddress;           // 808
-    InlineText<char, 0x28> applicationID;         // 888
-    InlineText<char, 0x28> buid;                  // 8D0
-    InlineText<char, 0x28> masterAccountID;       // 918
-    InlineText<char, 0x40> userName;              // 960
+    std::int64_t timeToExpire = 0;                // 7F8; a new answer has no times yet
+    std::int64_t timeToRefresh = 0;               // 800
+    ServiceText<0x60>  siteAddress;           // 808
+    ServiceText<0x28>  applicationID;         // 888
+    ServiceText<0x28>  buid;                  // 8D0
+    ServiceText<0x28>  masterAccountID;       // 918
+    ServiceText<0x40>  userName;              // 960
     ExternalAccountInfo_142ef70 externalAccount;  // 9C0
 };
 static_assert(offsetof(InternalAuthResult_142fb20, externalAccount) == 0x9C0, "InternalAuthResult_142fb20 externalAccount offset");

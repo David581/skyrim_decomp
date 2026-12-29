@@ -2,12 +2,13 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x339730 ConditionFunctions::GetActorAggroRadiusViolated
+// CI hash: 0x339730 ?GetActorAggroRadiusViolated@ConditionFunctions@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z
 // Adapted bodies: none
 #include "ConditionFunctions_339730.h"
 
 // Sets the result to 1 when the calling actor's process has a run-once package (a guess at what the callee returns)
 // of the guard type, otherwise 0. When the calling reference is an actor and the console mode is on, a message
-// naming the reference says whether the result is not at most 0. Always returns true.
+// naming the reference says whether the result is at most 0. Always returns true.
 bool ConditionFunctions::GetActorAggroRadiusViolated(TESObjectREFR* a_thisObj, void*, void*, double& a_result)
 {
     a_result = 0.0;
@@ -18,8 +19,7 @@ bool ConditionFunctions::GetActorAggroRadiusViolated(TESObjectREFR* a_thisObj, v
             a_result = 1.0;
         }
         if (Script_tls_0x600) {
-            // Written as not at most 0, the shape the bytes need; it differs from above 0 only for a NaN result.
-            if (!(0.0 >= a_result)) {
+            if (!(a_result <= 0.0)) {
                 ConsoleLog::GetSingleton()->Function90f1b0(g_format1838260, a_thisObj->GetReferenceName());
             } else {
                 ConsoleLog::GetSingleton()->Function90f1b0(g_format1838288, a_thisObj->GetReferenceName());

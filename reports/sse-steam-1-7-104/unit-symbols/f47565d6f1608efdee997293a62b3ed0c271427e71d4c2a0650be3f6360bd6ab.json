@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0hkBsdSocket_abaa80@@QEAA@_K@Z": {
+      "rva": 11250304,
+      "size": 63
+    },
+    "??0hkSocket@@QEAA@XZ": {
+      "rva": 11240368,
+      "size": null
+    },
+    "??_7hkBsdSocket_abaa80@@6B@": {
+      "rva": 27000448,
+      "size": null
+    },
+    "?Functionabb1f0@@YAHPEAVFunctionabb1f0Obj@@@Z": {
+      "rva": 11252208,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0hkBsdSocket_abaa80@@QEAA@_K@Z",
+        "rva": "0xabaa80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkSocket@@QEAA@XZ",
+        "rva": "0xab83b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkBsdSocket_abaa80@@6B@",
+        "rva": "0x19bfe80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionabb1f0@@YAHPEAVFunctionabb1f0Obj@@@Z",
+        "rva": "0xabb1f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

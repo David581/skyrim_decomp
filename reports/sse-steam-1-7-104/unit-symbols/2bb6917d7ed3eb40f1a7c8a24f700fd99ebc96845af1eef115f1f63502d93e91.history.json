@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2bb6917d7ed3eb40f1a7c8a24f700fd99ebc96845af1eef115f1f63502d93e91.json",
+  "versions": [
+    {
+      "sha256": "2bb6917d7ed3eb40f1a7c8a24f700fd99ebc96845af1eef115f1f63502d93e91",
+      "base": null,
+      "added": [
+        "__imp_GetStockObject",
+        "__imp_RegisterClassA",
+        "__imp_SetRect",
+        "__imp_AdjustWindowRect",
+        "__imp_CreateWindowExA",
+        "__imp_ShowWindow",
+        "__imp_SetForegroundWindow",
+        "__imp_SetFocus",
+        "?InitWindows@BSGraphics@@YAXAEBURendererInitOSData@1@@Z",
+        "?g_rendererData_3330188@@3PEAUWindowedRendererData@BSGraphics@@EA",
+        "?g_screenHeight_33363d0@@3HA",
+        "?g_screenWidth_33363cc@@3HA"
+      ]
+    }
+  ]
+}

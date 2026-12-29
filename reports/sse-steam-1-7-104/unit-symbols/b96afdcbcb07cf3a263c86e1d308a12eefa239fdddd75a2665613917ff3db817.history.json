@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b96afdcbcb07cf3a263c86e1d308a12eefa239fdddd75a2665613917ff3db817.json",
+  "versions": [
+    {
+      "sha256": "b96afdcbcb07cf3a263c86e1d308a12eefa239fdddd75a2665613917ff3db817",
+      "base": null,
+      "added": [
+        "??0NiCullingProcess@@QEAA@PEAVNiVisibleArray@@@Z",
+        "??_7NiCullingProcess@@6B@",
+        "??0NiFrustum@@QEAA@MMMMMM_N@Z",
+        "??0NiPlane@@QEAA@XZ"
+      ]
+    }
+  ]
+}

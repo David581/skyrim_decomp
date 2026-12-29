@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/97312e4cd7b42634eef01a9fe9d57192bb62995d596d4811e88f6d9143048969.json",
+  "versions": [
+    {
+      "sha256": "97312e4cd7b42634eef01a9fe9d57192bb62995d596d4811e88f6d9143048969",
+      "base": null,
+      "added": [
+        "__real@3a83126f",
+        "?IsValid@hkpWheelConstraintData@@QEBA?AUhkBool@@XZ",
+        "?g_zeroVector@@3UhkVector4@@B",
+        "?IsOk@hkTransform@@QEBA?AUhkBool@@M@Z"
+      ]
+    }
+  ]
+}

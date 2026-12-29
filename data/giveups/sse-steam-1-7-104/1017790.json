@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1017790",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "two forms of the vertex write",
+        "two forms of the colour packing"
+      ],
+      "still_differs": "the draft is 24 bytes short; the copies of the points and the locals of the loop differ. Stopped after two compares.",
+      "suspected_cause": "the type of the point and its copy",
+      "best_similarity": 27.14,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

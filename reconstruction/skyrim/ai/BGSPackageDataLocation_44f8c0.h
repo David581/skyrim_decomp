@@ -1,6 +1,7 @@
-// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations; sibling-build symbol names through the included shared header).
+// Source exposure: mixed (CrashLogger PDB names; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations; sibling-build symbol names through the included shared header; sibling source f4_decomp, cited for a resemblance only; names drawn from the included bscore/MemoryManager.h, bssystem/BSTDerivedCreator.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f50000_3_f4_mbstarray.cpp:32 resembles PackageTarget::operatornew (found by the origin check after drafting; not opened while drafting; nothing was adapted from it; CC0-1.0)
 // BGSPackageDataLocation, BGSPackageDataTargetSelector, BGSPackageDataRef: EXE_RTTI STANDIN; named by the type descriptors of the creators and of the classes' virtual tables
 // BGSPackageDataPointerTemplate, BGSNamedPackageData, IAITarget, IPackageDataAIWorldLocationHandle, IAIWorldLocationHandle, IPackageData: EXE_RTTI STANDIN; the bases and template arguments from the type descriptors, only the destructors are declared
 // kPackageDataLocationTypeName, kPackageDataTargetSelectorTypeName, kPackageDataRef2TypeName, BSFixedString: EXE_RTTI; the type descriptors of the template name them
@@ -10,7 +11,7 @@
 // PackageTarget, targType, value: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN; a partial view
 // TaggedPackageValue, TaggedPackageValue::bits, Parent: STANDIN GUESS(low); the names the merged unit skyrim/ai/BGSNamedPackageData_44ede0.h uses
 // kFlagBits, kFirstFlag, Pointee, kTypeName, unk08, unk10, a_size: GUESS(low)
-// MemoryManager: from bscore/MemoryManager.h, labelled there
+// MemoryManager, Allocate, Instance: from bscore/MemoryManager.h, labelled there
 // BSTDerivedCreator: from bssystem/BSTDerivedCreator.h, labelled there
 #pragma once
 

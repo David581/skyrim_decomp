@@ -7,7 +7,8 @@
 // Adapted bodies: none.
 #include "hkMapBase_aa6b10.h"
 
-// Checks that each stored key can be reached by probing from its hash slot.
+// Probes for each stored key from its hash slot. NOTE: the answer is always true: a key that cannot be reached would keep the
+// probe going instead of being reported. guess: a checked build tests more here.
 hkBool hkMapBase_aa6b10::isOk() const
 {
     for (std::int32_t i = 0; i <= m_hashMod; ++i)

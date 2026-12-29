@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_VirtualAlloc": {
+      "rva": 24937728,
+      "size": null
+    },
+    "?mainInit@bhkMemorySystem@@UEAAPEAUhkMemoryRouter@@AEBUFrameInfo@hkMemorySystem@@U?$hkFlags@W4FlagBits@hkMemorySystem@@H@@@Z": {
+      "rva": 17438208,
+      "size": 214
+    },
+    "?setBuffer@hkSolverAllocator@@QEAAXPEAXH@Z": {
+      "rva": 17696800,
+      "size": null
+    },
+    "?g_mainThreadName1a8ae88@@3QBDB": {
+      "rva": 27831944,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_VirtualAlloc",
+        "rva": "0x17c8500",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?mainInit@bhkMemorySystem@@UEAAPEAUhkMemoryRouter@@AEBUFrameInfo@hkMemorySystem@@U?$hkFlags@W4FlagBits@hkMemorySystem@@H@@@Z",
+        "rva": "0x10a1600",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?setBuffer@hkSolverAllocator@@QEAAXPEAXH@Z",
+        "rva": "0x10e0820",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_mainThreadName1a8ae88@@3QBDB",
+        "rva": "0x1a8ae88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,9 +1,12 @@
-// Source exposure: mixed (community declarations and CrashLogger PDB names through the included gamebryo/nianimation/BShkbAnimationGraph_bd2ff0.h; the pinned image listing).
+// Source exposure: mixed (community declarations and CrashLogger PDB names through the included gamebryo/nianimation/BShkbAnimationGraph_bd2ff0.h; the pinned image listing; bscore/BSFixedStringCS_14dd760.h and unmapped/leaves/ClassTypeLeaf17eed0.cpp, labelled there).
 // Code origin: original reconstruction from the pinned image listing; placeholder names.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BGSEntryPointPerkEntry_38dec0, BGSEntryPointPerkEntry_38dec0::SetGraphVariableFunction, GraphVariableData_38dec0, GraphVariableData_38dec0::GetType, GraphVariableData_38dec0::GetVariableName, variable, EmptyName, GraphVariableName, g_graphVariableArgCount_209a204, kSetGraphVariableFunction, kGraphVariableData: GUESS(low) STANDIN; the owner of a static entry point function and a view of the function data it reads
-// a_target, a_function, a_numArgs, a_args, a_data, a_text: GUESS(low)
+// BGSEntryPointPerkEntry_38dec0, BGSEntryPointPerkEntry_38dec0::SetGraphVariableFunction, GraphVariableData_38dec0, GraphVariableData_38dec0::GetType, GraphVariableData_38dec0::GetVariableName, variable, g_graphVariableArgCount_209a204, kSetGraphVariableFunction, kGraphVariableData: GUESS(low) STANDIN; the owner of a static entry point function and a view of the function data it reads
+// a_target, a_function, a_numArgs, a_args, a_data: GUESS(low)
 // BShkbAnimationGraph, BShkbAnimationGraph::SetGraphVariableBool, BSFixedString: from the included gamebryo/nianimation/BShkbAnimationGraph_bd2ff0.h and bscore/BSFixedString.h, labelled there
+// BSFixedStringCS, BSFixedStringCS::QClassType: from bscore/BSFixedStringCS_14dd760.h, labelled there
+// typeString: from unmapped/leaves/ClassTypeLeaf17eed0.cpp, labelled there
+// graph, i: GUESS(low)
 #pragma once
 
 #include <cstdint>

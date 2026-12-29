@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?integrate@hkpCharacterProxy_b9d140@@QEAAXAEBVhkStepInfo@@AEBUhkVector4@@@Z": {
+      "rva": 12177728,
+      "size": 305
+    },
+    "??_7hkpAllCdPointCollector_b9d140@@6B@": {
+      "rva": 25588112,
+      "size": null
+    },
+    "?integrateWithCollectors_b9e4e0@hkpCharacterProxy_b9d140@@QEAAXAEBVhkStepInfo@@AEBUhkVector4@@IAEAVhkpAllCdPointCollector_b9d140@@2@Z": {
+      "rva": 12182752,
+      "size": null
+    },
+    "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A": {
+      "rva": 34328072,
+      "size": null
+    },
+    "??_7hkpCdPointCollector_3ffbe0@@6B@": {
+      "rva": 25588080,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?integrate@hkpCharacterProxy_b9d140@@QEAAXAEBVhkStepInfo@@AEBUhkVector4@@@Z",
+        "rva": "0xb9d140",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpAllCdPointCollector_b9d140@@6B@",
+        "rva": "0x1867190",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?integrateWithCollectors_b9e4e0@hkpCharacterProxy_b9d140@@QEAAXAEBVhkStepInfo@@AEBUhkVector4@@IAEAVhkpAllCdPointCollector_b9d140@@2@Z",
+        "rva": "0xb9e4e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?s_alloc@hkContainerHeapAllocator@@2UAllocator@1@A",
+        "rva": "0x20bce08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7hkpCdPointCollector_3ffbe0@@6B@",
+        "rva": "0x1867170",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

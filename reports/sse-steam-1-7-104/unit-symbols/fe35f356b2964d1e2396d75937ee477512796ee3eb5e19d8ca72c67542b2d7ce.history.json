@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fe35f356b2964d1e2396d75937ee477512796ee3eb5e19d8ca72c67542b2d7ce.json",
+  "versions": [
+    {
+      "sha256": "fe35f356b2964d1e2396d75937ee477512796ee3eb5e19d8ca72c67542b2d7ce",
+      "base": null,
+      "added": [
+        "?Function469c20@BGSProcedureFlee@@QEBAXAEAVBGSProcessContext@@@Z",
+        "?UpdateExecState@BGSProcedureFlee@@QEBAXAEAVBGSProcessContext@@@Z",
+        "?IsSittingOrSleeping@Actor@@QEBA_N_N@Z",
+        "?Get45adc0@ExecStateFactories@@SAPEAV1@XZ",
+        "?g_unk31ec978@@3VBSFixedString@@B",
+        "?Find45d070@ExecStateFactories@@QEAAPEAVExecStateFactory@@AEBVBSFixedString@@@Z",
+        "?Init@BGSProcedureTravelExecState@@QEAAXPEAVIAIWorldLocation@@@Z",
+        "?Function45c380@ParameterArray@@QEBAPEAXIPEAVBGSPackageDataList@@@Z",
+        "?Process@BGSProcedureTravelExecState@@QEAAXAEAVBGSProcessContext@@_N@Z",
+        "?ProcessHigh@BGSProcedureFleeExecState@@QEAAXAEAVBGSProcessContext@@_N@Z"
+      ]
+    }
+  ]
+}

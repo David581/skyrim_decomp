@@ -1,6 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (the pinned image listing; declarations of bssystem/WebRequest_1353b50.h, unmapped/support/Allocator3356368.h and unmapped/support/ServiceQueue_13485b0.h, labelled there).
 // SPDX-License-Identifier: CC0-1.0
+// Code origin: original reconstruction from the pinned image listing.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x12f1380 EmptySessionCall12f1380::Submit<Operation137c5d0>
 // CI hash: 0x12f1380 ??$Submit@VOperation137c5d0@@UResponse12f11d0@@UArgument137c5d0@@@EmptySessionCall12f1380@@SA?AVServiceResult@@_KAEBUArgument137c5d0@@AEAV?$ResponseFactory@UResponse12f11d0@@@@@Z
@@ -17,7 +17,7 @@
 // Adapted bodies: none.
 #include "EmptySessionCall12f1380.h"
 
-// The calls whose operations share one destroyer.
+// The calls whose requests the queue's common function destroys.
 template ServiceResult EmptySessionCall12f1380::Submit<Operation137c5d0>(std::uint64_t, const Argument137c5d0&, ResponseFactory<Response12f11d0>&);
 template ServiceResult EmptySessionCall12f1380::Submit<Operation13c3f20>(std::uint64_t, const Argument13c3f20&, ResponseFactory<Response131f6e0>&);
 template ServiceResult EmptySessionCall12f1380::Submit<Operation13acdd0>(std::uint64_t, const Argument13acdd0&, ResponseFactory<Response131f4d0>&);

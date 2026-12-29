@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/13d29612e1b3d5ca6da3e2e51e6737a0b85a14346186d9c376a72899e842df52.json",
+  "versions": [
+    {
+      "sha256": "13d29612e1b3d5ca6da3e2e51e6737a0b85a14346186d9c376a72899e842df52",
+      "base": null,
+      "added": [
+        "__real@2f800000",
+        "__real@3f800000",
+        "__real@358637bd",
+        "__real@42b40000",
+        "__real@41200000",
+        "__CxxFrameHandler3",
+        "?SpawnDebris@BGSDebris@@QEBAXPEAVTESObjectCELL@@AEBVNiPoint3@@IM@Z",
+        "_Init_thread_epoch",
+        "?$TSS0@?1??Float@BSRandom@@YAMMM@Z@4HA",
+        "?generator@?1??Float@BSRandom@@YAMMM@Z@4VRandomGenerator@@A",
+        "?GetRandomNumber@RandomGenerator@@QEAAII@Z",
+        "?g_pointOrigin331c458@@3VNiPoint3@@B",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0BSTempEffectDebris@@QEAA@PEAVTESObjectCELL@@MPEBDPEAVTESObjectREFR@@AEBVNiPoint3@@333M_N4@Z",
+        "?Spawn@BSTempEffectParticle@@SAPEAV1@PEAVTESObjectCELL@@MPEBDAEBVNiPoint3@@2MIPEAVNiAVObject@@@Z",
+        "_Init_thread_header",
+        "??0RandomGenerator@@QEAA@XZ",
+        "??__Fgenerator@?1??Float@BSRandom@@YAMMM@Z@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??3@YAXPEAX_K@Z",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

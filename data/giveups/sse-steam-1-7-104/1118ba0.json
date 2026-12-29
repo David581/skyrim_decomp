@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1118ba0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed MOPP node plane-gather and maximum signed distance scan",
+        "Removed redundant outer count guard and tested ternary versus branch max updates to reach 317 of 318 bytes"
+      ],
+      "still_differs": "Candidate is 1 byte shorter than the 318-byte target because the compiler emits a branchless scalar max instead of a conditional branch update",
+      "suspected_cause": "Conditional comparison idiom or NaN-preserving branch phrasing is needed to inhibit scalar max folding in the inner distance loop",
+      "best_similarity": 79.25,
+      "similarity_basis": "exact byte match (88.99 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1118ba0.cpp"
+      }
+    }
+  ]
+}

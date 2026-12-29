@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e4d432602cf41c1bb6d55fb619fa859b06b79ca6cb47bbf95ad2c297821abdbd.json",
+  "versions": [
+    {
+      "sha256": "e4d432602cf41c1bb6d55fb619fa859b06b79ca6cb47bbf95ad2c297821abdbd",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function6dda60@@YAXPEBV?$BSTArray@USavedItem6dda60@@VBSTArrayHeapAllocator@@@@PEAVBGSSaveGameBuffer@@@Z",
+        "?SaveDataEndian@BGSSaveGameBuffer@@QEAAXPEBXIII@Z",
+        "?SaveForm@BGSSaveGameBuffer@@QEAAXPEAVTESForm@@I@Z",
+        "?StartVariableSizedValue@BGSSaveGameBuffer@@QEAAIXZ",
+        "?SaveExtraList_1749e0@@YAXPEAVExtraDataList@@PEAVBGSSaveGameBuffer@@@Z",
+        "?SaveVariableSizedValue@BGSSaveGameBuffer@@QEAAXII@Z",
+        "??1?$BSSimpleList@PEAVExtraDataList@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

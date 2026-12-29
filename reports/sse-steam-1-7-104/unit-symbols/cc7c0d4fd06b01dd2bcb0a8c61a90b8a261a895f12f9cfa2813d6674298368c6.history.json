@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cc7c0d4fd06b01dd2bcb0a8c61a90b8a261a895f12f9cfa2813d6674298368c6.json",
+  "versions": [
+    {
+      "sha256": "cc7c0d4fd06b01dd2bcb0a8c61a90b8a261a895f12f9cfa2813d6674298368c6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?UnregisterForAnimationEvent@Form@papyrus@@SAXPEAVVM@@IPEAVTESForm@@PEAVTESObjectREFR@@AEBVBSFixedString@@@Z",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "?g_animationEvents3258ee8@@3PEAVAnimationEventRegistry_9af5e0@@EA",
+        "?Remove_9af5e0@AnimationEventRegistry_9af5e0@@QEAAXAEBUAnimationEventKey_a56190@@_K@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?kNoneSenderText_1992e70@@3QBDB",
+        "??1EventName_a56190@@QEAA@XZ",
+        "??1AnimationEventKey_a56190@@QEAA@XZ"
+      ]
+    }
+  ]
+}

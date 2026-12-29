@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_EnterCriticalSection": {
+      "rva": 24937048,
+      "size": null
+    },
+    "__imp_LeaveCriticalSection": {
+      "rva": 24937040,
+      "size": null
+    },
+    "?CreateEntry@BSEffectShaderProperty_11899b0@@QEAAPEAVRenderEntry@@XZ": {
+      "rva": 18389424,
+      "size": 148
+    },
+    "?ReleaseObjects@BSEffectShaderProperty_11899b0@@QEAAXXZ": {
+      "rva": 18397664,
+      "size": 80
+    },
+    "?Function118eaf0@BSEffectShaderProperty_11899b0@@QEAAXXZ": {
+      "rva": 18410224,
+      "size": null
+    },
+    "?g_3275ae0@@3PEAUAllocator_11a4130@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??0RenderEntryBase@@QEAA@PEAUEntryList@@@Z": {
+      "rva": 18496784,
+      "size": null
+    },
+    "??_7RenderEntry@@6B@": {
+      "rva": 28014376,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_EnterCriticalSection",
+        "rva": "0x17c8258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_LeaveCriticalSection",
+        "rva": "0x17c8250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateEntry@BSEffectShaderProperty_11899b0@@QEAAPEAVRenderEntry@@XZ",
+        "rva": "0x11899b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReleaseObjects@BSEffectShaderProperty_11899b0@@QEAAXXZ",
+        "rva": "0x118b9e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function118eaf0@BSEffectShaderProperty_11899b0@@QEAAXXZ",
+        "rva": "0x118eaf0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_3275ae0@@3PEAUAllocator_11a4130@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0RenderEntryBase@@QEAA@PEAUEntryList@@@Z",
+        "rva": "0x11a3d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7RenderEntry@@6B@",
+        "rva": "0x1ab7728",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

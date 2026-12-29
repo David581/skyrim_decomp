@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b52846b380af490cdb39eb6eaab1e33021001e214bdc61acaaeeb3d5328a5a90.json",
+  "versions": [
+    {
+      "sha256": "b52846b380af490cdb39eb6eaab1e33021001e214bdc61acaaeeb3d5328a5a90",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Func5_1401C1420@BGSPrimitivePlane@@QEAAPEAVBSOcclusionPlane@@XZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerGuard@@3IA",
+        "?g_memoryManager@@3UMemoryManager@@A",
+        "?EnsureInit@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?IDENTITY@NiMatrix3Constants@@3UNiMatrix3@@B",
+        "?ZERO@NiPoint3Constants@@3UNiPoint3@@B",
+        "??0BSOcclusionPlane@@QEAA@AEBUNiPoint3@@AEBUNiPoint2@@AEBUNiMatrix3@@@Z",
+        "??1AutoMemContext@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

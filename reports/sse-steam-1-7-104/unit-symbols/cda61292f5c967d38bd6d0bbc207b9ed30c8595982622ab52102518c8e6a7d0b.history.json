@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cda61292f5c967d38bd6d0bbc207b9ed30c8595982622ab52102518c8e6a7d0b.json",
+  "versions": [
+    {
+      "sha256": "cda61292f5c967d38bd6d0bbc207b9ed30c8595982622ab52102518c8e6a7d0b",
+      "base": null,
+      "added": [
+        "local-cyjk3x4k-7g3dmzfl-ww243rmj-wmg3eijc-4h3xdgeq-tjwjzghe-bdva",
+        "local-yfx4hegv-jliy4x52-l5tav6vc-o2pp74t5-w5yqh4wn-brjyzqrx-juaa",
+        "??_7LatentPlayerMover@SkyrimScript@@6B@",
+        "??_7?$BSTEventSink@UBGSActorCellEvent@@@@6B@",
+        "__CxxFrameHandler3"
+      ]
+    }
+  ]
+}

@@ -1,36 +1,38 @@
-// Source exposure: mixed (names and declarations from community headers; the listing of the pinned
+// Source exposure: mixed (names and declarations from community headers; sibling symbol map; the listing of the pinned
 // image).
 // Code origin: original reconstruction from the pinned image listing; type and member declarations from CommonLibSSE-NG.
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
 // 0x3ab090 BGSSceneAction::Unk_0B
 // 0x3ab120 BGSSceneAction::Unk_10
 // 0x3aaf60 BGSSceneAction::ClearFlags
 // 0x3ab130 BGSSceneAction::Unk_11
 // 0x3aaf20 BGSSceneAction::Unk_02
-// CI hash: 0x3aaf20 ?Unk_02@BGSSceneAction@@UEAAXPEAV1@@Z
-#include <atomic>
-
+// CI hash: 0x3aaf20 ?Unk_02@BGSSceneAction@@UEAAXPEAVBGSScene@@@Z
 #include "BGSSceneAction.h"
 
-// TODO body: RVA 0x3ab090, 5 bytes, BGSSceneAction::Unk_0B.
+#include "BGSScene.h"
+#include "TESQuest_3d31f0.h"
+
+// Clears the two lowest flags.
 void BGSSceneAction::Unk_0B()
 {
     flags14 &= 0xfc;
 }
 
-// TODO body: RVA 0x3ab120, 5 bytes, BGSSceneAction::Unk_10.
+// Sets the lowest flag.
 void BGSSceneAction::Unk_10()
 {
     flags14 |= 1;
 }
 
-// TODO body: RVA 0x3aaf60, 8 bytes, BGSSceneAction::ClearFlags.
+// Clears the flag word.
 void BGSSceneAction::ClearFlags()
 {
     flags10 = 0;
 }
 
-// TODO body: RVA 0x3ab130, 33 bytes, BGSSceneAction::Unk_11.
+// Clears the lowest flag, and sets the next one unless the action says that it holds.
 void BGSSceneAction::Unk_11()
 {
     flags14 &= 0xfe;
@@ -39,15 +41,17 @@ void BGSSceneAction::Unk_11()
     }
 }
 
-// TODO body: RVA 0x3aaf20, 58 bytes, BGSSceneAction::Unk_02.
-void BGSSceneAction::Unk_02(BGSSceneAction* a_other)
-{
-    const auto flags = unknown08;
-    unknown08 = FindSceneActionEntry(a_other->unknown98, flags) ? flags : 0xffffffff;
-    std::atomic_signal_fence(std::memory_order_seq_cst);
-}
+// The actor ID of an action without an actor.
+constexpr std::uint32_t kNoActor = 0xffffffff;
 
-bool BGSSceneAction::Unk_05()
+// Forgets the actor when the quest of the scene has no alias with its ID.
+void BGSSceneAction::Unk_02(BGSScene* a_scene)
 {
-    return false;
+    // NOTE: original stores the ID in both cases, also when it stays the same.
+    const std::uint32_t aliasID = actorID;
+    if (a_scene->parentQuest->GetAlias(aliasID)) {
+        actorID = aliasID;
+    } else {
+        actorID = kNoActor;
+    }
 }

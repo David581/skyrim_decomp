@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a26f52f03aa445b848e87c39beff2fa8b5a237cb9803b5dd4618a0f1343b0255.json",
+  "versions": [
+    {
+      "sha256": "a26f52f03aa445b848e87c39beff2fa8b5a237cb9803b5dd4618a0f1343b0255",
+      "base": null,
+      "added": [
+        "__real@bf800000",
+        "?Update@BSPlayerDistanceCheckController@@UEAAXM@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?NiRTTI_NiAVObject@@3VNiRTTI@@A"
+      ]
+    }
+  ]
+}

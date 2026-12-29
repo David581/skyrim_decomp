@@ -24,6 +24,22 @@
         "kind": "draft",
         "ref": "drafts/sse-steam-1-7-104/155ee00.cpp"
       }
+    },
+    {
+      "category": "eh-frame",
+      "tried": [
+        "raw loop, iterator class, noexcept callback, null callback"
+      ],
+      "still_differs": "clean-up states that the target does not have",
+      "suspected_cause": "guess: the same removed call as in 0x1220410",
+      "best_similarity": 1.0,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e606e38c49a5122192518acb20e9a9d0b173961620c80b1d638ced155c4c183f.json",
+  "versions": [
+    {
+      "sha256": "e606e38c49a5122192518acb20e9a9d0b173961620c80b1d638ced155c4c183f",
+      "base": null,
+      "added": [
+        "__real@40000000",
+        "__real@3f800000",
+        "?SetOrthoOffCenterLH@GMatrix3D_d019f0@@QEAAXMMMMMM@Z"
+      ]
+    }
+  ]
+}

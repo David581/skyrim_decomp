@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9be660",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the owner as a reference and as a pointer",
+        "the order of type and index",
+        "a helper for the record"
+      ],
+      "still_differs": "1 byte long",
+      "suspected_cause": "how the owner of the strings is reached; the merged neighbour 0x9beb10 uses a reference",
+      "best_similarity": 83.61,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

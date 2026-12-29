@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c8a42771bdb2769f30bdb2a70dd42f152ead4121ac1308d57c42f02b1a34180f.json",
+  "versions": [
+    {
+      "sha256": "c8a42771bdb2769f30bdb2a70dd42f152ead4121ac1308d57c42f02b1a34180f",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@3f000000",
+        "?CalculateDVals@NiTCBFloatKey_f94710@@SAXAEAV1@MMMM@Z"
+      ]
+    }
+  ]
+}

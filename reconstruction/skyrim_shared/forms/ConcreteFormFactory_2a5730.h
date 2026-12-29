@@ -1,18 +1,21 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing).
+// Source exposure: mixed (community declarations; CrashLogger PDB names through the included headers; the executable's run-time type information; sibling-build symbol names through the included shared header; the pinned image listing; ConcreteFormFactory.h and TESForm_2636c0.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// The form bases, components, containers and the CreateImpl body: from TESForm_2636c0.h and ConcreteFormFactory.h, labelled there
+// ConcreteFormFactory, CreateImpl: from skyrim_shared/forms/ConcreteFormFactory.h, labelled there
+// BSSimpleList, Climate, FormType, TESForm, TESModel, TESTexture: from skyrim_shared/forms/TESForm_2636c0.h, labelled there
 // TESClimate: EXE_RTTI; the product named by the factory's type descriptor
 // nightSky, weatherList, skyObjects, timing: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESClimate::TESClimate: EXE_RTTI; the inlined constructor takes its class name, and no separate copy is known
 // WeatherType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); only named as a pointer type
 // WeatherEntryList, WeatherEntryList::WeatherEntryList: STANDIN GUESS(low); the weather list with its out-of-line constructor at 0x30a150, named as in the merged unit that calls it; the community header types the member as a plain BSSimpleList
-// SkyObjects, kSun, kSunGlare, kTotal: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// SkyObjects, SkyObject, kSun, kSunGlare, kTotal: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // Timing, Interval, sunrise, sunset, volatility, moonPhaseLength: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the community header gives Timing two more unknown bytes, which the constructor leaves alone, so they are kept on the form here
 // begin, end: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // kDefaultPhaseLength: GUESS(low)
 // unk7E: GUESS(low)
 #pragma once
+
+#include <cstddef>
 
 #include "ConcreteFormFactory.h"
 #include "TESForm_2636c0.h"

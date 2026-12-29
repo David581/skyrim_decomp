@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/17b9fb7b6fa4d5e7fe5c55e55fc544c4a716947ba48433aacd070bcdf352b8bb.json",
+  "versions": [
+    {
+      "sha256": "17b9fb7b6fa4d5e7fe5c55e55fc544c4a716947ba48433aacd070bcdf352b8bb",
+      "base": null,
+      "added": [
+        "__imp_GetCurrentThreadId",
+        "?Free@ReadBuffer_edba70@@SAXPEAX@Z",
+        "?g_readBuffer_edba70@@3PEAVReadBuffer_edba70@@EA"
+      ]
+    }
+  ]
+}

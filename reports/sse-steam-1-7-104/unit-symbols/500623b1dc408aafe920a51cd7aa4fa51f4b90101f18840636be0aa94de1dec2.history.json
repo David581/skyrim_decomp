@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/500623b1dc408aafe920a51cd7aa4fa51f4b90101f18840636be0aa94de1dec2.json",
+  "versions": [
+    {
+      "sha256": "500623b1dc408aafe920a51cd7aa4fa51f4b90101f18840636be0aa94de1dec2",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?CreateMagicItem@CombatMagicItemData_832ed0@@QEBAPEAVCombatInventoryItemMagic@@W4TYPE@CombatInventoryItem@@PEAVTESForm@@M@Z",
+        "?GetDuration@Effect@@QEBAHXZ",
+        "?GetMagnitude@Effect@@QEBAMXZ"
+      ]
+    }
+  ]
+}

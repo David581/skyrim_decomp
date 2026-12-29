@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/26d5c1c003a75f71bffab4a03bf52c7fd01599aa9ff7035f8b83343a6b41b275.json",
+  "versions": [
+    {
+      "sha256": "26d5c1c003a75f71bffab4a03bf52c7fd01599aa9ff7035f8b83343a6b41b275",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Slot06_7aab80@MovementTweenerAgentAnimationDriven@@QEAAXXZ",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "?GetHandle_687400@Actor@@QEAA?AUActorHandle@@XZ",
+        "?SetFlag46D_6aded0@Actor@@QEAAX_N@Z",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

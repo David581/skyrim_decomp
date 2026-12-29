@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x279900",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "a plain switch with locals in each case",
+        "noexcept and other recipes",
+        "locals declared once at the top (much better, but only steers the layout)",
+        "five spellings of the byte swap"
+      ],
+      "still_differs": "the target shares no stack place between the locals of the cases and stores each swapped form id back",
+      "suspected_cause": "something in the original that stops both; it is the subrecord switch of TESObjectACTI, whose callees are all known",
+      "best_similarity": 66.19,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

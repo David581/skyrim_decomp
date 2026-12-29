@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb42e30",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed cylinder shape collision-sphere decomposition under the fast floating-point Havok recipe",
+        "Matched unwind metadata and 94.32 percent aligned shape at 447 versus 458 bytes"
+      ],
+      "still_differs": "Candidate is 11 bytes shorter than the 458-byte target with two general register renames in the sphere-center spacing loop",
+      "suspected_cause": "End-cap radius adjustment and sphere output array fill omit one intermediate vector normalization or copy step",
+      "best_similarity": 78.17,
+      "similarity_basis": "exact byte match (94.32 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b42e30.cpp"
+      }
+    }
+  ]
+}

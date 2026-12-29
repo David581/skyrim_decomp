@@ -1,7 +1,7 @@
 // Source exposure: mixed (the image's run-time type information; the pinned image listing; CrashLogger PDB names; through CombatBehaviorThread.h, CombatBehaviorTreeNode.h and BGSSaveGameBuffer.h, GPL-3.0 CommonLibSSE fork declarations, CommonLibSSE-NG declarations and sibling decompilation code; community declarations).
 // Code origin: original; the instances are the ones the image holds, the bodies are the templates in the headers this unit includes
 // SPDX-License-Identifier: CC0-1.0
-// CrashLogger gives other names at 0x8d1f20 (hkpConvexShape::CalcSizeForSpu), 0x8d2230 (hkpConvexShape::CastRayWithCollectorImpl), 0x8d8880 (hkpConvexShape::CalcSizeForSpu), 0x8d8b00 (hkpConvexShape::CastRayWithCollectorImpl); the class here is the one whose table, named by the run-time type information, holds the address
+// hkpConvexShape::CalcSizeForSpu, hkpConvexShape::CastRayWithCollectorImpl: CRASHLOGGER_PDB(59818@2026.10.24); its names at 0x8d1f20, 0x8d2230, 0x8d8880, 0x8d8b00; the class here is the one whose table, named by the run-time type information, holds the address
 // CI hash: 0x55f510 ?Exit@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextRanged@@@@UEAAXPEAVCombatBehaviorThread@@@Z
 // CI hash: 0x55fcd0 ?SaveGame@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextRanged@@@@UEAAXPEAVCombatBehaviorThread@@PEAVBGSSaveGameBuffer@@@Z
 // CI hash: 0x879f60 ?SaveGame@?$CombatBehaviorTreeCreateContextNodeBase@VCombatBehaviorContextAcquireWeapon@@@@UEAAXPEAVCombatBehaviorThread@@PEAVBGSSaveGameBuffer@@@Z
@@ -49,6 +49,8 @@ template void CombatBehaviorTreeCreateContextNodeBase<CombatBehaviorContextDodge
 template void CombatBehaviorTreeCreateContextNodeBase<CombatBehaviorContextBlock>::Exit(CombatBehaviorThread*);
 template void CombatBehaviorTreeCreateContextNodeBase<CombatBehaviorContextCloseMovement>::Exit(CombatBehaviorThread*);
 template void CombatBehaviorTreeCreateContextNodeBase<CombatBehaviorContextCloseMovement>::SaveGame(CombatBehaviorThread*, BGSSaveGameBuffer*);
+// Slot 2 of the CombatBehaviorTreeCreateContextNode<CombatBehaviorContextFindAttackLocation> table: reserves the context
+// on the thread's stack and enters the children with it through EnterContext, 0x892440.
 template void CombatBehaviorTreeCreateContextNode<CombatBehaviorContextFindAttackLocation>::Enter(CombatBehaviorThread*);
 template void CombatBehaviorTreeCreateContextNodeBase<CombatBehaviorContextFindAttackLocation>::Exit(CombatBehaviorThread*);
 template void CombatBehaviorTreeCreateContextNodeBase<CombatBehaviorContextFlankingMovement>::Exit(CombatBehaviorThread*);

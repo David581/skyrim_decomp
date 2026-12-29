@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0154e4c427816d2561049a8dd9d65a7aa1872a8668f18b19f0637f8a64385795.json",
+  "versions": [
+    {
+      "sha256": "0154e4c427816d2561049a8dd9d65a7aa1872a8668f18b19f0637f8a64385795",
+      "base": null,
+      "added": [
+        "??0BGSEncounterZone_28f570@@QEAA@XZ",
+        "??0TESForm_28f570@@QEAA@XZ",
+        "??_7BGSEncounterZone_28f570@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x5d2750",
+  "records": [
+    {
+      "category": "eh-frame",
+      "tried": [
+        "inline helpers for the two searches and the spell",
+        "three forms of the destructor",
+        "another order of the random test"
+      ],
+      "still_differs": "21 bytes short; the target sets the table of the base visitor when the visitor goes out of scope and has a separate branch for a missing spell",
+      "suspected_cause": "a base visitor whose destructor has a visible body",
+      "best_similarity": 81.53,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

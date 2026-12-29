@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??_GHandleOwnerd07300@@UEAAPEAXI@Z": {
+      "rva": 13660928,
+      "size": 128
+    },
+    "?Clear@?$HandleTable@UHandleKeyd7bcc0@@UHandleValued7bcc0@@@@QEAAXXZ": {
+      "rva": 14138560,
+      "size": 156
+    },
+    "??_GHandleOwnerdb4bb0@@UEAAPEAXI@Z": {
+      "rva": 14371760,
+      "size": 128
+    },
+    "?Clear@?$HandleTable@UHandleKeyde7450@@UHandleValuede7450@@@@QEAAXXZ": {
+      "rva": 14578768,
+      "size": 156
+    },
+    "??_GHandleOwnerde7d80@@UEAAPEAXI@Z": {
+      "rva": 14581120,
+      "size": 128
+    },
+    "??_GHandleOwnerde7e60@@UEAAPEAXI@Z": {
+      "rva": 14581344,
+      "size": 128
+    },
+    "?Clear@?$HandleTable@UHandleKeye346b0@@UHandleValuee346b0@@@@QEAAXXZ": {
+      "rva": 14894768,
+      "size": 156
+    },
+    "?Clear@?$HandleTable@UHandleKeye34980@@UHandleValuee34980@@@@QEAAXXZ": {
+      "rva": 14895488,
+      "size": 156
+    },
+    "??_GHandleOwnere5a3a0@@UEAAPEAXI@Z": {
+      "rva": 15049632,
+      "size": 128
+    },
+    "?Clear@?$HandleTable@UHandleKeye5b230@@UHandleValuee5b230@@@@QEAAXXZ": {
+      "rva": 15053360,
+      "size": 156
+    },
+    "?g_globalHeap@@3PEAVGMemoryHeap@@EA": {
+      "rva": 52910816,
+      "size": null
+    },
+    "??1OwnerCore@@UEAA@XZ": {
+      "rva": 13578496,
+      "size": null
+    },
+    "?__global_delete@@YAXPEAX_K@Z": {
+      "rva": 18315904,
+      "size": null
+    },
+    "??1LargeOwnerCore@@UEAA@XZ": {
+      "rva": 13702864,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??_GHandleOwnerd07300@@UEAAPEAXI@Z",
+        "rva": "0xd07300",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@?$HandleTable@UHandleKeyd7bcc0@@UHandleValued7bcc0@@@@QEAAXXZ",
+        "rva": "0xd7bcc0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_GHandleOwnerdb4bb0@@UEAAPEAXI@Z",
+        "rva": "0xdb4bb0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@?$HandleTable@UHandleKeyde7450@@UHandleValuede7450@@@@QEAAXXZ",
+        "rva": "0xde7450",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_GHandleOwnerde7d80@@UEAAPEAXI@Z",
+        "rva": "0xde7d80",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_GHandleOwnerde7e60@@UEAAPEAXI@Z",
+        "rva": "0xde7e60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@?$HandleTable@UHandleKeye346b0@@UHandleValuee346b0@@@@QEAAXXZ",
+        "rva": "0xe346b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@?$HandleTable@UHandleKeye34980@@UHandleValuee34980@@@@QEAAXXZ",
+        "rva": "0xe34980",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_GHandleOwnere5a3a0@@UEAAPEAXI@Z",
+        "rva": "0xe5a3a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear@?$HandleTable@UHandleKeye5b230@@UHandleValuee5b230@@@@QEAAXXZ",
+        "rva": "0xe5b230",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_globalHeap@@3PEAVGMemoryHeap@@EA",
+        "rva": "0x3275ae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1OwnerCore@@UEAA@XZ",
+        "rva": "0xcf3100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?__global_delete@@YAXPEAX_K@Z",
+        "rva": "0x1177a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1LargeOwnerCore@@UEAA@XZ",
+        "rva": "0xd116d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ad6f9cd646b5384d9c56bbcc6208b52d4f7fc35405e7a53cbfae407d6f8cafc6.json",
+  "versions": [
+    {
+      "sha256": "ad6f9cd646b5384d9c56bbcc6208b52d4f7fc35405e7a53cbfae407d6f8cafc6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function7df7d0@@YAXPEAVOwner_7de820@@PEBUhkpCollidable_7de820@@@Z",
+        "?FindCollidableRef_404740@@YAPEAVReference_7de820@@PEBUhkpCollidable_7de820@@@Z",
+        "?g_nullHandle_219e55c@@3IB",
+        "?CreateHandle_17e640@@YAXAEAIPEAVReference_7de820@@@Z",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?AddUninitialized@BSTArrayBase@@QEAAIAEBVIAllocatorFunctor@1@II@Z",
+        "??_7IAllocatorFunctor@BSTArrayBase@@6B@",
+        "__xmm@80000000800000008000000080000000",
+        "?GetMaterial_7f7180@@YAIPEAUImpactData_7de820@@@Z",
+        "?ProcessImpact_800e00@@YAXPEAVOwner_7de820@@PEAVReference_7de820@@PEAUImpactData_7de820@@PEBUVec3_7de820@@IIPEA_N@Z",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ebfbdf185270495dbe3cbe51ab7d83a3e65b4a943aec2f5e6def13dbbc371592.json",
+  "versions": [
+    {
+      "sha256": "ebfbdf185270495dbe3cbe51ab7d83a3e65b4a943aec2f5e6def13dbbc371592",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Assign@PackageTargetAssignView@@UEAAXPEAVIPackageData@@@Z",
+        "??_R0?AV?$BGSPackageDataPointerTemplate@VIAITarget@@VPackageTarget@@$1?kPackageDataRef2TypeName@@3VBSFixedString@@B@@@8",
+        "??_R0?AVIPackageData@@@8",
+        "__RTDynamicCast",
+        "??1PackageTarget@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?g_packageDataHeapState@@3IA",
+        "?g_packageDataHeap@@3VPackageDataHeap@@A",
+        "?SetUpOnce@PackageDataHeap@@QEAAXPEAI@Z",
+        "?RequestMemory@PackageDataHeap@@QEAAPEAX_KH_N@Z",
+        "??0PackageTarget@@QEAA@XZ",
+        "?CopyFrom@PackageTarget@@QEAAXPEBV1@@Z"
+      ]
+    }
+  ]
+}

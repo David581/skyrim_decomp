@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x582620",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Guarded resize with a size change test",
+        "Assigned the result in each branch and tried an early return"
+      ],
+      "still_differs": "The size checks and their paths to the common return still differ",
+      "suspected_cause": "The original may have grouped the equal size and zero size cases differently",
+      "best_similarity": 87.14,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "gpt-6.3-astra",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

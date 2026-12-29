@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_DeleteCriticalSection": {
+      "rva": 24937032,
+      "size": null
+    },
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "?QuitModule_aa97e0@@YAXXZ": {
+      "rva": 11180000,
+      "size": 127
+    },
+    "?g_moduleMap325a8f0@@3PEAVModuleMapaa97e0@@EA": {
+      "rva": 52799728,
+      "size": null
+    },
+    "?Clear_ab27e0@ModuleMapaa97e0@@QEAAXXZ": {
+      "rva": 11216864,
+      "size": null
+    },
+    "?Destroy_ab27d0@ModuleMapaa97e0@@QEAAXXZ": {
+      "rva": 11216848,
+      "size": null
+    },
+    "?g_moduleObject325a8e8@@3PEAVModuleObjectaa97e0@@EA": {
+      "rva": 52799720,
+      "size": null
+    },
+    "?RemoveReference_aa2890@ModuleObjectaa97e0@@QEAAXXZ": {
+      "rva": 11151504,
+      "size": null
+    },
+    "?g_moduleLock325a8f8@@3PEAUModuleLockaa97e0@@EA": {
+      "rva": 52799736,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_DeleteCriticalSection",
+        "rva": "0x17c8248",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?QuitModule_aa97e0@@YAXXZ",
+        "rva": "0xaa97e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_moduleMap325a8f0@@3PEAVModuleMapaa97e0@@EA",
+        "rva": "0x325a8f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Clear_ab27e0@ModuleMapaa97e0@@QEAAXXZ",
+        "rva": "0xab27e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Destroy_ab27d0@ModuleMapaa97e0@@QEAAXXZ",
+        "rva": "0xab27d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_moduleObject325a8e8@@3PEAVModuleObjectaa97e0@@EA",
+        "rva": "0x325a8e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveReference_aa2890@ModuleObjectaa97e0@@QEAAXXZ",
+        "rva": "0xaa2890",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_moduleLock325a8f8@@3PEAUModuleLockaa97e0@@EA",
+        "rva": "0x325a8f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

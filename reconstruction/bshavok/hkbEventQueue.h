@@ -26,103 +26,13 @@
 #include "hkArray.h"
 #include "hkRefPtr.h"
 #include "hkbSymbolIdMap.h"
+#include "hkbEventQueue_bd0690.h"
 
 class hkbNode;
 class hkbFootIkDriver;
 class hkPseudoRandomGenerator;
 class hkbEventPayload;
 class hkaSkeleton;
-
-// An event as a node stores it: the number of the event and data that goes with it.
-class hkbEventProperty
-{
-public:
-    std::int32_t              id;       // 00, -1 when no event is set
-    hkRefPtr<hkbEventPayload> payload;  // 08
-};
-static_assert(offsetof(hkbEventProperty, payload) == 0x8, "hkbEventProperty::payload offset");
-static_assert(sizeof(hkbEventProperty) == 0x10, "hkbEventProperty size");
-
-// An event on its way through a queue, with the node that sent it.
-class hkbEvent
-{
-public:
-    hkbEvent(const hkbEventProperty& a_event, const hkbNode* a_sender) :
-        id(a_event.id),
-        payload(a_event.payload._ptr),
-        sender(a_sender)
-    {}
-
-    std::int32_t     id;       // 00
-    hkbEventPayload* payload;  // 08
-    const hkbNode*   sender;   // 10
-};
-static_assert(sizeof(hkbEvent) == 0x18, "hkbEvent size");
-
-// A ring buffer.
-template <class T>
-class hkQueue
-{
-public:
-    // Adds a copy of a_event at the end and makes more room first when there is none.
-    void Enqueue(const T& a_event)
-    {
-        if (_elementsInUse >= _capacity) {
-            if (_capacity == 0) {
-                SetCapacity(8);
-            } else {
-                SetCapacity(_capacity * 2);
-            }
-        }
-        if (_tail == _capacity) {
-            _tail = 0;
-        }
-        _data[_tail] = a_event;
-        _tail++;
-        _elementsInUse++;
-    }
-
-    T*           _data;           // 00
-    std::int32_t _capacity;       // 08
-    std::int32_t _head;           // 0C
-    std::int32_t _tail;           // 10
-    std::int32_t _elementsInUse;  // 14
-
-private:
-    void SetCapacity(std::int32_t a_capacity);  // callee at 0xacb130 for hkbEvent, declared only
-};
-static_assert(sizeof(hkQueue<hkbEvent>) == 0x18, "hkQueue size");
-
-class hkbEventQueue
-{
-public:
-    // Queues the event a_event for a_sender, with its number translated for this queue.
-    // force-inline, as the Fallout 4 sibling declares the enqueue functions of this class: Havok marks its small queue and array helpers that way.
-    __forceinline void Enqueue(const hkbEventProperty& a_event, const hkbNode* a_sender)
-    {
-        hkbEvent newEvent(a_event, a_sender);
-        newEvent.id = Translate(newEvent.id);
-        events.Enqueue(newEvent);
-    }
-
-    hkQueue<hkbEvent> events;         // 00
-    hkbSymbolIdMap*   symbolIdMap;    // 18
-    bool              takesLocalIds;  // 20
-
-private:
-    std::int32_t Translate(std::int32_t a_id) const
-    {
-        if (!symbolIdMap) {
-            return a_id;
-        }
-        if (takesLocalIds) {
-            return symbolIdMap->ToShared(a_id);
-        }
-        return symbolIdMap->ToLocal(a_id);
-    }
-};
-static_assert(offsetof(hkbEventQueue, symbolIdMap) == 0x18, "hkbEventQueue::symbolIdMap offset");
-static_assert(offsetof(hkbEventQueue, takesLocalIds) == 0x20, "hkbEventQueue::takesLocalIds offset");
 
 class hkbBehaviorGraph
 {

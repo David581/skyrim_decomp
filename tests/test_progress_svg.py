@@ -150,6 +150,10 @@ class ProgressSvgTests(unittest.TestCase):
             self.assertEqual((ROOT / 'site/ui' / name).read_text(encoding='utf-8'), text,
                              f'{name}: run python3 tools/frame_art.py')
 
+    def test_weave_keeps_both_endpoints_for_an_uncrossed_strand(self):
+        import frame_art
+        self.assertEqual(frame_art.weave([([(0, 0), (4, 0)], False)], 1), 'M0 0L4 0')
+
     def test_strands_pass_over_and_under_in_turn(self):
         import frame_art
         square = [(-5, -5), (5, -5), (5, 5), (-5, 5)]

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/bb3fac00867c98a9d2c191dc9cacfe143cf8be2290b6b44bb43ec85d8875e789.json",
+  "versions": [
+    {
+      "sha256": "bb3fac00867c98a9d2c191dc9cacfe143cf8be2290b6b44bb43ec85d8875e789",
+      "base": null,
+      "added": [
+        "?Functioncd3120@@YAXPEAUSoundMessage_cd3120@@@Z",
+        "?g_soundMessages_cd3120@@3VSoundMessageList_cd3120@@A",
+        "?AddTail@SoundMessageList_cd3120@@QEAAXPEAUSoundMessage_cd3120@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/cbe27d33e9a807e7af78a748e4c23d0752896c832f37147246257792668ea750.json",
+  "versions": [
+    {
+      "sha256": "cbe27d33e9a807e7af78a748e4c23d0752896c832f37147246257792668ea750",
+      "base": null,
+      "added": [
+        "?Functioncd0040@BSAudioManager@@QEAAPEAUBSSoundMessage@@W4SOUND_MSG@@IHPEAXAEBV?$NiPointer@VNiAVObject@@@@AEBUNiPoint3@@@Z",
+        "?NewMessage@BSAudioManager@@QEAAPEAUBSSoundMessage@@PEBU2@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_GetCurrentThreadId": {
+      "rva": 24937536,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_1b4e50@@@@QEAAXPEBUEvent_1b4e50@@@Z": {
+      "rva": 1789520,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_1b50a0@@@@QEAAXPEBUEvent_1b50a0@@@Z": {
+      "rva": 1790112,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_2d4c90@@@@QEAAXPEBUEvent_2d4c90@@@Z": {
+      "rva": 2968720,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_2d4ee0@@@@QEAAXPEBUEvent_2d4ee0@@@Z": {
+      "rva": 2969312,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_2d5130@@@@QEAAXPEBUEvent_2d5130@@@Z": {
+      "rva": 2969904,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_2d5380@@@@QEAAXPEBUEvent_2d5380@@@Z": {
+      "rva": 2970496,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_53d510@@@@QEAAXPEBUEvent_53d510@@@Z": {
+      "rva": 5494032,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_53d760@@@@QEAAXPEBUEvent_53d760@@@Z": {
+      "rva": 5494624,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_736230@@@@QEAAXPEBUEvent_736230@@@Z": {
+      "rva": 7561776,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_736480@@@@QEAAXPEBUEvent_736480@@@Z": {
+      "rva": 7562368,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_9f1940@@@@QEAAXPEBUEvent_9f1940@@@Z": {
+      "rva": 10426688,
+      "size": 588
+    },
+    "?SendEvent@?$BSTEventSource@UEvent_14ca970@@@@QEAAXPEBUEvent_14ca970@@@Z": {
+      "rva": 21801328,
+      "size": 588
+    },
+    "?BSSpinLockLock_1b4d80@@YAXPEAVBSSpinLock@@I@Z": {
+      "rva": 1789312,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_1b4e50@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_1b4e50@@@@@Z": {
+      "rva": 1787552,
+      "size": null
+    },
+    "?MoveItems@BSTArrayBase@event_source_send@@QEAAXPEAXIIII@Z": {
+      "rva": 13502848,
+      "size": null
+    },
+    "??1?$BSAutoLock@VBSSpinLock@@@event_source_send@@QEAA@XZ": {
+      "rva": 1553872,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_1b50a0@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_1b50a0@@@@@Z": {
+      "rva": 1787664,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d4c90@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d4c90@@@@@Z": {
+      "rva": 2964416,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d4ee0@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d4ee0@@@@@Z": {
+      "rva": 2964528,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d5130@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d5130@@@@@Z": {
+      "rva": 2964640,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d5380@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d5380@@@@@Z": {
+      "rva": 2964752,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_53d510@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_53d510@@@@@Z": {
+      "rva": 5493072,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_53d760@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_53d760@@@@@Z": {
+      "rva": 5493184,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_736230@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_736230@@@@@Z": {
+      "rva": 7559808,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_736480@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_736480@@@@@Z": {
+      "rva": 7559920,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_9f1940@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_9f1940@@@@@Z": {
+      "rva": 10424080,
+      "size": null
+    },
+    "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_14ca970@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_14ca970@@@@@Z": {
+      "rva": 21793696,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_GetCurrentThreadId",
+        "rva": "0x17c8440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_1b4e50@@@@QEAAXPEBUEvent_1b4e50@@@Z",
+        "rva": "0x1b4e50",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_1b50a0@@@@QEAAXPEBUEvent_1b50a0@@@Z",
+        "rva": "0x1b50a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_2d4c90@@@@QEAAXPEBUEvent_2d4c90@@@Z",
+        "rva": "0x2d4c90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_2d4ee0@@@@QEAAXPEBUEvent_2d4ee0@@@Z",
+        "rva": "0x2d4ee0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_2d5130@@@@QEAAXPEBUEvent_2d5130@@@Z",
+        "rva": "0x2d5130",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_2d5380@@@@QEAAXPEBUEvent_2d5380@@@Z",
+        "rva": "0x2d5380",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_53d510@@@@QEAAXPEBUEvent_53d510@@@Z",
+        "rva": "0x53d510",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_53d760@@@@QEAAXPEBUEvent_53d760@@@Z",
+        "rva": "0x53d760",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_736230@@@@QEAAXPEBUEvent_736230@@@Z",
+        "rva": "0x736230",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_736480@@@@QEAAXPEBUEvent_736480@@@Z",
+        "rva": "0x736480",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_9f1940@@@@QEAAXPEBUEvent_9f1940@@@Z",
+        "rva": "0x9f1940",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SendEvent@?$BSTEventSource@UEvent_14ca970@@@@QEAAXPEBUEvent_14ca970@@@Z",
+        "rva": "0x14ca970",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BSSpinLockLock_1b4d80@@YAXPEAVBSSpinLock@@I@Z",
+        "rva": "0x1b4d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_1b4e50@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_1b4e50@@@@@Z",
+        "rva": "0x1b46a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?MoveItems@BSTArrayBase@event_source_send@@QEAAXPEAXIIII@Z",
+        "rva": "0xce0980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1?$BSAutoLock@VBSSpinLock@@@event_source_send@@QEAA@XZ",
+        "rva": "0x17b5d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_1b50a0@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_1b50a0@@@@@Z",
+        "rva": "0x1b4710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d4c90@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d4c90@@@@@Z",
+        "rva": "0x2d3bc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d4ee0@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d4ee0@@@@@Z",
+        "rva": "0x2d3c30",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d5130@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d5130@@@@@Z",
+        "rva": "0x2d3ca0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_2d5380@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_2d5380@@@@@Z",
+        "rva": "0x2d3d10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_53d510@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_53d510@@@@@Z",
+        "rva": "0x53d150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_53d760@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_53d760@@@@@Z",
+        "rva": "0x53d1c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_736230@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_736230@@@@@Z",
+        "rva": "0x735a80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_736480@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_736480@@@@@Z",
+        "rva": "0x735af0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_9f1940@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_9f1940@@@@@Z",
+        "rva": "0x9f0f10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Add@?$BSTArray@PEAV?$BSTEventSink@UEvent_14ca970@@@@@event_source_send@@QEAAIAEBQEAV?$BSTEventSink@UEvent_14ca970@@@@@Z",
+        "rva": "0x14c8ba0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

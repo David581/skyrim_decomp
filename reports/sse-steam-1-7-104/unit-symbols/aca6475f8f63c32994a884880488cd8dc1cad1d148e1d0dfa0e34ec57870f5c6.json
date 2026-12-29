@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_MapVirtualKeyA": {
+      "rva": 24938744,
+      "size": null
+    },
+    "__imp_GetKeyState": {
+      "rva": 24938760,
+      "size": null
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "__imp_ToUnicode": {
+      "rva": 24938752,
+      "size": null
+    },
+    "?Process@BSWin32KeyboardDevice@@UEAAXM@Z": {
+      "rva": 14755776,
+      "size": 1027
+    },
+    "?g_directInputManager@@3PEAVBSDirectInputManager@@EA": {
+      "rva": 52627920,
+      "size": null
+    },
+    "?GetDeviceData@BSDirectInputManager@@QEAAXPEAVIDirectInputDevice8A@@PEAIPEAPEAUDIDEVICEOBJECTDATA@@@Z": {
+      "rva": 13610848,
+      "size": null
+    },
+    "?SetButtonState@BSInputDevice@@QEAAXIM_N0@Z": {
+      "rva": 14087184,
+      "size": null
+    },
+    "?keyboardState@?N@??Process@BSWin32KeyboardDevice@@UEAAXM@Z@4PAEA": {
+      "rva": 52913936,
+      "size": null
+    },
+    "?g_inputEventQueue@@3PEAVBSInputEventQueue@@EA": {
+      "rva": 52799448,
+      "size": null
+    },
+    "?EnqueueCharEvent@BSInputEventQueue@@QEAAXI@Z": {
+      "rva": 13612016,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_MapVirtualKeyA",
+        "rva": "0x17c88f8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_GetKeyState",
+        "rva": "0x17c8908",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_ToUnicode",
+        "rva": "0x17c8900",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Process@BSWin32KeyboardDevice@@UEAAXM@Z",
+        "rva": "0xe127c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_directInputManager@@3PEAVBSDirectInputManager@@EA",
+        "rva": "0x32309d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetDeviceData@BSDirectInputManager@@QEAAXPEAVIDirectInputDevice8A@@PEAIPEAPEAUDIDEVICEOBJECTDATA@@@Z",
+        "rva": "0xcfaf60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetButtonState@BSInputDevice@@QEAAXIM_N0@Z",
+        "rva": "0xd6f410",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?keyboardState@?N@??Process@BSWin32KeyboardDevice@@UEAAXM@Z@4PAEA",
+        "rva": "0x3276710",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_inputEventQueue@@3PEAVBSInputEventQueue@@EA",
+        "rva": "0x325a7d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?EnqueueCharEvent@BSInputEventQueue@@QEAAXI@Z",
+        "rva": "0xcfb3f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

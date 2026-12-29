@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b74bc45fa413d91dc914220544f60659ba46f213d22cb744aa3be8cbb5ea3046.json",
+  "versions": [
+    {
+      "sha256": "b74bc45fa413d91dc914220544f60659ba46f213d22cb744aa3be8cbb5ea3046",
+      "base": null,
+      "added": [
+        "__real@bf800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessFollow_MiddleHigh@AIProcess@@AEAAXPEAVActor@@_NH@Z",
+        "?GetPackageThatIsRunning@AIProcess@@QEAAPEAVTESPackage@@XZ",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?IsPlayerFollower@PlayerCharacter@@QEAA_NPEAVActor@@@Z",
+        "?iNumberActorsAllowedToFollowPlayer@@3VSetting@@A",
+        "?GetNumberOfFollowers@PlayerCharacter@@QEAAHXZ",
+        "?SetWaiting@TESPackage@@QEAAX_N@Z",
+        "?SetTargetForPackage@AIProcess@@QEAA_NPEAVActor@@@Z",
+        "?GetLocType@PackageLocation@@QEBAHXZ",
+        "?AddToProcedureIndexRunning@AIProcess@@QEAAXPEAVActor@@H@Z",
+        "?GetIsCreated@TESPackage@@QEBA_NXZ",
+        "?Clear@ActorPackage@@QEAAXAEAVActor@@@Z",
+        "?SetupNewPackage@AIProcess@@QEAAXXZ",
+        "?CheckforNewPackage@AIProcess@@QEAA_NPEAVActor@@_N@Z",
+        "?ClearCurrentPackage@AIProcess@@QEAAXAEAVActor@@@Z",
+        "?IsPathingComplete@Actor@@QEBA_NXZ",
+        "?GetDistanceBetweenSquared@TESObjectREFR@@QEBAMPEBV1@_N1@Z",
+        "?GetPackageRadiusActorToRefTarget@TESPackage@@QEAAMPEAVActor@@_N@Z",
+        "?fAIMoveDistanceToRecalcFollowPath@@3VSetting@@A",
+        "?DoSetMoveMode@ActorState@@QEAA_NG@Z",
+        "?GetWorldspace@TESObjectREFR@@QEBAPEAVTESWorldSpace@@XZ",
+        "?SetupPathFinding@AIProcess@@AEAA_NPEAVActor@@AEBUNiPoint3@@PEAVTESObjectCELL@@PEAVTESWorldSpace@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

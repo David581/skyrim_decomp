@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?Function13e3000@@YA_KH@Z": {
+      "rva": 20852736,
+      "size": 508
+    },
+    "?g_logChannel_13e3000@@3IA": {
+      "rva": 34426944,
+      "size": null
+    },
+    "?IsLogFiltered_13e3000@@YA_NIH@Z": {
+      "rva": 19448672,
+      "size": null
+    },
+    "?IsConsoleLogOn_13e3000@@YA_NXZ": {
+      "rva": 19448704,
+      "size": null
+    },
+    "?ConsoleLogLevel_13e3000@@YAHI@Z": {
+      "rva": 19448640,
+      "size": null
+    },
+    "?g_securityErrorText_13e3000@@3QBDB": {
+      "rva": 28364680,
+      "size": null
+    },
+    "?WriteConsoleLog_13e3000@@YAXHPEBDZZ": {
+      "rva": 19758192,
+      "size": null
+    },
+    "?IsSinkLogOn_13e3000@@YA_NHI@Z": {
+      "rva": 19448224,
+      "size": null
+    },
+    "?WriteSinkLog_13e3000@@YAXHPEBDZZ": {
+      "rva": 19758256,
+      "size": null
+    },
+    "?g_transportErrorText_13e3000@@3QBDB": {
+      "rva": 28364720,
+      "size": null
+    },
+    "?g_unhandledText_13e3000@@3QBDB": {
+      "rva": 28364760,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function13e3000@@YA_KH@Z",
+        "rva": "0x13e3000",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_logChannel_13e3000@@3IA",
+        "rva": "0x20d5040",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsLogFiltered_13e3000@@YA_NIH@Z",
+        "rva": "0x128c360",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsConsoleLogOn_13e3000@@YA_NXZ",
+        "rva": "0x128c380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ConsoleLogLevel_13e3000@@YAHI@Z",
+        "rva": "0x128c340",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_securityErrorText_13e3000@@3QBDB",
+        "rva": "0x1b0cf88",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteConsoleLog_13e3000@@YAXHPEBDZZ",
+        "rva": "0x12d7c70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsSinkLogOn_13e3000@@YA_NHI@Z",
+        "rva": "0x128c1a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?WriteSinkLog_13e3000@@YAXHPEBDZZ",
+        "rva": "0x12d7cb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_transportErrorText_13e3000@@3QBDB",
+        "rva": "0x1b0cfb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_unhandledText_13e3000@@3QBDB",
+        "rva": "0x1b0cfd8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

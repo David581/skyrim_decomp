@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6943aedacdb59105487b051687151c23eea3733069f269a96264d295e8e72704.json",
+  "versions": [
+    {
+      "sha256": "6943aedacdb59105487b051687151c23eea3733069f269a96264d295e8e72704",
+      "base": null,
+      "added": [
+        "?collectBindables@BSBoneSwitchGenerator_bb31f0@@QEAAXPEAUhkbBindableCollector@@@Z"
+      ]
+    }
+  ]
+}

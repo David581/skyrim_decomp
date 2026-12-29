@@ -28,7 +28,7 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "84db53ca2ea51fc0d44820456d417e6d390285caf6f5994a57f3f2bad7575ea7",
+        "object_sha256": "c3930cbd9fb7e4c646f02b82838dafd9871ac52153e15e4f354e6219639363bb",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/leaves/RecordUpdates.h",
@@ -36,6 +36,7 @@
           "reconstruction/thirdparty/scaleform/GASTextFormatObject_dc7db0.h",
           "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d89370.h",
           "reconstruction/thirdparty/scaleform/GFxSprite_d606c0.h",
+          "reconstruction/thirdparty/scaleform/PagedStackcf69d0.h",
           "reconstruction/unmapped/support/FreeFunction_e35a20.cpp",
           "reconstruction/unmapped/support/FreeFunction_e35a20.h",
           "reconstruction/unmapped/support/FreeFunction_e35bf0.h",
@@ -46,7 +47,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "0004b34079b64593f7b19a6c25d88af0645f4347",
+    "base_sha": "bfa78acf99123e808a336a1f862929184bdce3c4",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -57,7 +58,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "205bdbbc3fc4f2511678b1e1b25639d62c3cbb72",
+    "head_sha": "991cb2d2970f2cdd6a7e0a262e9e9e81c0055314",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -70,10 +71,10 @@
     "recipe_sha256": "1698d9007b615136ca0b49cc9429352698c68e3ff6b29a322f01b867d3d843d2",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52321995204,
+    "run_id": 52462049002,
     "rva": "0xe35a20",
     "schema": 2,
-    "source_sha256": "1d8b5a794c8046cf49b482413640bf5ec78a3cbe2cc48a052eb7a5d5de48c148",
+    "source_sha256": "3ced75ba3805956b6dd0675173bb39cec059712d4d6c9298f0fe4d58f18bed99",
     "status": "pass",
     "symbols": [
       "?Functione35a20@@YAXPEAXPEAUStyledOwnerse35a20@@PEBUStyleTokense35bf0@@@Z"
@@ -109,7 +110,7 @@
         "candidate": {
           "code_section_sha256": "6326437f2e5e2ba0a1db925011c6001868e1d71981d6428547250d427acccb95",
           "code_sections": 1,
-          "object_sha256": "84db53ca2ea51fc0d44820456d417e6d390285caf6f5994a57f3f2bad7575ea7"
+          "object_sha256": "c3930cbd9fb7e4c646f02b82838dafd9871ac52153e15e4f354e6219639363bb"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -174,7 +175,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/unmapped/support/FreeFunction_e35a20.cpp",
-          "source_revision": "1d8b5a794c8046cf49b482413640bf5ec78a3cbe2cc48a052eb7a5d5de48c148"
+          "source_revision": "3ced75ba3805956b6dd0675173bb39cec059712d4d6c9298f0fe4d58f18bed99"
         },
         "symbol_map_sha256": "07e6db85c1c0bc75ea521299ca0e3469d96c7631ed86489fb7d39ddd7ba5d90b",
         "target": {
@@ -187,7 +188,7 @@
   ],
   "source": {
     "compiled": "reconstruction/unmapped/support/FreeFunction_e35a20.cpp",
-    "digest": "1d8b5a794c8046cf49b482413640bf5ec78a3cbe2cc48a052eb7a5d5de48c148",
+    "digest": "3ced75ba3805956b6dd0675173bb39cec059712d4d6c9298f0fe4d58f18bed99",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/leaves/RecordUpdates.h",
@@ -195,6 +196,7 @@
       "reconstruction/thirdparty/scaleform/GASTextFormatObject_dc7db0.h",
       "reconstruction/thirdparty/scaleform/GFxEditTextCharacter_d89370.h",
       "reconstruction/thirdparty/scaleform/GFxSprite_d606c0.h",
+      "reconstruction/thirdparty/scaleform/PagedStackcf69d0.h",
       "reconstruction/unmapped/support/FreeFunction_e35a20.cpp",
       "reconstruction/unmapped/support/FreeFunction_e35a20.h",
       "reconstruction/unmapped/support/FreeFunction_e35bf0.h",

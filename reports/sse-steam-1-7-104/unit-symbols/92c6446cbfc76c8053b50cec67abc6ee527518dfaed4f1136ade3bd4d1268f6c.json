@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$_Insert_at@AEBU?$pair@$$CBUStdMap58e330@@U1@@std@@PEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@UStdMap58e330@@U1@U?$less@UStdMap58e330@@@std@@V?$allocator@U?$pair@$$CBUStdMap58e330@@U1@@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUStdMap58e330@@U1@@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@1@AEBU?$pair@$$CBUStdMap58e330@@U1@@1@1@Z": {
+      "rva": 5825328,
+      "size": 632
+    },
+    "?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUStdMap58e330@@U1@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@2@@Z": {
+      "rva": 5831904,
+      "size": null
+    },
+    "?_Destroy_if_node@?$_Tree@V?$_Tmap_traits@UStdMap58e330@@U1@U?$less@UStdMap58e330@@@std@@V?$allocator@U?$pair@$$CBUStdMap58e330@@U1@@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@2@@Z": {
+      "rva": 5829376,
+      "size": null
+    },
+    "??_C@_0BE@JONHPENG@map?1set?$DMT?$DO?5too?5long@": {
+      "rva": 28672168,
+      "size": null
+    },
+    "?_Xlength_error@std@@YAXPEBD@Z": {
+      "rva": 22703273,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$_Insert_at@AEBU?$pair@$$CBUStdMap58e330@@U1@@std@@PEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@UStdMap58e330@@U1@U?$less@UStdMap58e330@@@std@@V?$allocator@U?$pair@$$CBUStdMap58e330@@U1@@std@@@3@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUStdMap58e330@@U1@@std@@@std@@@std@@@1@_NPEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@1@AEBU?$pair@$$CBUStdMap58e330@@U1@@1@1@Z",
+        "rva": "0x58e330",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Rrotate@?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBUStdMap58e330@@U1@@std@@@std@@@std@@QEAAXPEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@2@@Z",
+        "rva": "0x58fce0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Destroy_if_node@?$_Tree@V?$_Tmap_traits@UStdMap58e330@@U1@U?$less@UStdMap58e330@@@std@@V?$allocator@U?$pair@$$CBUStdMap58e330@@U1@@std@@@3@$0A@@std@@@std@@IEAAXPEAU?$_Tree_node@U?$pair@$$CBUStdMap58e330@@U1@@std@@PEAX@2@@Z",
+        "rva": "0x58f300",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_C@_0BE@JONHPENG@map?1set?$DMT?$DO?5too?5long@",
+        "rva": "0x1b580a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Xlength_error@std@@YAXPEBD@Z",
+        "rva": "0x15a6ca9",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

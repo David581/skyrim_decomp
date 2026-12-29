@@ -14,6 +14,7 @@
 #include <cstdint>
 
 #include "bscore/BSList_874e0.h"
+#include "bscore/MemoryManager.h"
 #include "gamebryo/nimain/BSTempEffect_4a98e0.h"
 #include "gamebryo/nimain/NiPointer_f15600.h"
 
@@ -21,7 +22,7 @@ class NiMatrix3;
 class NiNode;
 class TESObjectCELL;
 class TESObjectREFR;
-struct NiPoint3;
+class NiPoint3;
 
 // The part of a scene object its owner uses to take it out of the scene.
 class NiAVObject : public NiObject
@@ -109,6 +110,9 @@ public:
         const NiPoint3& a_direction, const NiPoint3& a_linearVelocity, const NiPoint3& a_angularVelocity, float a_scale, bool a_useCache,
         bool a_inList);  // compared: 0x4aa290
     ~BSTempEffectDebris() override;  // 00
+
+    // Effects come from the game heap.
+    static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
 
     void Function4aaa60(TESObjectREFR* a_source, const NiPoint3& a_position, const NiMatrix3& a_rotation, const NiPoint3& a_linearVelocity,
         const NiPoint3& a_angularVelocity, float a_scale, bool a_useCache);  // callee at 0x4aaa60, loads the model and sets it going

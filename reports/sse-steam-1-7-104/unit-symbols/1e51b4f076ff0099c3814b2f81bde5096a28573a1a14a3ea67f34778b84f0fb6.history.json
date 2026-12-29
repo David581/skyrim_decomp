@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1e51b4f076ff0099c3814b2f81bde5096a28573a1a14a3ea67f34778b84f0fb6.json",
+  "versions": [
+    {
+      "sha256": "1e51b4f076ff0099c3814b2f81bde5096a28573a1a14a3ea67f34778b84f0fb6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VBGSProcedureDialogueExecState@@VIProcedureTreeExecState@@@@UEBAPEAVIProcedureTreeExecState@@XZ",
+        "?Create@?$BSTDerivedCreator@VBGSProcedureTreeRandomExecState@@VIProcedureTreeExecState@@@@UEBAPEAVIProcedureTreeExecState@@XZ",
+        "?Create@?$BSTDerivedCreator@VBGSProcedureTreeSimultaneousExecState@@VIProcedureTreeExecState@@@@UEBAPEAVIProcedureTreeExecState@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7BGSProcedureDialogueExecState@@6B@",
+        "?g_invalidHandle219e55c@@3IB",
+        "??0BGSTopicSubtypeUnion@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$BGSTypedItem@VBGSProcedureDialogueExecState@@VIProcedureTreeExecState@@@@UEAA@XZ",
+        "??_7BGSProcedureTreeRandomExecState@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??_7?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@6B@",
+        "?InitialReserve@BSTArrayBase@@QEAA_NAEAVIAllocatorFunctor@1@II@Z",
+        "??1?$BGSTypedItem@VBGSProcedureTreeRandomExecState@@VBGSProcedureTreeOneChildExecState@@@@UEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1?$BSTArrayAllocatorFunctor@VBSTArrayHeapAllocator@@@@UEAA@XZ",
+        "??_7BGSProcedureTreeSimultaneousExecState@@6B@",
+        "??1?$BGSTypedItem@VBGSProcedureTreeSimultaneousExecState@@VIProcedureTreeExecState@@@@UEAA@XZ"
+      ]
+    }
+  ]
+}

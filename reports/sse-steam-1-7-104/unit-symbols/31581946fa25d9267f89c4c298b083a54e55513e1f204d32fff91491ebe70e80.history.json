@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/31581946fa25d9267f89c4c298b083a54e55513e1f204d32fff91491ebe70e80.json",
+  "versions": [
+    {
+      "sha256": "31581946fa25d9267f89c4c298b083a54e55513e1f204d32fff91491ebe70e80",
+      "base": null,
+      "added": [
+        "__real@ff7fffff",
+        "?Deactivate@NiControllerSequence@@UEAA_NM_N@Z",
+        "?SetState@NiControllerSequence@@QEAAXW4AnimState@1@@Z",
+        "?StopTransSourceSequence@NiControllerManager@@QEAA_NM@Z"
+      ]
+    }
+  ]
+}

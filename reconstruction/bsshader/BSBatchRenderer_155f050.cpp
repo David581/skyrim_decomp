@@ -169,7 +169,7 @@ void BSBatchRenderer::DrawPass(BSRenderPass* a_pass)
         const std::uint32_t groupCount = instanced->instanceGroups._size;
         const std::uint32_t triangles = instanced->triangleCount;
         for (std::uint32_t i = 0; i < groupCount; ++i) {
-            InstanceGroup* const group = instanced->instanceGroups[i];
+            InstanceGroup* const group = instanced->instanceGroups.QBuffer()[i];
             if (group && group->isVisible) {
                 std::uint32_t* groupIndex = nullptr;
                 BSGraphics::ConstantGroup* const constants = g_renderer.GetVertexConstantGroup(1, &groupIndex, kInstanceConstantSlot);

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b7e7ae36378ea506c7026a052c9e32df61edb4d296dd9e8a1abcefbdc63c1ab3.json",
+  "versions": [
+    {
+      "sha256": "b7e7ae36378ea506c7026a052c9e32df61edb4d296dd9e8a1abcefbdc63c1ab3",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??RWriteInstructionsFunctor@UnlinkedTypes@BSScript@@UEAA?AW4ForEachResult@BSContainer@@AEBVArgument@ByteCode@2@@Z",
+        "?Write@Argument@ByteCode@BSScript@@QEBA_NPEBUWritableStringTable@Internal@3@PEAVBSStorage@@@Z",
+        "??0Argument@ByteCode@BSScript@@QEAA@H@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1Argument@ByteCode@BSScript@@QEAA@XZ"
+      ]
+    }
+  ]
+}

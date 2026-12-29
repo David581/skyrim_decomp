@@ -1,10 +1,13 @@
-// Source exposure: mixed (community headers, symbol tables, and pinned-image analysis).
+// Source exposure: mixed (community headers, symbol tables, a name from the New Vegas sibling, and pinned-image analysis).
 // Code origin: declarations and layout from community headers and pinned-image analysis; one shared view of the stream classes that the skin units use.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiStream, NiBinaryStream, BSStreamHeader, NiObjectGroup: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiStream::iStr, ::oStr, ::header, ::SaveLinkID, ::GetLinkIDFromObject, NiBinaryStream::_absoluteCurrentPos, ::_readFn, ::_writeFn, ::binary_read, BSStreamHeader::version: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiStream::GetObjectFromLinkID, ::GetNumberOfLinkIDs: CRASHLOGGER_PDB(59818@2026.10.24)
-// NiStream::LoadLinkID, ::GetGroupFromID, ::LoadFixedString, ::unk00C, NiBinaryStream::_unk0C, Read, Write, ReadValue, WriteValue, ReadBytes, WriteBytes: GUESS(low)
+// NiStream::LoadLinkID, ::GetGroupFromID, ::LoadFixedString, ::unk0D0, BSStreamHeader::unkC4, a_error, NiBinaryStream::_unk0C, Read, Write, ReadValue, WriteValue, ReadBytes, WriteBytes: GUESS(low)
+// NiStream::nifMaxVersion, NiStream::nifMaxUserDefinedVersion, NiStream::inputFilePath, NiStream::lastError: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// NiStream::SetError: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
+// BSStreamHeader::author, BSStreamHeader::processScript, BSStreamHeader::exportScript: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -81,8 +84,13 @@ static_assert(sizeof(NiBinaryStream) == 0x20, "NiBinaryStream size");
 
 struct BSStreamHeader
 {
-    std::uint32_t version;  // 00
+    std::uint32_t version;            // 00
+    char          author[64];         // 04
+    char          processScript[64];  // 44
+    char          exportScript[64];   // 84
+    std::uint32_t unkC4;              // C4
 };
+static_assert(sizeof(BSStreamHeader) == 0xC8, "BSStreamHeader size");
 
 class NiStream
 {
@@ -106,12 +114,20 @@ public:
     void LoadFixedString(BSFixedString& a_string);
     NiObject* GetObjectFromLinkID();
     std::uint32_t GetNumberOfLinkIDs();
+    void SetError(std::uint32_t a_error);  // callee at 0xee4810
 
     BSStreamHeader  header;         // 008
-    std::uint8_t    unk00C[0x28C];  // 00C
-    NiBinaryStream* iStr;           // 298
-    NiBinaryStream* oStr;           // 2A0
+    std::uint8_t    unk0D0[0x30];     // 0D0
+    std::uint32_t   nifMaxVersion;    // 100
+    std::uint32_t   nifMaxUserDefinedVersion;           // 104
+    char            inputFilePath[0x104];  // 108
+    std::uint8_t    unk20C[0x8C];     // 20C
+    NiBinaryStream* iStr;             // 298
+    NiBinaryStream* oStr;             // 2A0
+    std::uint8_t    unk2A8[0x168];    // 2A8
+    std::uint32_t   lastError;           // 410
 };
 static_assert(offsetof(NiStream, header) == 0x08, "NiStream header offset");
 static_assert(offsetof(NiStream, iStr) == 0x298, "NiStream iStr offset");
 static_assert(offsetof(NiStream, oStr) == 0x2A0, "NiStream oStr offset");
+static_assert(offsetof(NiStream, lastError) == 0x410, "NiStream lastError offset");

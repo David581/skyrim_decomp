@@ -2,6 +2,7 @@
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
 // Function1d0ea0, Entry_1d0ea0, value, Table_1d0ea0, entries, unknown, count, g_table_1d0ea0, g_text_1d0ea0, Load_1d0ea0, Matches_1d0ea0: GUESS(low)
+// Clear_1d0ea0: GUESS(low)
 #pragma once
 
 #include <cstring>
@@ -15,6 +16,14 @@ struct Table_1d0ea0 {
     Entry_1d0ea0* entries;
     void* unknown;
     unsigned count;
+
+    // Forgets the entries; a table without storage has none.
+    void Clear_1d0ea0()
+    {
+        if (entries) {
+            count = 0;
+        }
+    }
 };
 
 extern Table_1d0ea0 g_table_1d0ea0;

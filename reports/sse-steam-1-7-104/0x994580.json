@@ -1,0 +1,202 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "1cc251d3ac956c077b39b823d6a4ce5fb0b876dea3ce5975fd1ae8a2ffe58250",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/BSTArray_3c39c0.h",
+          "reconstruction/bsscaleform/GMemoryHeap.h",
+          "reconstruction/skyrim/interface/IMenu_945050.h",
+          "reconstruction/skyrim/interface/LocalMapMenu_994580.cpp",
+          "reconstruction/skyrim/interface/LocalMapMenu_994580.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "0e44bae5bc5ede08bc53623ff9dbdc479646b32c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "a40255ba4e386addfc7fc0c7c3481860c0a2c437",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "049d1aa46480f48436f28c31706e85e6e5a116a3b5e5fe21c0353d4c5bc0e6e9",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "d5cc74cd9bc88241287807ee9d041695bd7135081eaaa263734ab65876469716",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52469510517,
+    "rva": "0x994580",
+    "schema": 2,
+    "source_sha256": "1a41fad3ab2acd29b4c741ba66fcd14bbe263556b2f958764c5f20a700170ea6",
+    "status": "pass",
+    "symbols": [
+      "?SetLocalMapExtents@LocalMapMenu_994580@@SAXAEBVFxDelegateArgs@@@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "049d1aa46480f48436f28c31706e85e6e5a116a3b5e5fe21c0353d4c5bc0e6e9",
+      "normalized_sha256": "d5cc74cd9bc88241287807ee9d041695bd7135081eaaa263734ab65876469716",
+      "rva": 10044800,
+      "size": 272
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim/interface/LocalMapMenu_994580.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0x994580",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "dd44ebd7fe3f9203d3c24e229ec756428922a288fcb5fc38523f63cdc9900b7e",
+          "code_sections": 1,
+          "object_sha256": "1cc251d3ac956c077b39b823d6a4ce5fb0b876dea3ce5975fd1ae8a2ffe58250"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 24,
+          "code_bytes_exact": 248,
+          "code_bytes_total": 272,
+          "eh": {
+            "bytes": 12,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 6
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 12,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 10044800,
+          "size": 272,
+          "symbol": "?SetLocalMapExtents@LocalMapMenu_994580@@SAXAEBVFxDelegateArgs@@@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim/interface/LocalMapMenu_994580.cpp",
+          "source_revision": "1a41fad3ab2acd29b4c741ba66fcd14bbe263556b2f958764c5f20a700170ea6"
+        },
+        "symbol_map_sha256": "0f770262497173a09e3e25645853c5e8d3f883b4898b5c7aefe42218e8adb8f2",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x994580"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim/interface/LocalMapMenu_994580.cpp",
+    "digest": "1a41fad3ab2acd29b4c741ba66fcd14bbe263556b2f958764c5f20a700170ea6",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/BSTArray_3c39c0.h",
+      "reconstruction/bsscaleform/GMemoryHeap.h",
+      "reconstruction/skyrim/interface/IMenu_945050.h",
+      "reconstruction/skyrim/interface/LocalMapMenu_994580.cpp",
+      "reconstruction/skyrim/interface/LocalMapMenu_994580.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/0f770262497173a09e3e25645853c5e8d3f883b4898b5c7aefe42218e8adb8f2.json",
+    "sha256": "0f770262497173a09e3e25645853c5e8d3f883b4898b5c7aefe42218e8adb8f2"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

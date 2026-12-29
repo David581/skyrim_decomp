@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c74a20fb4beaa6ff16743b57ae5d2df7c946eae9ccf9cfaf83095e967662fc45.json",
+  "versions": [
+    {
+      "sha256": "c74a20fb4beaa6ff16743b57ae5d2df7c946eae9ccf9cfaf83095e967662fc45",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Function504da0@BGSBtoDB@@YA?AW4LoadResult504da0@@AEAVBlockHolder504da0@@PEAUTerrainNode504da0@@HFF@Z",
+        "?Function51cab0@@YAXPEADIPEBDFFH@Z",
+        "?Function51caf0@Obj51caf0@@SAXPEAXI0@Z",
+        "?RequestTexture@@YA?AW4TextureResult_fd6990@@PEBDAEAVTextureEntryHolder_fd6990@@_N2HI2@Z",
+        "?Function51cb20@Obj51cb20@@SAXPEAXI0@Z",
+        "?unk@Global31eeb80@@2PEAXEA",
+        "??0ResourceID504da0@@QEAA@PEBD@Z",
+        "?Acquire@BlockDatabase504da0@@QEAA_NAEBVResourceID504da0@@AEAPEAVEntry509980@@_N@Z",
+        "?Function509e90@BlockDatabase504da0@@QEAA?AW4LoadResult504da0@@PEBDPEAVEntry509980@@AEAVBlockHolder504da0@@HAEBUArgsType@DBTraits@BGSBtoDB@@@Z",
+        "?g_onPending2079500@@3P6AXXZEA",
+        "?Release@TextureEntryHolder_fd6990@@SAXPEAX@Z",
+        "?Function509980@@YAXPEAVEntry509980@@@Z",
+        "??1ArgsType@DBTraits@BGSBtoDB@@QEAA@XZ",
+        "??1TextureEntryHolder_fd6990@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing and its RTTI).
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing and its RTTI; the merged bscore/BSTArray_ce0a20.h and the origins it names).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x186aa0 ExtraGuardedRefData::IsNotEqual
@@ -10,11 +10,11 @@
 bool ExtraGuardedRefData::IsNotEqual(const BSExtraData* a_rhs) const
 {
     const auto* rhs = static_cast<const ExtraGuardedRefData*>(a_rhs);
-    if (rhs->entries.count != entries.count) {
+    if (rhs->guards.QSize() != guards.QSize()) {
         return true;
     }
-    for (std::uint32_t i = 0; i < entries.count; ++i) {
-        if (rhs->entries.Find(entries.data[i]) == kNotFound) {
+    for (std::uint32_t i = 0; i < guards.QSize(); ++i) {
+        if (rhs->guards.Find(guards.QItems()[i]) == BSTArrayBase::kNoIndex) {
             return true;
         }
     }

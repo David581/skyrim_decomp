@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0c4cb9ecb862f1fb998a2d2b61308433afb591ce49263e016371cf9ef0b45bb8.json",
+  "versions": [
+    {
+      "sha256": "0c4cb9ecb862f1fb998a2d2b61308433afb591ce49263e016371cf9ef0b45bb8",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@BGSProcedureKeepAnEyeOnExecState@@QEAAXPEAVBGSLoadFormBuffer@@PEAVCustomActorPackageData@@@Z",
+        "?LoadDataEndian@BGSLoadFormBuffer@@QEAAXPEAXII@Z",
+        "?LoadString@BGSLoadFormBuffer@@QEAAXAEAVBSFixedString@@@Z",
+        "?GetLocationFactory_449860@@YAPEAVAIWorldLocationFactory@@XZ",
+        "?HashPointer_ce25f0@@YAXAEAIPEBD@Z",
+        "??1BSFixedString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

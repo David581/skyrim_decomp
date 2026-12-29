@@ -235,6 +235,31 @@ class CommentOnlyTests(unittest.TestCase):
         self.assertIn('full commit SHAs', error)
         self.assertIn(error, output.getvalue())
 
+    def test_a_caught_error_is_reported_with_its_line_censored(self):
+        out = Path(self.tmp.name) / 'result.json'
+        work = out.parent / 'work'
+        digest = 'ab' * 32
+        boom = ValueError(f'{work}/source/reconstruction/misc/A.h: #include "B.h" is ambiguous {digest} D:/secret/x.bin')
+        output = io.StringIO()
+        with patch.object(ci, 'ROOT', self.root), patch.object(ci, 'prepare', side_effect=boom), \
+                patch.dict(ci.os.environ, GITHUB_STEP_SUMMARY='', GITHUB_ACTIONS='true'), \
+                contextlib.redirect_stdout(output):
+            code = ci.main(['prepare', '--base', self.base, '--head', self.base,
+                            '--work', str(work), '--out', str(out)])
+        self.assertEqual(code, 1)
+        import pr_bot
+        self.assertEqual(pr_bot.HASH_ERROR_TITLE, ci.ERROR_TITLE)
+        error = json.loads(out.read_text())['error']
+        self.assertIn('ValueError: work/source/reconstruction/misc/A.h: #include "B.h" is ambiguous', error)
+        self.assertNotIn(digest, error)
+        self.assertNotIn('secret', error)
+        self.assertIn(f'::error title={ci.ERROR_TITLE}::{error}', output.getvalue())
+
+    def test_a_failed_command_says_why_before_the_command_is_cut(self):
+        boom = subprocess.CalledProcessError(128, ['git'] + ['a-long-argument'] * 60, stderr=b'fatal: bad object')
+        self.assertTrue(ci.error_line(boom).startswith('CalledProcessError: fatal: bad object | '))
+        self.assertEqual(ci.error_line(ValueError('mov eax, 1')), 'ValueError: <asm-mnemonic>')
+
     def commit_files(self, **files):
         for name, text in files.items():
             path = self.root / name.replace('__', '/').replace('_cpp', '.cpp').replace('_py', '.py').replace('_h', '.h')

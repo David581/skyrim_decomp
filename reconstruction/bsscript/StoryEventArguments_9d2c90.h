@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing and its run-time type information; 2013 map symbol names; community declarations and CrashLogger PDB names, through the included headers).
+// Source exposure: mixed (the pinned image listing and its run-time type information; 2013 map symbol names; community declarations and CrashLogger PDB names, through the included headers; sibling source).
 // Code origin: written from the pinned image listing; class and function names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // StoryEventArguments, its converter classes, BSScript::IFunctionArguments: EXE_RTTI
@@ -7,6 +7,7 @@
 // BGSStoryEvent: CRASHLOGGER_PDB(59818@2026.10.24); declared in the included header
 // BGSStoryEvent_9d2c90, StoryEventArguments::converter1 to converter6, storyEvent, vm, count, index, kScriptMemoryContext: GUESS(low)
 // Adapted bodies: none
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14011b8c0.cpp:306 holds the same helper as BSScrapArray::operator[] (found by the origin check; CC0-1.0)
 #pragma once
 
 #include <cstdint>

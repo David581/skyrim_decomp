@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x739c10",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling InitiateSpectator",
+        "one local copy, getter, switch, copy of the state struct",
+        "three getters for the states, by expression and by statement, and one for all three",
+        "the data list bound to a reference before the handle is made (a little better)"
+      ],
+      "still_differs": "the target loads the actor state once and masks it again for the second and third comparison, ours reuses one masked value: 841 of 856 bytes",
+      "suspected_cause": "the declaration of the sit and sleep state bits",
+      "best_similarity": 82.01,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

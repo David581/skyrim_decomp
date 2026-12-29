@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x837fd0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "timer with constructors",
+        "plain stored-timer view, templated and not",
+        "early return"
+      ],
+      "still_differs": "the control flow matches, but the target sets up a frame pointer and the draft does not",
+      "suspected_cause": "an extra local or another blackboard accessor shape; it is a static equip check like the Fallout 4 sibling one",
+      "best_similarity": 31.61,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

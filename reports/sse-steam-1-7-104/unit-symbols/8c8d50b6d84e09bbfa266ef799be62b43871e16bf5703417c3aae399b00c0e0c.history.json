@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8c8d50b6d84e09bbfa266ef799be62b43871e16bf5703417c3aae399b00c0e0c.json",
+  "versions": [
+    {
+      "sha256": "8c8d50b6d84e09bbfa266ef799be62b43871e16bf5703417c3aae399b00c0e0c",
+      "base": null,
+      "added": [
+        "?Function15464e0@@YA_NXZ",
+        "g_blocked_15464e0",
+        "__real@3f800000",
+        "g_x_15464e0",
+        "g_y_15464e0"
+      ]
+    }
+  ]
+}

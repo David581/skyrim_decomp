@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/73181d715f799b537eaaa53ff0bba77b2235badccc48176433daec513330fc81.json",
+  "versions": [
+    {
+      "sha256": "73181d715f799b537eaaa53ff0bba77b2235badccc48176433daec513330fc81",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??_GTESObjectARMO@@UEAAPEAXI@Z",
+        "??_7TESObjectARMO@@6BTESBoundObject@@@",
+        "??_7TESObjectARMO@@6BTESFullName@@@",
+        "??_7TESObjectARMO@@6BTESRaceForm@@@",
+        "??_7TESObjectARMO@@6BTESEnchantableForm@@@",
+        "??_7TESObjectARMO@@6BTESValueForm@@@",
+        "??_7TESObjectARMO@@6BTESWeightForm@@@",
+        "??_7TESObjectARMO@@6BBGSDestructibleObjectForm@@@",
+        "??_7TESObjectARMO@@6BBGSPickupPutdownSounds@@@",
+        "??_7TESObjectARMO@@6BTESBipedModelForm@@@",
+        "??_7TESObjectARMO@@6BBGSEquipType@@@",
+        "??_7TESObjectARMO@@6BBGSBipedObjectForm@@@",
+        "??_7TESObjectARMO@@6BBGSBlockBashData@@@",
+        "??_7TESObjectARMO@@6BBGSKeywordForm@@@",
+        "??_7TESObjectARMO@@6BTESDescription@@@",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??_7BaseFormComponent@@6B@",
+        "??1BGSKeywordForm@@UEAA@XZ",
+        "??1BGSBipedObjectForm@@UEAA@XZ",
+        "??1TESBipedModelForm@@UEAA@XZ",
+        "??1BGSPickupPutdownSounds@@UEAA@XZ",
+        "??1BGSDestructibleObjectForm@@UEAA@XZ",
+        "??1TESWeightForm@@UEAA@XZ",
+        "??1TESValueForm@@UEAA@XZ",
+        "??_7TESFullName@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1TESBoundObject@@UEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

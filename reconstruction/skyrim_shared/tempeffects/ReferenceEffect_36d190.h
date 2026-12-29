@@ -7,6 +7,8 @@
 // BSTempEffect::Initialize, BSTempEffect::Attach, BSTempEffect::Detach, BSTempEffect::Update, BSTempEffect::Get3D, BSTempEffect::GetManagerHandlesSaveLoad, BSTempEffect::GetClearWhenCellIsUnloaded, BSTempEffect::GetType, BSTempEffect::SaveGame, BSTempEffect::LoadGame, BSTempEffect::FinishLoadGame, BSTempEffect::IsInterfaceEffect, BSTempEffect::SetInterfaceEffect, BSTempEffect::GetStackable, BSTempEffect::GetStackableMatch, BSTempEffect::Push, BSTempEffect::Pop, BSTempEffect::lifetime, BSTempEffect::cell, BSTempEffect::age, BSTempEffect::initialized, BSTempEffect::effectID, ReferenceEffect::Init, ReferenceEffect::Suspend, ReferenceEffect::Resume, ReferenceEffect::ClearTarget, ReferenceEffect::UpdateParentCell, ReferenceEffect::UpdatePosition, ReferenceEffect::GetAttachRoot, ReferenceEffect::GetAttached, ReferenceEffect::DetachImpl, ReferenceEffect::controller, ReferenceEffect::target, ReferenceEffect::aimAtTarget, ReferenceEffect::finished, ReferenceEffect::ownController, a_set, a_effect, a_object: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSTempEffect::unk*, ReferenceEffect::unk*, a_time, a_buffer, a_size, a_duration, a_interfaceEffect: GUESS(low)
 // ReferenceEffect::InitializeTransientHitEffect: CRASHLOGGER_PDB(59818@2026.10.24)
+// ReferenceEffect::Update: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// CheckAge: CRASHLOGGER_PDB(59818@2026.10.24)
 #pragma once
 
 #include <cstddef>
@@ -63,6 +65,7 @@ static_assert(sizeof(BSTempEffect) == 0x30, "BSTempEffect size");
 class ReferenceEffect : public BSTempEffect
 {
 public:
+    bool                Update(float a_time) override;           // 28, callee at 0x5db4e0
     virtual void        Init();                                  // 36
     virtual void        Suspend();                               // 37
     virtual void        Resume();                                // 38
@@ -73,6 +76,7 @@ public:
     virtual bool        GetAttached();                           // 3D
     virtual void        DetachImpl();                            // 3E
 
+    bool CheckAge() const;  // callee at 0x5db6e0
     void InitializeTransientHitEffect(float a_duration, bool a_interfaceEffect);  // callee at 0x5db480
 
     ReferenceEffectController* controller;     // 30

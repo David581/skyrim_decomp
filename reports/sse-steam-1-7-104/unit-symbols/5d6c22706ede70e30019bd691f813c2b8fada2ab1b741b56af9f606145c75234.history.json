@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5d6c22706ede70e30019bd691f813c2b8fada2ab1b741b56af9f606145c75234.json",
+  "versions": [
+    {
+      "sha256": "5d6c22706ede70e30019bd691f813c2b8fada2ab1b741b56af9f606145c75234",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function12119d0@@YAXPEAUOwner_12119d0@@PEBX_N@Z",
+        "?SizeOf64@CRC32Calculator@@SAXAEAI_K@Z",
+        "?SendEvent@?$BSTEventSource@UEvent_12120f0@@@@QEAAXPEBUEvent_12120f0@@@Z",
+        "?Deallocate@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -27,7 +27,7 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "01a4cda6566b394c7b096f7d3175e45bc2a57679adcbc55f22ff6e93a1e8351f",
+        "object_sha256": "9ef7b9b433ad10c69e00a1112a178c9346819d455a0ba7c9f832e6553a674d3b",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bshavok/ContainerArray.h",
@@ -40,13 +40,14 @@
           "reconstruction/bshavok/hkOwningArray.h",
           "reconstruction/bshavok/hkgpJobQueue_1162590.cpp",
           "reconstruction/bshavok/hkgpJobQueue_1162590.h",
-          "reconstruction/generated/crashlogger_pdb/types/RTL_CRITICAL_SECTION.h"
+          "reconstruction/generated/crashlogger_pdb/types/RTL_CRITICAL_SECTION.h",
+          "reconstruction/generated/crashlogger_pdb/types/hkResult.h"
         ]
       }
     }
   },
   "ci_confirmation": {
-    "base_sha": "85374b8f625f180eac7572fdd4015ee5edd50074",
+    "base_sha": "a6dda9cec47a13b3ad83b4a18debbc62c08a8067",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "084cfde04a6f5e00b99382c90d8121d5c3f6a5be4cb11a2cae6252c3b356db84",
     "conclusion": "success",
@@ -57,7 +58,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "dd880c685f039bea335cbac2c02ea9a7868f4260",
+    "head_sha": "39217b23ee0f84d78271a56795baea1118b09c5a",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -70,10 +71,10 @@
     "recipe_sha256": "179c2bf352c7eba9488c788c3b28f0f4bff54cb03ff7355b6d4117f59afbb1a6",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52094755629,
+    "run_id": 52430370437,
     "rva": "0x1162590",
     "schema": 2,
-    "source_sha256": "31f8279615c1f188d6e1e14c88563f82334a4a59a1738e562f1781688c10580e",
+    "source_sha256": "43180264d6608db135b3352724f5c102cb1d9136aca532827137b2a3bb5a5407",
     "status": "pass",
     "symbols": [
       "??1hkgpJobQueue@@QEAA@XZ"
@@ -109,7 +110,7 @@
         "candidate": {
           "code_section_sha256": "aa2373d6fdfec00da4197643f217f914cc581bc6ba068ca6763f368b2357de54",
           "code_sections": 1,
-          "object_sha256": "01a4cda6566b394c7b096f7d3175e45bc2a57679adcbc55f22ff6e93a1e8351f"
+          "object_sha256": "9ef7b9b433ad10c69e00a1112a178c9346819d455a0ba7c9f832e6553a674d3b"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -173,7 +174,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bshavok/hkgpJobQueue_1162590.cpp",
-          "source_revision": "31f8279615c1f188d6e1e14c88563f82334a4a59a1738e562f1781688c10580e"
+          "source_revision": "43180264d6608db135b3352724f5c102cb1d9136aca532827137b2a3bb5a5407"
         },
         "symbol_map_sha256": "14a5f27236f7f37176115834656953591bf98f45e63b66db2bfc80c10782a027",
         "target": {
@@ -186,7 +187,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bshavok/hkgpJobQueue_1162590.cpp",
-    "digest": "31f8279615c1f188d6e1e14c88563f82334a4a59a1738e562f1781688c10580e",
+    "digest": "43180264d6608db135b3352724f5c102cb1d9136aca532827137b2a3bb5a5407",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bshavok/ContainerArray.h",
@@ -199,7 +200,8 @@
       "reconstruction/bshavok/hkOwningArray.h",
       "reconstruction/bshavok/hkgpJobQueue_1162590.cpp",
       "reconstruction/bshavok/hkgpJobQueue_1162590.h",
-      "reconstruction/generated/crashlogger_pdb/types/RTL_CRITICAL_SECTION.h"
+      "reconstruction/generated/crashlogger_pdb/types/RTL_CRITICAL_SECTION.h",
+      "reconstruction/generated/crashlogger_pdb/types/hkResult.h"
     ]
   },
   "submitter": "redwatchwanderer",

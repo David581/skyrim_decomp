@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "d3121ad7c492d785e178c0f7983da3624a568082334bf8cc0c47a8a5483a4087",
+        "object_sha256": "507f7bff92d48a6ca4871340760cd4e8fa78f2b7135c43b083dc305cd2ea8c2e",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsaudio/BSAudio_cd7470.h",
@@ -41,7 +41,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "5ed4c642f76b7eca0bbe615486ed588af733951c",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -52,7 +52,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "9732f2cd6109073aeca0290577cdbb9077d6d70a",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -65,10 +65,10 @@
     "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52451260127,
     "rva": "0xcd81d0",
     "schema": 2,
-    "source_sha256": "9af0975e57d62654aade9edc5c1df7a53cb0ee717522f73c2300f62fe2cce741",
+    "source_sha256": "f28c59019c8dfbed46325f15b655af76ed1ff172689496bab528fe2b4993579a",
     "status": "pass",
     "symbols": [
       "?GetReceiver@BSXAudio2Audio@@UEAA?AVReceiver@BSAudioMonitor@@I@Z"
@@ -104,7 +104,7 @@
         "candidate": {
           "code_section_sha256": "d67e2ec2b06ccad57e9c3e219ea9b11e2b4bd98f2892e80c140d108d2579c7b3",
           "code_sections": 1,
-          "object_sha256": "d3121ad7c492d785e178c0f7983da3624a568082334bf8cc0c47a8a5483a4087"
+          "object_sha256": "507f7bff92d48a6ca4871340760cd4e8fa78f2b7135c43b083dc305cd2ea8c2e"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -168,7 +168,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsaudio/BSXAudio2Audio_cd81d0.cpp",
-          "source_revision": "9af0975e57d62654aade9edc5c1df7a53cb0ee717522f73c2300f62fe2cce741"
+          "source_revision": "f28c59019c8dfbed46325f15b655af76ed1ff172689496bab528fe2b4993579a"
         },
         "symbol_map_sha256": "1ae65f88025f54143e197cb3e1492021ab23830547dcf23cff90100bd069a4cc",
         "target": {
@@ -181,7 +181,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bsaudio/BSXAudio2Audio_cd81d0.cpp",
-    "digest": "9af0975e57d62654aade9edc5c1df7a53cb0ee717522f73c2300f62fe2cce741",
+    "digest": "f28c59019c8dfbed46325f15b655af76ed1ff172689496bab528fe2b4993579a",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsaudio/BSAudio_cd7470.h",

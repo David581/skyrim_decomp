@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5eb7804a9afb06d95dcc77fa37fdf70a8b8741d197c911b36179c492f3f2b35a.json",
+  "versions": [
+    {
+      "sha256": "5eb7804a9afb06d95dcc77fa37fdf70a8b8741d197c911b36179c492f3f2b35a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1TESQuest@@UEAA@XZ",
+        "??_7TESQuest@@6BBGSStoryManagerTreeForm@@@",
+        "??_7TESQuest@@6BTESFullName@@@",
+        "?ClearInstances_3ce450@TESQuest@@QEAAXXZ",
+        "?ForEachAlias_3dd070@TESQuest@@QEAAXAEBUAliasFunctor@@@Z",
+        "?DestroyEntry@BranchedDialogueMap@@SAXAEAPEAVBGSDialogueBranch@@AEAPEAV?$BSTArray@PEAVTESTopic@@@@@Z",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1BSString@@QEAA@XZ",
+        "??1?$BSTArray@PEAVTESTopic@@@@QEAA@XZ",
+        "??_M@YAXPEAX_K1P6AX0@Z@Z",
+        "??1BranchedDialogueMap@@QEAA@XZ",
+        "??1TESCondition@@QEAA@XZ",
+        "??1QuestObjectiveList@@QEAA@XZ",
+        "??1QuestStageList@@QEAA@XZ",
+        "??1LocAliasStorage@@QEAA@XZ",
+        "??1RefAliasStorage@@QEAA@XZ",
+        "??_7TESFullName@@6B@",
+        "??1BGSLocalizedString@@QEAA@XZ",
+        "??_7BaseFormComponent@@6B@",
+        "??1TESForm@@UEAA@XZ"
+      ]
+    }
+  ]
+}

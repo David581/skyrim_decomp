@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "local-jw3esggb-gsbtinuc-oeppjikw-7fgn2cea-psy3hqwi-4blogpnr-l4uq": {
+      "rva": 602000,
+      "size": 47
+    },
+    "?CheckTarget@ValueModifierEffect_92f90@@SA_NAEAUCheckTargetArgs@ActiveEffectFactory@@@Z": {
+      "rva": 6188992,
+      "size": null
+    },
+    "?Create@ValueAndConditionsEffect@@SAPEAV1@PEAX00@Z": {
+      "rva": 6187872,
+      "size": null
+    },
+    "?g_ValueAndConditionsEffectRegistration@@3VAutoAERegistrar@ActiveEffectFactory@@A": {
+      "rva": 52500913,
+      "size": null
+    },
+    "??0AutoAERegistrar@ActiveEffectFactory@@QEAA@HPEAX00@Z": {
+      "rva": 6097024,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "local-jw3esggb-gsbtinuc-oeppjikw-7fgn2cea-psy3hqwi-4blogpnr-l4uq",
+        "rva": "0x92f90",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CheckTarget@ValueModifierEffect_92f90@@SA_NAEAUCheckTargetArgs@ActiveEffectFactory@@@Z",
+        "rva": "0x5e6fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Create@ValueAndConditionsEffect@@SAPEAV1@PEAX00@Z",
+        "rva": "0x5e6b60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_ValueAndConditionsEffectRegistration@@3VAutoAERegistrar@ActiveEffectFactory@@A",
+        "rva": "0x32119b1",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0AutoAERegistrar@ActiveEffectFactory@@QEAA@HPEAX00@Z",
+        "rva": "0x5d0880",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

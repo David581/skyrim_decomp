@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6c98c69e2e38eeddfdc8fed2a76ea7fc5461520ad667c8a54894af88b2bc3678.json",
+  "versions": [
+    {
+      "sha256": "6c98c69e2e38eeddfdc8fed2a76ea7fc5461520ad667c8a54894af88b2bc3678",
+      "base": null,
+      "added": [
+        "__GSHandlerCheck_EH",
+        "__std_terminate",
+        "?Slot02@Object14621c0@@UEAAXXZ",
+        "__security_cookie",
+        "Text_1b1cf60",
+        "?CountCharacters_128eb90@RecordUpdates@@SA_KPEBD@Z",
+        "?append@FixedString1391af0@@QEAAXPEBD_K@Z",
+        "?Function146a160@@YAXPEAVObject14621c0@@_KAEBUErrorInfo146b780@@@Z",
+        "?g_allocFn1391af0@@3P6APEAX_K@ZEA",
+        "?g_freeFn1391af0@@3P6AXPEAX@ZEA",
+        "?MakeConnectJob145f2b0@@YAPEAVConnectJob1466520@@AEBV?$shared_ptr@VShared14621c0@@@std@@AEBQEB_WAEBGAEBQEAXAEBUConnectReply1466520@@@Z",
+        "?DeleteJob145d100@@YAXPEAVConnectJob1466520@@@Z",
+        "__security_check_cookie",
+        "??1ErrorInfo146b780@@QEAA@XZ",
+        "??1?$UniquePtr@VConnectJob1466520@@@bnet@@QEAA@XZ",
+        "??1RecordText1391af0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

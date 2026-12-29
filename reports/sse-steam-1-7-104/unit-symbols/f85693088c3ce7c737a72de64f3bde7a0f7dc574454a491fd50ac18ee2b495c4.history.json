@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f85693088c3ce7c737a72de64f3bde7a0f7dc574454a491fd50ac18ee2b495c4.json",
+  "versions": [
+    {
+      "sha256": "f85693088c3ce7c737a72de64f3bde7a0f7dc574454a491fd50ac18ee2b495c4",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Read1245ba0@PathFollowerStatePlayIdle_1245ba0@@UEAAXAEAVBSPathingStreamRead@@AEAVPathFollowerTargetLookup@@@Z",
+        "_Init_thread_epoch",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0MovementCorrection@@QEAA@XZ",
+        "?$TSS0@?1??NoName1245ba0@@YAAEBVBSFixedString@@XZ@4HA",
+        "?name@?1??NoName1245ba0@@YAAEBVBSFixedString@@XZ@4V2@A",
+        "??0BSFixedString@@QEAA@AEBV0@@Z",
+        "??4?$BSTSmartPointer@UPathIdleData@@UBSTSmartPointerIntrusiveRefCount@@@@QEAAAEAV0@PEAUPathIdleData@@@Z",
+        "?Copy@BSFixedString@@QEAAXAEBV1@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "_Init_thread_header",
+        "??_C@_00CNPNBAHC@@",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??__Fname@?1??NoName1245ba0@@YAAEBVBSFixedString@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??3@YAXPEAX_K@Z",
+        "??1MovementCorrection@@QEAA@XZ",
+        "_Init_thread_abort",
+        "??1BSFixedStringCI@@QEAA@XZ"
+      ]
+    }
+  ]
+}

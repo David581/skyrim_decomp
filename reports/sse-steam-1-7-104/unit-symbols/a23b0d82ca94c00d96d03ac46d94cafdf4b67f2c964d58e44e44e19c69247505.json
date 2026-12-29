@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??$Add@PEAVNamedFont_df9920@@@?$GHashSetBase@UFontPtr@HashTypes_df9920@@UFontHash@2@U?$AutoHashAllocator@$01@@VFontEntry@2@@@QEAAXPEAXAEBQEAVNamedFont_df9920@@@Z": {
+      "rva": 14653728,
+      "size": 440
+    },
+    "?BernsteinHashFunctionCIS@GString@@SA_KPEBX_K1@Z": {
+      "rva": 13623872,
+      "size": null
+    },
+    "?SetRawCapacity@?$GHashSetBase@UFontPtr@HashTypes_df9920@@UFontHash@2@U?$AutoHashAllocator@$01@@VFontEntry@2@@@QEAAXPEAX_K@Z": {
+      "rva": 14665456,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??$Add@PEAVNamedFont_df9920@@@?$GHashSetBase@UFontPtr@HashTypes_df9920@@UFontHash@2@U?$AutoHashAllocator@$01@@VFontEntry@2@@@QEAAXPEAXAEBQEAVNamedFont_df9920@@@Z",
+        "rva": "0xdf9920",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?BernsteinHashFunctionCIS@GString@@SA_KPEBX_K1@Z",
+        "rva": "0xcfe240",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetRawCapacity@?$GHashSetBase@UFontPtr@HashTypes_df9920@@UFontHash@2@U?$AutoHashAllocator@$01@@VFontEntry@2@@@QEAAXPEAX_K@Z",
+        "rva": "0xdfc6f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

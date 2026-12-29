@@ -1,8 +1,12 @@
-// Source exposure: mixed (the pinned image listing; through the included headers: the executable's run-time type information, CrashLogger PDB names and layout, CommonLibSSE-NG declarations; community headers, 2013 linker map names through the included header).
+// Source exposure: mixed (the pinned image listing; through the included headers: the executable's run-time type information, CrashLogger PDB names and layout, CommonLibSSE-NG declarations; community headers, 2013 linker map names through the included header; bshavok/hkArrayUtil.h and bshavok/hkContainerHeapAllocator.h and bshavok/hkAabbTree_11370b0.h, labelled there).
 // Code origin: original reconstruction from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // hkAabbTreeNodePool_1137d80, NewNode, GetNode, Grow, ReserveAtLeast, ConstructNodes, AddFreeNumbers, a_count, a_heldNode, a_heldIndex, From, a_manager, a_nodes, a_list, a_first, a_array, a_index: GUESS(low) STANDIN
 // hkAabbTree, Node, NodeManager, m_nodes, m_freeList: CRASHLOGGER_PDB(59818@2026.10.24); from hkAabbTree_11370b0.h
+// count, oldCount, capacity, doubled, i: GUESS(low)
+// hkAabbTreeData, hkAabbTreeAabb, hkAabbTreeAabb16, kNoNode, parentAndFlag: from bshavok/hkAabbTree_11370b0.h, labelled there
+// hkArrayUtil, _reserve, kCapacityMask: from bshavok/hkArrayUtil.h, labelled there
+// hkContainerHeapAllocator, getAllocator: from bshavok/hkContainerHeapAllocator.h, labelled there
 #pragma once
 
 #include <cstdint>
@@ -32,8 +36,8 @@ public:
         return static_cast<hkAabbTreeNodePool_1137d80&>(a_manager);
     }
 
-    // The node with this number. Callees at 0x1135e50 and 0x1135e90, one for each node size; both were compared in
-    // skyrim_shared/pathfinding/Unlock1135e50.cpp and Unlock1135e90.cpp, before the type of the elements was known.
+    // The node with this number. Callees at 0x1135e50 and 0x1135e90, one for each node size; each has a compared
+    // unit of its own in skyrim_shared/pathfinding, named after that address.
     Node* GetNode(std::int32_t a_index);
 
     // Makes room for a_count nodes, builds the new ones and puts their numbers on the free list. The nodes may move, so a pointer to one of

@@ -1,11 +1,13 @@
-// Source exposure: binary-analysis (pinned image listing only; no community or external headers).
+// Source exposure: binary-analysis (pinned image listing only).
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // 0xeb93b0 Functioneb93b0
+// CI hash: 0xeb93b0 ?Functioneb93b0@@YAXPEAUOwner_eb93b0@@_N@Z
 // Adapted bodies: none
 #include "FreeFunction_eb93b0.h"
 
 // Releases cached buffers on a_self unless bit 2 of flags208 is set, then clears bit 5.
+// The pointers in the list are freed only when a_keepArrays is false.
 void Functioneb93b0(Owner_eb93b0* a_self, bool a_keepArrays)
 {
     if ((a_self->flags208 & 0x04u) == 0u) {

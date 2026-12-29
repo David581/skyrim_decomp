@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/06e2141cf8875a4968bc4499e79ef04f53580ae60e79dbc14774484433e0b992.json",
+  "versions": [
+    {
+      "sha256": "06e2141cf8875a4968bc4499e79ef04f53580ae60e79dbc14774484433e0b992",
+      "base": null,
+      "added": [
+        "__xmm@3c23d70a3f7c28f63f19999a3dcccccd",
+        "__xmm@3d4ccccd3f7c28f63f19999a3ecccccd",
+        "__CxxFrameHandler3",
+        "??0ImageSpaceEffectWaterDisplacement@@QEAA@XZ",
+        "??0ImageSpaceEffect@@QEAA@XZ",
+        "??_7ImageSpaceEffectWaterDisplacement@@6B@",
+        "?SetSize@TextureArray@@QEAAXI@Z",
+        "?g_waterDisplacementEffect@@3PEAVImageSpaceEffectWaterDisplacement@@EA",
+        "?g_rippleTimer@@3MA",
+        "?g_rainRipples@@3URippleSettings@@A",
+        "?g_wadeRipples@@3URippleSettings@@A",
+        "??1ImageSpaceEffect@@UEAA@XZ",
+        "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

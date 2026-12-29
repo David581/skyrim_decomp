@@ -22,7 +22,7 @@ struct PtrAbbaf60
     virtual void Vfunc08();  // 08
     virtual void Vfunc09();  // 09
     virtual void Vfunc0A();  // 0A
-    virtual void Vfunc0B();  // 0B
+    virtual void Vfunc0B(std::uint64_t);  // 0B
 
 };
 

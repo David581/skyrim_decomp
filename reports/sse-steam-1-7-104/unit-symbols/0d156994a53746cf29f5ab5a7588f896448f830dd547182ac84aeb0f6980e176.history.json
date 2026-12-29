@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0d156994a53746cf29f5ab5a7588f896448f830dd547182ac84aeb0f6980e176.json",
+  "versions": [
+    {
+      "sha256": "0d156994a53746cf29f5ab5a7588f896448f830dd547182ac84aeb0f6980e176",
+      "base": null,
+      "added": [
+        "__real@3dcccccd",
+        "__real@bf800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Update@Hazard@@QEAAXM@Z",
+        "?Function7eec90@Hazard@@QEAA_NXZ",
+        "?Function7ee870@Hazard@@QEAAXXZ",
+        "?Function274be0@TESObjectLIGH@@QEAAXAEAULightPointer@@PEAVTESObjectREFR@@M@Z",
+        "?Function7edef0@Hazard@@QEAAXXZ",
+        "?fBSUnitsPerFoot@@3VSetting@@A",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?GetData@BGSHazard@@QEBAPEBUBGSHazardData@@XZ",
+        "?g_processLists219e570@@3PEAVProcessLists@@EA",
+        "?Function7ef290@ProcessLists@@QEAAXAEAVFindTargetsHighProcessVisitor@@@Z",
+        "?g_playerHandle@@3V?$BSPointerHandle@VActor@@@@B",
+        "?Function7ef530@FindTargetsHighProcessVisitor@@QEAA_NAEBV?$BSPointerHandle@VActor@@@@@Z",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

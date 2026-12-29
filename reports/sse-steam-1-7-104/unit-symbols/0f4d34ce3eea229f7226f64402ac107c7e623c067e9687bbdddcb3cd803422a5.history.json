@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0f4d34ce3eea229f7226f64402ac107c7e623c067e9687bbdddcb3cd803422a5.json",
+  "versions": [
+    {
+      "sha256": "0f4d34ce3eea229f7226f64402ac107c7e623c067e9687bbdddcb3cd803422a5",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "?WriteAt@StreamBuffer_f02100@@QEAA?AW4ErrorCode_f01d60@@PEBX_K1AEA_K@Z",
+        "?LockAtWrite@StreamBuffer_f01d60@@QEAA?AW4ErrorCode_f01d60@@AEAPEAXAEAI_K@Z",
+        "memcpy",
+        "memset"
+      ]
+    }
+  ]
+}

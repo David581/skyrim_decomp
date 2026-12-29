@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/04c4705bba71aa0e1a6e2840014e95312dd2ab22d8327e4cc06534348f8bfefb.json",
+  "versions": [
+    {
+      "sha256": "04c4705bba71aa0e1a6e2840014e95312dd2ab22d8327e4cc06534348f8bfefb",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__real@3c8efa35",
+        "?Handle3DLoaded@ConeProjectile@@QEAAXXZ",
+        "?g_vats31a5720@@3PEAUVATS@@EA",
+        "tanf",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ"
+      ]
+    }
+  ]
+}

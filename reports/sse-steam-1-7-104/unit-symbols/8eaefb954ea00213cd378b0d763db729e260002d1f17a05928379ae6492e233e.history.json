@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8eaefb954ea00213cd378b0d763db729e260002d1f17a05928379ae6492e233e.json",
+  "versions": [
+    {
+      "sha256": "8eaefb954ea00213cd378b0d763db729e260002d1f17a05928379ae6492e233e",
+      "base": null,
+      "added": [
+        "?IsReadyff0530@BSParticleSystemManager@@SA_NPEAVNiObject@@PEAX@Z",
+        "?g_particlesType331f120@@3VNiRTTI@@B",
+        "?g_modifierType332e418@@3VNiRTTI@@B",
+        "?g_objectType331f510@@3VNiRTTI@@B"
+      ]
+    }
+  ]
+}

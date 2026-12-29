@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d8e8290aef86effa62cd86ca3b579340eb88a937093d6c2d935946731b250c27.json",
+  "versions": [
+    {
+      "sha256": "d8e8290aef86effa62cd86ca3b579340eb88a937093d6c2d935946731b250c27",
+      "base": null,
+      "added": [
+        "?GetEquippedWeight@InventoryChanges@@QEAAMPEAVActor@@@Z",
+        "?IsWorn@ExtraDataList@@QEAA_N_N0@Z",
+        "?Function1f37b0@TESBoundObject@@QEAAMXZ",
+        "?HandleEntryPoint@@YAXIPEAVActor@@ZZ"
+      ]
+    }
+  ]
+}

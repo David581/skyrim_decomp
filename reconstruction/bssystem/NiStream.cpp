@@ -2,6 +2,7 @@
 // Code origin: original; the listing and community declarations only
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Adapted bodies: none
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0xee6f60 NiStream::LoadObjectSizeTable
 // 0xee4710 Leafee4710::Invoke
 // 0xee4350 NiStream::Save1

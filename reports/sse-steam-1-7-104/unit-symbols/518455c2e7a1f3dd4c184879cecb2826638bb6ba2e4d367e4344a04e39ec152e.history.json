@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/518455c2e7a1f3dd4c184879cecb2826638bb6ba2e4d367e4344a04e39ec152e.json",
+  "versions": [
+    {
+      "sha256": "518455c2e7a1f3dd4c184879cecb2826638bb6ba2e4d367e4344a04e39ec152e",
+      "base": null,
+      "added": [
+        "__real@40490fdb",
+        "__real@c0c90fdb",
+        "__real@c0490fdb",
+        "__real@40c90fdb",
+        "?ExtractMotion@MotionExtractor@@QEBAXAEBUMotionPose@@AEBUhkVector4@@AEAU3@@Z",
+        "?DecomposeRestAxis@MotionRotation@@QEBAXAEBUhkVector4@@AEAU1@AEAM@Z"
+      ]
+    }
+  ]
+}

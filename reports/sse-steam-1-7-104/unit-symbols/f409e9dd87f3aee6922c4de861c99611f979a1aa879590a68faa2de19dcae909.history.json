@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f409e9dd87f3aee6922c4de861c99611f979a1aa879590a68faa2de19dcae909.json",
+  "versions": [
+    {
+      "sha256": "f409e9dd87f3aee6922c4de861c99611f979a1aa879590a68faa2de19dcae909",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CopyRequest8f17a0@?$CombatPathRequest@VCombatPathingRequestMultiGoal@@@@QEAAPEAVCombatPathingRequestMultiGoal@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatPathingRequestMultiGoal@@QEAA@AEBV0@@Z",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

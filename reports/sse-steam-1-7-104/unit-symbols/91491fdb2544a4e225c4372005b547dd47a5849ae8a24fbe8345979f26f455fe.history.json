@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/91491fdb2544a4e225c4372005b547dd47a5849ae8a24fbe8345979f26f455fe.json",
+  "versions": [
+    {
+      "sha256": "91491fdb2544a4e225c4372005b547dd47a5849ae8a24fbe8345979f26f455fe",
+      "base": null,
+      "added": [
+        "__imp_fopen_s",
+        "__imp_fclose",
+        "?Open@BSFile@@QEAA_N_N0@Z",
+        "?FreeBuffer@NiFile@@QEAAXXZ",
+        "?kAppendText_1a42c10@@3QBDB",
+        "?kAppendBinary_1a413c0@@3QBDB",
+        "?kWriteText_1a42c0c@@3QBDB",
+        "?kWriteBinary_1a413c4@@3QBDB",
+        "?kReadText_1a42c08@@3QBDB",
+        "?kReadBinary_1a30c84@@3QBDB",
+        "?kCreateText_1a42c14@@3QBDB",
+        "?kCreateBinary_1a413bc@@3QBDB",
+        "?CheckIsGood@BSFile@@QEAAXXZ"
+      ]
+    }
+  ]
+}

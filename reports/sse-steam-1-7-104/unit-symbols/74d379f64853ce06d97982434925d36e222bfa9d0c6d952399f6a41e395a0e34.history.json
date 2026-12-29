@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/74d379f64853ce06d97982434925d36e222bfa9d0c6d952399f6a41e395a0e34.json",
+  "versions": [
+    {
+      "sha256": "74d379f64853ce06d97982434925d36e222bfa9d0c6d952399f6a41e395a0e34",
+      "base": null,
+      "added": [
+        "__real@3fc90fdb",
+        "__xmm@80000000800000008000000080000000",
+        "__real@bf22f983",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?HandleLookInput@ThirdPersonState@@UEAAXAEBUNiPoint2@@@Z",
+        "?GetCameraActor@PlayerCameraBase@@QEAA_NAEAVCameraActorPtr@@@Z",
+        "?g_freeRotationSpeed@@3MB",
+        "?g_frameDeltaTime@@3MB",
+        "?GetRotationX@CameraActor@@QEBAMXZ",
+        "?g_zoomPitchScaleB@@3MB",
+        "??1CameraActorPtr@@QEAA@XZ"
+      ]
+    }
+  ]
+}

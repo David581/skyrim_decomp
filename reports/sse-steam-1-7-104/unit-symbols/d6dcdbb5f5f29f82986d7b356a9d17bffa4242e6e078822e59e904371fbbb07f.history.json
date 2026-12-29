@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d6dcdbb5f5f29f82986d7b356a9d17bffa4242e6e078822e59e904371fbbb07f.json",
+  "versions": [
+    {
+      "sha256": "d6dcdbb5f5f29f82986d7b356a9d17bffa4242e6e078822e59e904371fbbb07f",
+      "base": null,
+      "added": [
+        "?GetString@BSUtilityShaderPixelConstants@@SAPEBDI@Z",
+        "__ImageBase",
+        "?kAlphaTestRefName@@3QBDB",
+        "?kRefractionPowerName@@3QBDB",
+        "?kDebugColorName@@3QBDB",
+        "?kBaseColorName@@3QBDB",
+        "?kPropertyColorName@@3QBDB",
+        "?kEndSplitDistancesName@@3QBDB",
+        "?kStartSplitDistancesName@@3QBDB",
+        "?kFocusShadowFadeParamName@@3QBDB",
+        "?kFocusShadowMapProjName@@3QBDB",
+        "?kShadowMapProjName@@3QBDB",
+        "?kShadowSampleParamName@@3QBDB",
+        "?kShadowLightParamName@@3QBDB",
+        "?kShadowFadeParamName@@3QBDB",
+        "?kVPOSOffsetName@@3QBDB",
+        "?kNoUtilityPixelConstantName@@3QBDB"
+      ]
+    }
+  ]
+}

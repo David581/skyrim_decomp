@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/2f1078862679d301864aad9786820bdd4aa04bf1bee74d7c9de7b78f88d61147.json",
+  "versions": [
+    {
+      "sha256": "2f1078862679d301864aad9786820bdd4aa04bf1bee74d7c9de7b78f88d61147",
+      "base": null,
+      "added": [
+        "?RebuildDetailedPath@BSPathBuilder_1204c80@@QEAAHI@Z",
+        "?FindLoadedVirtualNodeRange@BSPathBuilder_1204c80@@QEAA_NIPEAH0@Z",
+        "?ClearTriangleData@BSPathingLocation@@QEAAXXZ",
+        "?UpdateNode@BSVirtualPathingNode@@QEAAXXZ",
+        "?BuildDetailedPath@BSPathBuilder@@QEAA_NI@Z"
+      ]
+    }
+  ]
+}

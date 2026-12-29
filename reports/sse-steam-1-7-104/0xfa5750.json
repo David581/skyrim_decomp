@@ -1,0 +1,200 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/GR",
+          "/fp:fast",
+          "/Gy",
+          "/I",
+          "reconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "a3378cb6cca161833e78c7c6e833c1d3735c62959fb5a6cef5a27549915fc0e4",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/gamebryo/niparticle/NiPSysAirFieldModifier_fa5750.cpp",
+          "reconstruction/gamebryo/niparticle/NiPSysAirFieldModifier_fa5750.h",
+          "reconstruction/gamebryo/niparticle/NiPSysFieldModifier_fc12a0.h",
+          "reconstruction/gamebryo/niparticle/NiPSysModifier_fa12b0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "1ee18be5ed712551ebce257bba0e884319e7e57c",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "c26fff22c0350d9a47c2f75229dcb2a3d4e81358",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "1cd855f55cac50a1422dc861787c5a09341ee59d053b9e18e3c2c0e676752858",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "c0c4f482e1c8b0c6bd87ad84ee8c7d304baed5d8fc3db278ef7193e1f4ef2bc6",
+    "os": "windows",
+    "recipe_sha256": "6f4baeaed646c8873dd167882311b9d82c70912be8d7a90f750f0b8f8f92b401",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52377546742,
+    "rva": "0xfa5750",
+    "schema": 2,
+    "source_sha256": "b329691fe544524d8e9e9627a6268994bc0967cc92b4e096220be96bb78ea25a",
+    "status": "pass",
+    "symbols": [
+      "??0NiPSysAirFieldModifier@@QEAA@XZ"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "1cd855f55cac50a1422dc861787c5a09341ee59d053b9e18e3c2c0e676752858",
+      "normalized_sha256": "c0c4f482e1c8b0c6bd87ad84ee8c7d304baed5d8fc3db278ef7193e1f4ef2bc6",
+      "rva": 16406352,
+      "size": 304
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/gamebryo/niparticle/NiPSysAirFieldModifier_fa5750.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6, claude-sonnet-5-6 and claude-haiku-5-5",
+  "function_id": "sse-steam-1-7-104-0xfa5750",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/o2-fpfast-noeh-reconstruction.json",
+    "sha256": "6f4baeaed646c8873dd167882311b9d82c70912be8d7a90f750f0b8f8f92b401"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "0314f35155b164b00c222f2ac0bf2ec220e7d95a6ad3583d26b88374215a7c7b",
+          "code_sections": 1,
+          "object_sha256": "a3378cb6cca161833e78c7c6e833c1d3735c62959fb5a6cef5a27549915fc0e4"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 64,
+          "code_bytes_exact": 240,
+          "code_bytes_total": 304,
+          "eh": {
+            "bytes": 16,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 0,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 16
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 16,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 16406352,
+          "size": 304,
+          "symbol": "??0NiPSysAirFieldModifier@@QEAA@XZ"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/GR",
+            "/fp:fast",
+            "/Gy",
+            "/I",
+            "reconstruction"
+          ],
+          "recipe_sha256": "6f4baeaed646c8873dd167882311b9d82c70912be8d7a90f750f0b8f8f92b401"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/gamebryo/niparticle/NiPSysAirFieldModifier_fa5750.cpp",
+          "source_revision": "b329691fe544524d8e9e9627a6268994bc0967cc92b4e096220be96bb78ea25a"
+        },
+        "symbol_map_sha256": "f0c0290d6b9b00012b758f597c070182a07664ba49a61704a1e369c42808c7f4",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0xfa5750"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/gamebryo/niparticle/NiPSysAirFieldModifier_fa5750.cpp",
+    "digest": "b329691fe544524d8e9e9627a6268994bc0967cc92b4e096220be96bb78ea25a",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/gamebryo/niparticle/NiPSysAirFieldModifier_fa5750.cpp",
+      "reconstruction/gamebryo/niparticle/NiPSysAirFieldModifier_fa5750.h",
+      "reconstruction/gamebryo/niparticle/NiPSysFieldModifier_fc12a0.h",
+      "reconstruction/gamebryo/niparticle/NiPSysModifier_fa12b0.h"
+    ]
+  },
+  "submitter": "unwit1",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/f0c0290d6b9b00012b758f597c070182a07664ba49a61704a1e369c42808c7f4.json",
+    "sha256": "f0c0290d6b9b00012b758f597c070182a07664ba49a61704a1e369c42808c7f4"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

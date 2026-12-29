@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/84235772f776b2a114be20b295a0edcf3de586f76aa2a34250626730ecfc163b.json",
+  "versions": [
+    {
+      "sha256": "84235772f776b2a114be20b295a0edcf3de586f76aa2a34250626730ecfc163b",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ReadCategories_12ce780@@YA_NAEBUJsonValue_12ed0d0@@AEAPEAUCategoryRecord_12ce780@@@Z",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "?Text_1ae0c78@@3QBDB",
+        "?ReadTexts_12ecb80@@YAXAEBUJsonValue_12ed0d0@@PEBDAEAV?$BSTArray@VBSString@@VBSTArrayHeapAllocator@@@@@Z",
+        "??_C@_00CNPNBAHC@@",
+        "?Localize12ecfe0@@YAPEBDPEBD@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "??1BSString@@QEAA@XZ",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "??1BSTArrayBase@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??1?$BSTArray@VBSString@@VBSTArrayHeapAllocator@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1?$vector@PEAUCategoryRecord_12ce780@@V?$allocator@PEAUCategoryRecord_12ce780@@@std@@@std@@QEAA@XZ"
+      ]
+    }
+  ]
+}

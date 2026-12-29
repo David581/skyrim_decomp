@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a5bad7aeeac25252314bf6988f4760bb5d18eadf8627dbc04c10ace35ce9b6b8.json",
+  "versions": [
+    {
+      "sha256": "a5bad7aeeac25252314bf6988f4760bb5d18eadf8627dbc04c10ace35ce9b6b8",
+      "base": null,
+      "added": [
+        "?CreateZone@BGSZoneTargetListener@@UEAAPEAVZoneEntry@@AEBV?$BSPointerHandle@VTESObjectREFR@@V?$BSUntypedPointerHandle@$0BE@$04@@@@PEAX@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7ZoneEntry@@6B@"
+      ]
+    }
+  ]
+}

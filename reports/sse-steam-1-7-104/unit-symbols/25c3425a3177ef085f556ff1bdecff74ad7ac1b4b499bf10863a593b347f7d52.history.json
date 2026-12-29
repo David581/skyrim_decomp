@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/25c3425a3177ef085f556ff1bdecff74ad7ac1b4b499bf10863a593b347f7d52.json",
+  "versions": [
+    {
+      "sha256": "25c3425a3177ef085f556ff1bdecff74ad7ac1b4b499bf10863a593b347f7d52",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateInInventory@Projectile@@QEAAXXZ",
+        "?fProjectileInventoryGrenadeFreakoutTime@@3V?$SettingT@VGameSettingCollection@@@@A",
+        "?g_threatManager@@3PEAUThreatManager@@EA",
+        "?AddThreat@ThreatList@@QEAAXPEAVProjectile@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?SetPlantedExplosive@AIProcess@@QEAAX_N@Z",
+        "?ProcessGreet@AIProcess@@QEAAXPEAVActor@@II0PEAX_N222@Z",
+        "?SetupSpecialIdle@AIProcess@@QEAA_NPEAVActor@@IPEAVTESIdleForm@@_N2PEAVTESObjectREFR@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

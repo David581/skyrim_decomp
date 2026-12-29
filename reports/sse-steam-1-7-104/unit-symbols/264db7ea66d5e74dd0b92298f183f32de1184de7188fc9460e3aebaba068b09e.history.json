@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/264db7ea66d5e74dd0b92298f183f32de1184de7188fc9460e3aebaba068b09e.json",
+  "versions": [
+    {
+      "sha256": "264db7ea66d5e74dd0b92298f183f32de1184de7188fc9460e3aebaba068b09e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessEvent@BGSPlayerMusicChanger@@UEAA?AW4BSEventNotifyControl@@PEBUBGSActorCellEvent@@PEAV?$BSTEventSource@UBGSActorCellEvent@@@@@Z",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "?GetMusicType@TESObjectCELL@@QEAAPEAVBGSMusicType@@XZ",
+        "?SendEvent@?$BSTEventSource@UBSMusicEvent@@@@QEAAXPEBUBSMusicEvent@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

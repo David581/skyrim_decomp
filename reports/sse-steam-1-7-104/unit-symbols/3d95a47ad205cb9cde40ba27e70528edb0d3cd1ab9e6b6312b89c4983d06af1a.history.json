@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3d95a47ad205cb9cde40ba27e70528edb0d3cd1ab9e6b6312b89c4983d06af1a.json",
+  "versions": [
+    {
+      "sha256": "3d95a47ad205cb9cde40ba27e70528edb0d3cd1ab9e6b6312b89c4983d06af1a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadEntry@?$EntryDBBase@UTraits11758a0@@@BSResource@@QEAA?AW4ErrorCode@2@PEAV?$Entry@UTraits11758a0@@@2@PEBDAEBU?$LoadArgs@UTraits11758a0@@@2@J@Z",
+        "?OpenStream@?$EntryDBBase@UTraits11758a0@@@BSResource@@QEAA?AW4ErrorCode@2@PEAV?$Entry@UTraits11758a0@@@2@PEBDPEAVLocation@2@AEAV?$BSTSmartPointer@VStream@BSResource@@@@@Z",
+        "?ExchangeStream@?$Entry@UTraits11758a0@@@BSResource@@QEAA_NAEBV?$BSTSmartPointer@VStream@BSResource@@@@AEAV3@@Z",
+        "?CreateResource@Traits11758a0@@SAXPEAU?$EntryDBBase@UTraits11758a0@@@BSResource@@AEAV?$BSTSmartPointer@VStream@BSResource@@@@PEBDAEBU?$LoadArgs@UTraits11758a0@@@3@AEAV?$Entry@UTraits11758a0@@@3@ULoadsApart@3@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VStream@BSResource@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d9ec5209c7a4ae1ff11bc6bc04a5566f014fc193965234e00fdb81c7cdc386e0.json",
+  "versions": [
+    {
+      "sha256": "d9ec5209c7a4ae1ff11bc6bc04a5566f014fc193965234e00fdb81c7cdc386e0",
+      "base": null,
+      "added": [
+        "__xmm@7fffffffffffffff7fffffffffffffff",
+        "?GetActorCrimePlayerEnemy@ConditionFunctions@@SA_NPEAVTESObjectREFR@@PEAX1AEAN@Z",
+        "?Script_tls_0x600@@3_NA",
+        "?Function164df0@ExtraDataList@@QEAAPEAV?$BSSimpleList@PEAVCrime@@@@XZ",
+        "?g_format1838160@@3QBDB",
+        "?g_double1829418@@3NB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_format1838198@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ"
+      ]
+    }
+  ]
+}

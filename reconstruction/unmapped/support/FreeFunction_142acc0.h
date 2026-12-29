@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: CC0-1.0
 // Source exposure: binary-analysis (the pinned image listing).
 // Code origin: original reconstruction from the pinned image listing.
-// Function142acc0, Token142acc0, kind, reserved, text, length: GUESS(low)
+// Function142acc0, Token142acc0, kind, reserved, text, length, token: GUESS(low)
+// p: GUESS(low)
 #pragma once
 
 #include <cstdint>

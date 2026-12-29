@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Mute@SoundCategory@papyrus@@SAXPEAVVM@@IPEAVBGSSoundCategory@@@Z": {
+      "rva": 10609952,
+      "size": 44
+    },
+    "??0SoundCategoryHandle@@QEAA@PEAVBSISoundCategory@@@Z": {
+      "rva": 13453536,
+      "size": null
+    },
+    "?Functioncd49d0@@YAXPEAVSoundCategoryHandle@@G@Z": {
+      "rva": 13453776,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Mute@SoundCategory@papyrus@@SAXPEAVVM@@IPEAVBGSSoundCategory@@@Z",
+        "rva": "0xa1e520",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0SoundCategoryHandle@@QEAA@PEAVBSISoundCategory@@@Z",
+        "rva": "0xcd48e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functioncd49d0@@YAXPEAVSoundCategoryHandle@@G@Z",
+        "rva": "0xcd49d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

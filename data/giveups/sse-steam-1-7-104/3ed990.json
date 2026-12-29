@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3ed990",
+  "records": [
+    {
+      "category": "other",
+      "tried": [
+        "bit fields of 8 and of 24 bits",
+        "setters with a mask and an or",
+        "about 20 forms of the mask"
+      ],
+      "still_differs": "only the store of the priority differs: the draft writes a narrower part of the word than wanted",
+      "suspected_cause": "the type of the packed priority word",
+      "best_similarity": 87.26,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

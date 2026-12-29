@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1090810",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "three class levels, atom with a base class, typed enumeration, default argument"
+      ],
+      "still_differs": "the constant 1 of the atom type",
+      "suspected_cause": "guess: the atom type goes through another small inline function",
+      "best_similarity": 0.91,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

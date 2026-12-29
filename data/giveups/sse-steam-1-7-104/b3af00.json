@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xb3af00",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed ray-against-sphere intersection under the Havok no-exception recipe",
+        "Reached exact 458-byte size, 100.00 percent aligned shape similarity, and 89.74 percent exact byte match",
+        "Tested AST scheduling and temporary declaration ordering"
+      ],
+      "still_differs": "Zero structural difference remains; only register allocation coloring differs across 47 bytes",
+      "suspected_cause": "Minor local variable live-range ordering shifts register coloring while instruction structure matches completely",
+      "best_similarity": 89.74,
+      "similarity_basis": "exact byte match (100.00 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/b3af00.cpp"
+      }
+    }
+  ]
+}

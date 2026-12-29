@@ -1,16 +1,19 @@
-// Source exposure: binary-analysis
+// Source exposure: mixed (the pinned image listing; community declarations).
 // Code origin: original; pinned-image observations, inferred ownership
+// SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// 0xccd360 BSAudioManager::PlayByFormID
+// CI hash: 0xccd360 ?PlayByFormID@BSAudioManager@@QEAAXII@Z
 // Adapted bodies: none
-// BSAudioManager: GUESS(low) STANDIN; owner inferred from nearby named functions and body shape
-// Functionccd360: GUESS(low); provisional member name
-// 0xccd360 BSAudioManager::Functionccd360
-// CI hash: 0xccd360 ?Functionccd360@BSAudioManager@@QEAAXII@Z
 #include "BSAudioManager_ccd360.h"
 
-// Guess: Resolve an audio identity through the callback and apply its flags.
-void BSAudioManager::Functionccd360(unsigned identity, unsigned flags)
+#include "../bscore/AutoMemContext.h"
+
+// Finds the descriptor of the sound with this form ID and plays it.
+void BSAudioManager::PlayByFormID(std::uint32_t a_formID, std::uint32_t a_flags)
 {
-    Scopeccd360 scope(0x2c);
-    void* sound = nullptr;
-    if (resolve && resolve(identity, &sound) && sound) { Apply(sound, flags); }
+    AutoMemContext      context(0x2C);
+    BSISoundDescriptor* descriptor = nullptr;
+    if (formIDCallback && formIDCallback(a_formID, &descriptor) && descriptor) {
+        Play(descriptor, a_flags);
+    }
 }

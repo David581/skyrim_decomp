@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LinkObject@NiParticles@@UEAAXAEAVNiStream@@@Z": {
+      "rva": 15749312,
+      "size": 334
+    },
+    "?LinkObject@NiAVObject@@UEAAXAEAVNiStream@@@Z": {
+      "rva": 15599232,
+      "size": null
+    },
+    "?GetObjectFromLinkID@NiStream@@QEAAPEAVNiObject@@XZ": {
+      "rva": 15618960,
+      "size": null
+    },
+    "?LinkObject@BSGeometry@@UEAAXAEAVNiStream@@@Z": {
+      "rva": 15712912,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LinkObject@NiParticles@@UEAAXAEAVNiStream@@@Z",
+        "rva": "0xf050c0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LinkObject@NiAVObject@@UEAAXAEAVNiStream@@@Z",
+        "rva": "0xee0680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetObjectFromLinkID@NiStream@@QEAAPEAVNiObject@@XZ",
+        "rva": "0xee5390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LinkObject@BSGeometry@@UEAAXAEAVNiStream@@@Z",
+        "rva": "0xefc290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xff52b0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "unconditional store of the clone",
+        "if-else fallback",
+        "ternary",
+        "separate clone local"
+      ],
+      "still_differs": "the target keeps the first clone in another saved register across the second lookup",
+      "suspected_cause": "callee-saved register choice around two inlined clone-map lookups",
+      "best_similarity": 61.84,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

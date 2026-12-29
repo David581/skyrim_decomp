@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ea35863f27885420b3837c98ef0005b53299a5cd601be9759b97016bfcbe70ba.json",
+  "versions": [
+    {
+      "sha256": "ea35863f27885420b3837c98ef0005b53299a5cd601be9759b97016bfcbe70ba",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?TriggerHitShader@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?g_byte207b7e1@@3EA",
+        "?g_imageSpaceModifier31a5818@@3PEAVTESImageSpaceModifier@@EA",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??_R0?AVTESImageSpaceModifier@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?Apply@TESImageSpaceModifier@@QEAAPEAVImageSpaceModifierInstanceForm@@MPEAVNiAVObject@@@Z"
+      ]
+    }
+  ]
+}

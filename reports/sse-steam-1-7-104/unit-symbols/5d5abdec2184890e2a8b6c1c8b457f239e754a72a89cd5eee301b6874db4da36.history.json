@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5d5abdec2184890e2a8b6c1c8b457f239e754a72a89cd5eee301b6874db4da36.json",
+  "versions": [
+    {
+      "sha256": "5d5abdec2184890e2a8b6c1c8b457f239e754a72a89cd5eee301b6874db4da36",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Functionbdd020@BShkNonTransformController@@SAPEAV1@PEAUNonTransformInitData@@@Z",
+        "_Init_thread_epoch",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "?$TSS0@?1??GetSingleton@?$BSTCreateFactoryManager_81cd0@VBShkNonTransformController@@$0CA@@@SAPEAV2@XZ@4HA",
+        "?HashKeyce25f0@@YAXPEAIPEBX@Z",
+        "?instance@?1??GetSingleton@?$BSTCreateFactoryManager_81cd0@VBShkNonTransformController@@$0CA@@@SAPEAV2@XZ@4V2@A",
+        "??1BSFixedString@@QEAA@XZ",
+        "_Init_thread_header",
+        "memset",
+        "?emptySentinel@?$NamedCreatorStorage@VBShkNonTransformController@@$0CA@@@2PAPEAXA",
+        "??__Finstance@?1??GetSingleton@?$BSTCreateFactoryManager_81cd0@VBShkNonTransformController@@$0CA@@@SAPEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5882fabe007e064cc87a3cc3dfabfe4405ab27b4f4d042edcd86ed08de97e661.json",
+  "versions": [
+    {
+      "sha256": "5882fabe007e064cc87a3cc3dfabfe4405ab27b4f4d042edcd86ed08de97e661",
+      "base": null,
+      "added": [
+        "?Process@RemoveCallbackVisitor@@UEAAXAEBVMethodName@@P6AXAEBVFxDelegateArgs@@@Z@Z",
+        "?BernsteinHashFunction@GString117b440@@SA_KPEBX_K1@Z",
+        "?Clear@CallbackSlot117ae60@@QEAAXXZ",
+        "??0CallbackSlot117ae60@@QEAA@AEBU0@@Z"
+      ]
+    }
+  ]
+}

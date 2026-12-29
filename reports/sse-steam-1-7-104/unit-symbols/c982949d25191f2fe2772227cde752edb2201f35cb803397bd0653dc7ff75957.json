@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?FindCollisions@NiOBBLeaf@@UEAAHPEAVNiOBBNode@@PEAVNiOBBRoot@@1PEAVNiAVObject@@2HHHHAEA_N@Z": {
+      "rva": 15995744,
+      "size": 657
+    },
+    "?Transform@NiOBBox@@QEAAXAEBVNiTransform@@@Z": {
+      "rva": 16033296,
+      "size": null
+    },
+    "?TestIntersection@NiOBBox@@QEAAHAEBV1@@Z": {
+      "rva": 16033872,
+      "size": null
+    },
+    "?Functionf40680@@YAHPEAVNiOBBNode@@0PEAVNiOBBRoot@@1PEAVNiAVObject@@2AEA_N@Z": {
+      "rva": 15992448,
+      "size": null
+    },
+    "?g_zeroPoint331c458@@3VNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?FindIntersection@NiOBBLeaf@@SAHPEAV1@0AEAMAEAVNiPoint3@@@Z": {
+      "rva": 16001408,
+      "size": null
+    },
+    "?ComputeNormal@NiOBBox@@QEBAXAEBVNiPoint3@@AEAV2@@Z": {
+      "rva": 16048944,
+      "size": null
+    },
+    "?CollisionCallback@NiOBBLeaf@@QEAAHAEAUIntersect_f41360@@@Z": {
+      "rva": 15992192,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?FindCollisions@NiOBBLeaf@@UEAAHPEAVNiOBBNode@@PEAVNiOBBRoot@@1PEAVNiAVObject@@2HHHHAEA_N@Z",
+        "rva": "0xf41360",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Transform@NiOBBox@@QEAAXAEBVNiTransform@@@Z",
+        "rva": "0xf4a610",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?TestIntersection@NiOBBox@@QEAAHAEBV1@@Z",
+        "rva": "0xf4a850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionf40680@@YAHPEAVNiOBBNode@@0PEAVNiOBBRoot@@1PEAVNiAVObject@@2AEA_N@Z",
+        "rva": "0xf40680",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_zeroPoint331c458@@3VNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindIntersection@NiOBBLeaf@@SAHPEAV1@0AEAMAEAVNiPoint3@@@Z",
+        "rva": "0xf42980",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ComputeNormal@NiOBBox@@QEBAXAEBVNiPoint3@@AEAV2@@Z",
+        "rva": "0xf4e330",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CollisionCallback@NiOBBLeaf@@QEAAHAEAUIntersect_f41360@@@Z",
+        "rva": "0xf40580",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/779b416b4943ea83d34ce9f640171b7ff6f7967685ff41f5ed6baec4a11ec89d.json",
+  "versions": [
+    {
+      "sha256": "779b416b4943ea83d34ce9f640171b7ff6f7967685ff41f5ed6baec4a11ec89d",
+      "base": null,
+      "added": [
+        "?RemoveLight@ActorMagicCaster@@QEAAXXZ",
+        "?g_shadowSceneNode20d68b0@@3PEAVShadowSceneNode@@EA",
+        "?QueueLightAdd@ShadowSceneNode@@QEAAXAEBV?$NiPointer@VBSLight@@@@@Z"
+      ]
+    }
+  ]
+}

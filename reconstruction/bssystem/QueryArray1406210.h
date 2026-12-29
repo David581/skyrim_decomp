@@ -2,7 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: CC0-1.0
 // Adapted bodies: none
-// QueryArray1406210, Open, Close, AddText, AddValue, AsString, text, depth, isFirst, isPretty, a_text, a_separator, a_isQuoted: GUESS(low) STANDIN; the merged Obj14061c0 and Obj1406350 declare the same object with unnamed members
+// QueryArray1406210, Open, Close, AddText, AddValue, AddString, AsString, text, depth, isFirst, isPretty, a_text, a_separator, a_isQuoted: GUESS(low) STANDIN; the merged Obj14061c0 and Obj1406350 declare the same object with unnamed members
 // RangeList, begin, end, GetLocal: GUESS(low) STANDIN; reads a FixedVector1281c90, which is declared and labelled in FixedVector1281c90.h
 #pragma once
 
@@ -22,6 +22,7 @@ public:
     void Close();                                            // callee at 0x14061c0
     void AddText(const char* a_text, char a_separator);      // callee at 0x1406350, which does not read the second argument
     void AddValue(const char* a_text, bool a_isQuoted);      // callee at 0x14063b0
+    void AddString(const char* a_text);                      // callee at 0x14062c0, which puts the text in quotes
 
     // The same text seen the way Url reads it: both classes start with the heap part and the length.
     const bnet::String& AsString() const

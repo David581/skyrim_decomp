@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/67a9b54e028433741648174265f045eae01a05b74bb0ff50c0bfb95235b58331.json",
+  "versions": [
+    {
+      "sha256": "67a9b54e028433741648174265f045eae01a05b74bb0ff50c0bfb95235b58331",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateStates@MapCamera@@QEAAXXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0World@MapCameraStates@@QEAA@PEAVMapCamera@@@Z",
+        "??_7Exit@MapCameraStates@@6B@",
+        "?g_transitionSeconds20bc578@@3MA",
+        "??_7TransitionState@@6B@",
+        "?g_identityRotation331d790@@3UNiQuaternion@@B",
+        "?g_zeroPoint331c458@@3UNiPoint3@@B",
+        "??_7Transition@MapCameraStates@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

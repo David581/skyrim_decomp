@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d61326775da81edeaf1c54322892d27950a024ed63b9f579fb92b25acfeef351.json",
+  "versions": [
+    {
+      "sha256": "d61326775da81edeaf1c54322892d27950a024ed63b9f579fb92b25acfeef351",
+      "base": null,
+      "added": [
+        "?Construct@TextStyleRecord_e3d690@@SAXPEAV1@AEBV1@@Z",
+        "??0GStringDH@@QEAA@AEBVGString@@PEAVGMemoryHeap@@@Z",
+        "?SetTabStops@ParagraphFormat_e3d690@@QEAAXPEBI@Z"
+      ]
+    }
+  ]
+}

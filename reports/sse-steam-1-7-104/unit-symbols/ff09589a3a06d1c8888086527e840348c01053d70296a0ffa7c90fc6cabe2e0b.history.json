@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ff09589a3a06d1c8888086527e840348c01053d70296a0ffa7c90fc6cabe2e0b.json",
+  "versions": [
+    {
+      "sha256": "ff09589a3a06d1c8888086527e840348c01053d70296a0ffa7c90fc6cabe2e0b",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?CalcMeleeAttackChance@CombatAIFormulas@@SAMPEBVActor@@0@Z",
+        "?CalcOffensiveMult@CombatAIFormulas@@SAMPEBVActor@@@Z",
+        "?g_chanceMax20a1750@@3MA",
+        "?g_chanceMin20a1738@@3MA",
+        "?Interpolate@CombatAIFormulas@@SAMMMM@Z",
+        "?IsTargetIncapacitated@CombatUtilities@@SA_NPEBVActor@@@Z",
+        "?GetCombatStyle@Actor@@QEBAPEAVTESCombatStyle@@XZ",
+        "?g_blockingSwingMult20a1918@@3MA",
+        "?Function868e80@CombatUtilities@@SA_NPEBVActor@@@Z",
+        "?CalcDefensiveMult@CombatAIFormulas@@SAMPEBVActor@@@Z",
+        "?g_blockingMultMin20a18e8@@3MA",
+        "?g_blockingMultMax20a1900@@3MA",
+        "?g_lastAttackBonus20a17e0@@3MA",
+        "?gFloat324430c@@3MA",
+        "?g_lastAttackBonusTime20a17f8@@3MA",
+        "?MapRangeClamped@CombatAIFormulas@@SAMMMMMM@Z"
+      ]
+    }
+  ]
+}

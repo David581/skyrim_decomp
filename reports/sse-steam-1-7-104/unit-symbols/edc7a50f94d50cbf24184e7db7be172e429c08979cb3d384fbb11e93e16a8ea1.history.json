@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/edc7a50f94d50cbf24184e7db7be172e429c08979cb3d384fbb11e93e16a8ea1.json",
+  "versions": [
+    {
+      "sha256": "edc7a50f94d50cbf24184e7db7be172e429c08979cb3d384fbb11e93e16a8ea1",
+      "base": null,
+      "added": [
+        "?UpdateWorldBound@BSMultiBoundRoom@@UEAAXXZ",
+        "?g_pointOrigin331c458@@3VNiPoint3@@B",
+        "?Merge@NiBound@@QEAAXPEBV1@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__xmm@7fffffff7fffffff7fffffff7fffffff": {
+      "rva": 25089728,
+      "size": null
+    },
+    "__xmm@80000000800000008000000080000000": {
+      "rva": 28690224,
+      "size": null
+    },
+    "?Find@NiTriIntersect@@QEAA_NMAEAMAEAVNiPoint3@@_NPEAV2@3@Z": {
+      "rva": 15889632,
+      "size": 773
+    },
+    "?FindN@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15897184,
+      "size": null
+    },
+    "?FindM@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15898064,
+      "size": null
+    },
+    "?g_epsilon20cf200@@3MB": {
+      "rva": 34402816,
+      "size": null
+    },
+    "?FindE0xF0@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15898896,
+      "size": null
+    },
+    "?FindE0xF1@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15899520,
+      "size": null
+    },
+    "?FindE0xF2@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15900176,
+      "size": null
+    },
+    "?FindE1xF0@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15900640,
+      "size": null
+    },
+    "?FindE1xF1@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15901312,
+      "size": null
+    },
+    "?FindE1xF2@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15902016,
+      "size": null
+    },
+    "?FindE2xF0@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15902496,
+      "size": null
+    },
+    "?FindE2xF1@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15902960,
+      "size": null
+    },
+    "?FindE2xF2@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15903424,
+      "size": null
+    },
+    "?g_pointOrigin331c458@@3VNiPoint3@@B": {
+      "rva": 53593176,
+      "size": null
+    },
+    "?FindMxF0@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15903872,
+      "size": null
+    },
+    "?FindMxF1@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15904768,
+      "size": null
+    },
+    "?FindMxF2@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15905616,
+      "size": null
+    },
+    "?FindNxE0@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15906192,
+      "size": null
+    },
+    "?FindNxE1@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15907136,
+      "size": null
+    },
+    "?FindNxE2@NiTriIntersect@@QEAA_NXZ": {
+      "rva": 15908032,
+      "size": null
+    },
+    "?LocateIntersection@NiTriIntersect@@QEAAXXZ": {
+      "rva": 15914528,
+      "size": null
+    },
+    "?Unitize@NiPoint3@@QEAAXXZ": {
+      "rva": 2843968,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "rva": "0x17ed6c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__xmm@80000000800000008000000080000000",
+        "rva": "0x1b5c730",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Find@NiTriIntersect@@QEAA_NMAEAMAEAVNiPoint3@@_NPEAV2@3@Z",
+        "rva": "0xf274e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindN@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf29260",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindM@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf295d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_epsilon20cf200@@3MB",
+        "rva": "0x20cf200",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE0xF0@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf29910",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE0xF1@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf29b80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE0xF2@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf29e10",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE1xF0@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf29fe0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE1xF1@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2a280",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE1xF2@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2a540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE2xF0@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2a720",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE2xF1@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2a8f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindE2xF2@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2aac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pointOrigin331c458@@3VNiPoint3@@B",
+        "rva": "0x331c458",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindMxF0@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2ac80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindMxF1@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2b000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindMxF2@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2b350",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindNxE0@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2b590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindNxE1@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2b940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FindNxE2@NiTriIntersect@@QEAA_NXZ",
+        "rva": "0xf2bcc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LocateIntersection@NiTriIntersect@@QEAAXXZ",
+        "rva": "0xf2d620",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Unitize@NiPoint3@@QEAAXXZ",
+        "rva": "0x2b6540",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

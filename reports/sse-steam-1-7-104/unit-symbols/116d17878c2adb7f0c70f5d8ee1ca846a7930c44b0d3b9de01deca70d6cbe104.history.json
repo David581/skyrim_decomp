@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/116d17878c2adb7f0c70f5d8ee1ca846a7930c44b0d3b9de01deca70d6cbe104.json",
+  "versions": [
+    {
+      "sha256": "116d17878c2adb7f0c70f5d8ee1ca846a7930c44b0d3b9de01deca70d6cbe104",
+      "base": null,
+      "added": [
+        "__ImageBase",
+        "__imp_WritePrivateProfileStringA",
+        "?WriteSetting@INISettingCollection@@UEAA_NPEAVSetting@@@Z",
+        "?DataType@Setting@@SA?AW4SettingType@@PEBD@Z",
+        "?MainKey@Setting@@QEBAXPEAD@Z",
+        "?GetKeyName@Setting@@QEBAXPEAD@Z",
+        "?g_decimalFormat1b58508@@3QBDB",
+        "?g_floatFormat1a69df0@@3QBDB",
+        "?BSsprintf@@YAHPEAD_KPEBDZZ",
+        "?g_colorFormat1a69df8@@3QBDB",
+        "?g_colorAlphaFormat1a69e08@@3QBDB",
+        "?g_unsignedFormat1b58908@@3QBDB"
+      ]
+    }
+  ]
+}

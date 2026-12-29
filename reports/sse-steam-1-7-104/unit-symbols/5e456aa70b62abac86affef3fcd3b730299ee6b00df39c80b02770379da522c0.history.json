@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5e456aa70b62abac86affef3fcd3b730299ee6b00df39c80b02770379da522c0.json",
+  "versions": [
+    {
+      "sha256": "5e456aa70b62abac86affef3fcd3b730299ee6b00df39c80b02770379da522c0",
+      "base": null,
+      "added": [
+        "__real@3f000000",
+        "?SetPerspectiveFovRH@GMatrix3D_d01fd0@@QEAAXMMMM@Z",
+        "cosf",
+        "sinf"
+      ]
+    }
+  ]
+}

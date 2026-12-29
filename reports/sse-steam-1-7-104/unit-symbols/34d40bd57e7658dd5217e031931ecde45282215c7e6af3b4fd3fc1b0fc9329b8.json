@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "??0MovementMessageJump@@QEAA@XZ": {
+      "rva": 18985648,
+      "size": 33
+    },
+    "??_7MovementMessageJump@@6BMovementMessage@@@": {
+      "rva": 28069744,
+      "size": null
+    },
+    "??_7MovementMessageJump@@6BIPathFollowerAction@@@": {
+      "rva": 28069800,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "??0MovementMessageJump@@QEAA@XZ",
+        "rva": "0x121b2b0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementMessageJump@@6BMovementMessage@@@",
+        "rva": "0x1ac4f70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7MovementMessageJump@@6BIPathFollowerAction@@@",
+        "rva": "0x1ac4fa8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

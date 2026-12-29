@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?sub_140E79180@hkOArchive_1124180@@SAXPEAV1@PEBX@Z": {
+      "rva": 17973632,
+      "size": 95
+    },
+    "?g_layout19e62c0@@3UDataAb2f450@@A": {
+      "rva": 27157184,
+      "size": null
+    },
+    "?Functionb2f450@Objb2f450@@QEAAAEAV1@PEAUDataAb2f450@@@Z": {
+      "rva": 11727952,
+      "size": null
+    },
+    "?Function1159c20@hkOArchive_1124180@@SAXPEAV1@PEBX_N2I1H@Z": {
+      "rva": 18193440,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?sub_140E79180@hkOArchive_1124180@@SAXPEAV1@PEBX@Z",
+        "rva": "0x1124180",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_layout19e62c0@@3UDataAb2f450@@A",
+        "rva": "0x19e62c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Functionb2f450@Objb2f450@@QEAAAEAV1@PEAUDataAb2f450@@@Z",
+        "rva": "0xb2f450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1159c20@hkOArchive_1124180@@SAXPEAV1@PEBX_N2I1H@Z",
+        "rva": "0x1159c20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "38ba41cd0d76127df698e33f731f46bea4160e4e3333c6529d0b6857f93e8856",
+        "object_sha256": "ee8dd4f485087b968d100ef3a4d3c11f3ad5ac8b69fa87fe933593c87edd2d10",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bsaudio/AudioLoadToCacheTask_cd0fc0.cpp",
@@ -43,7 +43,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "c47714d98bb81d5754f2595e16af232209a2c7a4",
+    "base_sha": "ab2db409d157b3399a4bd07fb646859e0f54c28d",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -54,7 +54,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "7b51cb4002cf420a7c8a1e82f0e3b6b715140bab",
+    "head_sha": "a480add8054826ec81ebb114b5b0efcf79408801",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -67,10 +67,10 @@
     "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52227347137,
+    "run_id": 52444419501,
     "rva": "0xcd0fc0",
     "schema": 2,
-    "source_sha256": "5ab2a21b73463dfeba385f777a82d42067bbe722b07947f55f693bbed0a28e3a",
+    "source_sha256": "d8a6df0ae639fa9f4a7c7befe9846e10f07e9bb2f7d14edde52cfe7554cfd417",
     "status": "pass",
     "symbols": [
       "?Functioncd0fc0@AudioLoadToCacheTask@@QEAAXXZ"
@@ -106,7 +106,7 @@
         "candidate": {
           "code_section_sha256": "8223749e3be72c312bd8707b69d7ed640fcfb38cffb6023444b475b64ae6bd47",
           "code_sections": 2,
-          "object_sha256": "38ba41cd0d76127df698e33f731f46bea4160e4e3333c6529d0b6857f93e8856"
+          "object_sha256": "ee8dd4f485087b968d100ef3a4d3c11f3ad5ac8b69fa87fe933593c87edd2d10"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -193,7 +193,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsaudio/AudioLoadToCacheTask_cd0fc0.cpp",
-          "source_revision": "5ab2a21b73463dfeba385f777a82d42067bbe722b07947f55f693bbed0a28e3a"
+          "source_revision": "d8a6df0ae639fa9f4a7c7befe9846e10f07e9bb2f7d14edde52cfe7554cfd417"
         },
         "symbol_map_sha256": "4aab0e42924872ba46bc34527209d8d531a4d4879d89746fbead01f41520e01a",
         "target": {
@@ -206,7 +206,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bsaudio/AudioLoadToCacheTask_cd0fc0.cpp",
-    "digest": "5ab2a21b73463dfeba385f777a82d42067bbe722b07947f55f693bbed0a28e3a",
+    "digest": "d8a6df0ae639fa9f4a7c7befe9846e10f07e9bb2f7d14edde52cfe7554cfd417",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bsaudio/AudioLoadToCacheTask_cd0fc0.cpp",

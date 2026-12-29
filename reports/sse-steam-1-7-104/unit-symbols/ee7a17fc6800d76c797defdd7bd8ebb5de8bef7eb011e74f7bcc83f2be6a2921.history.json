@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ee7a17fc6800d76c797defdd7bd8ebb5de8bef7eb011e74f7bcc83f2be6a2921.json",
+  "versions": [
+    {
+      "sha256": "ee7a17fc6800d76c797defdd7bd8ebb5de8bef7eb011e74f7bcc83f2be6a2921",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Function12b03a0@Obj12b03a0@@QEAA?AVHolder12b03a0@@XZ",
+        "?g_allocator3356368@@3UAllocator3356368@@A",
+        "??_7Base12b03a0@@6B@",
+        "??4Holder12b03a0@@QEAAAEAV0@$$QEAV0@@Z",
+        "??0Payload12b03a0@@QEAA@$$QEAV0@@Z",
+        "??_7Obj12b03a0@@6B@",
+        "?Release12b03a0@@YAXPEAX@Z"
+      ]
+    }
+  ]
+}

@@ -26,7 +26,7 @@
           "/Gy",
           "/showIncludes"
         ],
-        "object_sha256": "dc8ffd4b7bbc398914b81643a8ebe7817de13459bb4c8835f800ba520f75744a",
+        "object_sha256": "05726793e1dec31810b20a32ee5fa920afc1398a37ec2be9b06df17b590e5f47",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AutoMemContext.h",
@@ -52,7 +52,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "08d0bb7b04d9a4829a99edbcee4f8d98506daba2",
+    "base_sha": "c5d3ae7e4a8384d58529b20d2dd184f735e77155",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -63,7 +63,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "76229efdc5ad5e5bcec272bcc5e934d99988f481",
+    "head_sha": "7838d362910d2d223f725f36e2ae3362a99e7003",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -76,10 +76,10 @@
     "recipe_sha256": "923a7ef7ea6d9792a66669014f059f40af29e111b065f2ae6b0a6835d7f4e838",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52309748811,
+    "run_id": 52441085405,
     "rva": "0x8ad1c0",
     "schema": 2,
-    "source_sha256": "82617e746496244ce7e4bdb2dce13afd4b512d3e8564deb4127e9f42119659b5",
+    "source_sha256": "89ab2994522d34b6db489236c66c38640398f424def8338a260be0cf8e6e0073",
     "status": "pass",
     "symbols": [
       "?BuildTree@CombatBehaviorTreeFlight@@UEAAXXZ"
@@ -115,7 +115,7 @@
         "candidate": {
           "code_section_sha256": "44ed03c2dff26df0d1c42860608e2e29ab78eb8486f43788637f9f305198925f",
           "code_sections": 60,
-          "object_sha256": "dc8ffd4b7bbc398914b81643a8ebe7817de13459bb4c8835f800ba520f75744a"
+          "object_sha256": "05726793e1dec31810b20a32ee5fa920afc1398a37ec2be9b06df17b590e5f47"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -437,7 +437,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim/ai/combat/CombatBehaviorTreeFlight_8ad1c0.cpp",
-          "source_revision": "82617e746496244ce7e4bdb2dce13afd4b512d3e8564deb4127e9f42119659b5"
+          "source_revision": "89ab2994522d34b6db489236c66c38640398f424def8338a260be0cf8e6e0073"
         },
         "symbol_map_sha256": "95d225b320313d15bfb2e9b122fefa0abfb44762d44ba7d869166d05a1e80767",
         "target": {
@@ -450,7 +450,7 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim/ai/combat/CombatBehaviorTreeFlight_8ad1c0.cpp",
-    "digest": "82617e746496244ce7e4bdb2dce13afd4b512d3e8564deb4127e9f42119659b5",
+    "digest": "89ab2994522d34b6db489236c66c38640398f424def8338a260be0cf8e6e0073",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AutoMemContext.h",

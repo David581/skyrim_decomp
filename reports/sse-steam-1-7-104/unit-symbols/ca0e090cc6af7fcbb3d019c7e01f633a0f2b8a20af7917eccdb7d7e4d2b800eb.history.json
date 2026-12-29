@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ca0e090cc6af7fcbb3d019c7e01f633a0f2b8a20af7917eccdb7d7e4d2b800eb.json",
+  "versions": [
+    {
+      "sha256": "ca0e090cc6af7fcbb3d019c7e01f633a0f2b8a20af7917eccdb7d7e4d2b800eb",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?PlayAndWait@Sound@papyrus@@SA_NPEAVVM@@IPEAVTESSound@@PEAVTESObjectREFR@@@Z",
+        "?Functioncca610@BSAudioManager@@SAPEAV1@XZ",
+        "?sub_140beee70@BSAudioManager@@QEAAXPEAVBSSoundHandle@@II@Z",
+        "?SetPosition@BSSoundHandle@@QEAA_NMMM@Z",
+        "?SetObjectToFollow@BSSoundHandle@@QEAAXPEAVNiAVObject@@@Z",
+        "?g_soundCallbackMgr_3259130@@3PEAVSoundCallbackMgr@@EA",
+        "?WaitForSoundFinished@SoundCallbackMgr@@QEAA_NIIPEAVVM@@@Z",
+        "?Play@BSSoundHandle@@QEAA_NXZ",
+        "?kText19b1428@@3QBDB",
+        "?kText19b13b8@@3QBDB",
+        "?kText19b13e0@@3QBDB",
+        "?kText19b1400@@3QBDB",
+        "?Cleanup@Variable@@QEAAXXZ",
+        "??1Variable@@QEAA@XZ"
+      ]
+    }
+  ]
+}

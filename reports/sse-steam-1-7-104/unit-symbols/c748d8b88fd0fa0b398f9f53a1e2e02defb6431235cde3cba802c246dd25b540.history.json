@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c748d8b88fd0fa0b398f9f53a1e2e02defb6431235cde3cba802c246dd25b540.json",
+  "versions": [
+    {
+      "sha256": "c748d8b88fd0fa0b398f9f53a1e2e02defb6431235cde3cba802c246dd25b540",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1?$BSTCommonLLMessageQueue@UFunctionMessage@Internal@BSScript@@@@UEAA@XZ",
+        "??_7?$BSTCommonLLMessageQueue@UFunctionMessage@Internal@BSScript@@@@6B@",
+        "??1Stack@BSScript@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??_7?$BSTMessageQueue@UFunctionMessage@Internal@BSScript@@@@6B@"
+      ]
+    }
+  ]
+}

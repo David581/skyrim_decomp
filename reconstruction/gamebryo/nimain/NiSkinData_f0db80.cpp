@@ -40,7 +40,7 @@ void NiSkinData::BoneData::Functionf0e090()
             newVerts[dst].vert = vert;
             newVerts[dst].weight = weight;
         }
-        BoneVertData::operator delete[](boneVertData);
+        delete[] boneVertData;
         boneVertData = newVerts;
         verts = static_cast<std::uint16_t>(uniqueCount);
     }
@@ -84,7 +84,7 @@ bool NiSkinData::Functionf0e350(const std::int32_t* a_vertexMap)
             }
         }
 
-        BoneVertData::operator delete[](oldVerts);
+        delete[] oldVerts;
         boneData[i].boneVertData = newVerts;
         boneData[i].verts = static_cast<std::uint16_t>(keptCount);
     }
@@ -100,7 +100,7 @@ void NiSkinData::Functionf0e720()
     }
 
     for (std::uint32_t i = 0; i < bones; ++i) {
-        BoneVertData::operator delete[](boneData[i].boneVertData);
+        delete[] boneData[i].boneVertData;
         boneData[i].boneVertData = nullptr;
     }
 }

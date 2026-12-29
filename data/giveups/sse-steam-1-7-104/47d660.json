@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x47d660",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling InitExecState",
+        "both operand orders, a local, and add-assign",
+        "inline clock helper",
+        "clock as const, struct member and static member",
+        "idle time as a struct member",
+        "fast float recipe"
+      ],
+      "still_differs": "the target loads the patrol idle time and adds the game clock, ours loads the clock first; everything else matches",
+      "suspected_cause": "the real declaration of the clock or of the idle data, or an inline setter around the addition",
+      "best_similarity": 98.37,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

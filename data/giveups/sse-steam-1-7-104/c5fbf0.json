@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xc5fbf0",
+  "records": [
+    {
+      "category": "inline-set",
+      "tried": [
+        "call through a declared function"
+      ],
+      "still_differs": "one saved register",
+      "suspected_cause": "a guess: the callee is in the same file, so the compiler knows its registers",
+      "best_similarity": 0.59,
+      "similarity_basis": "share of equal instructions in a local variant checker",
+      "model": "claude-code",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

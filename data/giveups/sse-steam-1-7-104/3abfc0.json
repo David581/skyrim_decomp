@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x3abfc0",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "the Fallout 4 sibling StartAction with the functor of the merged 0x3ac6e0 unit",
+        "joined deleted-or-disabled mask",
+        "ForEach of the array and an explicit loop",
+        "with and without inline"
+      ],
+      "still_differs": "the target keeps the compare of the loop result after inlining and moves the table address out of the loop",
+      "suspected_cause": "another inlining order or form of the functor",
+      "best_similarity": 34.47,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

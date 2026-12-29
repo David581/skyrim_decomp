@@ -15,8 +15,15 @@
 // NiPoint3, NiMatrix3, NiTransform, NiBound, x, y, z, entry, rotate, translate, scale, center, radius, a_x, a_y, a_z, a_rhs, a_point: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // NiMatrix3::SetEulerAnglesZXY: GUESS(medium); the name of the merged unit gamebryo/nimain/NiMatrix3_ede280.cpp
 // NiQuaternion, NiQuaternion::w, a_rotation: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// FromEulerAnglesXYZ, a_xAngle, a_yAngle, a_zAngle: GUESS(low); as in the merged unit gamebryo/nimain/NiQuaternion_ef9110
 // ToRotation: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); through the merged unit gamebryo/nimain/NiQuaternion_2fbdf0
 // NiBound::radiusBits: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0); the merged gamebryo/nimain/NiNode_ee1330.h uses the same name
+// SetCol: SIBLING(momusdigital/f3_decomp@f5bac1b5, CC0-1.0); its body as in the merged gamebryo/nimain/NiPoint3_8fcd50.h
+// a_column, a_0, a_1, a_2: GUESS(low)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_008e0000_o2.cpp:21760 (NiMatrix3::SetCol)
+// Similar short helper: CharmedBaryon/CommonLibSSE-NG@b93280e src/RE/N/NiMatrix3.cpp:127 resembles NiMatrix3::operator== (found by the similarity check after the draft; nothing was adapted from it)
+// Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nimain/console/nimatrix3.inl:18 resembles NiMatrix3::operator== (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
+// Sibling source: momusdigital/f3_decomp@f5bac1b5 src/f3staging/f3blk_00700000_o2.cpp:82357 resembles NiMatrix3::SetCol (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstdint>
@@ -75,6 +82,22 @@ public:
             entry[2][0] * a_point.x + entry[2][1] * a_point.y + entry[2][2] * a_point.z);
     }
 
+    // True when all nine numbers agree.
+    bool operator==(const NiMatrix3& a_rhs) const
+    {
+        return entry[0][0] == a_rhs.entry[0][0] && entry[0][1] == a_rhs.entry[0][1] && entry[0][2] == a_rhs.entry[0][2] &&
+               entry[1][0] == a_rhs.entry[1][0] && entry[1][1] == a_rhs.entry[1][1] && entry[1][2] == a_rhs.entry[1][2] &&
+               entry[2][0] == a_rhs.entry[2][0] && entry[2][1] == a_rhs.entry[2][1] && entry[2][2] == a_rhs.entry[2][2];
+    }
+
+    // Sets one column, from the top row down.
+    void SetCol(std::uint32_t a_column, float a_0, float a_1, float a_2)
+    {
+        entry[0][a_column] = a_0;
+        entry[1][a_column] = a_1;
+        entry[2][a_column] = a_2;
+    }
+
     float entry[3][3];  // 00
 };
 static_assert(sizeof(NiMatrix3) == 0x24, "NiMatrix3 size");
@@ -83,6 +106,8 @@ static_assert(sizeof(NiMatrix3) == 0x24, "NiMatrix3 size");
 class NiQuaternion
 {
 public:
+    // Builds the rotation from its angles about the three axes.
+    void FromEulerAnglesXYZ(float a_xAngle, float a_yAngle, float a_zAngle);  // callee at 0xef9110
     // Writes the rotation as a matrix.
     void ToRotation(NiMatrix3& a_rotation) const;  // callee at 0x2fbdf0
 

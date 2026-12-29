@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x416490",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "flat colour struct",
+        "packed colours with a by-value accessor",
+        "argument and weight orders of an inline blend helper",
+        "one expression and two statements, in both orders",
+        "weights by reference"
+      ],
+      "still_differs": "only the order of the first two weight loads; the size is equal",
+      "suspected_cause": "the exact shape of the colour blend expression",
+      "best_similarity": 95.22,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

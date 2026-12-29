@@ -1,10 +1,11 @@
-// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations through the included headers).
+// Source exposure: mixed (CrashLogger PDB names and layout; the pinned image listing; the image's run-time type information; the creator template from the sibling declarations; community declarations through the included headers; names drawn from the included bscore/BSTArray.h, skyrim/ai/combat/CombatPathT_8e8d90.h, labelled there).
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // CombatPathingGoalPolicySearch: EXE_RTTI; the class name is that of the image's type descriptors
 // BSTArray: from bscore/BSTArray.h, labelled there
 // unk00, unk08, unk10, unk28, unk34, unk38: GUESS(low)
 // BSTDerivedCreator: from bssystem/BSTDerivedCreator.h, labelled there
+// BSPathingRequest, BSTSmartPointer, CombatObject, CombatPathDestinationNone, CombatPathRequestGeneric, CombatPathT, CombatPathingRequestGeneric, CombatPathingSearchPolicyStandard, NiPoint3: from skyrim/ai/combat/CombatPathT_8e8d90.h, labelled there
 #pragma once
 
 #include <cstddef>

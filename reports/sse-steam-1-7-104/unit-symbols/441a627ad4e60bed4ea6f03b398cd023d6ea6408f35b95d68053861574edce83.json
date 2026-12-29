@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_TlsGetValue": {
+      "rva": 24937496,
+      "size": null
+    },
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "?Unk_2E@bhkWorld_104d480@@UEAAXPEAUhkSerializableCinfo@@@Z": {
+      "rva": 17093760,
+      "size": 542
+    },
+    "?g_memoryContext_tls_0x768@@3IA": {
+      "kind": "thread-local",
+      "tls_offset": 1896,
+      "size": null
+    },
+    "?g_hkMemoryRouterTlsSlot@@3IA": {
+      "rva": 52799556,
+      "size": null
+    },
+    "??0hkpWorld_104d480@@QEAA@AEBVhkpWorldCinfo_104d480@@I@Z": {
+      "rva": 11874752,
+      "size": null
+    },
+    "??_7ahkpWorld_104d480@@6B@": {
+      "rva": 27774280,
+      "size": null
+    },
+    "?RemoveReference@hkpWorld_104d480@@QEAAXXZ": {
+      "rva": 11151216,
+      "size": null
+    },
+    "??4hkpWorldCinfo_104d480@@QEAAAEAV0@AEBV0@@Z": {
+      "rva": 17109328,
+      "size": null
+    },
+    "?g_worldLockEnabled@@3_NA": {
+      "rva": 34412752,
+      "size": null
+    },
+    "?LockForWrite@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13513424,
+      "size": null
+    },
+    "?g_worldCollisionFilter3336510@@3PEAVbhkCollisionFilter@@EA": {
+      "rva": 53699856,
+      "size": null
+    },
+    "?SetCollisionFilter@hkpWorld_104d480@@QEAAXPEAVbhkCollisionFilter@@_NHH@Z": {
+      "rva": 11900928,
+      "size": null
+    },
+    "?g_collectViolatedConstraints20d18b8@@3_NA": {
+      "rva": 34412728,
+      "size": null
+    },
+    "?AddConstraintListener@hkpWorld_104d480@@QEAAXPEAVbhkConstraintProjector_104d480@@@Z": {
+      "rva": 11898240,
+      "size": null
+    },
+    "??0hkpSuspendInactiveAgentsUtil_104d480@@QEAA@PEAVhkpWorld_104d480@@HH@Z": {
+      "rva": 17455024,
+      "size": null
+    },
+    "?RegisterAllAgents@hkpAgentRegisterUtil@@SAXPEAVhkpCollisionDispatcher@@@Z": {
+      "rva": 12772752,
+      "size": null
+    },
+    "?Register@ListBvAgent@@SAXAEAVhkpCollisionDispatcher@@@Z": {
+      "rva": 13087840,
+      "size": null
+    },
+    "?Function1082450@@YAPEAXPEBX@Z": {
+      "rva": 17310800,
+      "size": null
+    },
+    "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ": {
+      "rva": 13514016,
+      "size": null
+    },
+    "??1AutoMemContext@@QEAA@XZ": {
+      "rva": 1340448,
+      "size": null
+    },
+    "??3ahkpWorld_104d480@@SAXPEAX_K@Z": {
+      "rva": 17108992,
+      "size": null
+    },
+    "??1WorldLock_104d480@@QEAA@XZ": {
+      "rva": 1781856,
+      "size": null
+    },
+    "??3hkpSuspendInactiveAgentsUtil_104d480@@SAXPEAX_K@Z": {
+      "rva": 17109216,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_TlsGetValue",
+        "rva": "0x17c8418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Unk_2E@bhkWorld_104d480@@UEAAXPEAUhkSerializableCinfo@@@Z",
+        "rva": "0x104d480",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_memoryContext_tls_0x768@@3IA",
+        "tls_offset": "0x768",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from a tls: bind hint or the tls_0x<offset> name; the offset is the one the target code adds to the TLS block, the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_hkMemoryRouterTlsSlot@@3IA",
+        "rva": "0x325a844",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpWorld_104d480@@QEAA@AEBVhkpWorldCinfo_104d480@@I@Z",
+        "rva": "0xb531c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7ahkpWorld_104d480@@6B@",
+        "rva": "0x1a7cd48",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveReference@hkpWorld_104d480@@QEAAXXZ",
+        "rva": "0xaa2770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4hkpWorldCinfo_104d480@@QEAAAEAV0@AEBV0@@Z",
+        "rva": "0x1051150",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_worldLockEnabled@@3_NA",
+        "rva": "0x20d18d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce32d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_worldCollisionFilter3336510@@3PEAVbhkCollisionFilter@@EA",
+        "rva": "0x3336510",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetCollisionFilter@hkpWorld_104d480@@QEAAXPEAVbhkCollisionFilter@@_NHH@Z",
+        "rva": "0xb59800",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_collectViolatedConstraints20d18b8@@3_NA",
+        "rva": "0x20d18b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?AddConstraintListener@hkpWorld_104d480@@QEAAXPEAVbhkConstraintProjector_104d480@@@Z",
+        "rva": "0xb58d80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0hkpSuspendInactiveAgentsUtil_104d480@@QEAA@PEAVhkpWorld_104d480@@HH@Z",
+        "rva": "0x10a57b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterAllAgents@hkpAgentRegisterUtil@@SAXPEAVhkpCollisionDispatcher@@@Z",
+        "rva": "0xc2e590",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Register@ListBvAgent@@SAXAEAVhkpCollisionDispatcher@@@Z",
+        "rva": "0xc7b460",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1082450@@YAPEAXPEBX@Z",
+        "rva": "0x1082450",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "rva": "0xce3520",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1AutoMemContext@@QEAA@XZ",
+        "rva": "0x147420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3ahkpWorld_104d480@@SAXPEAX_K@Z",
+        "rva": "0x1051000",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1WorldLock_104d480@@QEAA@XZ",
+        "rva": "0x1b3060",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??3hkpSuspendInactiveAgentsUtil_104d480@@SAXPEAX_K@Z",
+        "rva": "0x10510e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

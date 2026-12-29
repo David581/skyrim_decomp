@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3e679d7a58e333cb4bf1cedf803f149b2f795ad5ff7fd525829b2e3ac95bff7a.json",
+  "versions": [
+    {
+      "sha256": "3e679d7a58e333cb4bf1cedf803f149b2f795ad5ff7fd525829b2e3ac95bff7a",
+      "base": null,
+      "added": [
+        "?ConstructDefaultItems@?$BSTArray@VBSPathingLocation@@VBSTArrayHeapAllocator@@@@QEAAXII@Z",
+        "??0BSPathingLocation@@QEAA@XZ"
+      ]
+    }
+  ]
+}

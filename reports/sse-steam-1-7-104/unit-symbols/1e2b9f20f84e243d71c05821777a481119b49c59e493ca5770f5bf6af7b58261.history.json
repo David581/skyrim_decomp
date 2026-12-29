@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1e2b9f20f84e243d71c05821777a481119b49c59e493ca5770f5bf6af7b58261.json",
+  "versions": [
+    {
+      "sha256": "1e2b9f20f84e243d71c05821777a481119b49c59e493ca5770f5bf6af7b58261",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CompressData@BSSaveDataSystemUtilityFile_159b530@@QEAAXXZ",
+        "??_7LZ4Compression@@6B@",
+        "??_7ZLibCompression@@6B@",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "?g_seekOrigin1a41400@@3HB",
+        "??1AutoScrapBuffer@@QEAA@XZ"
+      ]
+    }
+  ]
+}

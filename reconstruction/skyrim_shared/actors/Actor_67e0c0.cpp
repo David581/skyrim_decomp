@@ -1,52 +1,38 @@
-// Source exposure: mixed (community declarations; CrashLogger PDB names; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
+// Source exposure: mixed (community declarations; CrashLogger PDB names; the public Fallout 4 sibling decompilation; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; class, method and parameter names were then taken from the sources labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// 0x67e0c0 Actor_67e0c0::Function67e0c0
-// CI hash: 0x67e0c0 ?Function67e0c0@Actor_67e0c0@@QEAAXIPEAVRef_67e0c0@@PEAVForm_67e0c0@@I@Z
-// Adapted bodies: none
+// 0x67e0c0 Actor::SayCrimeDialogue
+// CI hash: 0x67e0c0 ?SayCrimeDialogue@Actor@@QEAAXW4CRIME_TYPE@@PEAV1@PEAVTESObjectREFR@@I@Z
+// Adapted bodies: Actor::SayCrimeDialogue, revised after momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140d70000_e_o2.cpp:373 (CC0-1.0)
 #include "Actor_67e0c0.h"
 
-// Wraps creation of a reference handle, substituting the invalid sentinel when the
-// target reference's handle refcount bits are zero.
-struct RefHandle_67e0c0
+// Makes the actor remark on a crime: names the speaker and the item target for the line, stops what the
+// actor is saying and starts the remark. Dead actors and actors without a crime faction stay silent.
+void Actor::SayCrimeDialogue(CRIME_TYPE a_crimeType, Actor* a_criminal, TESObjectREFR* a_target, std::uint32_t a_subtype)
 {
-    std::uint32_t value;
-
-    explicit RefHandle_67e0c0(Ref_67e0c0* a_ref)
-    {
-        if (a_ref && (a_ref->refCount & 0x3FFu) == 0) {
-            value = g_invalidHandle219e55c;
-        } else {
-            CreateRefHandle17e4b0(&value, a_ref);
-        }
-    }
-};
-
-// Updates the actor's crime/dialogue target state and notifies the AI process when eligible.
-void Actor_67e0c0::Function67e0c0(std::uint32_t a_type, Ref_67e0c0* a_ref, Form_67e0c0* a_form, std::uint32_t a_arg4)
-{
-    if (VFunc99(true) || !GetCrimeFaction67ea40()) {
+    if (IsDead(true) || !GetCrimeFaction67ea40()) {
         return;
     }
 
-    if (a_form) {
-        const std::uint32_t handle = RefHandle_67e0c0(a_ref).value;
-        Ref_67e0c0* const targetRef = (a_form->formType == 0x3E) ? static_cast<Ref_67e0c0*>(a_form) : nullptr;
-        if (targetRef) {
-            g_tls658_67e0c0 = targetRef->baseObject;
+    if (a_target) {
+        const std::uint32_t criminalHandle = ObjectRefHandle(a_criminal).value;
+        Actor* const targetActor = a_target->formType == FormType67e0c0::kActor ? static_cast<Actor*>(a_target) : nullptr;
+        if (targetActor) {
+            g_dialogueSpeaker_tls_0x658 = targetActor->baseObject;
         } else {
-            g_tls658_67e0c0 = a_form->Function300440();
+            g_dialogueSpeaker_tls_0x658 = a_target->GetOwner();
         }
-        // Original binary behavior: action types 3 and 4 expect an actor form and dereference targetRef directly.
-        if (a_type == 3 || a_type == 4) {
-            g_tls658_67e0c0 = targetRef->baseObject;
-            dialogueItemTarget = RefHandle_67e0c0(targetRef).value;
+
+        // An attack or a murder always has an actor as its target, so the pointer is used without a test.
+        if (a_crimeType == CRIME_TYPE::kAttack || a_crimeType == CRIME_TYPE::kMurder) {
+            g_dialogueSpeaker_tls_0x658 = targetActor->baseObject;
+            dialogueItemTarget.value = ObjectRefHandle(targetActor).value;
         } else {
-            dialogueItemTarget = handle;
+            dialogueItemTarget.value = criminalHandle;
         }
     }
 
-    VFunc4F();
-    currentProcess->Function6f45c0(this, 3, a_arg4, a_form, nullptr, false, false, true, false);
-    g_tls658_67e0c0 = nullptr;
+    PauseCurrentDialogue();
+    currentProcess->ProcessGreet(this, kGreetDialogueType, a_subtype, a_target, nullptr, false, false, true, false);
+    g_dialogueSpeaker_tls_0x658 = nullptr;
 }

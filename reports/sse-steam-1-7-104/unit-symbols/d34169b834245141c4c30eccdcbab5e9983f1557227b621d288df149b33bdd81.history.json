@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d34169b834245141c4c30eccdcbab5e9983f1557227b621d288df149b33bdd81.json",
+  "versions": [
+    {
+      "sha256": "d34169b834245141c4c30eccdcbab5e9983f1557227b621d288df149b33bdd81",
+      "base": null,
+      "added": [
+        "?Function11f2db0@@YAXPEAPEAUObject11f2db0@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??1Array11f7590@@QEAA@XZ",
+        "??1Array11f7740@@QEAA@XZ",
+        "??_7?$BSTMessageQueue@V?$NiPointer@VNiAVObject@@@@@@6B@",
+        "??1Array11f7630@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

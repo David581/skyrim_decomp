@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/acf687f5fd96dafa590bdbaf3f8efbf35bf188143bbc78c9d33a3336eac56382.json",
+  "versions": [
+    {
+      "sha256": "acf687f5fd96dafa590bdbaf3f8efbf35bf188143bbc78c9d33a3336eac56382",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1bhkCharacterProxy@@UEAA@XZ",
+        "??_7bhkCharacterProxy@@6B@",
+        "?LockForWrite@bhkWorldLock@@QEAAXXZ",
+        "?Unk_30_1082b90@bhkRefObject@@QEAAXXZ",
+        "?g_proxyCount_3339990@@3HA",
+        "?UnlockForWrite@bhkWorldLock@@QEAAXXZ",
+        "??1bhkCharacterPointCollector@@QEAA@XZ",
+        "??1bhkSerializable@@UEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
 // Function824f60, Host824f60, Slot824f60, Item824f60, unk00, f18, ptr08, unk10, count18, slots: GUESS(low) STANDIN
+// kSlotCount, a_index: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -25,8 +26,11 @@ static_assert(sizeof(Slot824f60) == 0x18, "slot size");
 
 struct Host824f60
 {
-    std::uint64_t unk00;
-    Slot824f60 slots[1];
+    // guess: how many slots there are is not known here.
+    static constexpr std::size_t kSlotCount = 4;
+
+    std::uint64_t unk00;           // 00
+    Slot824f60 slots[kSlotCount];  // 08
 };
 static_assert(offsetof(Host824f60, slots) == 8, "slots offset");
 

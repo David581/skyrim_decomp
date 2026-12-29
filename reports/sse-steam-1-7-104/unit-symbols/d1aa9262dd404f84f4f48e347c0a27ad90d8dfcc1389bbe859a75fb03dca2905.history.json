@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d1aa9262dd404f84f4f48e347c0a27ad90d8dfcc1389bbe859a75fb03dca2905.json",
+  "versions": [
+    {
+      "sha256": "d1aa9262dd404f84f4f48e347c0a27ad90d8dfcc1389bbe859a75fb03dca2905",
+      "base": null,
+      "added": [
+        "?OnFocus@GFxEditTextCharacter@@UEAAXW4FocusEventType@@PEAVGFxASCharacterd95db0@@IW4FocusMovedType@@@Z",
+        "?GetLength@StyledTextd95db0@@QEBA_KXZ",
+        "?RestartCursor@EditorKitd95db0@@QEAAXXZ",
+        "?ClearHighlight@HighlighterOwnerd95db0@@QEAAX_K0@Z",
+        "?HideCursor@EditorKitd95db0@@QEAAXXZ",
+        "?SetModes@EditorKitd95db0@@QEAAX_N0@Z",
+        "?OnFocus@GFxASCharacterd95db0@@UEAAXW4FocusEventType@@PEAV1@IW4FocusMovedType@@@Z",
+        "?UpdateList@GFxEditTextCharacter@@QEAAXPEAVGFxMovieRoot@@@Z"
+      ]
+    }
+  ]
+}

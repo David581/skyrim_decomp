@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/41e8374e23b81d8b2f546a892aca3c3561d4a5a506c1c55f16fbbed8f54bc5ee.json",
+  "versions": [
+    {
+      "sha256": "41e8374e23b81d8b2f546a892aca3c3561d4a5a506c1c55f16fbbed8f54bc5ee",
+      "base": null,
+      "added": [
+        "__imp_strcpy_s",
+        "?DoDelete@LooseFileLocation_ed5030@BSResource@@UEAA?AW4ErrorCode@2@PEBD@Z",
+        "?Functioneb1380@Unlockeb1380@@QEAAIXZ",
+        "?NormalizePath_ed7070@@YAXPEBDPEADAEAPEBD2@Z",
+        "?DeleteFile_ec0250@@YA?AW4FileError_ed5030@@PEBD@Z"
+      ]
+    }
+  ]
+}

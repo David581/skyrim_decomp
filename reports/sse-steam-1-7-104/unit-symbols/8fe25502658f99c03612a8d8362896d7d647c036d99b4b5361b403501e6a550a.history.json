@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8fe25502658f99c03612a8d8362896d7d647c036d99b4b5361b403501e6a550a.json",
+  "versions": [
+    {
+      "sha256": "8fe25502658f99c03612a8d8362896d7d647c036d99b4b5361b403501e6a550a",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessCannibal@AIProcess@@QEAAXPEAVActor@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function7200b0@AIProcess@@QEAAXPEAVActor@@@Z",
+        "?Function6e96e0@AIProcess@@QEBA_NXZ",
+        "?SetupSpecialIdle@AIProcess@@QEAA_NPEAVActor@@IPEAVTESIdleForm@@_N2PEAVTESObjectREFR@@@Z",
+        "?Function686570@Actor@@QEAAX_N@Z",
+        "?Function6e96b0@AIProcess@@QEAAX_N@Z",
+        "?AddToProcedureIndexRunning@AIProcess@@QEAAXPEAVActor@@H@Z",
+        "?SendAssaultAlarm@Actor@@QEAAXPEAV1@_N@Z",
+        "?SetRunOncePackage@AIProcess@@QEAAXPEAVTESPackage@@PEAVActor@@@Z",
+        "?StopCurrentIdle@AIProcess@@QEAAXPEAVActor@@_N@Z",
+        "?g_player@@3PEAVPlayerCharacter@@EA",
+        "?SetAIDriven@PlayerCharacter@@QEAAX_N@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

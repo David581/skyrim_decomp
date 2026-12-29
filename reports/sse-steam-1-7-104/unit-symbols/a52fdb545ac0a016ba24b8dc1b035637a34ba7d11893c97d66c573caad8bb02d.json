@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?IsOverWaterTriangle@TESObjectREFR@@QEAA_NXZ": {
+      "rva": 6974016,
+      "size": 213
+    },
+    "?GetWaterHeight@TESObjectREFR@@QEBAMXZ": {
+      "rva": 3102816,
+      "size": null
+    },
+    "?g_pathing@@3PEAVPathing@@EA": {
+      "rva": 52294152,
+      "size": null
+    },
+    "?Function4d71a0@Pathing@@QEAA?AVBSPathingLocation@@PEAVTESObjectREFR@@@Z": {
+      "rva": 5075360,
+      "size": null
+    },
+    "??0FindTriangleForLocationWaterFilter@@QEAA@M@Z": {
+      "rva": 18583472,
+      "size": null
+    },
+    "?Function11b70d0@BSPathingLocation@@QEAA_NAEBVFindTriangleForLocationFilter@@@Z": {
+      "rva": 18575568,
+      "size": null
+    },
+    "?GetTrianglePoint11b6fc0@BSPathingLocation@@QEBA_NAEAUNavMeshTrianglePoint@@@Z": {
+      "rva": 18575296,
+      "size": null
+    },
+    "??_7FindTriangleForLocationFilter@@6B@": {
+      "rva": 25592840,
+      "size": null
+    },
+    "??1BSPathingLocation@@QEAA@XZ": {
+      "rva": 18574000,
+      "size": null
+    },
+    "??1FindTriangleForLocationWaterFilter@@UEAA@XZ": {
+      "rva": 7056736,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?IsOverWaterTriangle@TESObjectREFR@@QEAA_NXZ",
+        "rva": "0x6a6a40",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetWaterHeight@TESObjectREFR@@QEBAMXZ",
+        "rva": "0x2f5860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_pathing@@3PEAVPathing@@EA",
+        "rva": "0x31df208",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function4d71a0@Pathing@@QEAA?AVBSPathingLocation@@PEAVTESObjectREFR@@@Z",
+        "rva": "0x4d71a0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0FindTriangleForLocationWaterFilter@@QEAA@M@Z",
+        "rva": "0x11b8fb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function11b70d0@BSPathingLocation@@QEAA_NAEBVFindTriangleForLocationFilter@@@Z",
+        "rva": "0x11b70d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetTrianglePoint11b6fc0@BSPathingLocation@@QEBA_NAEAUNavMeshTrianglePoint@@@Z",
+        "rva": "0x11b6fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7FindTriangleForLocationFilter@@6B@",
+        "rva": "0x1868408",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1BSPathingLocation@@QEAA@XZ",
+        "rva": "0x11b6ab0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FindTriangleForLocationWaterFilter@@UEAA@XZ",
+        "rva": "0x6bad60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

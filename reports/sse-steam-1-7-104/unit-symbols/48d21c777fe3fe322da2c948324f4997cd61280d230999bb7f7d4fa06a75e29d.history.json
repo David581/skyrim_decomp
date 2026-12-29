@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/48d21c777fe3fe322da2c948324f4997cd61280d230999bb7f7d4fa06a75e29d.json",
+  "versions": [
+    {
+      "sha256": "48d21c777fe3fe322da2c948324f4997cd61280d230999bb7f7d4fa06a75e29d",
+      "base": null,
+      "added": [
+        "?AddBounds276de0@NiAVObject@@SAXPEAV1@AEAVNiPoint3@@1AEA_N2AEBV2@AEBVNiMatrix3@@AEBM_N@Z",
+        "?NiRTTI_bhkCollisionObject@@3UNiRTTI@@B",
+        "?NiRTTI_bhkRigidBody@@3UNiRTTI@@B",
+        "?NiRTTI_bhkRigidBodyT@@3UNiRTTI@@B",
+        "?SetRotationFromQuaternion@@YAXAEAUhkTransform@@AEBUhkQuaternion@@@Z",
+        "?g_havokToGame17f423c@@3MB",
+        "?TransformPoints@@YAXAEBVNiMatrix3@@AEBVNiPoint3@@IPEBV2@PEAV2@@Z",
+        "?g_renderer3331f40@@3VRenderer@BSGraphics@@A",
+        "?Renderer_Lock@@YAXPEAVRenderer@BSGraphics@@@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??3TriShapeMapping@@SAXPEAX_K@Z",
+        "?Renderer_Unlock@@YAXPEAVRenderer@BSGraphics@@@Z"
+      ]
+    }
+  ]
+}

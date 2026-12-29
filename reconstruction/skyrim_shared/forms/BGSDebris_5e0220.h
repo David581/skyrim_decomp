@@ -8,6 +8,8 @@
 // BGSDebris::GetData: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // unk02, unk04: GUESS(low)
 // TESForm, BGSPreloadable: from skyrim_shared/forms/TESForm_3f2180.h; BSSimpleList: from bscore/BSSimpleList_3f31b0.h; labelled there
+// BGSDebris::SpawnDebris: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// a_cell, a_position, a_count, a_scale: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -15,6 +17,9 @@
 
 #include "bscore/BSSimpleList_3f31b0.h"
 #include "skyrim_shared/forms/TESForm_3f2180.h"
+
+class NiPoint3;
+class TESObjectCELL;
 
 // One model of a kind of debris. The members after the file name are left out, a partial view.
 struct BGSDebrisData
@@ -33,6 +38,9 @@ class BGSDebris :
 public:
     // The models of the debris, one per node.
     const BSSimpleList<BGSDebrisData*>* GetData() const { return &data; }
+
+    // Throws the given number of pieces from a point.
+    void SpawnDebris(TESObjectCELL* a_cell, const NiPoint3& a_position, std::uint32_t a_count, float a_scale) const;  // compared: 0x25ed00
 
     BSSimpleList<BGSDebrisData*> data;  // 28
 };

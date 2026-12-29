@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "??0?$CombatNavmeshSearchT@VCombatPathingGoalPolicySearch@@VCombatPathingSearchPolicyStandard@@@@QEAA@PEAVCombatPathBuilder@@AEBVCombatPathingRequestPtr@@@Z": {
+      "rva": 9232864,
+      "size": 168
+    },
+    "??0CombatNavmeshSearch@@QEAA@PEAVCombatPathBuilder@@AEBVCombatPathingRequestPtr@@@Z": {
+      "rva": 9313632,
+      "size": null
+    },
+    "??0CombatPathingGoalPolicySearch@@QEAA@XZ": {
+      "rva": 9233856,
+      "size": null
+    },
+    "??_7?$CombatNavmeshSearchT@VCombatPathingGoalPolicySearch@@VCombatPathingSearchPolicyStandard@@@@6B@": {
+      "rva": 26625680,
+      "size": null
+    },
+    "?Setup@CombatPathingGoalPolicySearch@@QEAAXPEAVCombatNavmeshSearch@@@Z": {
+      "rva": 9214144,
+      "size": null
+    },
+    "?Setup@CombatPathingSearchPolicyStandard@@QEAAXPEAVCombatNavmeshSearch@@@Z": {
+      "rva": 9323552,
+      "size": null
+    },
+    "??1CombatNavmeshSearch@@UEAA@XZ": {
+      "rva": 8784192,
+      "size": null
+    },
+    "??1CombatPathingGoalPolicySearch@@QEAA@XZ": {
+      "rva": 9234384,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0?$CombatNavmeshSearchT@VCombatPathingGoalPolicySearch@@VCombatPathingSearchPolicyStandard@@@@QEAA@PEAVCombatPathBuilder@@AEBVCombatPathingRequestPtr@@@Z",
+        "rva": "0x8ce1e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CombatNavmeshSearch@@QEAA@PEAVCombatPathBuilder@@AEBVCombatPathingRequestPtr@@@Z",
+        "rva": "0x8e1d60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0CombatPathingGoalPolicySearch@@QEAA@XZ",
+        "rva": "0x8ce5c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7?$CombatNavmeshSearchT@VCombatPathingGoalPolicySearch@@VCombatPathingSearchPolicyStandard@@@@6B@",
+        "rva": "0x1964690",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Setup@CombatPathingGoalPolicySearch@@QEAAXPEAVCombatNavmeshSearch@@@Z",
+        "rva": "0x8c98c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Setup@CombatPathingSearchPolicyStandard@@QEAAXPEAVCombatNavmeshSearch@@@Z",
+        "rva": "0x8e4420",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatNavmeshSearch@@UEAA@XZ",
+        "rva": "0x860940",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1CombatPathingGoalPolicySearch@@QEAA@XZ",
+        "rva": "0x8ce7d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

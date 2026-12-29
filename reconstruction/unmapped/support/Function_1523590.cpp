@@ -1,21 +1,14 @@
-// Source exposure: mixed (community headers; the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing
+// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names through the included header; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: CC0-1.0
-// 0x1523590 Function_1523590::dtor_deleting
-// CI hash: 0x1523590 ?dtor_deleting@Function_1523590@@QEAAPEAV1@I@Z
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
+// 0x1523590 Function_1523590::`scalar deleting destructor'
+// CI hash: 0x1523590 ??_GFunction_1523590@@UEAAPEAXI@Z
 // Adapted bodies: none
 #include "Function_1523590.h"
 
-// Scalar deleting destructor written by hand with stand-in vftable symbols (guess).
-Function_1523590* Function_1523590::dtor_deleting(std::uint32_t a_flags)
+// Gives up the global pointer to the shader; the base releases the rest.
+Function_1523590::~Function_1523590()
 {
-    vftable0 = g_vtbl0_1523590;
-    vftable10 = g_vtbl10_1523590;
-    vftable18 = g_vtbl18_1523590;
-    g_inst_1523590 = nullptr;
-    Helper_1578a30(this);
-    if ((a_flags & 1) != 0) {
-        Helper_15a743c(this, sizeof(Function_1523590));
-    }
-    return this;
+    g_BSGrassShaderInstance = nullptr;
 }

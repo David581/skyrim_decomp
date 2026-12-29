@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/01420c60e852e38c7470bfb447021f52a4ee5cd6e28e6d2c37835dfae2817667.json",
+  "versions": [
+    {
+      "sha256": "01420c60e852e38c7470bfb447021f52a4ee5cd6e28e6d2c37835dfae2817667",
+      "base": null,
+      "added": [
+        "?Create@?$BSTDerivedCreator@VCombatAimController@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "?Create@?$BSTDerivedCreator@VCombatProjectileAimController@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7NiRefObject@@6B@",
+        "?ms_totalObjects@NiRefObject@@2JC",
+        "??_7CombatAimController@@6B@",
+        "??_7CombatProjectileAimController@@6B@"
+      ]
+    }
+  ]
+}

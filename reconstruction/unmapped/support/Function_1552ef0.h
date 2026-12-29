@@ -1,38 +1,21 @@
-// Source exposure: mixed (community headers; compared functions from the pinned image).
-// Code origin: original reconstruction from the pinned image listing. Stamped as a twin of Wave B exemplar 0x1523590 (unmapped/support/Function_1523590): source copied, names replaced by placeholders.
+// Source exposure: mixed (the executable's run-time type information; CrashLogger PDB names through the included header; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: CC0-1.0
-// Labels: v2
-// Function_1552ef0, Function_1552ef0::dtor_deleting, Helper_1578a30, Helper_15a743c, g_vtbl0_1552ef0, g_vtbl10_1552ef0, g_vtbl18_1552ef0, g_inst_1552ef0: GUESS(low)
+// Function_1552ef0: STANDIN EXE_RTTI; the class is BSSkyShader, the name here follows the file
+// BSSkyShader: EXE_RTTI; only declared
+// g_skyShader: GUESS(low); the name the merged unit of the constructor gives it (bsshader/BSSkyShader_15520e0.h)
 #pragma once
-#include <cstdint>
-#include <cstddef>
 
-extern std::uint8_t g_vtbl0_1552ef0[];
+#include "bsshader/BSShader_1578a30.h"
 
-extern std::uint8_t g_vtbl10_1552ef0[];
+class BSSkyShader;
 
-extern std::uint8_t g_vtbl18_1552ef0[];
-
-extern void* g_inst_1552ef0;
-
-void Helper_1578a30(void* a_self);
-
-void Helper_15a743c(void* a_self, std::size_t a_size);
-
-class Function_1552ef0
+class Function_1552ef0 : public BSShader
 {
 public:
-    Function_1552ef0* dtor_deleting(std::uint32_t a_flags);  // compared: 0x1552ef0
-
-    void* vftable0;
-    std::uint64_t unk08;
-    void* vftable10;
-    void* vftable18;
-    std::uint8_t unk20[0x70];
+    ~Function_1552ef0() override;  // the deleting destructor is compared: 0x1552ef0
 };
-
 static_assert(sizeof(Function_1552ef0) == 0x90, "Function_1552ef0 size");
 
-static_assert(offsetof(Function_1552ef0, vftable10) == 0x10, "vftable10 offset");
-
-static_assert(offsetof(Function_1552ef0, vftable18) == 0x18, "vftable18 offset");
+// The one sky shader.
+extern BSSkyShader* g_skyShader;

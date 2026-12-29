@@ -11,6 +11,6 @@ void FixedVector12724c0::moveToHeap(std::size_t a_capacity)
 {
     heap.reserve(a_capacity);
     for (std::size_t i = 0; i < count; ++i) {
-        heap.push_back(local()[i]);
+        heap.push_back(local[i]);
     }
 }

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ec84b5fdfb2b5840cc61e3c19bcfbaa6a8538abaa1d365c2177e00bcbd71dde1.json",
+  "versions": [
+    {
+      "sha256": "ec84b5fdfb2b5840cc61e3c19bcfbaa6a8538abaa1d365c2177e00bcbd71dde1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?LoadGame@InventoryEntryData@@QEAAXPEAVBGSLoadGameBuffer@@PEAVTESObjectREFR@@@Z",
+        "?ReadFormID@BGSLoadGameBuffer@@QEAA_NAEAI@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??_R0?AVTESBoundObject@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?LoadVariableSizedValue@BGSLoadGameBuffer@@QEAAIXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0ExtraDataList@@QEAA@XZ",
+        "?LoadGame@ExtraDataList@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?HasTypeUnsafe@ExtraDataList@@QEBA_NW4ExtraDataType@@@Z",
+        "?UnlockForRead@BSReadWriteLock@@QEAAXXZ",
+        "?GetReferenceHandle@ExtraDataList@@QEBA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?GetLeveledItemBase@ExtraDataList@@QEBAPEAVTESLevItem@@XZ",
+        "?g_invalidHandle219e55c@@3IB",
+        "?SetReferenceHandle@ExtraDataList@@QEAAXAEBV?$BSPointerHandle@VTESObjectREFR@@@@@Z",
+        "??1ExtraDataList@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "?GetByType@ExtraDataList@@QEBAPEAVBSExtraData@@W4ExtraDataType@@@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1BSReadLockGuard@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

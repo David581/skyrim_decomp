@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "?Invoke@?$CallableBase@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAUFileChunkParams@bnet@@@Z@detail@bnet_std@@UDownloadHandler_12ec1e0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAUFileChunkParams@bnet@@@Z@detail@bnet_std@@UEAAX$$QEAUFileChunkParams@bnet@@@Z": {
+      "rva": 19841504,
+      "size": 233
+    },
+    "??0FileChunkParams@bnet@@QEAA@$$QEAU01@@Z": {
+      "rva": 19403072,
+      "size": null
+    },
+    "?Function12b4840@@YAIPEBX@Z": {
+      "rva": 19613760,
+      "size": null
+    },
+    "?g_sentinel_1ae4400_12eb060@@3_KA": {
+      "rva": 28197888,
+      "size": null
+    },
+    "?ReadNext12ed9c0@@YAXPEAUStream12eb060@@PEBX_K@Z": {
+      "rva": 19847616,
+      "size": null
+    },
+    "?FinishDownload_12ec650@@YAX_KW4BNetResult@BSPlatform@@PEAUDownloadBuffer_12ec1e0@@@Z": {
+      "rva": 19842640,
+      "size": null
+    },
+    "??1FileChunkParams@bnet@@QEAA@XZ": {
+      "rva": 19405792,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Invoke@?$CallableBase@VICopyableCallable@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAUFileChunkParams@bnet@@@Z@detail@bnet_std@@UDownloadHandler_12ec1e0@@@?$FunctionImpl@UCopyable@attrib@detail@bnet_std@@$$A6AX$$QEAUFileChunkParams@bnet@@@Z@detail@bnet_std@@UEAAX$$QEAUFileChunkParams@bnet@@@Z",
+        "rva": "0x12ec1e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0FileChunkParams@bnet@@QEAA@$$QEAU01@@Z",
+        "rva": "0x1281140",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function12b4840@@YAIPEBX@Z",
+        "rva": "0x12b4840",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_sentinel_1ae4400_12eb060@@3_KA",
+        "rva": "0x1ae4400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadNext12ed9c0@@YAXPEAUStream12eb060@@PEBX_K@Z",
+        "rva": "0x12ed9c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?FinishDownload_12ec650@@YAX_KW4BNetResult@BSPlatform@@PEAUDownloadBuffer_12ec1e0@@@Z",
+        "rva": "0x12ec650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??1FileChunkParams@bnet@@QEAA@XZ",
+        "rva": "0x1281be0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

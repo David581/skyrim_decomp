@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/6b6803a486dafda4ea1749dac2b2a24136463240245f445285c582457988b28f.json",
+  "versions": [
+    {
+      "sha256": "6b6803a486dafda4ea1749dac2b2a24136463240245f445285c582457988b28f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?Create@?$BSTDerivedCreator@VCombatCoverSearchDebugData@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "?Create@?$BSTDerivedCreator@VCombatPathingDebugData@@VCombatObject@@@@UEBAPEAVCombatObject@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??_7NiRefObject@@6B@",
+        "?ms_totalObjects@NiRefObject@@2JC",
+        "??_7CombatCoverSearchDebugData@@6B@",
+        "??0BSTArrayHeapAllocator@@QEAA@XZ",
+        "??0BSTArrayBase@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z",
+        "??1CombatObject@@UEAA@XZ",
+        "??1?$NiPointer@VNiRefObject@@@@QEAA@XZ",
+        "??1BSTArrayHeapAllocator@@QEAA@XZ",
+        "??_7CombatPathingDebugData@@6B@",
+        "??1?$BSTArray@VDebugElement10@@@@QEAA@XZ",
+        "??1?$BSTArray@VDebugElement28@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

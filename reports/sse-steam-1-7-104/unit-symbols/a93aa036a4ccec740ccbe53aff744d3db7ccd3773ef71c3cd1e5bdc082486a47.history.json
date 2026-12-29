@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a93aa036a4ccec740ccbe53aff744d3db7ccd3773ef71c3cd1e5bdc082486a47.json",
+  "versions": [
+    {
+      "sha256": "a93aa036a4ccec740ccbe53aff744d3db7ccd3773ef71c3cd1e5bdc082486a47",
+      "base": null,
+      "added": [
+        "?Update@NiPSysColorModifier@@UEAA_NMPEAVNiPSysData@@PEAUNiPoint3@@1PEAVNiColorA@@@Z",
+        "?GenInterp@NiColorKey@@SA?AVNiColorA@@MPEBV1@W4KeyType@@IAEAIE@Z"
+      ]
+    }
+  ]
+}

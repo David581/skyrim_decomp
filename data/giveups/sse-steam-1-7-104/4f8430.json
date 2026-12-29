@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x4f8430",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "void and bool returns",
+        "body mirroring the matched Write unit"
+      ],
+      "still_differs": "the last call does not become a tail call, and unwind coverage is missing",
+      "suspected_cause": "an address-taken local passed earlier blocks the tail call, cookbook rule 46",
+      "best_similarity": 10.42,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

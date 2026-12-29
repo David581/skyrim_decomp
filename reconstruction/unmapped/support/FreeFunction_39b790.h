@@ -1,29 +1,31 @@
 // SPDX-License-Identifier: CC0-1.0
-// Source exposure: binary-analysis (the pinned image listing).
+// Source exposure: binary-analysis (the pinned image listing). Also the declarations of unmapped/support/FreeFunction_4a6710.h, labelled there.
 // Code origin: original reconstruction from the pinned image listing.
-// Context39b790, unknown, source, reserved, mode, Scratch39b790, storage, Request39b790, argument, scratch, flag, initialize39b790, populate39b790, dispatch39b790, Function39b790, context: GUESS(low)
+// Function39b790, Context39b790, mode, unk00, unk10, source, Request39b790, argument, result, flag, dispatch39b790, context, request: GUESS(low)
+// Result_4a6710, Form_4a6710, Function4a6710: from the included header, labelled there
 #pragma once
 
+#include <cstddef>
+#include <cstdint>
+
+#include "FreeFunction_4a6710.h"
+
 struct Context39b790 {
-    char unknown[8];
-    void* source;
-    char reserved[15];
-    unsigned char mode;
+    std::uint8_t unk00[8];    // 00
+    Form_4a6710* source;      // 08
+    std::uint8_t unk10[15];   // 10
+    std::uint8_t mode;        // 1F
 };
+static_assert(offsetof(Context39b790, mode) == 0x1F, "Context39b790::mode offset");
 
-struct Scratch39b790 {
-    unsigned long long storage[8];
-};
-
+// What the dispatch gets: the argument, the form, what was found for the form, and the flag.
 struct Request39b790 {
     void* argument;
-    void* source;
-    Scratch39b790* scratch;
+    Form_4a6710* source;
+    Result_4a6710* result;
     unsigned char flag;
 };
 
-extern "C" void initialize39b790(Scratch39b790*);
-extern "C" void populate39b790(Scratch39b790*, void*);
-extern "C" void dispatch39b790(Context39b790*, Request39b790*);
+extern "C" void dispatch39b790(Context39b790* context, Request39b790* request);
 
 void Function39b790(Context39b790* context, void* argument, unsigned char flag);

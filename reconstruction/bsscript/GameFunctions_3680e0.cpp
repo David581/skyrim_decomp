@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing; names as labelled in the header
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // 0x3680e0 GameFunctions::GoToJail
+// CI hash: 0x3680e0 ?GoToJail@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z
 // Adapted bodies: none
 #include "GameFunctions_3680e0.h"
 
@@ -24,8 +25,9 @@ bool GameFunctions::GoToJail(const SCRIPT_PARAMETER* a_paramInfo, ScriptData* a_
             if (!faction) {
                 faction = actor->GetCrimeFaction();
             }
-            // Each flag is tested as not above zero rather than as equal to zero; only that spelling compiles to the same code.
-            g_player3230778->GoToPrison(faction, keepInventory <= 0, notRealJail <= 0);
+            const bool keep = keepInventory > 0;
+            const bool notReal = notRealJail > 0;
+            g_player3230778->GoToPrison(faction, !keep, !notReal);
         }
     }
     return true;

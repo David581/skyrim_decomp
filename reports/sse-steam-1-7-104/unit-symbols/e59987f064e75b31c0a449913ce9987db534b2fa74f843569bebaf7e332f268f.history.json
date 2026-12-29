@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e59987f064e75b31c0a449913ce9987db534b2fa74f843569bebaf7e332f268f.json",
+  "versions": [
+    {
+      "sha256": "e59987f064e75b31c0a449913ce9987db534b2fa74f843569bebaf7e332f268f",
+      "base": null,
+      "added": [
+        "__real@3d086595",
+        "__xmm@7fffffff7fffffff7fffffff7fffffff",
+        "?ProcessImpacts@MissileProjectile@@QEAA_NXZ",
+        "?Function7fbfa0@Projectile@@QEAAMXZ",
+        "?ProcessImpacts@Projectile@@QEAA_NXZ",
+        "?g_vats31a5720@@3PEAVVATS@@EA",
+        "?SetFirstProjectile@VATS@@QEAAXPEAVProjectile@@@Z",
+        "?SetLastProjectile@VATS@@QEAAXPEAVProjectile@@@Z",
+        "?ProcessStick@MissileProjectile@@QEAAXXZ",
+        "?ProcessImpale@MissileProjectile@@QEAAXXZ",
+        "?ProcessBounce@MissileProjectile@@QEAAXXZ",
+        "?Kill@Projectile@@QEAAXXZ"
+      ]
+    }
+  ]
+}

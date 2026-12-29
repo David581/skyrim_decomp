@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/b5c8b2b0ad0523d4ebdf3134a85af077bb9b33c937f957520367d3705f2b624c.json",
+  "versions": [
+    {
+      "sha256": "b5c8b2b0ad0523d4ebdf3134a85af077bb9b33c937f957520367d3705f2b624c",
+      "base": null,
+      "added": [
+        "__imp_FindFirstFileA",
+        "__imp_FindNextFileA",
+        "?Next@FileSearch_ec0ce0@@QEAA?AW4ErrorCode@1@AEA_N@Z"
+      ]
+    }
+  ]
+}

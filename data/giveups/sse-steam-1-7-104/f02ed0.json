@@ -18,6 +18,23 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Used scalar FieldAt reads for the center, translate, and radius update under fpfast.",
+        "Reconstructed the subtraction and length form with the componentwise copy shape."
+      ],
+      "still_differs": "Candidate is 138 bytes with the same instructions but a different xmm register assignment.",
+      "suspected_cause": "The target NiPoint3 length expression form and register allocation were not recovered.",
+      "best_similarity": 39.13,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }

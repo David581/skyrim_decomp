@@ -1,0 +1,247 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "mac-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "a8d0e2e682f38589da1f0cac93f8284f396ee954c5702999629c38ae350bda93",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/bscore/AutoMemContext.h",
+          "reconstruction/bscore/MemoryManager.h",
+          "reconstruction/bshavok/bhkWorld_104ac30.h",
+          "reconstruction/bshavok/hkArray.h",
+          "reconstruction/bshavok/hkBool.h",
+          "reconstruction/bshavok/hkReferencedObject.h",
+          "reconstruction/bshavok/hkVector4.h",
+          "reconstruction/bshavok/hkpSolverInfo_10d9d10.h",
+          "reconstruction/gamebryo/nimain/NiObject_150ed00.h",
+          "reconstruction/skyrim_shared/pathfinding/NiAVObject_4cf2c0.cpp",
+          "reconstruction/skyrim_shared/pathfinding/NiAVObject_4cf2c0.h",
+          "reconstruction/unmapped/support/NiPointer.h",
+          "reconstruction/unmapped/support/Owner10a20d0_10a20d0.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a582c70c4aa2cc51792de5197098881094d8ebb8",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "mac-wine",
+      "loader": "wine",
+      "machine": "maintainer-mac",
+      "os": "macos"
+    },
+    "head_sha": "fa2e283341315ed079a85b1decc50e1878b70232",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "34d171ee834ef1cbaa190483d65b9b45674da743fe02d188f89f2b0baa9052d7",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "54ba74cc1c051768ce736debd8810a332de8f6de37982f138e4055d1d06467f7",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52412458032,
+    "rva": "0x4cf2c0",
+    "schema": 2,
+    "source_sha256": "16e11228dcde00dfb0d4b2535024fac4d9ecc29e043206df3b3727b9f7bffa79",
+    "status": "pass",
+    "symbols": [
+      "?AddNavmeshObstaclesRecursive@NiAVObject@@QEAA_NAEBV?$NiPointer@VBSNavmeshReferenceObstacleArray@@@@_N@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "34d171ee834ef1cbaa190483d65b9b45674da743fe02d188f89f2b0baa9052d7",
+      "normalized_sha256": "54ba74cc1c051768ce736debd8810a332de8f6de37982f138e4055d1d06467f7",
+      "rva": 5042880,
+      "size": 470
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/skyrim_shared/pathfinding/NiAVObject_4cf2c0.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "Claude (claude-opus-5-6) and Codex (gpt-6.3-astra)",
+  "function_id": "sse-steam-1-7-104-0x4cf2c0",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "mac-wine",
+      "compiled_on": "mac-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "0e7063fc3ba1daa1a91d44bf9fe68039fd44f36e15787de65053e4c2a1f85031",
+          "code_sections": 3,
+          "object_sha256": "a8d0e2e682f38589da1f0cac93f8284f396ee954c5702999629c38ae350bda93"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 56,
+          "code_bytes_exact": 414,
+          "code_bytes_total": 470,
+          "eh": {
+            "bytes": 144,
+            "handlers": {
+              "__CxxFrameHandler3": 1
+            },
+            "int_fields": 15,
+            "ref_fields": 15,
+            "structures": {
+              "funcinfo": 1,
+              "ip_to_state": 6,
+              "unwind_map_entry": 3
+            },
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 8,
+          "funclet_bytes_exact": 16,
+          "funclet_bytes_total": 24,
+          "funclet_end_evidence": {
+            "compared-code": 1,
+            "funclet-entry": 1
+          },
+          "funclet_ranges": [
+            [
+              23535744,
+              12
+            ],
+            [
+              23535756,
+              12
+            ]
+          ],
+          "funclet_sections": 2,
+          "relocations_by_type": {
+            "REL32": 15,
+            "REL32_1": 1
+          },
+          "runtime_actions": [
+            {
+              "iat_rva": 24939104,
+              "import": "__std_terminate",
+              "module": "vcruntime140.dll",
+              "rva": 22714318,
+              "size": 6,
+              "symbol": "__std_terminate"
+            }
+          ],
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 24,
+          "unwind_chained_entries": 0,
+          "unwind_entries": 1
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 5042880,
+          "size": 470,
+          "symbol": "?AddNavmeshObstaclesRecursive@NiAVObject@@QEAA_NAEBV?$NiPointer@VBSNavmeshReferenceObstacleArray@@@@_N@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/skyrim_shared/pathfinding/NiAVObject_4cf2c0.cpp",
+          "source_revision": "16e11228dcde00dfb0d4b2535024fac4d9ecc29e043206df3b3727b9f7bffa79"
+        },
+        "symbol_map_sha256": "7d50b0ebb3dbb7c9d92d4aaed6ca059448f3c3cc3c2a0a8975dddfc8e3804b9f",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x4cf2c0"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/skyrim_shared/pathfinding/NiAVObject_4cf2c0.cpp",
+    "digest": "16e11228dcde00dfb0d4b2535024fac4d9ecc29e043206df3b3727b9f7bffa79",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/bscore/AutoMemContext.h",
+      "reconstruction/bscore/MemoryManager.h",
+      "reconstruction/bshavok/bhkWorld_104ac30.h",
+      "reconstruction/bshavok/hkArray.h",
+      "reconstruction/bshavok/hkBool.h",
+      "reconstruction/bshavok/hkReferencedObject.h",
+      "reconstruction/bshavok/hkVector4.h",
+      "reconstruction/bshavok/hkpSolverInfo_10d9d10.h",
+      "reconstruction/gamebryo/nimain/NiObject_150ed00.h",
+      "reconstruction/skyrim_shared/pathfinding/NiAVObject_4cf2c0.cpp",
+      "reconstruction/skyrim_shared/pathfinding/NiAVObject_4cf2c0.h",
+      "reconstruction/unmapped/support/NiPointer.h",
+      "reconstruction/unmapped/support/Owner10a20d0_10a20d0.h"
+    ]
+  },
+  "submitter": "tooandrew",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/7d50b0ebb3dbb7c9d92d4aaed6ca059448f3c3cc3c2a0a8975dddfc8e3804b9f.json",
+    "sha256": "7d50b0ebb3dbb7c9d92d4aaed6ca059448f3c3cc3c2a0a8975dddfc8e3804b9f"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

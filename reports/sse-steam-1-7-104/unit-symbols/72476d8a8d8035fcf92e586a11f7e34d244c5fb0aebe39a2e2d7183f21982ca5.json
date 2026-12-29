@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?LoadBink@Movie@@QEAA_NPEBD_N11@Z": {
+      "rva": 18554672,
+      "size": 275
+    },
+    "?OpenBink@Movie@@QEAA_NPEBD_N11@Z": {
+      "rva": 18554304,
+      "size": null
+    },
+    "?g_moviePlayer_33508d0@@3PEAVMoviePlayer@@EA": {
+      "rva": 53807312,
+      "size": null
+    },
+    "?CalculateScale@MoviePlayer@@QEAAMII_N@Z": {
+      "rva": 18563808,
+      "size": null
+    },
+    "?CalculateXOffset@MoviePlayer@@QEAAMMI_N@Z": {
+      "rva": 18563888,
+      "size": null
+    },
+    "?CalculateYOffset@MoviePlayer@@QEAAMMI_N@Z": {
+      "rva": 18563984,
+      "size": null
+    },
+    "?OpenVideoTexture_11b2990@@YAPEAUVideoTexture@@IIIIMMM@Z": {
+      "rva": 18557328,
+      "size": null
+    },
+    "?g_noTextureFormat_1abb380@@3QBDB": {
+      "rva": 28029824,
+      "size": null
+    },
+    "?Function1c9850@Unlock1c9850@@SAHPEAXPEBDZZ": {
+      "rva": 1874000,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?LoadBink@Movie@@QEAA_NPEBD_N11@Z",
+        "rva": "0x11b1f30",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?OpenBink@Movie@@QEAA_NPEBD_N11@Z",
+        "rva": "0x11b1dc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_moviePlayer_33508d0@@3PEAVMoviePlayer@@EA",
+        "rva": "0x33508d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateScale@MoviePlayer@@QEAAMII_N@Z",
+        "rva": "0x11b42e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateXOffset@MoviePlayer@@QEAAMMI_N@Z",
+        "rva": "0x11b4330",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CalculateYOffset@MoviePlayer@@QEAAMMI_N@Z",
+        "rva": "0x11b4390",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?OpenVideoTexture_11b2990@@YAPEAUVideoTexture@@IIIIMMM@Z",
+        "rva": "0x11b2990",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?g_noTextureFormat_1abb380@@3QBDB",
+        "rva": "0x1abb380",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function1c9850@Unlock1c9850@@SAHPEAXPEBDZZ",
+        "rva": "0x1c9850",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

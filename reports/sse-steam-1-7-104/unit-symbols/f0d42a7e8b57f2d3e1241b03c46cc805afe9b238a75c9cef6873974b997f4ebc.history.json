@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f0d42a7e8b57f2d3e1241b03c46cc805afe9b238a75c9cef6873974b997f4ebc.json",
+  "versions": [
+    {
+      "sha256": "f0d42a7e8b57f2d3e1241b03c46cc805afe9b238a75c9cef6873974b997f4ebc",
+      "base": null,
+      "added": [
+        "__imp__strnicmp",
+        "__CxxFrameHandler3",
+        "?EnableStoryManagerLogging@ConsoleFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "_Init_thread_epoch",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?$TSS0@?1??GetSingleton@BGSStoryEventManager@@SAPEAV2@XZ@4HA",
+        "_Init_thread_header",
+        "?g_31dfd00@?1??GetSingleton@BGSStoryEventManager@@SAPEAV2@XZ@4V2@A",
+        "??0BGSStoryEventManager@@QEAA@XZ",
+        "??__Fg_31dfd00@?1??GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "?GetEvent_5331e0@@YAPEAVBGSRegisteredStoryEvent@@PEAVBGSStoryEventManager@@I@Z",
+        "?GetName_532f30@BGSRegisteredStoryEvent@@QEBAPEBDXZ",
+        "?g_setting20b3b10@@3_NA",
+        "?g_setting20b3b28@@3HA",
+        "?g_string1837680@@3QBDB",
+        "?g_string1837688@@3QBDB",
+        "?g_format1842520@@3QBDB",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ",
+        "?g_format18424f0@@3QBDB",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

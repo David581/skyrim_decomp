@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0419b9d9b4f1723ef170ff20ae88e9e815fd39282c4e9648ef8555259ac560af.json",
+  "versions": [
+    {
+      "sha256": "0419b9d9b4f1723ef170ff20ae88e9e815fd39282c4e9648ef8555259ac560af",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??0NiParticleMeshesData_f15530@@QEAA@XZ",
+        "??0NiParticlesData_f15530@@QEAA@XZ",
+        "??_7NiParticleMeshesData_f15530@@6B@",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0NiNode_f15530@@QEAA@I@Z",
+        "??1NiParticlesData_f15530@@UEAA@XZ",
+        "??1?$NiPointer@VNiNode_f15530@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

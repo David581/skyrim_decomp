@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/e7857f253b4271f32a1c45b8d2d571394381a37d848ea7cb9cd6d081a0ae10f1.json",
+  "versions": [
+    {
+      "sha256": "e7857f253b4271f32a1c45b8d2d571394381a37d848ea7cb9cd6d081a0ae10f1",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ShowLimitedRaceMenu_1409797B0_0@@YAXXZ",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_limitedRaceMenuFlag@@3_NA",
+        "?g_interfaceStrings@@3PEAUInterfaceStrings@@EA",
+        "?g_uiMessageQueue@@3PEAVUIMessageQueue@@EA",
+        "?AddMessage@UIMessageQueue@@QEAAXAEBUBSFixedString@@IPEAX@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f5b85ffd8ff9365d78cd43ef9765a44e58443a1f8c06dbd1d6aee6255980c638.json",
+  "versions": [
+    {
+      "sha256": "f5b85ffd8ff9365d78cd43ef9765a44e58443a1f8c06dbd1d6aee6255980c638",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "?SetLandData@@YAXPEAVBSDynamicTriShape@@PEBUNiColorA@@1@Z",
+        "?PackFloats@@YAXPEAEIPEBMIIMMPEBG@Z"
+      ]
+    }
+  ]
+}

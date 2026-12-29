@@ -1,46 +1,26 @@
-// Source exposure: mixed (pinned image and published community declarations).
+// Source exposure: mixed (the image's run-time type information; community declarations; the pinned image listing).
+// Code origin: original reconstruction from the pinned image listing; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// BSShaderMaterial, BSLightingShaderMaterialBase, BSLightingShaderMaterial, BSLightingShaderMaterialSnow, BSLightingShaderMaterialHairTint, BSLightingShaderMaterialFacegenTint, Create, CopyMembers, DoIsCopy, ComputeCRC32, GetDefault, GetFeature, GetType, OnLoadTextureSet, ClearTextures, ReceiveValuesFromRootMaterial, GetTextures, SaveBinary, LoadBinary, _refCount: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// ShaderMemoryManager, shaderMemoryManager, Initialize, Allocate, state, TintColor, tint, snow, defaults, fields: GUESS(low) STANDIN
-// Creator entry, allocation size, base-constructor call and complete initialization: OBSERVED
-// Code origin: original creators and heap wrapper; declarations and constructor shapes adapted from existing reconstruction/bsshader material units. Adapted bodies: constructor initialization only.
-/*
-MIT License
-
-Copyright (c) 2018 Ryan-rsm-McKenzie
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-*/
+// BSLightingShaderMaterialSnow: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) EXE_RTTI
+// Create, CopyMembers, ComputeCRC32, GetFeature, SaveBinary, LoadBinary, sparkleParams: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// The base class, the memory manager, SnowParameters and snowDefaults come from the included header.
 #pragma once
+
 #include "BSLightingShaderMaterialBase_1528000.h"
 
 class BSLightingShaderMaterialSnow : public BSLightingShaderMaterialBase
 {
 public:
-    BSLightingShaderMaterialSnow();
-    ~BSLightingShaderMaterialSnow() override;
-    BSShaderMaterial* Create() override;
-    void CopyMembers(BSShaderMaterial*) override;
-    void SaveBinary(NiStream&) override;
-    void LoadBinary(NiStream&) override;
-    Feature GetFeature() const override;
-    unsigned int ComputeCRC32(unsigned int seed) override;
-    SnowParameters snow;
+    // Starts with the engine's default snow parameters.
+    BSLightingShaderMaterialSnow() : sparkleParams(snowDefaults) {}
+    ~BSLightingShaderMaterialSnow() override;                       // 00
+    BSShaderMaterial* Create() override;                            // 01; compared: 0x1528000
+    void CopyMembers(BSShaderMaterial* a_src) override;             // 02
+    unsigned int ComputeCRC32(unsigned int a_seed) override;        // 04
+    Feature GetFeature() const override;                            // 06
+    void SaveBinary(NiStream& a_stream) override;                   // 0C
+    void LoadBinary(NiStream& a_stream) override;                   // 0D
+
+    SnowParameters sparkleParams;  // A0
 };
-static_assert(sizeof(BSLightingShaderMaterialSnow) == 0xB0, "material allocation size");
+static_assert(sizeof(BSLightingShaderMaterialSnow) == 0xB0, "the allocation size Create requests");

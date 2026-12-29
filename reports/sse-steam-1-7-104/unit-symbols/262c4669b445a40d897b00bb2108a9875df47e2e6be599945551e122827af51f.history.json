@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/262c4669b445a40d897b00bb2108a9875df47e2e6be599945551e122827af51f.json",
+  "versions": [
+    {
+      "sha256": "262c4669b445a40d897b00bb2108a9875df47e2e6be599945551e122827af51f",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "__CxxFrameHandler3",
+        "?Load@TESImageSpace@@UEAA_NPEAVTESFile@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?GetFormType@TESFile@@QEAAEXZ",
+        "?Function1e6900@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?FinishInitItem@TESForm@@QEAAX_N@Z",
+        "??0ImageSpaceBaseData@@QEAA@XZ",
+        "?GetCurrentSubRecordType@TESFile@@QEAAHXZ",
+        "?Function1536ec0@ImageSpaceBaseData@@QEAAXXZ",
+        "?ReadData@TESFile@@QEAA_NPEAXI@Z",
+        "??0AutoScrapBuffer@@QEAA@_KI@Z",
+        "??1AutoScrapBuffer@@QEAA@XZ",
+        "?Function1e6640@TESForm@@QEAAXPEAVTESFile@@@Z",
+        "?Function1536f20@ImageSpaceBaseData@@QEAAXXZ",
+        "?Function1536ef0@ImageSpaceBaseData@@QEAAXXZ",
+        "?Function1536e90@ImageSpaceBaseData@@QEAAXXZ",
+        "?SeekNextSubrecord@TESFile@@QEAA_NXZ",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

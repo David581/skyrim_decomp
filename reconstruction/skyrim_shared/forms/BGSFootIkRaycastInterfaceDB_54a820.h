@@ -5,6 +5,7 @@
 // BGSFootIkRaycastInterfaceDB, BGSFootIkRaycastInterfaceDB::KillSDM, BSIFootIkRaycastInterfaceDB: SIBLING(fo4-private@1b765c70, author-permission)
 // BSTSingletonSDM: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a minimal single-parameter stand-in
 // BSIFootIkRaycastInterfaceDB::pInstanceS, BSTSingletonSDM::KillSDM, BSTSingletonSDM::pInstance: GUESS(medium); names from the sibling body, declared outside the permitted folders
+// BSTSingletonSDM::GetSingleton, instance: GUESS(low)
 #pragma once
 
 #include <cstdint>
@@ -22,11 +23,13 @@ template <class T>
 class BSTSingletonSDM
 {
 public:
+    static T* GetSingleton() { return pInstance; }
+
     static void KillSDM()
     {
-        if (pInstance)
+        if (T* const instance = GetSingleton())
         {
-            pInstance->~T();
+            instance->~T();
             pInstance = nullptr;
         }
     }

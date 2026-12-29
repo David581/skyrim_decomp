@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/f78b245f782501a7fad9481040a09c9a812eb56f26ee0fd30cbdbd8293332b4f.json",
+  "versions": [
+    {
+      "sha256": "f78b245f782501a7fad9481040a09c9a812eb56f26ee0fd30cbdbd8293332b4f",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateDynamicTriShape@Renderer@BSGraphics@@QEAAPEAUDynamicTriShape@2@PEBXI_KIPEBGI@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "?Function10c240@@YAXPEAX_KPEBX1@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

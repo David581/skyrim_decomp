@@ -3,11 +3,12 @@
 // Code origin: original reconstruction from the pinned image listing.
 // Recipe: reconstruction/recipes/o2-fpfast.json
 // 0x15464e0 Function15464e0
+// CI hash: 0x15464e0 ?Function15464e0@@YA_NXZ
 // Adapted bodies: none.
 #include "FreeFunction_15464e0.h"
 
-// Check for a nondefault component while the global block is clear.
+// Answers whether either component differs from one while the block is clear.
 bool Function15464e0()
 {
-    return !g_blocked_15464e0 && (!(g_x_15464e0 == g_default_15464e0 && g_y_15464e0 == g_default_15464e0));
+    return !g_blocked_15464e0 && (!(g_x_15464e0 == 1.0f && g_y_15464e0 == 1.0f));
 }

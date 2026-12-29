@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8b64013f0ae023426c75916e99b557cdac0912a9d8599acab9ef02ce50edfa2e.json",
+  "versions": [
+    {
+      "sha256": "8b64013f0ae023426c75916e99b557cdac0912a9d8599acab9ef02ce50edfa2e",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?ModifyInitialAnimationState@ActorMagicCaster@@UEAAXXZ",
+        "??0BGSLoadGameBuffer@@QEAA@XZ",
+        "??0BGSLoadFormData@@QEAA@XZ",
+        "??_7BGSLoadFormBuffer@@6B@",
+        "?FillLoadFormBuffer@BGSLoadGameSubBuffer@@QEAAXAEAVBGSLoadFormBuffer@@PEAVTESForm@@@Z",
+        "??_7AnimationStreamLoadGame@@6B@",
+        "?LoadAnimationGraphManager@IAnimationGraphManagerHolder@@QEAA_NAEAVIAnimationStreamRead@@@Z",
+        "?DeleteBuffer@BGSLoadGameSubBuffer@@QEAAXXZ",
+        "??1IAnimationStreamRead@@UEAA@XZ",
+        "??1BGSLoadGameBuffer@@UEAA@XZ",
+        "??1BGSLoadFormBuffer@@UEAA@XZ",
+        "??1AnimationStreamLoadGame@@UEAA@XZ"
+      ]
+    }
+  ]
+}

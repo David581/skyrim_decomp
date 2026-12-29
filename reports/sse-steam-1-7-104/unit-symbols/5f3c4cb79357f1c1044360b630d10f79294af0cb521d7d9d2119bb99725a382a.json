@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?Set@GFxExporterInfo_df67f0@@QEAAXGIPEBD0IPEBVCodecList_df67f0@@@Z": {
+      "rva": 14641136,
+      "size": 218
+    },
+    "??_C@_00CNPNBAHC@@": {
+      "rva": 28672032,
+      "size": null
+    },
+    "??4GString@@QEAAAEAV0@PEBD@Z": {
+      "rva": 13620288,
+      "size": null
+    },
+    "?SetSize@CodecList_df67f0@@QEAAX_K@Z": {
+      "rva": 14641008,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?Set@GFxExporterInfo_df67f0@@QEAAXGIPEBD0IPEBVCodecList_df67f0@@@Z",
+        "rva": "0xdf67f0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_C@_00CNPNBAHC@@",
+        "rva": "0x1b58020",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??4GString@@QEAAAEAV0@PEBD@Z",
+        "rva": "0xcfd440",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?SetSize@CodecList_df67f0@@QEAAX_K@Z",
+        "rva": "0xdf6770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

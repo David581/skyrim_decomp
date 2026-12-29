@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?futGetLastErrorMessage@@YA_NAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z": {
+      "rva": 22673568,
+      "size": 604
+    },
+    "?lastError@@3UFutError@@A": {
+      "rva": 57254096,
+      "size": null
+    },
+    "?kNoErrorText@@3QBDB": {
+      "rva": 28651656,
+      "size": null
+    },
+    "?kCorruptFileText@@3QBDB": {
+      "rva": 28651672,
+      "size": null
+    },
+    "?kWrongTypeText@@3QBDB": {
+      "rva": 28651688,
+      "size": null
+    },
+    "?kFileNotFoundText@@3QBDB": {
+      "rva": 28651712,
+      "size": null
+    },
+    "?kFileNotReadableText@@3QBDB": {
+      "rva": 28651728,
+      "size": null
+    },
+    "?kFileNotWritableText@@3QBDB": {
+      "rva": 28651752,
+      "size": null
+    },
+    "?kWriteErrorText@@3QBDB": {
+      "rva": 28651776,
+      "size": null
+    },
+    "?kSeekErrorText@@3QBDB": {
+      "rva": 28651800,
+      "size": null
+    },
+    "?kGraphicsStartErrorText@@3QBDB": {
+      "rva": 28651816,
+      "size": null
+    },
+    "?kIncompatibleModelText@@3QBDB": {
+      "rva": 28651848,
+      "size": null
+    },
+    "?kOutOfMemoryText@@3QBDB": {
+      "rva": 28651880,
+      "size": null
+    },
+    "?kErrorText@@3QBDB": {
+      "rva": 25587256,
+      "size": null
+    },
+    "?kWrongDimensionText@@3QBDB": {
+      "rva": 28651896,
+      "size": null
+    },
+    "?kUnknownErrorText@@3QBDB": {
+      "rva": 28651944,
+      "size": null
+    },
+    "?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z": {
+      "rva": 1102256,
+      "size": null
+    },
+    "?kSeparatorText@@3QBDB": {
+      "rva": 25587264,
+      "size": null
+    },
+    "memmove": {
+      "rva": 22714354,
+      "size": null
+    },
+    "??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z": {
+      "rva": 1136688,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?futGetLastErrorMessage@@YA_NAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
+        "rva": "0x159f8a0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?lastError@@3UFutError@@A",
+        "rva": "0x369a0d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoErrorText@@3QBDB",
+        "rva": "0x1b53088",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCorruptFileText@@3QBDB",
+        "rva": "0x1b53098",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWrongTypeText@@3QBDB",
+        "rva": "0x1b530a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFileNotFoundText@@3QBDB",
+        "rva": "0x1b530c0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFileNotReadableText@@3QBDB",
+        "rva": "0x1b530d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFileNotWritableText@@3QBDB",
+        "rva": "0x1b530e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWriteErrorText@@3QBDB",
+        "rva": "0x1b53100",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSeekErrorText@@3QBDB",
+        "rva": "0x1b53118",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kGraphicsStartErrorText@@3QBDB",
+        "rva": "0x1b53128",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kIncompatibleModelText@@3QBDB",
+        "rva": "0x1b53148",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kOutOfMemoryText@@3QBDB",
+        "rva": "0x1b53168",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kErrorText@@3QBDB",
+        "rva": "0x1866e38",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWrongDimensionText@@3QBDB",
+        "rva": "0x1b53178",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kUnknownErrorText@@3QBDB",
+        "rva": "0x1b531a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?assign@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV12@QEBD_K@Z",
+        "rva": "0x10d1b0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kSeparatorText@@3QBDB",
+        "rva": "0x1866e40",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "memmove",
+        "rva": "0x15a97f2",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??$_Reallocate_grow_by@V<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@QEAAAEAV01@_KV<lambda_65e615be2a453ca0576c979606f46740>@@PEBD_K@Z",
+        "rva": "0x115830",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

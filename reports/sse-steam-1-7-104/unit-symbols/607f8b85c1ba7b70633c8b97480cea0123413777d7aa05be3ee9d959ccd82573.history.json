@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/607f8b85c1ba7b70633c8b97480cea0123413777d7aa05be3ee9d959ccd82573.json",
+  "versions": [
+    {
+      "sha256": "607f8b85c1ba7b70633c8b97480cea0123413777d7aa05be3ee9d959ccd82573",
+      "base": null,
+      "added": [
+        "?swizzleEndian16@hkaQuantizedAnimation@@SAXPEAXH@Z"
+      ]
+    }
+  ]
+}

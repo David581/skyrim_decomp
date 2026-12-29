@@ -1,0 +1,206 @@
+{
+  "build": {
+    "added_flags": [
+      "/showIncludes"
+    ],
+    "claim": "Build facts are self-reported by each compile host (tools/verifier/unit_build.py build record). tools/check.py verifies only that they are present and consistent with the runs and the translation unit.",
+    "cleared_environment": [
+      "CL",
+      "EXTERNAL_INCLUDE",
+      "INCLUDE",
+      "LIB",
+      "LIBPATH",
+      "_CL_"
+    ],
+    "hosts": {
+      "homelab-wine": {
+        "command_flags": [
+          "/nologo",
+          "/c",
+          "/O2",
+          "/MD",
+          "/GS-",
+          "/EHsc",
+          "/GR",
+          "/fp:precise",
+          "/Gy",
+          "/Ireconstruction",
+          "/showIncludes"
+        ],
+        "object_sha256": "ce07afaa79596a6b89696b2d70b191f7033e78430672ea9389770759bac9e774",
+        "opened_equals_closure": true,
+        "repository_files_opened": [
+          "reconstruction/skyrim/interface/CallbackProcessor.h",
+          "reconstruction/thirdparty/scaleform/GArrayDataBase_e5f480.h",
+          "reconstruction/unmapped/support/AddCallbackVisitor.h",
+          "reconstruction/unmapped/support/CallbackSet117ae60_117ae60.h",
+          "reconstruction/unmapped/support/FreeFunction_117acc0.h",
+          "reconstruction/unmapped/support/RemoveCallbackVisitor_117b510.cpp",
+          "reconstruction/unmapped/support/RemoveCallbackVisitor_117b510.h"
+        ]
+      }
+    }
+  },
+  "ci_confirmation": {
+    "base_sha": "a5e33552384c90b61b93707e0b7ae8c29d87def1",
+    "build_id": "sse-steam-1-7-104",
+    "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
+    "conclusion": "success",
+    "event": "pull_request",
+    "first_host": {
+      "host_id": "homelab-wine",
+      "loader": "wine",
+      "machine": "homelab-podman",
+      "os": "linux"
+    },
+    "head_sha": "958d2a3320161e1cd6119590e2eacee9aa75b556",
+    "host_id": "github-windows-native",
+    "job": "hash",
+    "kind": "pr-check-hash",
+    "layout_sha256": "c9279ae407e01d3398a1a7263f135409db26cf42d24f590bd4b01d281e76201e",
+    "loader": "native",
+    "machine": "github-hosted-windows",
+    "map_status": "pass",
+    "normalized_sha256": "63d9962d7040e549c8a5568676bf884f4b98e157c538db78a4adddd3710a4b5a",
+    "os": "windows",
+    "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc",
+    "result": "hash-match",
+    "run_attempt": 1,
+    "run_id": 52412666231,
+    "rva": "0x117b510",
+    "schema": 2,
+    "source_sha256": "7703f1b28bbd3fb71719a805419038de4200c32ca2c4dbab5c0f15737661160a",
+    "status": "pass",
+    "symbols": [
+      "?Process@RemoveCallbackVisitor@@UEAAXAEBVMethodName@@P6AXAEBVFxDelegateArgs@@@Z@Z"
+    ],
+    "target": {
+      "extraction": "linked-reference-inference",
+      "layout_sha256": "c9279ae407e01d3398a1a7263f135409db26cf42d24f590bd4b01d281e76201e",
+      "normalized_sha256": "63d9962d7040e549c8a5568676bf884f4b98e157c538db78a4adddd3710a4b5a",
+      "rva": 18330896,
+      "size": 321
+    },
+    "toolset": "MATCH",
+    "unit": "reconstruction/unmapped/support/RemoveCallbackVisitor_117b510.cpp",
+    "workflow": ".github/workflows/pr-check.yml"
+  },
+  "drafter_model": "claude-opus-5-6",
+  "function_id": "sse-steam-1-7-104-0x117b510",
+  "match_record_schema": 2,
+  "notes": [
+    "Second host: the pr-check hash job (target-hash commitments, no game bytes in CI); the first host's comparator report is verbatim."
+  ],
+  "recipe": {
+    "path": "reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json",
+    "sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+  },
+  "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
+  "runs": [
+    {
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
+      "report": {
+        "acceptance": "not-evaluated",
+        "candidate": {
+          "code_section_sha256": "ac3e87b81972f07b045936f53b35fce799ce6f8c8939e58012a0ab51fe80aae3",
+          "code_sections": 1,
+          "object_sha256": "ce07afaa79596a6b89696b2d70b191f7033e78430672ea9389770759bac9e774"
+        },
+        "comparator": {
+          "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
+          "version": "0.6.1-runtime"
+        },
+        "contract_version": 2,
+        "coverage": {
+          "aliases_declared": [],
+          "code_bytes_by_reference": 16,
+          "code_bytes_exact": 305,
+          "code_bytes_total": 321,
+          "eh": {
+            "bytes": 52,
+            "handlers": {},
+            "int_fields": 0,
+            "ref_fields": 6,
+            "structures": {},
+            "type_names_compared": 0
+          },
+          "funclet_bytes_by_reference": 0,
+          "funclet_bytes_exact": 0,
+          "funclet_bytes_total": 0,
+          "funclet_end_evidence": {},
+          "funclet_ranges": [],
+          "funclet_sections": 0,
+          "relocations_by_type": {
+            "REL32": 4
+          },
+          "self_rva_fields": 0,
+          "unwind": "covered",
+          "unwind_bytes_exact": 28,
+          "unwind_chained_entries": 2,
+          "unwind_entries": 3
+        },
+        "detail": "all contract v2 checks passed",
+        "function": {
+          "build_id": "sse-steam-1-7-104",
+          "rva": 18330896,
+          "size": 321,
+          "symbol": "?Process@RemoveCallbackVisitor@@UEAAXAEBVMethodName@@P6AXAEBVFxDelegateArgs@@@Z@Z"
+        },
+        "reason": "all-checks-passed",
+        "recipe": {
+          "compiler_binary_sha256": "5d118b3d66dd574616ea5be3b74d20793a4f37a0fa067cf09c52388a8c492e7e",
+          "compiler_version": "19.16.27054 for x64 (toolset dir 14.16.27023, VS 2017 15.9.85 manifest)",
+          "flags": [
+            "/nologo",
+            "/c",
+            "/O2",
+            "/MD",
+            "/GS-",
+            "/EHsc",
+            "/GR",
+            "/fp:precise",
+            "/Gy",
+            "/Ireconstruction"
+          ],
+          "recipe_sha256": "b1119bb6d7e96bcd776dd4e4ac598fb74441d25e055ecd1c733a71482655bcfc"
+        },
+        "report_schema": 1,
+        "result": "pass",
+        "source": {
+          "path": "reconstruction/unmapped/support/RemoveCallbackVisitor_117b510.cpp",
+          "source_revision": "7703f1b28bbd3fb71719a805419038de4200c32ca2c4dbab5c0f15737661160a"
+        },
+        "symbol_map_sha256": "5882fabe007e064cc87a3cc3dfabfe4405ab27b4f4d042edcd86ed08de97e661",
+        "target": {
+          "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
+          "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
+        },
+        "task_id": "sse-steam-1-7-104-0x117b510"
+      }
+    }
+  ],
+  "source": {
+    "compiled": "reconstruction/unmapped/support/RemoveCallbackVisitor_117b510.cpp",
+    "digest": "7703f1b28bbd3fb71719a805419038de4200c32ca2c4dbab5c0f15737661160a",
+    "digest_method": "tu-sha256-v2",
+    "translation_unit": [
+      "reconstruction/skyrim/interface/CallbackProcessor.h",
+      "reconstruction/thirdparty/scaleform/GArrayDataBase_e5f480.h",
+      "reconstruction/unmapped/support/AddCallbackVisitor.h",
+      "reconstruction/unmapped/support/CallbackSet117ae60_117ae60.h",
+      "reconstruction/unmapped/support/FreeFunction_117acc0.h",
+      "reconstruction/unmapped/support/RemoveCallbackVisitor_117b510.cpp",
+      "reconstruction/unmapped/support/RemoveCallbackVisitor_117b510.h"
+    ]
+  },
+  "submitter": "computergiraffics",
+  "symbol_map": {
+    "path": "reports/sse-steam-1-7-104/unit-symbols/5882fabe007e064cc87a3cc3dfabfe4405ab27b4f4d042edcd86ed08de97e661.json",
+    "sha256": "5882fabe007e064cc87a3cc3dfabfe4405ab27b4f4d042edcd86ed08de97e661"
+  },
+  "toolchain_pin": {
+    "path": "tools/verifier/pinned.sha256",
+    "sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf"
+  }
+}

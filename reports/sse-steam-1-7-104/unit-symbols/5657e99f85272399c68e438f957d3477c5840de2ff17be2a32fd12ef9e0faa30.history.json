@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/5657e99f85272399c68e438f957d3477c5840de2ff17be2a32fd12ef9e0faa30.json",
+  "versions": [
+    {
+      "sha256": "5657e99f85272399c68e438f957d3477c5840de2ff17be2a32fd12ef9e0faa30",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?ProcessEvent@BGSPlayerMusicChanger@@UEAA?AW4BSEventNotifyControl@@PEBUBGSActorDeathEvent@@PEAV?$BSTEventSource@UBGSActorDeathEvent@@@@@Z",
+        "_Init_thread_epoch",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VActor@@@@SA_NAEBV?$BSPointerHandle@VActor@@@@AEAV?$NiPointer@VActor@@@@@Z",
+        "?$TSS0@?1??GetDefaultObjectManager@?A0xc4e2c41f@@YAAEAVBGSDefaultObjectManager@@XZ@4HA",
+        "?manager@?1??GetDefaultObjectManager@?A0xc4e2c41f@@YAAEAVBGSDefaultObjectManager@@XZ@4V3@A",
+        "?SendEvent@?$BSTEventSource@UBSMusicEvent@@@@QEAAXPEBUBSMusicEvent@@@Z",
+        "_Init_thread_header",
+        "??0BGSDefaultObjectManager@@QEAA@XZ",
+        "??__Fmanager@?1??GetDefaultObjectManager@?A0xc4e2c41f@@YAAEAVBGSDefaultObjectManager@@XZ@YAXXZ",
+        "atexit",
+        "_Init_thread_footer",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VActor@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VActor@@@@QEAA@XZ",
+        "_Init_thread_abort"
+      ]
+    }
+  ]
+}

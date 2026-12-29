@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c4f0742fcb10dc109cfdc769ee643804f9b880b43b96b637978fb840e2fcfbd1.json",
+  "versions": [
+    {
+      "sha256": "c4f0742fcb10dc109cfdc769ee643804f9b880b43b96b637978fb840e2fcfbd1",
+      "base": null,
+      "added": [
+        "__real@40400000",
+        "__real@3f000000",
+        "??0hkpMotorAction@@QEAA@PEAVhkpRigidBody@@AEBUhkVector4@@MM@Z",
+        "??0hkpUnaryAction@@QEAA@PEAVhkpEntity@@_K@Z",
+        "??_7hkpMotorAction@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/db96a0bf36d4ae7b17d684134a66bc6026171e44890bb6fb059a6406d5fa21ce.json",
+  "versions": [
+    {
+      "sha256": "db96a0bf36d4ae7b17d684134a66bc6026171e44890bb6fb059a6406d5fa21ce",
+      "base": null,
+      "added": [
+        "?Func23_140A386B0@hkbMirrorModifier_b14650@@QEAAXAEBUhkbContext@@AEAUhkbGeneratorOutput@@@Z",
+        "?GetMirroredSkeleton@hkbCharacterSetup_b14650@@QEAAPEAUhkaMirroredSkeleton@@XZ",
+        "?Mirror@hkbMirrorModifier_b14650@@QEAAXPEAUhkaMirroredSkeleton@@PEAXPEAUhkReferencedObject@@AEAUhkbGeneratorOutput@@@Z"
+      ]
+    }
+  ]
+}

@@ -3,7 +3,8 @@
 // SPDX-License-Identifier: CC0-1.0
 // CombatBehaviorReturnToCombatArea, CombatBehaviorTreeNodeObjectBase: EXE_RTTI
 // CombatBehaviorReturnToCombatArea::Update: GUESS(low); the body the update slot of its node runs, 0x8c2830
-// CombatArea8bc610, CombatArea8bc610::unk10, CombatArea8bc610::unk2C, kPathFailed: GUESS(low); the offset and the constants are from the listing
+// CombatArea_8bc610, controller, areaForm, unk20, unk28: GUESS(low) STANDIN; the area the actor returns to, with the members of CombatArea in the merged CombatAreaReference_80ee90.h
+// bActive: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0); taken from the same merged header
 #pragma once
 
 #include "CombatBehaviorSavedData.h"
@@ -11,11 +12,15 @@
 #include <cstddef>
 #include <cstdint>
 
-// guess: the object the behavior keeps next to its path; only the flag the update clears is known.
-class CombatArea8bc610 : public CombatObject
+// guess: the object the behavior keeps next to its path is the combat area. The merged CombatPathingGoalPolicyReturnToCombatArea.h
+// lacks the members of CombatArea, and the one of CombatAreaReference_80ee90.h brings a second CombatController.
+class CombatArea_8bc610 : public CombatObject
 {
 public:
-    std::uint8_t unk10[0x1C];  // 10
-    bool         unk2C;        // 2C
+    CombatController* controller;  // 10
+    TESForm*          areaForm;    // 18
+    AITimer           unk20;       // 20
+    std::uint32_t     unk28;       // 28
+    bool              bActive;     // 2C
 };
-static_assert(offsetof(CombatArea8bc610, unk2C) == 0x2C, "CombatArea8bc610::unk2C offset");
+static_assert(offsetof(CombatArea_8bc610, bActive) == 0x2C, "CombatArea_8bc610::bActive offset");

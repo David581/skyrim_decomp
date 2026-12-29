@@ -1,5 +1,5 @@
-// Source exposure: binary-analysis (the matched 0x1284590 was reconstructed from the pinned image listing; for this instance only automated local comparisons with the pinned build, no listing read).
-// Code origin: generated from the matched 0x1284590 (unmapped/support/Obj1284590): a tool copied its source with placeholder names and set payload size, flag offset and object size from operand differences it found in an automated local shape comparison with the pinned build.
+// Source exposure: mixed (pinned image, type names and declarations from the included headers).
+// Code origin: generated from this project's Obj1284590, revised using the payload move identified in ReplyParams12d15b0.h.
 // SPDX-License-Identifier: CC0-1.0
 // 0x12d33c0 Obj12d33c0::Function12d33c0
 // CI hash: 0x12d33c0 ?Function12d33c0@Obj12d33c0@@QEAA?AVHolder12d33c0@@XZ

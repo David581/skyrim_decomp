@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/94dbf617daf970ebc74b189b51e6a8b1543416680e4fc3351014b3752bc0863e.json",
+  "versions": [
+    {
+      "sha256": "94dbf617daf970ebc74b189b51e6a8b1543416680e4fc3351014b3752bc0863e",
+      "base": null,
+      "added": [
+        "?Walk@AabbTreeWalker_1134920@@QEAAXPEAUAabbNode_1134920@@@Z",
+        "?Get@NodePool_1134920@@QEAAPEAUAabbNode_1134920@@G@Z",
+        "?g_allocator_20bce08@@3VTreeStackAllocator@@A",
+        "??$GrowArray_aa3780@UAabbNode_1134920@@@@YAXAEAVTreeStackAllocator@@PEAU?$NodeStack@UAabbNode_1134920@@@@H@Z"
+      ]
+    }
+  ]
+}

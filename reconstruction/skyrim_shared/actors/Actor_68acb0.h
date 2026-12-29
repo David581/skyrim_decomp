@@ -2,7 +2,7 @@
 // Code origin: reconstructed from the pinned image listing with adapted bodies as listed under Adapted bodies; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // TESForm, TESBoundObject, TESAmmo, TESObjectREFR, OBJ_REFR, Actor, PlayerCharacter, TESObjectCELL, NiAVObject, AIProcess, InventoryEntryData, ExtraDataList, ActorEquipManager: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT) STANDIN; partial views, only what the code uses is declared
-// BSTSmartPointer, BipedAnim, NiNode, NiPoint3, BGSEquipSlot: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
+// BSTSmartPointer, BipedAnim, NiNode, BGSEquipSlot, BGSLocation: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); declared only
 // Actor::DropObject, Actor::PlayPickUpSound, Actor::OnArmorActorValueChanged, Actor::IsInCombat, Actor::currentProcess: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESForm::IsBoundObject, TESForm::formType, FormType, FormType::Armor, FormType::Weapon: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // TESObjectREFR::RemoveItem, TESObjectREFR::Get3D2, TESObjectREFR::GetBiped2, TESObjectREFR::IsDead, TESObjectREFR::GetCurrentAmmo, TESObjectREFR::GetObjectReference, TESObjectREFR::data, TESObjectREFR::parentCell, OBJ_REFR::objectReference, TESObjectCELL::GetOwner: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -20,22 +20,29 @@
 // Setting: from skyrim_shared/forms/Setting_692eb0.h; BSHandleRefObject, NiPointer, BSPointerHandle, ObjectRefHandle, BSPointerHandleManagerInterface, BSPointerHandleSmartPointer, ObjectRefHandlePtr, CreateRefHandle, g_invalidHandle219e55c: from skyrim_shared/refs/BSPointerHandle_4792c0.h; labelled there
 // ObjectRefManager, AsBoundObject, MakeHandle, handle, kWeaponKind, a_kind, a_reference, a_eitherHand, a_leftHand, a_update, a_entry, a_quiver, a_out, a_ref, a_block, a_size: GUESS(low)
 // g_player3230778, g_actorEquipManager31a42f8, g_noOwnershipValueSetting20a8568: GUESS(low); player and equip manager as in the merged units that use the same data
+// FormType::Light, OBJ_REFR::angle, OBJ_REFR::location, NiUpdateData, NiTransform, rotate, translate, scale, NiBound, center, radius, NiAVObject::local, NiAVObject::worldBound, NiAVObject::Update, TESObjectREFR::GetBiped1, TESObjectREFR::GetOwner, TESObjectREFR::SetOwner, TESObjectREFR::SetPosition, TESObjectREFR::GetCurrentLocation, TESObjectREFR::GetWeightInContainer, Actor::GetActorBase, PlayerCharacter::DropObject, PlayerCharacter::droppedRefList, PlayerCharacter::queuedWeaponAttachs, rightHandWeapon, leftHandWeapon, BSSimpleList, BSSimpleList::item, BSSimpleList::next, NiUpdateData::time, NiUpdateData::flags, a_firstPerson, a_pos, a_data: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// PlayerCharacter::AddPlayerRemoveItemEvent, a_type: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
+// QueuedWeapon, NiAVObject::Function104ccb0, NiAVObject::Function104cd50, TESObjectREFR::Function2e3b30, TESObjectREFR::Function1e6230, a_top, a_setting, a_includeChildren, a_force, a_set: GUESS(low)
+// NiPoint3: from gamebryo/nimain/NiPoint3_f274e0.h; MemoryManager: from bscore/MemoryManager.h; labelled there
 // SlotNN, unkNN: GUESS(low); purpose unknown
 // Adapted bodies: MakeHandle, from the merged skyrim/ai/Actor_68b0e0.h
 // Partial declarations for this unit: other units of these classes still keep their own (open R1 work).
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_140f00000_6_o2.cpp:134 resembles BSSimpleList::operatornew (found by the similarity check after the draft; nothing was adapted from it; CC0-1.0)
 #pragma once
 
 #include <cstddef>
 #include <cstdint>
 
+#include "../../bscore/MemoryManager.h"
+#include "../../gamebryo/nimain/NiPoint3_f274e0.h"
 #include "../forms/Setting_692eb0.h"
 #include "../refs/BSPointerHandle_4792c0.h"
 
 class Actor;
 class BGSEquipSlot;
+class BGSLocation;
 class BipedAnim;
 class NiNode;
-class NiPoint3;
 class TESObjectREFR;
 template <class T>
 class BSTSmartPointer;
@@ -45,6 +52,7 @@ using ObjectRefManager = BSPointerHandleManagerInterface<TESObjectREFR>;
 enum class FormType : std::uint8_t
 {
     Armor = 0x1A,
+    Light = 0x1F,
     Weapon = 0x29
 };
 
@@ -140,16 +148,48 @@ public:
     TESObjectREFR* CreateLootBagAtRef(TESObjectREFR* a_reference);  // callee at 0x2c4fe0
 };
 
+// What an update of a node is told.
+struct NiUpdateData
+{
+    float         time;   // 00
+    std::uint32_t flags;  // 04
+};
+
+struct NiTransform
+{
+    float    rotate[3][3];  // 00
+    NiPoint3 translate;     // 24
+    float    scale;         // 30
+};
+
+struct NiBound
+{
+    NiPoint3 center;  // 00
+    float    radius;  // 0C
+};
+
 class NiAVObject
 {
 public:
+    static bool Function104ccb0(NiAVObject* a_top, bool a_setting, bool a_includeChildren, bool a_force);  // callee at 0x104ccb0
+    static void Function104cd50(NiAVObject* a_top, bool a_setting, bool a_includeChildren, bool a_force);  // callee at 0x104cd50
+
+    void Update(NiUpdateData& a_data);           // callee at 0xee0930
     void UpdateCollisionObject(bool a_update);  // callee at 0x106b550
+
+    std::uint8_t unk00[0x48];  // 00
+    NiTransform  local;        // 48
+    std::uint8_t unk7C[0x68];  // 7C
+    NiBound      worldBound;   // E4
 };
+static_assert(offsetof(NiAVObject, local) + offsetof(NiTransform, translate) == 0x6C, "NiAVObject local translate offset");
+static_assert(offsetof(NiAVObject, worldBound) == 0xE4, "NiAVObject::worldBound offset");
 
 struct OBJ_REFR
 {
     TESBoundObject* objectReference;  // 00
-    std::uint64_t   unk08[3];         // 08
+    NiPoint3        angle;            // 08
+    NiPoint3        location;         // 14
 };
 
 // A placed object.
@@ -172,7 +212,8 @@ public:
     virtual NiAVObject* Get3D2() const;  // 70
     virtual void Slot71(); virtual void Slot72(); virtual void Slot73(); virtual void Slot74(); virtual void Slot75(); virtual void Slot76();  // 71 to 76
     virtual void Slot77(); virtual void Slot78(); virtual void Slot79(); virtual void Slot7A(); virtual void Slot7B(); virtual void Slot7C();  // 77 to 7C
-    virtual void Slot7D(); virtual void Slot7E();  // 7D to 7E
+    virtual void Slot7D();  // 7D
+    virtual const BSTSmartPointer<BipedAnim>& GetBiped1(bool a_firstPerson) const;  // 7E
     virtual const BSTSmartPointer<BipedAnim>& GetBiped2() const;  // 7F
     virtual void Slot80(); virtual void Slot81(); virtual void Slot82(); virtual void Slot83(); virtual void Slot84(); virtual void Slot85();  // 80 to 85
     virtual void Slot86(); virtual void Slot87(); virtual void Slot88(); virtual void Slot89(); virtual void Slot8A(); virtual void Slot8B();  // 86 to 8B
@@ -185,6 +226,14 @@ public:
     virtual void Slot9F(); virtual void SlotA0(); virtual void SlotA1();  // 9F to A1
 
     TESBoundObject* GetObjectReference() const { return data.objectReference; }
+
+    TESForm*     GetOwner() const;                  // callee at 0x300730
+    void         SetOwner(TESForm* a_owner);        // callee at 0x300740
+    void         SetPosition(const NiPoint3& a_pos);  // callee at 0x2f0ef0
+    void         Function2e3b30(bool a_set);        // callee at 0x2e3b30
+    void         Function1e6230(bool a_set);        // callee at 0x1e6230
+    BGSLocation* GetCurrentLocation() const;        // callee at 0x2f3b70
+    float        GetWeightInContainer();            // callee at 0x2e8690
 
     std::uint64_t  unk30[2];    // 30
     OBJ_REFR       data;        // 40
@@ -237,6 +286,7 @@ public:
     static constexpr std::int32_t kWeaponKind = 5;
 
     InventoryEntryData* Function68ab80(std::int32_t a_kind);  // callee at 0x68ab80
+    TESForm* GetActorBase();  // callee at 0x69dcd0
     void AdjustArrowsInQuiver(const BSTSmartPointer<BipedAnim>& a_biped, NiNode* a_quiver);  // callee at 0x6c8690
 
     std::uint64_t unk98[12];       // 98
@@ -244,10 +294,41 @@ public:
 };
 static_assert(offsetof(Actor, currentProcess) == 0xF8, "Actor::currentProcess offset");
 
-// Partial view: its members are left out.
+// The weapons that wait to be attached for one slot.
+struct QueuedWeapon
+{
+    TESForm* rightHandWeapon;  // 00
+    TESForm* leftHandWeapon;   // 08
+};
+static_assert(sizeof(QueuedWeapon) == 0x10, "QueuedWeapon size");
+
+// A list with its first element held inline.
+template <class T>
+class BSSimpleList
+{
+public:
+    explicit BSSimpleList(const T& a_item) : item(a_item), next(nullptr) {}
+
+    static void* operator new(std::size_t a_size) { return MemoryManager::Instance().Allocate(a_size, 0, false); }
+
+    T             item;  // 00
+    BSSimpleList* next;  // 08
+};
+
 class PlayerCharacter : public Actor
 {
+public:
+    ObjectRefHandle DropObject(TESBoundObject* a_object, ExtraDataList* a_extraList, std::int32_t a_count, const NiPoint3* a_dropLoc, const NiPoint3* a_rotate) override;  // CB, compared: 0x746e00
+
+    void AddPlayerRemoveItemEvent(TESForm* a_object, TESObjectREFR* a_item, TESForm* a_owner, std::int32_t a_type);
+
+    std::uint8_t                  unk100[0x608 - 0x100];    // 100
+    BSSimpleList<ObjectRefHandle> droppedRefList;           // 608
+    std::uint8_t                  unk618[0x740 - 0x618];    // 618
+    QueuedWeapon                  queuedWeaponAttachs[10];  // 740
 };
+static_assert(offsetof(PlayerCharacter, droppedRefList) == 0x608, "PlayerCharacter::droppedRefList offset");
+static_assert(offsetof(PlayerCharacter, queuedWeaponAttachs) == 0x740, "PlayerCharacter::queuedWeaponAttachs offset");
 
 class ActorEquipManager
 {

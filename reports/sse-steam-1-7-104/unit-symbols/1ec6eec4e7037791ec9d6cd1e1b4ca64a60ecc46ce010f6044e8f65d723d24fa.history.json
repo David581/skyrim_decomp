@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1ec6eec4e7037791ec9d6cd1e1b4ca64a60ecc46ce010f6044e8f65d723d24fa.json",
+  "versions": [
+    {
+      "sha256": "1ec6eec4e7037791ec9d6cd1e1b4ca64a60ecc46ce010f6044e8f65d723d24fa",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??$RandomNode@V?$CombatBehaviorExpression@V?$CombatBehaviorFunc1@P6AMPEAX@ZVCombatBehaviorAttacker@CombatBehaviorTree@@@@@@@CombatBehaviorTreeBlock@@SA?AVTreeBuilder@CombatBehaviorTree_8c4bd0@@PEBDAEBV?$CombatBehaviorExpression@V?$CombatBehaviorFunc1@P6AMPEAX@ZVCombatBehaviorAttacker@CombatBehaviorTree@@@@@@PEAVCombatBehaviorTreeNode@@@Z",
+        "??$RandomNode@V?$CombatBehaviorExpression@V?$CombatBehaviorFunc2@P6AMPEAX0@ZVCombatBehaviorAttacker@CombatBehaviorTree@@VCombatBehaviorTarget@2@@@@@@CombatBehaviorTreeBlock@@SA?AVTreeBuilder@CombatBehaviorTree_8c4bd0@@PEBDAEBV?$CombatBehaviorExpression@V?$CombatBehaviorFunc2@P6AMPEAX0@ZVCombatBehaviorAttacker@CombatBehaviorTree@@VCombatBehaviorTarget@2@@@@@PEAVCombatBehaviorTreeNode@@@Z",
+        "?Function4270d0@@YA_NM@Z",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0CombatBehaviorTreeNode@@QEAA@XZ",
+        "??_7?$CombatBehaviorTreeConditionalNode@V?$CombatBehaviorExpression@V?$CombatBehaviorFunc1@P6A_NM@ZV?$CombatBehaviorExpression@V?$CombatBehaviorFunc1@P6AMPEAX@ZVCombatBehaviorAttacker@CombatBehaviorTree@@@@@@@@@@@@6B@",
+        "?kRandomNodeFormat_18ed420@@3QBDB",
+        "?Function118990@@YAHPEAD_KPEBDZZ",
+        "??0BSFixedString@@QEAA@PEBD@Z",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "??1BSFixedString@@QEAA@XZ",
+        "?AddChild@CombatBehaviorTreeHeapNode@@QEAAXPEAVCombatBehaviorTreeNode@@@Z",
+        "??0TreeBuilder@CombatBehaviorTree_8c4bd0@@QEAA@PEBDPEAVCombatBehaviorTreeNode@@@Z",
+        "??3@YAXPEAX_K@Z",
+        "??_7?$CombatBehaviorTreeConditionalNode@V?$CombatBehaviorExpression@V?$CombatBehaviorFunc1@P6A_NM@ZV?$CombatBehaviorExpression@V?$CombatBehaviorFunc2@P6AMPEAX0@ZVCombatBehaviorAttacker@CombatBehaviorTree@@VCombatBehaviorTarget@2@@@@@@@@@@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x1115e90",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "Reconstructed four-sphere circumscribing sphere solver using linear system helper calls",
+        "Verified clean compilation and zero unresolved symbols under the Havok no-exception recipe"
+      ],
+      "still_differs": "Candidate is 28 bytes larger than the 587-byte target with unwind mismatch, seven general register renames, and divergent fallback branch layout",
+      "suspected_cause": "Degenerate four-sphere fallback cases and matrix-solve inline helper boundaries differ from the original Havok routine",
+      "best_similarity": 9.54,
+      "similarity_basis": "exact byte match (58.94 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/1115e90.cpp"
+      }
+    }
+  ]
+}

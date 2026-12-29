@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ae65287c69843996ce25719336e213d23588b0dab06e0ef9314988e0913b6e9e.json",
+  "versions": [
+    {
+      "sha256": "ae65287c69843996ce25719336e213d23588b0dab06e0ef9314988e0913b6e9e",
+      "base": null,
+      "added": [
+        "__real@ff7fffff",
+        "?GetChannelPosed@NiTransformInterpolator_f63c00@@UEBA_NG@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3dfda40f4550fb571e607f239fa4e63d1750132db1ff684dc905ece023a6f8c5.json",
+  "versions": [
+    {
+      "sha256": "3dfda40f4550fb571e607f239fa4e63d1750132db1ff684dc905ece023a6f8c5",
+      "base": null,
+      "added": [
+        "?CreateProcedure@@YAPEAVIProcedure@@AEBVBSFixedString@@@Z",
+        "?GetSingleton@?$BSTCreateFactoryManager@VBSFixedString@@VIProcedure@@$0BAA@@@SAPEAV1@XZ",
+        "?HashKeyce25f0@@YAXPEAIPEBX@Z"
+      ]
+    }
+  ]
+}

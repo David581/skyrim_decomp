@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10a09c0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "vector wrapper as statements and as one expression",
+        "flag read first",
+        "lane read through a shuffle",
+        "constant as data"
+      ],
+      "still_differs": "vector shuffle and load scheduling, and the number of saved vector registers",
+      "suspected_cause": "Havok vector helpers of another shape than the stand-ins",
+      "best_similarity": 54.31,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

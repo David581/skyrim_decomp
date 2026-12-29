@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/657e50311590806b8117775489c88df137ca4fc585c0a8a0c8db987a7d048187.json",
+  "versions": [
+    {
+      "sha256": "657e50311590806b8117775489c88df137ca4fc585c0a8a0c8db987a7d048187",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "??1bhkRigidBody_1056cf0@@UEAA@XZ",
+        "?Function1059170@bhkRigidBody_1056cf0@@QEAAXPEAVbhkConstraint@@@Z",
+        "?g_memoryContext_tls_0x768@@3IA",
+        "??_7bhkRigidBody_1056cf0@@6B@",
+        "?Free@BSTArrayHeapAllocator@@QEAAXXZ",
+        "?Unk_30@bhkEntity_1056cf0@@UEAAXXZ",
+        "?objectCount@bhkRigidBody_1056cf0@@2IA",
+        "??1bhkConstraintArray_1056cf0@@QEAA@XZ",
+        "??1bhkEntity_1056cf0@@UEAA@XZ",
+        "?RemoveRange@bhkConstraintArray_1056cf0@@QEAAXII@Z",
+        "??1AutoMemContext@@QEAA@XZ"
+      ]
+    }
+  ]
+}

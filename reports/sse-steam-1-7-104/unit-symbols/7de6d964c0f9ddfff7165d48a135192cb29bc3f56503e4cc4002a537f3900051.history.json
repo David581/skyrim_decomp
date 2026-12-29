@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/7de6d964c0f9ddfff7165d48a135192cb29bc3f56503e4cc4002a537f3900051.json",
+  "versions": [
+    {
+      "sha256": "7de6d964c0f9ddfff7165d48a135192cb29bc3f56503e4cc4002a537f3900051",
+      "base": null,
+      "added": [
+        "??_GNonActorMagicTarget@@UEAAPEAXI@Z",
+        "??1?$BSSimpleList@PEAVActiveEffect@@@@QEAA@XZ",
+        "??1MagicTarget@@UEAA@XZ",
+        "??_7BSExtraData@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x2cc340",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "a key helper by value (a gain)",
+        "the walk in an inline member",
+        "another order of declarations"
+      ],
+      "still_differs": "the target has a larger frame with the multibound pointer in it; one move around the count is in another order",
+      "suspected_cause": "the walk over the multibound map is probably an inlined method with its own locals",
+      "best_similarity": 77.34,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

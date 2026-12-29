@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/09525732c5a7f2e9f0138e29e93b1a485f637c624a72d1016a3db17eefe6c8dc.json",
+  "versions": [
+    {
+      "sha256": "09525732c5a7f2e9f0138e29e93b1a485f637c624a72d1016a3db17eefe6c8dc",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?CreateImpl@?$ConcreteFormFactory@VBGSVoiceType@@$0GC@@@UEAAPEAVTESForm@@XZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?Allocate@MemoryManager@@QEAAPEAX_KH_N@Z",
+        "??0TESForm@@QEAA@XZ",
+        "??_7BGSVoiceType@@6B@",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c120c002a50a2eb7f08da5183b9af70a3f55fb7065584187adec71c8de09212f.json",
+  "versions": [
+    {
+      "sha256": "c120c002a50a2eb7f08da5183b9af70a3f55fb7065584187adec71c8de09212f",
+      "base": null,
+      "added": [
+        "?Update@NiColorExtraDataController@@UEAAXAEBUNiUpdateData@@@Z",
+        "?g_invalidTime@@3MB",
+        "?SetValue@NiColorExtraData_f10c60@@QEAAXUNiColorA@@@Z"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/923a9936dc641943b386e3e0eff0dc163d2347cbffbce80e4527248c75332dc4.json",
+  "versions": [
+    {
+      "sha256": "923a9936dc641943b386e3e0eff0dc163d2347cbffbce80e4527248c75332dc4",
+      "base": null,
+      "added": [
+        "?GetWaterShaderMacros@@YAPEAUShaderMacro@@IPEAU1@@Z",
+        "?kWaterMacroName@@3QBDB",
+        "?kEmptyMacroValue@@3QBDB",
+        "?kFogMacroName@@3QBDB",
+        "?kVertexColorMacroName@@3QBDB",
+        "?kNormalTexcoordMacroName@@3QBDB",
+        "?kReflectionsMacroName@@3QBDB",
+        "?kRefractionsMacroName@@3QBDB",
+        "?kDepthMacroName@@3QBDB",
+        "?kWadingMacroName@@3QBDB",
+        "?kInteriorMacroName@@3QBDB",
+        "?kVertexAlphaDepthMacroName@@3QBDB",
+        "?kCubemapMacroName@@3QBDB",
+        "?kFlowmapMacroName@@3QBDB",
+        "?kBlendNormalsMacroName@@3QBDB",
+        "?kSimpleMacroName@@3QBDB",
+        "?kStencilMacroName@@3QBDB",
+        "?kLodMacroName@@3QBDB",
+        "?kUnderwaterMacroName@@3QBDB",
+        "?kSpecularMacroName@@3QBDB",
+        "?kSpecularLightCountMacroName@@3QBDB",
+        "?gSpecularLightCountTexts@@3PAPEBDA"
+      ]
+    }
+  ]
+}

@@ -2,10 +2,12 @@
 // Code origin: adapted (BSTDerivedCreator::Create, through BSTDerivedCreator.h); the class declarations are original, from the pinned image listing and the image's run-time type information.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: fo4-private@1b765c70 src/BSSystem/BSTCreateFactory.h:8
+// Recipe: reconstruction/recipes/msvc-19.16.27054-o2.json
 // 0x4f5f00 BSTDerivedCreator<PathingRequestFlyHover,BSPathingRequest>::Create
 // CI hash: 0x4f5f00 ?Create@?$BSTDerivedCreator@VPathingRequestFlyHover@@VBSPathingRequest@@@@UEBAPEAVBSPathingRequest@@XZ
 // Adapted bodies: BSTDerivedCreator::Create from fo4-private@1b765c70 src/BSSystem/BSTCreateFactory.h:8 (author-permission), through BSTDerivedCreator.h
 #include "PathingRequestFlyHover_4f5f00.h"
 
-// The explicit instance emits the creator's vftable and its functions.
+// The creator of PathingRequestFlyHover: Create makes one on the game's heap. The names follow the image's run-time
+// type information; the CrashLogger PDB has another name for 0x4f5f00.
 template struct BSTDerivedCreator<PathingRequestFlyHover, BSPathingRequest>;

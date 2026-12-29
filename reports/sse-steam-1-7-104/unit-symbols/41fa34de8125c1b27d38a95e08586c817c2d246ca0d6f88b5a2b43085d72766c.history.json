@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/41fa34de8125c1b27d38a95e08586c817c2d246ca0d6f88b5a2b43085d72766c.json",
+  "versions": [
+    {
+      "sha256": "41fa34de8125c1b27d38a95e08586c817c2d246ca0d6f88b5a2b43085d72766c",
+      "base": null,
+      "added": [
+        "__real@46800000",
+        "__real@40800000",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?UpdateMovingToTarget@BGSProcedureUseIdleMarkerExecState@@QEAAXAEAUBGSProcessContext@@@Z",
+        "?GetSmartPointer@?$HandleManager17ebe0@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?g_aiMarkerDestinationRadius209f9d8@@3UGameSetting@@A",
+        "?GetDistanceSquared@TESObjectREFR@@QEBAMPEBV1@_N1@Z",
+        "?CalculateMoveMode@AIProcess@@QEAAIPEAVActor@@MMM_N1@Z",
+        "?SetActorsAnimation@AIProcess@@QEAAXPEAVActor@@I_N@Z",
+        "??1?$BSPointerHandleSmartPointer@V?$HandleManager17ebe0@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

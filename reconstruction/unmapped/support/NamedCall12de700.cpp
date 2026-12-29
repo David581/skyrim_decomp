@@ -1,6 +1,6 @@
-// Source exposure: binary-analysis (the pinned image listing).
-// Code origin: original reconstruction from the pinned image listing.
+// Source exposure: mixed (the pinned image listing and its strings; declarations of bssystem/WebRequest_1353b50.h, unmapped/support/FreeFunction_1305bc0.h, unmapped/support/ModsRequest.h and unmapped/support/ServiceQueue_13485b0.h, labelled there).
 // SPDX-License-Identifier: CC0-1.0
+// Code origin: original reconstruction from the pinned image listing.
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-reconstruction.json
 // 0x12de700 NamedCall12de700::Submit<Operation12d7540>
 // CI hash: 0x12de700 ??$Submit@VOperation12d7540@@AEBUArgument13627d0@@UResponse12da290@@@NamedCall12de700@@SA?AVServiceResult@@_KAEBUArgument13627d0@@AEAV?$ResponseFactory@UResponse12da290@@@@@Z
@@ -57,7 +57,7 @@
 // Adapted bodies: none.
 #include "NamedCall12de700.h"
 
-// The calls that need a name, given in an argument block or alone.
+// The calls that need an id, given in an argument block or alone.
 template ServiceResult NamedCall12de700::Submit<Operation12d7540, const Argument13627d0&>(std::uint64_t, const Argument13627d0&, ResponseFactory<Response12da290>&);
 template ServiceResult NamedCall12de700::Submit<Operation12d7540, const Argument13629a0&>(std::uint64_t, const Argument13629a0&, ResponseFactory<Response12da290>&);
 template ServiceResult NamedCall12de700::Submit<Operation12d7580, const Argument13635b0&>(std::uint64_t, const Argument13635b0&, ResponseFactory<Response12db310>&);

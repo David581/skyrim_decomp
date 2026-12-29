@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a3e7f5ea026f433eaf09e80e48a14b63a5a7b93a3a0fcabcc7f404e1dc4e6ead.json",
+  "versions": [
+    {
+      "sha256": "a3e7f5ea026f433eaf09e80e48a14b63a5a7b93a3a0fcabcc7f404e1dc4e6ead",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?sub_140599480@BGSSaveFormBuffer@@QEAAXPEAVWin32FileType@@@Z",
+        "__chkstk",
+        "?Function6141a0@Win32FileType@@SAII@Z",
+        "?g_saveLoadManager3223e60@@3PEAVBGSSaveLoadManager@@EA",
+        "?Function6141c0@Win32FileType@@SAIH@Z",
+        "?g_memoryManagerState369ac98@@3IA",
+        "?g_memoryManager369a810@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?GetThreadScrapHeap@MemoryManager@@QEAAPEAVScrapHeap@@I@Z",
+        "?Allocate@ScrapHeap@@QEAAPEAX_K0@Z",
+        "?Compress632e60@@YAIPEBXIPEAXI@Z",
+        "?sub_1405790E0@Win32FileType@@QEAAXII@Z",
+        "?Deallocate@ScrapHeap@@QEAAXPEAX@Z",
+        "??1CompressionBuffer6395d0@@QEAA@XZ"
+      ]
+    }
+  ]
+}

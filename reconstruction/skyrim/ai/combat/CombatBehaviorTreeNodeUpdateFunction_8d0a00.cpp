@@ -6,5 +6,7 @@
 // Adapted bodies: none
 #include "CombatBehaviorTreeNodeUpdateFunction_8d0a00.h"
 
+#include "CombatBehaviorSearch.h"
+
 // Runs the search context's test and leaves the node when it fails.
 template void CombatBehaviorTreeNodeUpdateFunction<CombatBehaviorExpression<CombatBehaviorMemberFunc<CombatBehaviorContextSearch, bool (CombatBehaviorContextSearch::*)()>>>::Slot04(CombatBehaviorThread*);

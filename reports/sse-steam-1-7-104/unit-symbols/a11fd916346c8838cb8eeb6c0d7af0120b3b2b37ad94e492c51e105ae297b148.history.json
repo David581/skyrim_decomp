@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/a11fd916346c8838cb8eeb6c0d7af0120b3b2b37ad94e492c51e105ae297b148.json",
+  "versions": [
+    {
+      "sha256": "a11fd916346c8838cb8eeb6c0d7af0120b3b2b37ad94e492c51e105ae297b148",
+      "base": null,
+      "added": [
+        "__real@3f800000",
+        "__CxxFrameHandler3",
+        "?Function189b40@ExtraTextDisplayData@@QEBAXAEAVBSString@@PEBVTESForm@@M@Z",
+        "?Set@BSString@@QEAA_NPEBDI@Z",
+        "?g_temperGrades@@3QBUTemperGrade@@B",
+        "?GetFullName@TESForm@@QEBAPEBDXZ",
+        "?Function18e210@@YAXAEAVBSString@@AEBV1@@Z",
+        "??1BSString@@QEAA@XZ",
+        "?Function399c40@@YAXAEAVBSString@@PEAVTESQuest@@H@Z",
+        "?g_nameSuffixFormat@@3QBDB",
+        "?Function118990@Unlock118990@@SAHPEAD_KPEBDZZ",
+        "??YBSString@@QEAAAEAV0@PEBD@Z",
+        "?g_nameWithSuffixFormat@@3QBDB",
+        "?Format@BSString@@QEAAXPEBDZZ",
+        "??1TextString@@QEAA@XZ"
+      ]
+    }
+  ]
+}

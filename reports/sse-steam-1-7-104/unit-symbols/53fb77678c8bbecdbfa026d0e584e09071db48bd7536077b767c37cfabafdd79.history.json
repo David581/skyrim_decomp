@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/53fb77678c8bbecdbfa026d0e584e09071db48bd7536077b767c37cfabafdd79.json",
+  "versions": [
+    {
+      "sha256": "53fb77678c8bbecdbfa026d0e584e09071db48bd7536077b767c37cfabafdd79",
+      "base": null,
+      "added": [
+        "__imp__strnicmp",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Slot01@RunActionAnimationLoadedCallback_71dec0@@UEAAXPEAXPEAULoadedAnimations@@@Z",
+        "?Function72a2c0@@YAXPEAX@Z",
+        "?Function6bd610@LoadedAnimations@@QEAAX_N@Z",
+        "?GetForm154440@@YAPEAVTESForm@@I@Z",
+        "??0ActionInput@@QEAA@IPEAVTESObjectREFR@@PEAVBGSAction@@0@Z",
+        "??0ActionOutput@@QEAA@XZ",
+        "??_7TESActionData@@6B@",
+        "??4BSFixedString@@QEAAAEAV0@AEBV0@@Z",
+        "?Process@TESActionData@@UEAA_NXZ",
+        "?g_player31df300@@3PEAVActor@@EA",
+        "?g_player3230778@@3PEAVPlayerCharacter@@EA",
+        "?HasValue@BSFixedString@@QEBAHXZ",
+        "?g_pairedPrefix18e9e78@@3QBDB",
+        "?GetTarget@AIProcess@@QEAA?AV?$BSPointerHandle@VTESObjectREFR@@@@XZ",
+        "?GetSmartPointer@?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@SA_NAEBV?$BSPointerHandle@VTESObjectREFR@@@@AEAV?$NiPointer@VTESObjectREFR@@@@@Z",
+        "?Function6f1f50@AIProcess@@QEAAXPEAVActor@@@Z",
+        "?StopInteractingQuick@Actor@@QEAAX_N@Z",
+        "?AddToProcedureIndexRunning@AIProcess@@QEAAXPEAVActor@@I@Z",
+        "?SetRunOncePackage@AIProcess@@QEAAXPEAVTESPackage@@PEAVActor@@@Z",
+        "?SetAIDriven@PlayerCharacter@@QEAAX_N@Z",
+        "??_7BGSActionData@@6B@",
+        "??1BSFixedString@@QEAA@XZ",
+        "??1ActionInput@@UEAA@XZ",
+        "??1TESActionData@@UEAA@XZ",
+        "??1?$BSPointerHandleSmartPointer@V?$BSPointerHandleManagerInterface@VTESObjectREFR@@@@@@QEAA@XZ",
+        "??1?$NiPointer@VTESObjectREFR@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

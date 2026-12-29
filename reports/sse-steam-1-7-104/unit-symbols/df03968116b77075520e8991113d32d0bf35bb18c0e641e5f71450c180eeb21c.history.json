@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/df03968116b77075520e8991113d32d0bf35bb18c0e641e5f71450c180eeb21c.json",
+  "versions": [
+    {
+      "sha256": "df03968116b77075520e8991113d32d0bf35bb18c0e641e5f71450c180eeb21c",
+      "base": null,
+      "added": [
+        "?isOk@hkMapBase_c78770@@QEBA?AUhkBool@@XZ"
+      ]
+    }
+  ]
+}

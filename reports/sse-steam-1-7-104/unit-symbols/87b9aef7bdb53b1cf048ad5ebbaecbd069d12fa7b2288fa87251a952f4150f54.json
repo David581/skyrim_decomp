@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetString@Owner158cac0@@SAPEBDI@Z": {
+      "rva": 22596288,
+      "size": 180
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?kWorldViewProjName@@3QBDB": {
+      "rva": 28570392,
+      "size": null
+    },
+    "?kWorldName@@3QBDB": {
+      "rva": 26297344,
+      "size": null
+    },
+    "?kPreviousWorldName@@3QBDB": {
+      "rva": 28570424,
+      "size": null
+    },
+    "?kQPosAdjustName@@3QBDB": {
+      "rva": 28638832,
+      "size": null
+    },
+    "?kObjectUVName@@3QBDB": {
+      "rva": 28638848,
+      "size": null
+    },
+    "?kNormalsScroll0Name@@3QBDB": {
+      "rva": 28638864,
+      "size": null
+    },
+    "?kNormalsScroll1Name@@3QBDB": {
+      "rva": 28638880,
+      "size": null
+    },
+    "?kNormalsScaleName@@3QBDB": {
+      "rva": 28638896,
+      "size": null
+    },
+    "?kVSFogParamName@@3QBDB": {
+      "rva": 28638912,
+      "size": null
+    },
+    "?kVSFogNearColorName@@3QBDB": {
+      "rva": 28638928,
+      "size": null
+    },
+    "?kVSFogFarColorName@@3QBDB": {
+      "rva": 28638944,
+      "size": null
+    },
+    "?kCellTexCoordOffsetName@@3QBDB": {
+      "rva": 28638960,
+      "size": null
+    },
+    "?kNoWaterVertexConstantName@@3QBDB": {
+      "rva": 28638984,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetString@Owner158cac0@@SAPEBDI@Z",
+        "rva": "0x158cac0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWorldViewProjName@@3QBDB",
+        "rva": "0x1b3f318",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWorldName@@3QBDB",
+        "rva": "0x1914400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPreviousWorldName@@3QBDB",
+        "rva": "0x1b3f338",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kQPosAdjustName@@3QBDB",
+        "rva": "0x1b4fe70",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kObjectUVName@@3QBDB",
+        "rva": "0x1b4fe80",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNormalsScroll0Name@@3QBDB",
+        "rva": "0x1b4fe90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNormalsScroll1Name@@3QBDB",
+        "rva": "0x1b4fea0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNormalsScaleName@@3QBDB",
+        "rva": "0x1b4feb0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVSFogParamName@@3QBDB",
+        "rva": "0x1b4fec0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVSFogNearColorName@@3QBDB",
+        "rva": "0x1b4fed0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kVSFogFarColorName@@3QBDB",
+        "rva": "0x1b4fee0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kCellTexCoordOffsetName@@3QBDB",
+        "rva": "0x1b4fef0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoWaterVertexConstantName@@3QBDB",
+        "rva": "0x1b4ff08",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

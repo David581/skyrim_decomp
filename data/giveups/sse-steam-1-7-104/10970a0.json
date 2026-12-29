@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x10970a0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "accepted-header field defaults plus controller body inlined member writes: 290/290 B, first-block member-vtable store placed after the vector store",
+        "constructor/assignment and local-load forms for the up vector: 290/290 B, load and store stay adjacent or move after the member-vtable store"
+      ],
+      "still_differs": "the member-vtable store and return-register move do not sit between the up-vector load and its store",
+      "suspected_cause": "MSVC instruction scheduling around the inlined base constructor and the derived member vtable store",
+      "best_similarity": 92.1,
+      "similarity_basis": "aligned matching bytes",
+      "model": "deepseek-v4.1-flash",
+      "harness": "sr.cmd",
+      "lane": "internal",
+      "best_code": {
+        "kind": "local",
+        "ref": ".local/giveups/sse-steam-1-7-104/10970a0/1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x274be0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "small setters for the dimmer and the place",
+        "an earlier read of the light",
+        "a flag for the old dimmer",
+        "several local pointers"
+      ],
+      "still_differs": "4 bytes long; the store of the new dimmer comes after the test of the old one",
+      "suspected_cause": "how the light holder is read",
+      "best_similarity": 79.09,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

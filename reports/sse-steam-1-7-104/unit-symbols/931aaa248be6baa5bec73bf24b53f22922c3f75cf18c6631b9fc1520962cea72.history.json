@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/931aaa248be6baa5bec73bf24b53f22922c3f75cf18c6631b9fc1520962cea72.json",
+  "versions": [
+    {
+      "sha256": "931aaa248be6baa5bec73bf24b53f22922c3f75cf18c6631b9fc1520962cea72",
+      "base": null,
+      "added": [
+        "__imp__stricmp",
+        "__imp_atof",
+        "?ConfigureIBL@ConsoleFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "memset",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "??_C@_00CNPNBAHC@@",
+        "?g_31dfb70@@3PEAVConsoleLog@@EA",
+        "?g_text1843648@@3QBDB",
+        "?Function90f1b0@ConsoleLog@@QEAAHPEBDZZ",
+        "??_C@_03JBIPMCLC@int@",
+        "?g_lightingShader@@3PEAVBSShader@@EA",
+        "??_C@_02HNLLPFKA@up@"
+      ]
+    }
+  ]
+}

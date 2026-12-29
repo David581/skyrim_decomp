@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/83847b60cfb8be387b24e6e37b83522e692863fefac55a69ff68ae022064bf82.json",
+  "versions": [
+    {
+      "sha256": "83847b60cfb8be387b24e6e37b83522e692863fefac55a69ff68ae022064bf82",
+      "base": null,
+      "added": [
+        "?Function6de2d0@@YAXPEAXPEAVActor@@0PEBQEAVBGSEquipSlot@@@Z",
+        "?g_state_tls_0x680@@3PEAXEA",
+        "?Function38fa30@@YAPEAVBGSEquipSlot@@XZ",
+        "?Covers38f910@BGSEquipSlot@@QEBA_NPEBV1@@Z",
+        "?RevertSelectedSpell6d6d40@Actor@@QEAAXHPEAVMagicItem@@@Z",
+        "?Function38fa40@@YAPEAVBGSEquipSlot@@XZ",
+        "?Function38fa60@@YAPEAVBGSEquipSlot@@XZ",
+        "?Function6d6e90@Actor@@QEAAXPEAVMagicItem@@@Z",
+        "?g_player31df300@@3PEAVActor@@EA",
+        "?kText191e218@@3QBDB",
+        "?PlaySound9920a0@@YAXPEBD@Z"
+      ]
+    }
+  ]
+}

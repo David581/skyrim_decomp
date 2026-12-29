@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c05e518c93aabb948f75c852976083f51e5c4c6f2bf806c4afc11040de68f7b6.json",
+  "versions": [
+    {
+      "sha256": "c05e518c93aabb948f75c852976083f51e5c4c6f2bf806c4afc11040de68f7b6",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?RemoveByPointer@BSPortalGraph@@QEAAXPEAVNiNode@@@Z",
+        "?Move@BSTArrayBase@@QEAAXPEAXIIII@Z"
+      ]
+    }
+  ]
+}

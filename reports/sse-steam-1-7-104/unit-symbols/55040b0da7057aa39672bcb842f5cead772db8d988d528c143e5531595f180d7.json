@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__CxxFrameHandler3": {
+      "rva": 22714324,
+      "size": null
+    },
+    "__std_terminate": {
+      "rva": 22714318,
+      "size": 6
+    },
+    "??0Composite_1382430@@QEAA@$$QEAV?$MovableFixedVector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@$09@@@Z": {
+      "rva": 20456496,
+      "size": 315
+    },
+    "??_7Composite_1382430@@6BSocketOperation1479180@@@": {
+      "rva": 28300312,
+      "size": null
+    },
+    "??_7Composite_1382430@@6BSecondaryBase130a390@@@": {
+      "rva": 28300392,
+      "size": null
+    },
+    "?destroyLocal@?$FixedVector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@$09$00$00V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@impl@bnet@@QEAAXXZ": {
+      "rva": 20458320,
+      "size": null
+    },
+    "?clear@?$vector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@std@@QEAAXXZ": {
+      "rva": 20459456,
+      "size": null
+    },
+    "?_Tidy@?$vector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@std@@AEAAXXZ": {
+      "rva": 20459296,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__CxxFrameHandler3",
+        "rva": "0x15a97d4",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__std_terminate",
+        "rva": "0x15a97ce",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??0Composite_1382430@@QEAA@$$QEAV?$MovableFixedVector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@$09@@@Z",
+        "rva": "0x1382430",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Composite_1382430@@6BSocketOperation1479180@@@",
+        "rva": "0x1afd418",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "??_7Composite_1382430@@6BSecondaryBase130a390@@@",
+        "rva": "0x1afd468",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?destroyLocal@?$FixedVector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@$09$00$00V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@impl@bnet@@QEAAXXZ",
+        "rva": "0x1382b50",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?clear@?$vector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@std@@QEAAXXZ",
+        "rva": "0x1382fc0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?_Tidy@?$vector@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@V?$GrowthAllocator@V?$UniquePtr@VPrimaryBase130a390@@@bnet@@@@@std@@AEAAXXZ",
+        "rva": "0x1382f20",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

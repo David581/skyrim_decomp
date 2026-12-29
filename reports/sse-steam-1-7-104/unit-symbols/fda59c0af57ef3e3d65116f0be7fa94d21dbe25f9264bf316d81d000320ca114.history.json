@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/fda59c0af57ef3e3d65116f0be7fa94d21dbe25f9264bf316d81d000320ca114.json",
+  "versions": [
+    {
+      "sha256": "fda59c0af57ef3e3d65116f0be7fa94d21dbe25f9264bf316d81d000320ca114",
+      "base": null,
+      "added": [
+        "?InsertLine@LineBuffer@Text@Render@Scaleform@@QEAAPEAVLine@1234@IIII@Z",
+        "?g_heap3275ae0@@3PEAVHeap_cf71c0@@EA",
+        "?SetSize@Vece33ae0@@QEAAX_K@Z",
+        "memmove"
+      ]
+    }
+  ]
+}

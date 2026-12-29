@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?RegisterShapeCollectionAgent@@YAXPEAUhkpCollisionDispatcher@@@Z": {
+      "rva": 13161792,
+      "size": 166
+    },
+    "?CreateShapeCollectionAgentSwapped_c8e6e0@@YAPEAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z": {
+      "rva": 13166304,
+      "size": null
+    },
+    "?ShapeCollectionGetPenetrationsSwapped_c8baa0@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z": {
+      "rva": 13154976,
+      "size": null
+    },
+    "?ShapeCollectionGetClosestPointsSwapped_c8ba60@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z": {
+      "rva": 13154912,
+      "size": null
+    },
+    "?ShapeCollectionLinearCastSwapped_c8bae0@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX2@Z": {
+      "rva": 13155040,
+      "size": null
+    },
+    "?RegisterCollisionAgent_b34770@@YAXPEAUhkpCollisionDispatcher@@AEAUAgentFuncs@1@HH@Z": {
+      "rva": 11749232,
+      "size": null
+    },
+    "?CreateShapeCollectionAgent_c8e650@@YAPEAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z": {
+      "rva": 13166160,
+      "size": null
+    },
+    "?ShapeCollectionGetPenetrations_c8df00@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z": {
+      "rva": 13164288,
+      "size": null
+    },
+    "?ShapeCollectionGetClosestPoints_c8dc00@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z": {
+      "rva": 13163520,
+      "size": null
+    },
+    "?ShapeCollectionLinearCast_c8d8d0@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX2@Z": {
+      "rva": 13162704,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?RegisterShapeCollectionAgent@@YAXPEAUhkpCollisionDispatcher@@@Z",
+        "rva": "0xc8d540",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateShapeCollectionAgentSwapped_c8e6e0@@YAPEAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "rva": "0xc8e6e0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShapeCollectionGetPenetrationsSwapped_c8baa0@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "rva": "0xc8baa0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShapeCollectionGetClosestPointsSwapped_c8ba60@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "rva": "0xc8ba60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShapeCollectionLinearCastSwapped_c8bae0@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX2@Z",
+        "rva": "0xc8bae0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RegisterCollisionAgent_b34770@@YAXPEAUhkpCollisionDispatcher@@AEAUAgentFuncs@1@HH@Z",
+        "rva": "0xb34770",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?CreateShapeCollectionAgent_c8e650@@YAPEAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "rva": "0xc8e650",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShapeCollectionGetPenetrations_c8df00@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "rva": "0xc8df00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShapeCollectionGetClosestPoints_c8dc00@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX@Z",
+        "rva": "0xc8dc00",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ShapeCollectionLinearCast_c8d8d0@@YAXAEBUhkpCdBody@@0AEBUhkpCollisionInput@@PEAX2@Z",
+        "rva": "0xc8d8d0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

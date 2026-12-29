@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/d46c22dc6b70fcb10d6905f1f7c1c6281defac7adbf5e91ad0f4a4bb3de421a6.json",
+  "versions": [
+    {
+      "sha256": "d46c22dc6b70fcb10d6905f1f7c1c6281defac7adbf5e91ad0f4a4bb3de421a6",
+      "base": null,
+      "added": [
+        "local-kqmtrl2v-q5mjyubx-vkdudufn-otbb47ve-w4rqhm76-cg4ibari-zqsa",
+        "?g_streamLock331c580@@3UBSCriticalSection@@A",
+        "__imp_InitializeCriticalSection",
+        "local-2xbdfmml-wlfujfly-7tiddbkp-543rvvk5-olgatgg4-wsq3htw4-qwra",
+        "atexit"
+      ]
+    }
+  ]
+}

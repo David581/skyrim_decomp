@@ -1,10 +1,12 @@
-// Source exposure: mixed (community headers; sibling decompilation code; the pinned image listing).
+// Source exposure: mixed (community headers; sibling decompilation code; the pinned image listing; bscore/BSFixedString.h and gamebryo/nimain/NiPointer_f55f10.h, labelled there).
 // Code origin: adapted in part from the sibling bodies cited below, the rest from the pinned image listing; names as labelled below.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_141c10000_6_f4.cpp:91 NiControllerSequence::remove (CC0-1.0)
 // Sibling source: momusdigital/fnv_decomp@2b07cb3e src/gamebryo2.2/corelibs/nianimation/nicontrollersequence.cpp:859 NiControllerSequence::AssignInterpolatorRef (CC0-1.0)
 // Adapted bodies: NiControllerSequence::TakeInterpolator, NiControllerSequence::InterpArrayItem::ClearValues
 // NiInterpolator, NiInterpController, NiBlendInterpolator, NiControllerSequence, InterpArrayItem, interpolator, interpCtlr, blendInterp, blendIdx, IDTag, avObjectName, propertyType, ctlrType, ctlrID, interpolatorID, interpArray, idTagArray, arraySize, arrayGrowBy, name: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// BSFixedString, Copy: from bscore/BSFixedString.h, labelled there
+// NiPointer, NiRefObject: from gamebryo/nimain/NiPointer_f55f10.h, labelled there
 // a_index, ClearValues, kInvalidIndex, TakeInterpolator, a_removed: GUESS(low)
 // RemoveInterpolator, priority: SIBLING(momusdigital/fnv_decomp@2b07cb3e, CC0-1.0)
 // CycleType, kLoop, kReverse, kClamp, seqWeight, textKeys, cycleType, frequency, beginKeyTime, endKeyTime, CreatePoseInterpolator: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -90,6 +92,7 @@ public:
     static_assert(sizeof(IDTag) == 0x28, "NiControllerSequence::IDTag size");
 
     // Empties a slot and hands out the interpolator it held.
+    // 0xf56030 NiControllerSequence::TakeInterpolator
     void TakeInterpolator(std::uint32_t a_index, NiPointer<NiInterpolator>& a_removed)
     {
         const NiPointer<NiInterpolator> interpolator = interpArray[a_index].interpolator;

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/aed495e9cae0b9198963824a188035e1eeb3769cfa955aea2f0de1183ad2b6e6.json",
+  "versions": [
+    {
+      "sha256": "aed495e9cae0b9198963824a188035e1eeb3769cfa955aea2f0de1183ad2b6e6",
+      "base": null,
+      "added": [
+        "?ResolveMastersRecursive@TESFile@@QEAA_NXZ",
+        "?ReadHeader@TESFile@@QEAAXPEAV1@@Z",
+        "?g_dataHandler219ded8@@3PEAVTESDataHandler@@EA",
+        "?ResolveMasters@TESFile@@QEAAXPEAV?$BSSimpleList@PEAVTESFile@@@@_N@Z",
+        "?IsHigherVersionThanSupported@TESFile@@QEBA_NXZ"
+      ]
+    }
+  ]
+}

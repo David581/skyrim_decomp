@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/ba9859a7539c480830e2679a54803552bc12cb65469d79a9f1fe7f6e40080e9b.json",
+  "versions": [
+    {
+      "sha256": "ba9859a7539c480830e2679a54803552bc12cb65469d79a9f1fe7f6e40080e9b",
+      "base": null,
+      "added": [
+        "?SetAssistanceLevel@TESAIForm@@QEAAXE@Z"
+      ]
+    }
+  ]
+}

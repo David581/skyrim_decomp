@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x8d9950",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "plain and counted smart pointers",
+        "visible lookup body",
+        "nested and combined null tests",
+        "copy-initialised and non-const locals"
+      ],
+      "still_differs": "the actor pointer and the parameter pointer sit in each other's registers",
+      "suspected_cause": "register allocation between two equally live locals",
+      "best_similarity": 70.3,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

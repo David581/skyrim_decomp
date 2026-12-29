@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x9cf350",
+  "records": [
+    {
+      "category": "control-flow",
+      "tried": [
+        "merged storage writer",
+        "smart pointer from raw pointer and default then set",
+        "status early return"
+      ],
+      "still_differs": "the target keeps separate locals for the two written values and a joined result block",
+      "suspected_cause": "the original keeps the first write's result and a result variable alive across the loop",
+      "best_similarity": 37.91,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-5",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

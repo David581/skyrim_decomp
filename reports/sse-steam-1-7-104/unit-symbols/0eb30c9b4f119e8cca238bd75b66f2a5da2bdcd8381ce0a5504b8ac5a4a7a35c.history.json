@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/0eb30c9b4f119e8cca238bd75b66f2a5da2bdcd8381ce0a5504b8ac5a4a7a35c.json",
+  "versions": [
+    {
+      "sha256": "0eb30c9b4f119e8cca238bd75b66f2a5da2bdcd8381ce0a5504b8ac5a4a7a35c",
+      "base": null,
+      "added": [
+        "?LoadGame@BGSProcedureAcquireExecState@@UEAAXPEAVBGSLoadGameBuffer@@PEAX@Z",
+        "?LoadDataEndian@BGSLoadGameBuffer@@QEAAXPEAXII@Z",
+        "?ReadFormID@BGSLoadGameBuffer@@QEAAXAEAI@Z",
+        "?LookupByID@TESForm@@SAPEAV1@I@Z",
+        "??_R0?AVTESObjectREFR@@@8",
+        "??_R0?AVTESForm@@@8",
+        "__RTDynamicCast",
+        "?g_nullRefHandle219e55c@@3IB",
+        "?CreateRefHandle17e640@@YAXAEAUObjectRefHandle@@PEAVTESObjectREFR@@@Z",
+        "??_R0?AVTESBoundObject@@@8",
+        "?GetFactory_45adc0@ExecStateFactory@@SAPEAV1@XZ",
+        "?g_execStateName31ec6a0@@3VBSFixedString@@B",
+        "?GetCreator_45d070@ExecStateFactory@@QEAAPEAVExecStateCreator@@AEBVBSFixedString@@@Z"
+      ]
+    }
+  ]
+}

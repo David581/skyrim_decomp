@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0xca7490",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "Reconstructed four-wide float blend loops for normal, add, and subtract modes with weighted alpha helper",
+        "Reached 94.94 percent aligned shape similarity and 59.45 percent exact byte match across 2116 bytes",
+        "Tested scalar tail handling, branch ordering, and inline helper boundaries"
+      ],
+      "still_differs": "Function is 33 bytes larger than target with vector register coloring and loop prologue differences",
+      "suspected_cause": "Exact Havok four-wide float blend helper layout and loop pointer advancement differ slightly from the target build",
+      "best_similarity": 59.45,
+      "similarity_basis": "exact byte match (94.94 percent aligned shape)",
+      "model": "gemini-4-neon-xhigh",
+      "harness": "antigravity",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "draft",
+        "ref": "drafts/sse-steam-1-7-104/ca7490.cpp"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/078a2942c3e9d7deaba1a9ed06b5670cc461b354ee51b27baebf4ac35459d448.json",
+  "versions": [
+    {
+      "sha256": "078a2942c3e9d7deaba1a9ed06b5670cc461b354ee51b27baebf4ac35459d448",
+      "base": null,
+      "added": [
+        "__real@44000000",
+        "__real@3f800000",
+        "__real@43800000",
+        "__real@3c6a161e",
+        "__real@43480000",
+        "?Function697030@PlayerCharacter@@QEBAPEAVNiNode@@AEAUNiPoint3@@AEBU3@@Z",
+        "?GetNiNode2ebce0@PlayerCharacter@@QEBAPEAVNiAVObject@@XZ",
+        "?g_sqrtMantissaTable331d980@@3PEBIEB",
+        "?Function7fc980@NiAVObject@@QEAAPEAV1@PEBUNiPoint3@@0PEAM_N@Z",
+        "?Function2f72f0@NiAVObject@@QEAAPEAUCollisionHolder697030@@PEBUhkVector4@@E@Z",
+        "?Function3fca90@@YAPEAUNodeHolder697030@@PEAX@Z"
+      ]
+    }
+  ]
+}

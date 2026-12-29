@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/57f134f06966a18f9b241ad0094b29dc3a57c957c97f64d6f1b713596d11befa.json",
+  "versions": [
+    {
+      "sha256": "57f134f06966a18f9b241ad0094b29dc3a57c957c97f64d6f1b713596d11befa",
+      "base": null,
+      "added": [
+        "__imp__errno",
+        "__imp__invalid_parameter_noinfo",
+        "__CxxFrameHandler3",
+        "__std_terminate",
+        "?Functionece880@@YA_NIPEAPEAVIEntryDB@BSResource@@@Z",
+        "?g_entryDBRegistry331b540@@3PEAUEntryDBRegistry@@EA",
+        "?LockForWrite@BSReadWriteLock@@QEAAXXZ",
+        "?UnlockForWrite@BSReadWriteLock@@QEAAXXZ"
+      ]
+    }
+  ]
+}

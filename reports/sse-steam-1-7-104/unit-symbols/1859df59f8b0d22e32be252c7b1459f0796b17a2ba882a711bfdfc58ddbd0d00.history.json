@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/1859df59f8b0d22e32be252c7b1459f0796b17a2ba882a711bfdfc58ddbd0d00.json",
+  "versions": [
+    {
+      "sha256": "1859df59f8b0d22e32be252c7b1459f0796b17a2ba882a711bfdfc58ddbd0d00",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "?LoadGame@?$CombatPathRequest@VCombatPathingRequestAdapter@@@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadGame@?$CombatPathRequest@VCombatPathingRequestMultiGoal@@@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "?LoadGame@?$CombatPathRequest@VCombatPathingRequest@@@@QEAAXPEAVBGSLoadGameBuffer@@@Z",
+        "??0PathingStreamLoadGame@@QEAA@PEAVBGSLoadGameBuffer@@@Z",
+        "??1PathingStreamLoadGame@@QEAA@XZ",
+        "??1?$BSTSmartPointer@VBSPathingRequest@@VBSTSmartPointerIntrusiveRefCount@@@@QEAA@XZ"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?GetString@BSLightingShaderVertexConstants@@SAPEBDI@Z": {
+      "rva": 22580832,
+      "size": 244
+    },
+    "__ImageBase": {
+      "rva": 0,
+      "size": null
+    },
+    "?kWorldName@@3QBDB": {
+      "rva": 26297344,
+      "size": null
+    },
+    "?kPreviousWorldName@@3QBDB": {
+      "rva": 28570424,
+      "size": null
+    },
+    "?kBonesName@@3QBDB": {
+      "rva": 28635728,
+      "size": null
+    },
+    "?kEyePositionName@@3QBDB": {
+      "rva": 28555920,
+      "size": null
+    },
+    "?kLandBlendParamsName@@3QBDB": {
+      "rva": 28635736,
+      "size": null
+    },
+    "?kTexcoordOffsetName@@3QBDB": {
+      "rva": 28635752,
+      "size": null
+    },
+    "?kTreeParamsName@@3QBDB": {
+      "rva": 28635768,
+      "size": null
+    },
+    "?kWindTimersName@@3QBDB": {
+      "rva": 28635784,
+      "size": null
+    },
+    "?kIndexScaleName@@3QBDB": {
+      "rva": 28635800,
+      "size": null
+    },
+    "?kHighDetailRangeName@@3QBDB": {
+      "rva": 28635816,
+      "size": null
+    },
+    "?kFogParamName@@3QBDB": {
+      "rva": 28551264,
+      "size": null
+    },
+    "?kFogNearColorName@@3QBDB": {
+      "rva": 28551280,
+      "size": null
+    },
+    "?kFogFarColorName@@3QBDB": {
+      "rva": 28555872,
+      "size": null
+    },
+    "?kTextureProjName@@3QBDB": {
+      "rva": 28635832,
+      "size": null
+    },
+    "?kLeftEyeCenterName@@3QBDB": {
+      "rva": 28635848,
+      "size": null
+    },
+    "?kRightEyeCenterName@@3QBDB": {
+      "rva": 28635864,
+      "size": null
+    },
+    "?kWorldMapOverlayParametersName@@3QBDB": {
+      "rva": 28635880,
+      "size": null
+    },
+    "?kNoLightingVertexConstantName@@3QBDB": {
+      "rva": 28635920,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?GetString@BSLightingShaderVertexConstants@@SAPEBDI@Z",
+        "rva": "0x1588e60",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__ImageBase",
+        "rva": "0x0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWorldName@@3QBDB",
+        "rva": "0x1914400",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kPreviousWorldName@@3QBDB",
+        "rva": "0x1b3f338",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kBonesName@@3QBDB",
+        "rva": "0x1b4f250",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kEyePositionName@@3QBDB",
+        "rva": "0x1b3ba90",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kLandBlendParamsName@@3QBDB",
+        "rva": "0x1b4f258",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTexcoordOffsetName@@3QBDB",
+        "rva": "0x1b4f268",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTreeParamsName@@3QBDB",
+        "rva": "0x1b4f278",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWindTimersName@@3QBDB",
+        "rva": "0x1b4f288",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kIndexScaleName@@3QBDB",
+        "rva": "0x1b4f298",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kHighDetailRangeName@@3QBDB",
+        "rva": "0x1b4f2a8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFogParamName@@3QBDB",
+        "rva": "0x1b3a860",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFogNearColorName@@3QBDB",
+        "rva": "0x1b3a870",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kFogFarColorName@@3QBDB",
+        "rva": "0x1b3ba60",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kTextureProjName@@3QBDB",
+        "rva": "0x1b4f2b8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kLeftEyeCenterName@@3QBDB",
+        "rva": "0x1b4f2c8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kRightEyeCenterName@@3QBDB",
+        "rva": "0x1b4f2d8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kWorldMapOverlayParametersName@@3QBDB",
+        "rva": "0x1b4f2e8",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?kNoLightingVertexConstantName@@3QBDB",
+        "rva": "0x1b4f310",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

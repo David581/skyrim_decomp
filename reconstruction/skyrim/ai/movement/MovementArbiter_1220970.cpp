@@ -1,31 +1,13 @@
-// Source exposure: mixed (the pinned image listing; through MovementArbiter_1220970.h, CrashLogger PDB names).
-// Code origin: original, from the pinned image listing.
+// Source exposure: mixed (the pinned image listing; CrashLogger PDB names).
+// Code origin: original reconstruction from the pinned image listing; the class name is a type name of the CrashLogger PDB
+// SPDX-License-Identifier: CC0-1.0
 // 0x1220970 MovementArbiter::Function1220970
 // CI hash: 0x1220970 ?Function1220970@MovementArbiter@@SAXEPEAX@Z
 // Adapted bodies: none
 #include "MovementArbiter_1220970.h"
 
-#include <cstddef>
-
-namespace {
-
-struct SingletonContainer {
-    void Insert(const std::uint8_t* a_key, void* a_value, void** a_out);
-};
-
-struct SingletonHolder {
-    std::uint64_t unk00;
-    SingletonContainer container;
-};
-static_assert(offsetof(SingletonHolder, container) == 0x08, "SingletonHolder::container offset");
-
-SingletonHolder* GetSingleton();
-
-}  // namespace
-
-// Fetches the singleton container at offset 0x08 and forwards the byte key,
-// pointer argument, and a local out-parameter to its member helper.
-void MovementArbiter::Function1220970(std::uint8_t a_key, void* a_value) {
-    void* out;
-    GetSingleton()->container.Insert(&a_key, a_value, &out);
+// Enters the name under its key in the shared name table.
+void MovementArbiter::Function1220970(std::uint8_t a_key, void* a_value)
+{
+    GetNameTable1220d00()->names.Insert(a_key, *static_cast<const BSFixedString*>(a_value), NameMap1220970::ReplaceValue());
 }

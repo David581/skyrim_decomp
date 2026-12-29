@@ -1,13 +1,16 @@
-// Source exposure: mixed (community headers; the pinned image listing).
+// Source exposure: mixed (community headers; the pinned image listing; through bscore/MemoryManager.h and bsscaleform/GFxValue.h, what their exposure lines name; sibling decompilations, for resemblances).
 // Code origin: the body of BSTArray::Resize follows ScriptValueArray::Resize of the merged unit bsscript/SkyrimVM_9d5630.cpp (0x9d5630); the types are read from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4global/f4g_14001dcd0.cpp:36 resembles BSTArray::~BSTArray (found by the origin check; not opened for this file; CC0-1.0)
+// Sibling source: momusdigital/f4_decomp@ac7151ed src/f4staging/f4blk_1403b0000_9_f4_mbsscraparray-bstarray.cpp:79 resembles BSTArray::DestroyElements (found by the origin check; not opened for this file; CC0-1.0)
 // Adapted bodies: BSTArray::Resize from ScriptValueArray::Resize (reconstruction/bsscript/SkyrimVM_9d5630.cpp, the matched 0x9d5630); BSTArray::~BSTArray from the merged reconstruction/bscore/BSTArray.h
 // BSTArray, BSTArrayHeapAllocator, BSScrapArrayAllocator: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the merged bscore/BSTArray.h declares its array without the storage functions and without a way to destroy elements
 // Allocate, Reallocate: GUESS(low); named after the two functions of the allocator functor in the community headers, which seem to do the same
 // BSTArrayBase: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // data, capacity, size, a_newSize: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // BSString: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// GFxValue: from bsscaleform/GFxValue.h, labelled there; MemoryManager: from bscore/MemoryManager.h, labelled there
+// GFxValue: from bsscaleform/GFxValue.h, labelled there
+// MemoryManager, Instance, Deallocate: from bscore/MemoryManager.h, labelled there
 // ArrayItem_c42f90: STANDIN GUESS(low); an element that ends in an array of its own
 // Resize, ConstructItems, DestroyItems, DestroyElements, ~BSTArray, ~BSTArrayBase, ~BSTArrayHeapAllocator, ~BSString, FreeText, Free: GUESS(low)
 // allocator, unk00, unk04, unk0C, unk14, text, length, room, items, T, Allocator: GUESS(low)

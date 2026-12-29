@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/768ef6d7f72ef43a5f4bfd976ea1f73a914b018ea94c8fac609a32d9fe110ed0.json",
+  "versions": [
+    {
+      "sha256": "768ef6d7f72ef43a5f4bfd976ea1f73a914b018ea94c8fac609a32d9fe110ed0",
+      "base": null,
+      "added": [
+        "?GetOrientedBoxCorners@BSMultiBoundOBB_fcf840@@QEBAXPEAUBoxPoint_fcf840@@@Z"
+      ]
+    }
+  ]
+}

@@ -3,7 +3,8 @@
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSDistantObjectBlock, BGSDistantObjectBlock::GetMesh: CRASHLOGGER_PDB(59818@2026.10.24)
 // NiPointer, NiRefObject: from the included NiPointer.h, labelled there
-// DistantObjectNode, DistantObjectNode::unk10, DistantObjectNode::children, DistantObjectNode::unk120, DistantObjectNode::childCount, DistantObjectChild, BGSDistantObjectBlock::unk00, BGSDistantObjectBlock::rootNode, a_index: GUESS(low)
+// DistantObjectNode, DistantObjectNode::unk10, DistantObjectNode::children, DistantObjectNode::unk120, DistantObjectNode::childCount, DistantObjectChild, BGSDistantObjectBlock::unk00, BGSDistantObjectBlock::unk10, BGSDistantObjectBlock::rootNode, a_index: GUESS(low)
+// BGSDistantObjectBlock::attached, BGSDistantObjectBlock::Detach: GUESS(low); as in the merged unmapped/support/BGSTerrainNode_519350.h, on DistantBlock_519350 there
 #pragma once
 
 #include <cstddef>
@@ -43,8 +44,11 @@ class BGSDistantObjectBlock
 {
 public:
     void* GetMesh(const std::uint32_t& a_index) const;
+    void  Detach();  // callee at 0x5055f0; Owner5055f0::Release in its merged unit, which did not know the class
 
     std::uint64_t unk00;                  // 00
     NiPointer<DistantObjectNode> rootNode;  // 08
+    std::uint8_t unk10;                   // 10
+    bool attached;                        // 11
 };
 static_assert(offsetof(DistantObjectNode, children) == 0x118, "children offset");

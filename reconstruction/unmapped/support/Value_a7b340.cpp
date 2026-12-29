@@ -17,6 +17,7 @@
 // 0xa7d920 Json::Value::operator[]
 // 0xa7da10 Json::Value::operator[]
 // 0xa7dd60 Json::Value::operator<
+// 0xa7e020 Json::Value::CommentInfo::`vector deleting destructor'
 // 0xa7e5d0 std::vector<Json::PathArgument>::_Change_array
 // 0xa80060 Json::Value::asBool
 // 0xa801c0 Json::Value::asCString
@@ -92,6 +93,7 @@
 // CI hash: 0xa8f430 ?throwLogicError@Json@@YAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
 // CI hash: 0xa8f520 ?throwRuntimeError@Json@@YAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z
 // CI hash: 0xa93690 ?writeString@Json@@YA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@AEBVFactory@StreamWriter@1@AEBVValue@1@@Z
+// CI hash: 0xa7e020 ??_ECommentInfo@Value@Json@@QEAAPEAXI@Z
 // CI hash: 0xa79b30 ??$_Equal_unchecked@V?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@@std@@@std@@U_Iterator_base0@2@@std@@V12@U?$equal_to@X@2@@std@@YA_NV?$_Tree_unchecked_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@@std@@@std@@U_Iterator_base0@2@@0@00U?$equal_to@X@0@@Z
 // CI hash: 0xa7a180 ??$_Insert_hint@AEAU?$pair@$$CBVCZString@Value@Json@@V23@@std@@PEAU?$_Tree_node@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@VCZString@Value@Json@@V23@U?$less@VCZString@Value@Json@@@std@@V?$allocator@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@@5@$0A@@std@@@std@@IEAA?AV?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@@std@@@std@@@1@V?$_Tree_const_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@@std@@@std@@@1@AEAU?$pair@$$CBVCZString@Value@Json@@V23@@1@PEAU?$_Tree_node@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@PEAX@1@@Z
 // CI hash: 0xa7a410 ??$_Insert_nohint@AEAU?$pair@$$CBVCZString@Value@Json@@V23@@std@@PEAU?$_Tree_node@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@PEAX@2@@?$_Tree@V?$_Tmap_traits@VCZString@Value@Json@@V23@U?$less@VCZString@Value@Json@@@std@@V?$allocator@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@@5@$0A@@std@@@std@@IEAA?AU?$pair@V?$_Tree_iterator@V?$_Tree_val@U?$_Tree_simple_types@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@@std@@@std@@@std@@_N@1@_NAEAU?$pair@$$CBVCZString@Value@Json@@V23@@1@PEAU?$_Tree_node@U?$pair@$$CBVCZString@Value@Json@@V23@@std@@PEAX@1@@Z
@@ -164,6 +166,15 @@ void throwRuntimeError(std::string const& msg)
 void throwLogicError(std::string const& msg)
 {
   JSON_FAIL_MESSAGE(msg, 2578);
+}
+
+// Frees the text of a comment.
+// json_value.cpp:206
+// A plain function in the library; the compared 0xa7e020, which ~Value calls for the array of comments, contains this body.
+Value::CommentInfo::~CommentInfo() {
+  if (comment_) {
+    releaseStringValue(comment_);
+  }
 }
 
 // Keeps a copy of a comment and frees the one before.

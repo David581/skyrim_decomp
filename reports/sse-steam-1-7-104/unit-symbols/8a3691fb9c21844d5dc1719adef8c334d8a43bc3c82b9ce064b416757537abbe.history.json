@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/8a3691fb9c21844d5dc1719adef8c334d8a43bc3c82b9ce064b416757537abbe.json",
+  "versions": [
+    {
+      "sha256": "8a3691fb9c21844d5dc1719adef8c334d8a43bc3c82b9ce064b416757537abbe",
+      "base": null,
+      "added": [
+        "__imp_WaitForSingleObject",
+        "?ThreadProc@JobThread@BSJobs@@QEAAIXZ",
+        "?g_memoryManagerState@@3IA",
+        "?g_memoryManager@@3VMemoryManager@@A",
+        "?SetUpOnce@MemoryManager@@QEAAXPEAI@Z",
+        "?g_threadHeapName1a42638@@3QBDB",
+        "?GetThreadScrapHeap@@YAPEAVScrapHeap@@PEAVMemoryManager@@PEBD@Z",
+        "?g_jobThreadHook3301898@@3P6AXPEAX@ZEA",
+        "?ProcessJobs@JobThread@BSJobs@@QEAAXH@Z"
+      ]
+    }
+  ]
+}

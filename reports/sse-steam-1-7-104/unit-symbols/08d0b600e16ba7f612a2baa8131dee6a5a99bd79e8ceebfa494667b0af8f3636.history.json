@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/08d0b600e16ba7f612a2baa8131dee6a5a99bd79e8ceebfa494667b0af8f3636.json",
+  "versions": [
+    {
+      "sha256": "08d0b600e16ba7f612a2baa8131dee6a5a99bd79e8ceebfa494667b0af8f3636",
+      "base": null,
+      "added": [
+        "?SetRelationshipRank@GameFunctions@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@PEAVTESObjectREFR@@2PEAVScript@@PEAVScriptLocals@@AEANAEAI@Z",
+        "?GetActorBase@Actor@@QEAAPEAVTESNPC@@XZ",
+        "?ParseParameters@Script@@SA_NPEBUSCRIPT_PARAMETER@@PEAVScriptData@@AEAIPEAVTESObjectREFR@@3PEAV1@PEAVScriptLocals@@ZZ",
+        "?NumericValueToRelationship@BGSRelationship@@SA?AW4RELATIONSHIP_LEVEL@1@H@Z",
+        "?GetRelationshipLevel@BGSRelationship@@SA?AW4RELATIONSHIP_LEVEL@1@PEAVTESNPC@@0@Z",
+        "?SetRelationshipLevel@BGSRelationship@@SAPEAV1@PEAVTESNPC@@0W4RELATIONSHIP_LEVEL@1@@Z",
+        "?ClearCachedFactionFightReaction@Actor@@QEAAXPEAV1@@Z",
+        "?g_rankMap209a548@@3QBHB",
+        "??0BGSRelationshipChangeRankEvent@@QEAA@PEAVTESObjectREFR@@0HH@Z",
+        "?GetSingleton@BGSStoryEventManager@@SAPEAV1@XZ",
+        "?g_eventId20b3aa4@@3IA",
+        "?AddEvent_Impl@BGSStoryEventManager@@QEAAIIPEBX@Z"
+      ]
+    }
+  ]
+}

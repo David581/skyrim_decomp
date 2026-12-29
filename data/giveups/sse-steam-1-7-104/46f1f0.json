@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x46f1f0",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "the Fallout 4 sibling InitExecState",
+        "a smart pointer class (fixes the exception data)",
+        "the list in a local",
+        "declaration orders, loop and branch forms",
+        "a named temporary for the next handle (fixes the swap, then reads it from the stack)"
+      ],
+      "still_differs": "the registers of the this pointer and of the decrement constant are swapped",
+      "suspected_cause": "an allocation tie, the same as in 0x46ead0 and 0x47ccc0",
+      "best_similarity": 92.15,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}

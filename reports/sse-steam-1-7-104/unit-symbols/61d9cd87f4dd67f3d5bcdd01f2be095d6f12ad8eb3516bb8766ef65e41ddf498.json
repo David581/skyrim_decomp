@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "__imp_WinHttpQueryDataAvailable": {
+      "rva": 24939200,
+      "size": null
+    },
+    "__imp_GetLastError": {
+      "rva": 24937104,
+      "size": null
+    },
+    "?Cancel@HttpOperation1343790@@UEAAXXZ": {
+      "rva": 20199312,
+      "size": 89
+    },
+    "?Function13437f0@HttpOperation1343790@@AEAAXXZ": {
+      "rva": 20199408,
+      "size": null
+    },
+    "?ReceiveHeaders@HttpOperation1343790@@QEAAXXZ": {
+      "rva": 20200128,
+      "size": 128
+    },
+    "?ReadHeaders13de660@@YAIPEAXPEAUBuffer13434a0@@@Z": {
+      "rva": 20833888,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "__imp_WinHttpQueryDataAvailable",
+        "rva": "0x17c8ac0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "__imp_GetLastError",
+        "rva": "0x17c8290",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Cancel@HttpOperation1343790@@UEAAXXZ",
+        "rva": "0x1343790",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?Function13437f0@HttpOperation1343790@@AEAAXXZ",
+        "rva": "0x13437f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReceiveHeaders@HttpOperation1343790@@QEAAXXZ",
+        "rva": "0x1343ac0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?ReadHeaders13de660@@YAIPEAXPEAUBuffer13434a0@@@Z",
+        "rva": "0x13de660",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

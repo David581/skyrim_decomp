@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/3f69f665506f0c659bf25c2375c331782748df2236abced8666ee24e94056827.json",
+  "versions": [
+    {
+      "sha256": "3f69f665506f0c659bf25c2375c331782748df2236abced8666ee24e94056827",
+      "base": null,
+      "added": [
+        "??0BGSQuestPerkEntry@@QEAA@XZ",
+        "??_7BGSQuestPerkEntry@@6B@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "symbols": {
+    "?ChangeHeadPart@Character@@QEAAXPEAVBGSHeadPart@@0@Z": {
+      "rva": 4445920,
+      "size": 258
+    },
+    "?RemoveHeadPartOnActor@BSFaceGenUtils@@SAXPEAVCharacter@@PEAVBGSHeadPart@@@Z": {
+      "rva": 4445808,
+      "size": null
+    },
+    "?GetActorBase@Character@@QEAAPEAVTESNPC@@XZ": {
+      "rva": 6937808,
+      "size": null
+    },
+    "?RemoveHeadPartFromFaceNode@@YAXPEAVBSFaceGenNiNode@@AEBUHeadPartRemovalContext@@@Z": {
+      "rva": 4446192,
+      "size": null
+    },
+    "?HandleCharacterFaceMeshUpdate@Character@@SAXPEAV1@PEAVBGSHeadPart@@@Z": {
+      "rva": 4445328,
+      "size": null
+    }
+  },
+  "folds": [],
+  "_provenance": {
+    "entries": [
+      {
+        "name": "?ChangeHeadPart@Character@@QEAAXPEAVBGSHeadPart@@0@Z",
+        "rva": "0x43d6e0",
+        "size_from": "task",
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveHeadPartOnActor@BSFaceGenUtils@@SAXPEAVCharacter@@PEAVBGSHeadPart@@@Z",
+        "rva": "0x43d670",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?GetActorBase@Character@@QEAAPEAVTESNPC@@XZ",
+        "rva": "0x69dcd0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?RemoveHeadPartFromFaceNode@@YAXPEAVBSFaceGenNiNode@@AEBUHeadPartRemovalContext@@@Z",
+        "rva": "0x43d7f0",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      },
+      {
+        "name": "?HandleCharacterFaceMeshUpdate@Character@@SAXPEAV1@PEAVBGSHeadPart@@@Z",
+        "rva": "0x43d490",
+        "size_from": null,
+        "community_name": null,
+        "note": "bound by tools/verifier/bind.py (unknown) from the task pack; the decorated name is the reconstruction's"
+      }
+    ],
+    "note": "Unit reference namespace from the task and candidate object"
+  }
+}

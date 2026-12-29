@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "map": "reports/sse-steam-1-7-104/unit-symbols/c5d0fd12d39fcc4e6b0f719caf41d8ea56c9383f1025a819cee480e5f4b34085.json",
+  "versions": [
+    {
+      "sha256": "c5d0fd12d39fcc4e6b0f719caf41d8ea56c9383f1025a819cee480e5f4b34085",
+      "base": null,
+      "added": [
+        "__CxxFrameHandler3",
+        "??1TESRegionDataList@@QEAA@XZ",
+        "?Count@TESRegionDataList@@QEBAIXZ",
+        "??1?$BSSimpleList@PEAVTESRegionData@@@@QEAA@XZ",
+        "??3@YAXPEAX_K@Z"
+      ]
+    }
+  ]
+}
