@@ -7,11 +7,11 @@
 // JobList, QueueJob: CRASHLOGGER_PDB(59818@2026.10.24)
 // a_job, a_argument, a_unk03: GUESS(low)
 // UpdateAnimatedRefsJob: CRASHLOGGER_PDB(59818@2026.10.24)
-// ObjectPointer6b7650, BSHandleRefObject, NiPointer, BSPointerHandle, HandleManager17ebe0, GetSmartPointer: from the included headers, labelled there
+// BSHandleRefObject, NiPointer, BSPointerHandle, BSPointerHandleSmartPointer, HandleManager17ebe0: from the included headers, labelled there
 // TESObjectREFR: STANDIN CRASHLOGGER_PDB(59818@2026.10.24); a partial view
 // ObjectRefHandle: GUESS(low); the name the merged headers use
 // TESObjectREFRBase2b9b90, unk08, QBuffer, handles: GUESS(low)
-// AnimatedRefEntry2b9b90, AnimatedRefPointer2b9b90, HandleArray2b9b90, RemoveAt, g_animatedRefs31df168, Function2b9b90, unk000, owner, ref, entry, a_owner, a_ref, a_handle, a_jobs, a_index, a_count, moved, count, i: GUESS(low)
+// AnimatedRefEntry2b9b90, AnimatedRefPointer2b9b90, HandleArray2b9b90, RemoveAt, g_animatedRefs31df168, Function2b9b90, unk000, owner, ref, entry, a_owner, a_ref, a_jobs, a_index, a_count, moved, count, i: GUESS(low)
 #pragma once
 
 #include <cstddef>
@@ -46,23 +46,15 @@ class TESObjectREFR : public TESObjectREFRBase2b9b90, public BSHandleRefObject
 using ObjectRefHandle = BSPointerHandle<TESObjectREFR>;
 
 // Holds the reference a handle names for as long as it lives.
-class AnimatedRefPointer2b9b90 : public ObjectPointer6b7650<TESObjectREFR>
-{
-public:
-    explicit AnimatedRefPointer2b9b90(const ObjectRefHandle& a_handle) : ObjectPointer6b7650<TESObjectREFR>(nullptr)
-    {
-        // The lookup is declared for the other pointer class, which holds the same single pointer.
-        HandleManager17ebe0<TESObjectREFR>::GetSmartPointer(a_handle, reinterpret_cast<NiPointer<TESObjectREFR>&>(*this));
-    }
-};
+using AnimatedRefPointer2b9b90 = BSPointerHandleSmartPointer<HandleManager17ebe0<TESObjectREFR>>;
 
 // One reference to update and the cell it is in. The merged unmapped/support/AnimatedRefJob2b7c40.h describes the same record for the job.
 struct AnimatedRefEntry2b9b90
 {
-    AnimatedRefEntry2b9b90(TESObjectCELL* a_owner, const ObjectPointer6b7650<TESObjectREFR>& a_ref) : owner(a_owner), ref(a_ref) {}
+    AnimatedRefEntry2b9b90(TESObjectCELL* a_owner, const NiPointer<TESObjectREFR>& a_ref) : owner(a_owner), ref(a_ref) {}
 
-    TESObjectCELL*                     owner;  // 00
-    ObjectPointer6b7650<TESObjectREFR> ref;    // 08
+    TESObjectCELL*           owner;  // 00
+    NiPointer<TESObjectREFR> ref;    // 08
 };
 static_assert(sizeof(AnimatedRefEntry2b9b90) == 0x10, "AnimatedRefEntry2b9b90 size");
 
