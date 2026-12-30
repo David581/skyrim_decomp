@@ -30,7 +30,7 @@ namespace BSAttachTechniques
         virtual ~BSAttachTechnique();
         virtual bool TechniqueSlot01(AttachTechniqueInput& input);
         virtual bool Func2(AttachTechniqueInput& input);
-        // Prepares the technique once.
+        // Prepares the technique.
         virtual void Init();
     };
 }

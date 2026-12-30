@@ -98,7 +98,7 @@ public:
     };
 
     void VisitWornItems(IItemChangeVisitor& a_visitor);  // callee at 0x237300
-    InventoryEntryData* Function234120(TESForm* a_item, bool a_unused, std::uint32_t a_refFormID);  // callee at 0x234120; the last one is zero for any owner
+    InventoryEntryData* Function234120(TESForm* a_item, bool a_unused, std::uint32_t a_refFormID);  // callee at 0x234120; the last one is the form ID of a reference, zero for none
 };
 
 class TESObjectREFR : public TESForm

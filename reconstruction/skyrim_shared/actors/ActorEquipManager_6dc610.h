@@ -9,7 +9,7 @@
 // EquippedIterator and its members, UsesBothHands, IsBound, TestBit, ExtraDataList::Function15a520, a_source, a_worn, a_leftHand, Function6dde60, copy, count, guard, g_actor31df300, unk20, a_other, a_flags, a_bit, a_place, a_form, a_list, a_rhs, a_size, unk00, process, usesBothHands, equipped, place, object, worn, changes, index, entry: GUESS(low)
 // ExtraDataList: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a partial view
 // ExtraDataList::IsWorn: CRASHLOGGER_PDB(59818@2026.10.24)
-// a_ignoreLeft, a_onlyLeft: GUESS(low); as in the merged unmapped/support/FreeFunction_6dde60.h
+// a_eitherHand, a_leftHand: GUESS(low); as in the merged skyrim_shared/extradata/ExtraDataList_2ff700.h
 // BSReadWriteLock, BSReadLockGuard: from bscore/BSReadWriteLock.h, labelled there
 // ActorEquipManager and the classes it uses: from ActorEquipManager_6dc8a0.h, labelled there
 #pragma once
@@ -51,7 +51,8 @@ public:
     ExtraDataList* GetWornExtraDataList(bool a_leftHand) const;  // callee at 0x228e10
 };
 
-// A place in the list of the equipped objects.
+// A place in the list of the equipped objects. The iterator of the shared array takes the other place of a comparison by
+// value, with a copy constructor of its own; the function compares the places without such a copy.
 class EquippedIterator
 {
 public:
@@ -79,7 +80,7 @@ public:
 
     ExtraDataList();  // callee at 0x157420
 
-    bool          IsWorn(bool a_ignoreLeft, bool a_onlyLeft) const;  // callee at 0x164630
+    bool          IsWorn(bool a_eitherHand, bool a_leftHand) const;  // callee at 0x164630
     std::uint32_t GetCountOfExtraDataEntries() const;                // callee at 0x1573b0
     void          Function15a520(ExtraDataList* a_source);           // callee at 0x15a520; copies the other list
     void          SetWorn(bool a_worn, bool a_leftHand);             // callee at 0x1600d0

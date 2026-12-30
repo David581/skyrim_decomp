@@ -45,7 +45,7 @@ inline void MapMenu::sub_1408E4360(bool a_enable, std::uint32_t a_handlerMask)
 }
 
 // Closes the map: starts the camera's way back, notes which map was open, hides the cursor and takes the input
-// handlers out. From the world map the screen fades; from the local map the menu goes away at once.
+// handlers out. The screen fades unless all menus are closing; a local map also has the menu hidden at once.
 void MapMenu_99ee30::sub_1408E7530()
 {
     if (camera.Function996a00()) {

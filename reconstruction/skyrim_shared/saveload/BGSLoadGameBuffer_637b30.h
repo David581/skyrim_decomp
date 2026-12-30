@@ -1,4 +1,4 @@
-// Source exposure: mixed (the pinned image listing; through BGSLoadGameBuffer.h and MemoryManager.h, CommonLibSSE-NG declarations; CrashLogger PDB names; through AutoMemContext.h, sibling game-code names; run-time type information in included headers).
+// Source exposure: mixed (the pinned image listing; through BGSLoadGameBuffer.h and MemoryManager.h, CommonLibSSE-NG declarations; CrashLogger PDB names; through AutoMemContext.h, sibling game-code names; run-time type information and names of the Fallout 4 symbol file in included headers).
 // Code origin: original reconstruction from the pinned image listing
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // BGSLoadGameBuffer_637b30: STANDIN GUESS(low); a view of BGSLoadGameBuffer

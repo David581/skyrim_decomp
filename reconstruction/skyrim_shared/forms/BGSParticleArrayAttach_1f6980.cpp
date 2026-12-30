@@ -1,4 +1,4 @@
-// Source exposure: mixed (the Fallout 4 sibling decompilation; the pinned image listing; names of the Fallout 4 symbol map and the 2013 symbol map, CrashLogger PDB names, community declarations and run-time type information in included headers).
+// Source exposure: mixed (the Fallout 4 sibling decompilation; the pinned image listing; names of the Fallout 4 symbol map and the 2013 symbol map, CrashLogger PDB names, community declarations, the author-permitted Fallout 4 sibling and run-time type information in included headers).
 // Code origin: adapted from the cited sibling bodies and checked against the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // Recipe: reconstruction/recipes/msvc-19.16.27054-o2-root-includes.json
