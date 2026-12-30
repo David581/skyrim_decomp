@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "build_id": "sse-steam-1-7-104",
+  "rva": "0x42c980",
+  "records": [
+    {
+      "category": "register-schedule",
+      "tried": [
+        "immediate-load loop template shared with 0x20b970 and 0xbc7980, with inline LoadsApart face-shape loader, AutoMemContext and std::string magic",
+        "chained if/else-if vs switch state dispatch, for(;;) vs while(!done) and do-while loops",
+        "signed vs unsigned control word and state locals, and permutations of local variable declaration order"
+      ],
+      "still_differs": "all 965 bytes, calls, and control-flow shape match, but the six live loop variables and the hoisted thread-local index receive a different register assignment, shifting inner IP boundaries in the unwind table",
+      "suspected_cause": "same register-allocation tie-breaking across the six live values in the ImmediateEntryDBBase::LoadNow loop as in 0x20b970 and 0xbc7980",
+      "model": "gemini-4-neon",
+      "harness": "sr",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    }
+  ]
+}
