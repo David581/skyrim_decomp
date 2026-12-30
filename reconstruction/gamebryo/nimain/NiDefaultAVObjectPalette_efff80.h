@@ -2,6 +2,7 @@
 // Code origin: original reconstruction from the pinned image listing.
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
 // NiDefaultAVObjectPalette: from NiDefaultAVObjectPalette_eff690.h, labelled there; AutoMemContext: from bscore/AutoMemContext.h
+// kPaletteContext: GUESS(low)
 // CreateObject: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 #pragma once
 

@@ -24,7 +24,7 @@ class BGSLoadGameBuffer_637b30 : public BGSLoadGameBuffer
 {
 public:
     // The room for a text that is read on the stack.
-    static constexpr std::size_t kTextSize = 1000;
+    static constexpr std::size_t kTextSize = 1000;  // guess: sizes close to it give the same code
     // The thread's allocation context while the text is read.
     static constexpr std::uint32_t kMemoryContext = 0x5B;
 

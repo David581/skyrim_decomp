@@ -10,6 +10,8 @@
 // Makes an empty palette.
 NiObject* NiDefaultAVObjectPalette::CreateObject()
 {
-    AutoMemContext context(0x3D);
+    constexpr std::uint32_t kPaletteContext = 0x3D;
+
+    AutoMemContext context(kPaletteContext);
     return new NiDefaultAVObjectPalette;
 }

@@ -6,7 +6,7 @@
 // ExtraDataList::GetCountOfExtraDataEntries: CRASHLOGGER_PDB(59818@2026.10.24); without the address suffix
 // kBoundWeaponBit: GUESS(low); the bit number of the community flag kBoundWeapon
 // BGSEquipSlot::ContainsSlot, IsSpellOrScrollForm: GUESS(low); the names of the merged units of these callees
-// EquippedIterator and its members, UsesBothHands, IsBound, TestBit, ExtraDataList::Function15a520, a_source, a_worn, a_leftHand, Function6dde60, copy, count, guard, g_actor31df300, unk20, a_other, a_flags, a_bit, a_place, a_form, a_list, a_rhs, a_size, unk00, process, usesBothHands, equipped, place, object, worn, changes, index, entry: GUESS(low)
+// EquippedIterator and its members, UsesBothHands, IsBound, IsUnbound, TestBit, ExtraDataList::Function15a520, a_source, a_worn, a_leftHand, Function6dde60, copy, count, guard, g_actor31df300, unk20, a_other, a_flags, a_bit, a_place, a_form, a_list, a_rhs, a_size, unk00, process, usesBothHands, equipped, place, object, worn, changes, index, entry: GUESS(low)
 // ExtraDataList: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); a partial view
 // ExtraDataList::IsWorn: CRASHLOGGER_PDB(59818@2026.10.24)
 // a_eitherHand, a_leftHand: GUESS(low); as in the merged skyrim_shared/extradata/ExtraDataList_2ff700.h

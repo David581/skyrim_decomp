@@ -33,8 +33,15 @@ inline bool IsBound(const TESForm* a_form)
     return a_form->formType == FormType::Weapon && TestBit(static_cast<const TESObjectWEAP*>(a_form)->flags2, TESObjectWEAP::kBoundWeaponBit);
 }
 
+// Whether there is an object that did not come from a spell.
+inline bool IsUnbound(const TESForm* a_form)
+{
+    return a_form && !IsBound(a_form);
+}
+
 // Not compared: the merged 0x6dde60 (unmapped/support/FreeFunction_6dde60.cpp), visible here because the original inlines
-// it. The first call below passes no extra data, which leaves out the copying part; the second one stays a call.
+// it. The call for spells, scrolls and lights below passes no extra data and never
+// needs the copy.
 // Lists an item. A worn item that has other extra data besides goes in with a copy of it, without the mark.
 inline void Function6dde60(BSTArray<DisplacedObject>& a_list, TESForm* a_object, ExtraDataList* a_extraData, BGSEquipSlot* a_slot)
 {
@@ -85,7 +92,7 @@ void ActorEquipManager::Function6dc610(Actor* a_actor, TESForm* a_weapon, BSTArr
             for (EquippedIterator place(equipped.begin().pPtr); place != EquippedIterator(equipped.end().pPtr); ++place) {
                 TESForm* const object = place->object;
                 if (!IsSpellOrScrollForm(object) && place->object->formType != FormType::Light) {
-                    if (object && !IsBound(object)) {
+                    if (IsUnbound(object)) {
                         InventoryChanges* const   changes = a_actor->GetInventoryChanges();
                         InventoryEntryData* const worn = changes->Function234120(object, true, 0);
                         if (worn) {

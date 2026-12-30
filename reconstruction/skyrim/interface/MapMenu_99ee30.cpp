@@ -12,8 +12,7 @@ constexpr std::uint32_t kAllHandlers = 7;
 constexpr float         kFadeShare = 0.5f;
 }
 
-// Not compared: the merged 0x99bbf0 (MapMenu_99bbf0.cpp), visible here because the original inlines it; with
-// a_enable false its last part is left out and only leaves an unwind state.
+// Not compared: the merged 0x99bbf0 (MapMenu_99bbf0.cpp), visible here because the original inlines it.
 inline void MapMenu::sub_1408E4360(bool a_enable, std::uint32_t a_handlerMask)
 {
     constexpr std::uint32_t kHandlerCount = 3;
